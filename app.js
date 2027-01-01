@@ -20,7 +20,7 @@ const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.f
 let DB = null, GAPS = {};
 const loadDb = () => DB ? Promise.resolve() : Promise.all([import('./db.js?v=6'), import('./gaps.js?v=4')]).then(m => {
   GAPS = m[1].GAPS;
-  DB = m[0].DB.split('\n').map(l => { const x = l.split('|'); return { id: +x[0], t: x[1], a: x[2], y: +x[3], c: x[4].split(','), hit: x[5][0] === '1', film: x[5][1] === 'f' }; });
+  DB = m[0].DB.split('\n').map(l => { const x = l.split('|'); return { id: +x[0], t: x[1], a: x[2], y: +x[3], c: x[4].split(','), lv: x[5][0], film: x[5][1] === 'f' }; });
 });
 const ranged = () => cfg.from || cfg.to;
 // Canciones que cumplen los ajustes, agrupadas por categoría.
@@ -28,7 +28,7 @@ function choose() {
   const out = {}; if (!DB) return out;
   cfg.cats.forEach(c => { out[c] = []; });
   DB.forEach(s => {
-    if (cfg.level === 'hits' && !s.hit) return;
+    if ((cfg.level === 'hits' && s.lv !== '1') || (cfg.level === 'medias' && s.lv === '0')) return;
     if (ranged() && (!s.y || s.y < (cfg.from || 0) || s.y > (cfg.to || 9999))) return;
     s.c.forEach(c => { if (out[c]) out[c].push(s); });
   });
@@ -336,7 +336,7 @@ function vSetup() {
   ${cfg.local ? '' : `<section><h3>Cómo se responde</h3><div class="opts">${opt('answer', 'texto', 'Escribiendo', 'El móvil corrige solo y perdona erratas')}${opt('answer', 'voz', 'En voz alta', 'Los rivales dicen si está bien')}</div></section>
   <section><h3>Dónde suena</h3><div class="opts">${opt('sound', 'tele', 'Solo en la tele', 'Para jugar todos en el mismo salón')}${opt('sound', 'todos', 'También en los móviles', 'Para jugar a distancia, con una llamada abierta para oíros')}</div></section>`}
   <section><h3>Música</h3><p class="lead count2">${DB ? `<b>${count().toLocaleString('es')}</b> canciones con estos ajustes` : 'Cargando el catálogo…'}</p>
-  <div class="opts">${opt('level', 'hits', 'Las más conocidas', 'Para jugar todos')}${opt('level', 'todas', 'Todo el catálogo', 'Para quien sabe mucho')}</div>
+  <div class="opts">${opt('level', 'hits', 'Las más conocidas', 'Para jugar todos')}${opt('level', 'medias', 'Nivel intermedio', 'Añade éxitos menos evidentes')}${opt('level', 'todas', 'Todo el catálogo', 'Para muy melómanos')}</div>
   <h4>Años</h4><div class="chips">${ERAS.map(e => btn({ a: 'era', f: e[1], t: e[2] }, e[0], 'chip ' + (cfg.from === e[1] && cfg.to === e[2] ? 'on' : ''), `aria-pressed="${cfg.from === e[1] && cfg.to === e[2]}"`)).join('')}</div>
   <div class="years"><label class="field">Desde<input type="number" inputmode="numeric" data-year="from" min="1920" max="2030" value="${cfg.from || ''}" placeholder="1985"></label><label class="field">Hasta<input type="number" inputmode="numeric" data-year="to" min="1920" max="2030" value="${cfg.to || ''}" placeholder="1992"></label></div>
   ${GROUPS.map(g => `<h4>${g[1]}</h4><div class="chips">${CATS.filter(c => c.g === g[0]).map(c => btn({ a: 'cat', id: c.id }, c.name, 'chip ' + (cfg.cats.indexOf(c.id) >= 0 ? 'on' : ''), `aria-pressed="${cfg.cats.indexOf(c.id) >= 0}"`)).join('')}</div>`).join('')}

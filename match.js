@@ -5,7 +5,7 @@ export function norm(s) {
     .replace(/\([^)]*\)|\[[^\]]*\]/g, ' ')
     .replace(/\s-\s.*$/, ' ')
     .replace(/\b(feat|ft|featuring)\b.*$/, ' ')
-    .replace(/&/g, ' y ').replace(/['’´`.]/g, '')
+    .replace(/&/g, ' y ').replace(/\band\b/g, 'y').replace(/['’´`.]/g, '')
     .replace(/[^a-z0-9ñ]+/g, ' ')
     .replace(/^\s*(the|el|la|los|las|un|una)\s+(?=\S)/, '')
     .trim();

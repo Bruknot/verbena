@@ -3,7 +3,7 @@
 import { execFile } from 'child_process'; import fs from 'fs'; import { norm, artistOk } from '../match.js';
 const dir = process.argv[2], load = (f, d) => { try { return JSON.parse(fs.readFileSync(dir + '/' + f)); } catch (e) { return d; } };
 const L = load('dudosas.json', []), V = load('ediciones.json', {}), AL = load('albumes.json', {}), key = s => norm(s).replace(/ /g, '');
-let slot = 0; const wait = () => { const n = Date.now(); slot = Math.max(n, slot + 170); return new Promise(r => setTimeout(r, slot - n)); };
+let slot = 0; const wait = () => { const n = Date.now(); slot = Math.max(n, slot + 115); return new Promise(r => setTimeout(r, slot - n)); };
 const get = async u => { for (let i = 0; i < 5; i++) { await wait(); try { const j = JSON.parse(await new Promise(r => execFile('curl', ['-sS', '-m', '15', u], { maxBuffer: 3e7 }, (e, o) => r(o || '')))); if (!j.error) return j; if (j.error.code === 800) return null; } catch (e) { /* reintento */ } await new Promise(z => setTimeout(z, 2000)); } return null; };
 const save = () => { fs.writeFileSync(dir + '/ediciones.json', JSON.stringify(V)); fs.writeFileSync(dir + '/albumes.json', JSON.stringify(AL)); };
 const todo = L.filter(x => V[x.id] === undefined); let i = 0, n = 0; console.log('pendientes', todo.length);
