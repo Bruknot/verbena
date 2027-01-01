@@ -1,7 +1,7 @@
 """Paso 2: transcribe cada fragmento y averigua en qué segundo de la canción empieza.
 Uso: python 2-alinear.py CARPETA CARPETA_MODELO salida.js   (pip install sherpa-onnx numpy miniaudio)
 Modelo: sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8. No guarda letras, solo identificadores y tiempos."""
-import json, os, re, statistics, sys, unicodedata
+import json, os, re, statistics, sys, threading, unicodedata
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np, miniaudio, sherpa_onnx
 D, M, OUT = sys.argv[1:4]
@@ -11,6 +11,7 @@ def asr_all(songs):
     cache = D + '/asr.json'
     done = json.load(open(cache)) if os.path.exists(cache) else {}
     rec = sherpa_onnx.OfflineRecognizer.from_transducer(encoder=M+'/encoder.int8.onnx', decoder=M+'/decoder.int8.onnx', joiner=M+'/joiner.int8.onnx', tokens=M+'/tokens.txt', num_threads=1, model_type='nemo_transducer')
+    lock, n = threading.Lock(), [0]
     def one(s):
         k = str(s['id'])
         if k in done: return
@@ -21,8 +22,12 @@ def asr_all(songs):
         for tok, t in zip(st.result.tokens, st.result.timestamps):
             if tok.startswith((' ', '▁')) or not w: w.append([tok.strip(' ▁'), t])
             else: w[-1][0] += tok
-        if len(done) % 100 == 99: json.dump(dict(done), open(cache+'.tmp', 'w')); os.replace(cache+'.tmp', cache); print(len(done), flush=True)
         done[k] = [[norm(x).replace(' ', ''), round(t, 2)] for x, t in w if norm(x)]
+        with lock:
+            n[0] += 1
+            if n[0] % 100 == 0:
+                with open(cache+'.tmp', 'w') as f: json.dump(dict(done), f)
+                os.replace(cache+'.tmp', cache); print(len(done), flush=True)
     songs = [s for s in songs if s['lrc']]
     with ThreadPoolExecutor(4) as ex: list(ex.map(one, songs))
     json.dump(done, open(cache, 'w')); return done
