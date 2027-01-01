@@ -34,6 +34,8 @@ for (const x of M) {
 const XMAS = /navidad|christmas|xmas|santa claus|silent night|noche de paz|villancico|no[eë]l\b|jingle|burrito sabanero|tamborilero|peces en el r[ií]o|winter wonderland|let it snow|vive le vent|weihnacht|natale|reyes magos|campana sobre|deck the hall|holy night|sleigh|little drummer|joy to the world|mistletoe|adeste/i;
 Object.values(out).forEach(x => { if (!x.f && XMAS.test(x.t) && x.c.indexOf('navidad') < 0) { x.c = ['navidad']; x.hit = false; } });
 const L = Object.values(out).filter(x => x.a && titleOk(x.t, x.t) && artistOk(x.a, x.a));
+const FIX = {}; fs.readFileSync(new URL('./anios.txt', import.meta.url), 'utf8').split('\n').forEach(l => { const m = /^(\d+)\|(\d{4})/.exec(l); if (m) FIX[m[1]] = +m[2]; });
+L.forEach(x => { if (FIX[x.id]) x.y = FIX[x.id]; });
 fs.writeFileSync(new URL('../db.js', import.meta.url), '// Generado por tools/. id Deezer|título|artista o película|año|categorías|conocida + f si es película\nexport const DB = ' + '`' + L.map(x => [x.id, clean(x.t), clean(x.a), x.y, x.c.join(), (x.hit ? 1 : 0) + (x.f ? 'f' : '')].join('|')).join('\n').replace(/[`\\$]/g, '') + '`;\n');
 fs.writeFileSync(dir + '/dudosas.json', JSON.stringify(doubt));
 fs.writeFileSync(dir + '/base.json', JSON.stringify(L));
