@@ -13,7 +13,7 @@ function jsonp(url, ms) {
   });
 }
 const e = encodeURIComponent;
-const BAD = /karaoke|tribut|cover|instrumental|8.?bit|lullaby|made famous|originally|sped up|slowed|nightcore|ringtone|workout|canci[oó]n de cuna|versi[oó]n piano|arrullo|music ?box|caja de m[uú]sica/i;
+export const BAD = /karaoke|tribut|cover|instrumental|8.?bit|lullaby|made famous|originally|sped up|slowed|nightcore|ringtone|workout|canci[oó]n de cuna|versi[oó]n piano|arrullo|music ?box|caja de m[uú]sica/i;
 
 async function deezer(q) {
   const r = await jsonp('https://api.deezer.com/search?q=' + e(q) + '&limit=25&output=jsonp');
@@ -34,6 +34,11 @@ export function pick(list, s) {
   return ok.map((x, i) => [score(x) - i * 0.004, x]).sort((a, b) => b[0] - a[0]).map(x => x[1])[0];
 }
 export async function resolve(s) {
+  if (s.id) {
+    const x = await jsonp('https://api.deezer.com/track/' + s.id + '?output=jsonp').catch(() => null);
+    if (x && x.preview) return { url: x.preview, img: x.album && x.album.cover_big };
+    if (s.film) { if (!x) throw new Error('red'); return null; }   // sin el artista real no sabemos buscarla
+  }
   const q = s.q || (s.t + ' ' + s.a).replace(/[¿?¡!.]/g, '');
   let failed = 0;
   for (const f of [deezer, itunes]) {
@@ -47,8 +52,8 @@ export async function resolve(s) {
   return null;
 }
 // Modo huecos. La letra se pide a LRCLIB en el momento; aquí solo guardamos tiempos (gaps.js).
-export async function resolveGap(g) {
-  const [id, lrc, off, gaps] = g;
+export async function resolveGap(id, g) {
+  const [lrc, off, gaps] = g;
   const [tr, ly] = await Promise.all([jsonp('https://api.deezer.com/track/' + id + '?output=jsonp'),
     fetch('https://lrclib.net/api/get/' + lrc).then(r => { if (!r.ok) throw new Error('letra'); return r.json(); })]);
   if (!tr.preview || !ly.syncedLyrics) return null;

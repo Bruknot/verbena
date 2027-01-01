@@ -1,0 +1,239 @@
+# Canciones elegidas a mano. [categoría] y luego Título|Artista|año, o en categorías de película: Título|Película o serie|año|artista real
+[bso]
+Ghostbusters|Los Cazafantasmas|1984|Ray Parker Jr.
+The Power of Love|Regreso al futuro|1985|Huey Lewis & The News
+Eye of the Tiger|Rocky III|1982|Survivor
+Gonna Fly Now|Rocky|1976|Bill Conti
+(I've Had) The Time of My Life|Dirty Dancing|1987|Bill Medley
+Hungry Eyes|Dirty Dancing|1987|Eric Carmen
+She's Like the Wind|Dirty Dancing|1987|Patrick Swayze
+Take My Breath Away|Top Gun|1986|Berlin
+Danger Zone|Top Gun|1986|Kenny Loggins
+Flashdance... What a Feeling|Flashdance|1983|Irene Cara
+Maniac|Flashdance|1983|Michael Sembello
+Footloose|Footloose|1984|Kenny Loggins
+Fame|Fama|1980|Irene Cara
+Summer Nights|Grease|1978|John Travolta
+You're the One That I Want|Grease|1978|John Travolta
+Greased Lightnin'|Grease|1978|John Travolta
+Hopelessly Devoted to You|Grease|1978|Olivia Newton-John
+Stayin' Alive|Fiebre del sábado noche|1977|Bee Gees
+My Heart Will Go On|Titanic|1997|Céline Dion
+I Will Always Love You|El guardaespaldas|1992|Whitney Houston
+Unchained Melody|Ghost|1965|The Righteous Brothers
+Oh, Pretty Woman|Pretty Woman|1964|Roy Orbison
+It Must Have Been Love|Pretty Woman|1987|Roxette
+(Everything I Do) I Do It for You|Robin Hood, príncipe de los ladrones|1991|Bryan Adams
+Kiss from a Rose|Batman Forever|1994|Seal
+Gangsta's Paradise|Mentes peligrosas|1995|Coolio
+Streets of Philadelphia|Philadelphia|1994|Bruce Springsteen
+I Don't Want to Miss a Thing|Armageddon|1998|Aerosmith
+Men in Black|Men in Black|1997|Will Smith
+Lose Yourself|8 millas|2002|Eminem
+Skyfall|Skyfall|2012|Adele
+GoldenEye|GoldenEye|1995|Tina Turner
+Live and Let Die|Vive y deja morir|1973|Wings
+Goldfinger|Goldfinger|1964|Shirley Bassey
+Shallow|Ha nacido una estrella|2018|Lady Gaga
+City of Stars|La La Land|2016|Ryan Gosling
+Another Day of Sun|La La Land|2016|La La Land Cast
+This Is Me|El gran showman|2017|Keala Settle
+A Million Dreams|El gran showman|2017|Ziv Zaifman
+See You Again|Fast & Furious 7|2015|Wiz Khalifa
+Happy|Gru 2|2013|Pharrell Williams
+I'm Just Ken|Barbie|2023|Ryan Gosling
+You Never Can Tell|Pulp Fiction|1964|Chuck Berry
+Misirlou|Pulp Fiction|1962|Dick Dale
+Girl, You'll Be a Woman Soon|Pulp Fiction|1992|Urge Overkill
+Old Time Rock & Roll|Risky Business|1978|Bob Seger
+Singin' in the Rain|Cantando bajo la lluvia|1952|Gene Kelly
+Over the Rainbow|El mago de Oz|1939|Judy Garland
+Moon River|Desayuno con diamantes|1961|Audrey Hepburn
+As Time Goes By|Casablanca|1942|Dooley Wilson
+Do-Re-Mi|Sonrisas y lágrimas|1965|Julie Andrews
+Stand by Me|Cuenta conmigo|1961|Ben E. King
+Don't You (Forget About Me)|El club de los cinco|1985|Simple Minds
+Born to Be Wild|Easy Rider|1968|Steppenwolf
+Bailando con lobos|Bailando con lobos|1990|John Barry
+Iris|City of Angels|1998|Goo Goo Dolls
+Kissing You|Romeo + Julieta|1996|Des'ree
+Young Hearts Run Free|Romeo + Julieta|1976|Candi Staton
+Lovefool|Romeo + Julieta|1996|The Cardigans
+All Star|Shrek|1999|Smash Mouth
+I'm a Believer|Shrek|1966|The Monkees
+Accidentally in Love|Shrek 2|2004|Counting Crows
+I Like to Move It|Madagascar|1993|Reel 2 Real
+Canción del mariachi|Desperado|1995|Los Lobos
+La Bamba|La Bamba|1987|Los Lobos
+Un año de amor|Tacones lejanos|1991|Luz Casal
+Piensa en mí|Tacones lejanos|1991|Luz Casal
+I Will Follow Him|Sister Act|1963|Little Peggy March
+Mad World|Donnie Darko|2001|Gary Jules
+Where Is My Mind?|El club de la lucha|1988|Pixies
+Running Up That Hill (A Deal with God)|Stranger Things|1985|Kate Bush
+Falling Slowly|Once|2006|Glen Hansard
+Jai Ho|Slumdog Millionaire|2008|A.R. Rahman
+No Ordinary Love|Una proposición indecente|1992|Sade
+You Can Leave Your Hat On|Nueve semanas y media|1986|Joe Cocker
+Bring Me to Life|Daredevil|2003|Evanescence
+Decode|Crepúsculo|2008|Paramore
+A Thousand Years|Crepúsculo: Amanecer|2011|Christina Perri
+Hijo de la luna|Un cuento de Navidad|1986|Nadie
+[series]
+I'll Be There for You|Friends|1995|The Rembrandts
+Californication|Californication|1999|Red Hot Chili Peppers
+California|The O.C.|2002|Phantom Planet
+I Don't Want to Wait|Dawson crece|1996|Paula Cole
+Theme from The Simpsons|Los Simpson|1989|Danny Elfman
+Woke Up This Morning|Los Soprano|1997|Alabama 3
+Teardrop|House|1998|Massive Attack
+Who Are You|CSI: Las Vegas|1978|The Who
+Baba O'Riley|CSI: Nueva York|1971|The Who
+Won't Get Fooled Again|CSI: Miami|1971|The Who
+Bella ciao|La casa de papel|2018|Manu Pilas
+My Life Is Going On|La casa de papel|2017|Cecilia Krull
+Game of Thrones|Juego de Tronos|2011|Ramin Djawadi
+Way Down We Go|Suits / Lucifer|2015|Kaleo
+Miami Vice Theme|Corrupción en Miami|1985|Jan Hammer
+Axel F|Superdetective en Hollywood|1984|Harold Faltermeyer
+Knight Rider|El coche fantástico|1982|Stu Phillips
+The Pink Panther Theme|La Pantera Rosa|1963|Henry Mancini
+Mission: Impossible|Misión imposible|1967|Lalo Schifrin
+Tubular Bells|El exorcista|1973|Mike Oldfield
+He's a Pirate|Piratas del Caribe|2003|Klaus Badelt
+The Good, the Bad and the Ugly|El bueno, el feo y el malo|1966|Ennio Morricone
+Chariots of Fire|Carros de fuego|1981|Vangelis
+Conquest of Paradise|1492: La conquista del paraíso|1992|Vangelis
+Dance Monkey|Anuncio de móviles|2019|Nadie
+Breaking Free|High School Musical|2006|Troy
+We're All in This Together|High School Musical|2006|High School Musical Cast
+Start of Something New|High School Musical|2006|Troy
+The Best of Both Worlds|Hannah Montana|2006|Hannah Montana
+En mi mundo|Violetta|2012|Violetta
+Rebelde|Rebelde|2004|RBD
+Golden|Las guerreras k-pop|2025|HUNTR/X
+Wednesday|Miércoles|1981|Nadie
+Goo Goo Muck|Miércoles|1981|The Cramps
+[navidad]
+All I Want for Christmas Is You|Mariah Carey|1994
+Last Christmas|Wham!|1984
+Feliz Navidad|José Feliciano|1970
+Jingle Bell Rock|Bobby Helms|1957
+Rockin' Around the Christmas Tree|Brenda Lee|1958
+Driving Home for Christmas|Chris Rea|1986
+Do They Know It's Christmas?|Band Aid|1984
+Happy Xmas (War Is Over)|John Lennon|1971
+White Christmas|Bing Crosby|1942
+Let It Snow! Let It Snow! Let It Snow!|Dean Martin|1959
+It's Beginning to Look a Lot Like Christmas|Michael Bublé|2011
+Santa Tell Me|Ariana Grande|2014
+Santa Claus Is Coming to Town|Bruce Springsteen|1975
+Wonderful Christmastime|Paul McCartney|1979
+Fairytale of New York|The Pogues|1987
+Underneath the Tree|Kelly Clarkson|2013
+Snowman|Sia|2017
+Step Into Christmas|Elton John|1973
+Merry Christmas Everyone|Shakin' Stevens|1985
+Christmas (Baby Please Come Home)|Darlene Love|1963
+It's the Most Wonderful Time of the Year|Andy Williams|1963
+Santa Baby|Eartha Kitt|1953
+The Christmas Song|Nat King Cole|1961
+Mi burrito sabanero|Juanes|2006
+El burrito sabanero|La Rondallita|1975
+Un año más|Mecano|1988
+Navidad, Navidad|Luis Miguel|2006
+Blanca Navidad|Raphael|1965
+El tamborilero|Raphael|1965
+Campana sobre campana|Raphael|1965
+Los peces en el río|Gipsy Kings|1995
+Vuelve, a casa vuelve|Nadie|1980
+Christmas Lights|Coldplay|2010
+Mistletoe|Justin Bieber|2011
+Thank God It's Christmas|Queen|1984
+Blue Christmas|Elvis Presley|1957
+Stay Another Day|East 17|1994
+[exitos]
+The Rhythm of the Night|Corona|1993
+Un ramito de violetas|Cecilia|1975
+Eres tú|Mocedades|1973
+Boys (Summertime Love)|Sabrina|1987
+Tú, mi complemento|Nadie|1999
+Sueño su boca|Raúl|2000
+Rayos de sol|José de Rico|2012
+Mambo No. 5|Lou Bega|1999
+Macarena|Los del Río|1993
+Who Let the Dogs Out|Baha Men|2000
+Ice Ice Baby|Vanilla Ice|1990
+U Can't Touch This|MC Hammer|1990
+Gangnam Style|PSY|2012
+Ai Se Eu Te Pego|Michel Teló|2011
+Lambada|Kaoma|1989
+Cotton Eye Joe|Rednex|1994
+Scatman (Ski-Ba-Bop-Ba-Dop-Bop)|Scatman John|1994
+I'm Gonna Be (500 Miles)|The Proclaimers|1988
+Come On Eileen|Dexys Midnight Runners|1982
+Tainted Love|Soft Cell|1981
+Video Killed the Radio Star|The Buggles|1979
+Mickey|Toni Basil|1981
+My Sharona|The Knack|1979
+Kung Fu Fighting|Carl Douglas|1974
+Spirit in the Sky|Norman Greenbaum|1969
+Sugar, Sugar|The Archies|1969
+In the Summertime|Mungo Jerry|1970
+What's Up?|4 Non Blondes|1992
+Torn|Natalie Imbruglia|1997
+Bitter Sweet Symphony|The Verve|1997
+Tubthumping|Chumbawamba|1997
+Lemon Tree|Fool's Garden|1995
+Sunny|Boney M.|1976
+Pump Up the Jam|Technotronic|1989
+Groove Is in the Heart|Deee-Lite|1990
+Everybody's Free (To Feel Good)|Rozalla|1991
+Gypsy Woman (She's Homeless)|Crystal Waters|1991
+No Limit|2 Unlimited|1993
+Freed from Desire|Gala|1996
+Children|Robert Miles|1995
+Better Off Alone|Alice Deejay|1998
+Sandstorm|Darude|1999
+Stereo Love|Edward Maya|2009
+Mr. Saxobeat|Alexandra Stan|2010
+Infinity|Guru Josh Project|2008
+We No Speak Americano|Yolanda Be Cool|2010
+Tom's Diner|Suzanne Vega|1987
+Nothing Compares 2 U|Sinéad O'Connor|1990
+Unbreak My Heart|Toni Braxton|1996
+Killing Me Softly With His Song|Fugees|1996
+Don't Worry Be Happy|Bobby McFerrin|1988
+Walk Like an Egyptian|The Bangles|1986
+Total Eclipse of the Heart|Bonnie Tyler|1983
+99 Luftballons|Nena|1983
+Der Kommissar|Falco|1981
+Vamos a la playa|Righeira|1983
+Self Control|Laura Branigan|1984
+Live Is Life|Opus|1984
+You Spin Me Round (Like a Record)|Dead or Alive|1984
+Tarzan Boy|Baltimora|1985
+Words|F.R. David|1982
+Yes Sir, I Can Boogie|Baccara|1977
+Born to Be Alive|Patrick Hernandez|1978
+Fernando Esteso La Ramona|Nadie|1976
+Así me gusta a mí|Chimo Bayo|1991
+Cuando zarpa el amor|Camela|1994
+Flying Free|Pont Aeri|1999
+Amante bandido|Miguel Bosé|1984
+Embrujada|Tino Casal|1983
+Eloise|Tino Casal|1987
+La puerta violeta|Rozalén|2017
+Ateo|C. Tangana|2021
+Tú me dejaste de querer|C. Tangana|2020
+Ay mamá|Rigoberta Bandini|2021
+Zorra|Nebulossa|2023
+Esa diva|Melody|2025
+El baile del gorila|Melody|2001
+Europe's Living a Celebration|Rosa López|2002
+Lady Madrid|Pereza|2009
+Una paloma blanca|George Baker Selection|1975
+Eva María|Fórmula V|1973
+La Ramona|Fernando Esteso|1976
+Saca el güisqui, Cheli|Desmadre 75|1975
+El baile de los pajaritos|María Jesús y su acordeón|1981

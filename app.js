@@ -1,7 +1,6 @@
-import { PACKS } from './songs.js?v=3';
-import { GAPS } from './gaps.js?v=3';
+import { GROUPS, CATS, ERAS } from './cats.js?v=4';
 import { titleOk, artistOk } from './match.js';
-import { resolve, resolveGap, byArtist } from './music.js?v=3';
+import { resolve, resolveGap, byArtist } from './music.js?v=4';
 import * as net from './net.js?v=3';
 
 const $ = q => document.querySelector(q), app = $('#app');
@@ -17,11 +16,31 @@ const store = {
 const esc = s => String(s === undefined || s === null ? '' : s).replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
 const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); const t = a[i]; a[i] = a[j]; a[j] = t; } return a; };
 
+// El catálogo pesa: solo lo descarga quien crea la partida, no los móviles.
+let DB = null, GAPS = {};
+const loadDb = () => DB ? Promise.resolve() : Promise.all([import('./db.js?v=4'), import('./gaps.js?v=4')]).then(m => {
+  GAPS = m[1].GAPS;
+  DB = m[0].DB.split('\n').map(l => { const x = l.split('|'); return { id: +x[0], t: x[1], a: x[2], y: +x[3], c: x[4].split(','), hit: x[5][0] === '1', film: x[5][1] === 'f' }; });
+});
+const ranged = () => cfg.from || cfg.to;
+// Canciones que cumplen los ajustes, agrupadas por categoría.
+function choose() {
+  const out = {}; if (!DB) return out;
+  cfg.cats.forEach(c => { out[c] = []; });
+  DB.forEach(s => {
+    if (cfg.level === 'hits' && !s.hit) return;
+    if (ranged() && (!s.y || s.y < (cfg.from || 0) || s.y > (cfg.to || 9999))) return;
+    s.c.forEach(c => { if (out[c]) out[c].push(s); });
+  });
+  return out;
+}
+const count = () => { const ids = {}, o = choose(); Object.keys(o).forEach(c => o[c].forEach(s => { ids[s.id + s.a] = 1; })); return Object.keys(ids).length; };
+
 let role = 'home';            // home | setup | host | join | phone
 let S = null, link = null, online = true, busy = false;
 let quiet = false;             // la tele lleva un rato callada
 let P = null, got = null;     // móvil: sesión y último estado recibido
-let cfg = Object.assign({ kind: 'mezcla', rounds: 10, answer: 'texto', sound: 'tele', packs: PACKS.map(p => p.id), artists: '', teams: NAMES.slice(0, 2), local: false }, store.get('cfg', {}));
+let cfg = Object.assign({ kind: 'mezcla', rounds: 10, answer: 'texto', sound: 'tele', level: 'hits', from: 0, to: 0, cats: CATS.filter(c => c.def).map(c => c.id), artists: '', teams: NAMES.slice(0, 2), local: false }, store.get('cfg', {}));
 
 /* ---------- audio ---------- */
 const A = new Audio(); A.preload = 'auto';
@@ -80,7 +99,7 @@ function pub() {
   return {
     phase: S.phase, round: S.round, rounds: S.rounds, kind: S.kind, answer: S.answer, level: S.level, stopped: !!S.stopped,
     buzz: S.buzz, out: S.out, claim: S.claim, teams: S.teams, players: S.players, film: !!(S.song && S.song.film),
-    song: show && S.song ? { t: S.song.t, a: S.song.a } : null, rb: !!S.rb, editing: !!S.editing, hear: !!S.hear,
+    song: show && S.song ? { t: S.song.t, a: S.song.a, y: S.song.y || 0 } : null, rb: !!S.rb, editing: !!S.editing, hear: !!S.hear,
     left: S.phase === 'buzz' && S.limit ? Math.max(0, S.limit - 1500 - Date.now()) : 0, turn: S.turn, val: S.val, nobody: !!S.nobody, gain: S.gain, snd: snd(), lyr: lyrPub()
   };
 }
@@ -110,21 +129,32 @@ function points() {
   return S.kind === 'segundo' ? LPTS[S.level] : Math.max(50, Math.round((100 - A.currentTime * 50 / 29) / 5) * 5);
 }
 async function buildQueue() {
-  let list = [];
-  PACKS.forEach(p => { if (cfg.packs.indexOf(p.id) >= 0) list = list.concat(p.songs); });
+  await loadDb();
   const names = cfg.artists.split(/[,\n]/).map(x => x.trim()).filter(Boolean).slice(0, 12);
   const own = [];
   for (const r of await Promise.all(names.map(byArtist))) own.push.apply(own, r);
   if (names.length && !own.length) toast('No he encontrado canciones de esos artistas');
-  const seen = store.get('seen', []), key = s => s.t + '|' + s.a;
-  const fresh = a => { const f = a.filter(s => seen.indexOf(key(s)) < 0), o = a.filter(s => seen.indexOf(key(s)) >= 0); return shuffle(f).concat(shuffle(o)); };
-  // los artistas pedidos a mano deben notarse: uno de cada dos temas mientras queden
-  const a = fresh(own), b = fresh(list), out = [];
-  while (a.length || b.length) { if (a.length) out.push(a.shift()); if (b.length) out.push(b.shift()); }
+  const seen = {}; store.get('seen', []).forEach(k => { seen[k] = 1; });
+  const fresh = a => shuffle(a.filter(s => !seen[skey(s)])).concat(shuffle(a.filter(s => seen[skey(s)])));
+  // Turnos entre categorías, para que las grandes no se coman a las pequeñas, y sin repetir artista seguido.
+  const pools = choose(), cats = Object.keys(pools).filter(c => pools[c].length), out = [], used = {}, last = [];
+  cats.forEach(c => { pools[c] = fresh(pools[c]); });
+  const mine = fresh(own);
+  while (out.length < 150 && (cats.length || mine.length)) {
+    if (mine.length) out.push(mine.shift());        // los artistas pedidos a mano deben notarse
+    shuffle(cats);
+    for (let i = 0; i < cats.length; i++) {
+      const p = pools[cats[i]]; let k = p.findIndex(s => last.indexOf(s.a) < 0); if (k < 0) k = 0;
+      const s = p.splice(k, 1)[0]; if (!p.length) cats.splice(i--, 1);
+      if (!s || used[s.t]) continue;
+      used[s.t] = 1; out.push({ id: s.id, t: s.t, a: s.a, y: s.y, film: s.film }); last.push(s.a); if (last.length > 12) last.shift();
+    }
+  }
   return out;
 }
+const skey = s => s.id || s.t + '|' + s.a;
 let ahead = null;
-const gapOf = s => GAPS[s.t + '|' + s.a];
+const gapOf = s => GAPS[s.id];
 const ORDER = ['clasico', 'huecos', 'segundo'];
 const kindOf = n => S.kindCfg === 'mezcla' ? ORDER[(n - 1) % 3] : S.kindCfg;
 async function findNext(round) {
@@ -133,7 +163,7 @@ async function findNext(round) {
     let kind = kindOf(round), i = 0;
     if (kind === 'huecos') { i = S.queue.findIndex(gapOf); if (i < 0) { i = 0; kind = 'clasico'; } }
     const s = S.queue.splice(i, 1)[0];
-    try { const r = kind === 'huecos' ? await resolveGap(gapOf(s)) : await resolve(s); net2 = 0; if (r) return Object.assign({ kind }, s, r); }
+    try { const r = kind === 'huecos' ? await resolveGap(s.id, gapOf(s)) : await resolve(s); net2 = 0; if (r) return Object.assign({ kind }, s, r); }
     catch (e) { S.queue.push(s); if (++net2 >= 3) throw e; }
   }
   return null;
@@ -158,7 +188,7 @@ async function nextRound() {
   S.kind = song.kind; S.rb = false; S.nobody = false; S.gain = null; S.tried = []; S.val = 100;
   if (S.kind !== S.kindCfg && S.kindCfg === 'huecos') toast('No quedan canciones con huecos en esos estilos: ronda clásica');
   const on = active(); S.turn = on.length ? on[S.turnN++ % on.length] : 0;
-  const seen = store.get('seen', []); seen.push(song.t + '|' + song.a); store.set('seen', seen.slice(-250));
+  const seen = store.get('seen', []); seen.push(skey(song)); store.set('seen', seen.slice(-4000));
   A.src = song.url; from(0); keepAwake(); sync();
   const p = findNext(S.round + 1); p.catch(() => {}); ahead = { p, at: Date.now() };
 }
@@ -305,7 +335,12 @@ function vSetup() {
   <section><h3>Modo</h3><div class="opts">${Object.keys(KINDS).map(k => opt('kind', k, KINDS[k][0], KINDS[k][1])).join('')}</div></section>
   ${cfg.local ? '' : `<section><h3>Cómo se responde</h3><div class="opts">${opt('answer', 'texto', 'Escribiendo', 'El móvil corrige solo y perdona erratas')}${opt('answer', 'voz', 'En voz alta', 'Los rivales dicen si está bien')}</div></section>
   <section><h3>Dónde suena</h3><div class="opts">${opt('sound', 'tele', 'Solo en la tele', 'Para jugar todos en el mismo salón')}${opt('sound', 'todos', 'También en los móviles', 'Para jugar a distancia, con una llamada abierta para oíros')}</div></section>`}
-  <section><h3>Música</h3><div class="chips">${PACKS.map(p => btn({ a: 'pack', id: p.id }, p.name, 'chip ' + (cfg.packs.indexOf(p.id) >= 0 ? 'on' : ''), `aria-pressed="${cfg.packs.indexOf(p.id) >= 0}"`)).join('')}</div>
+  <section><h3>Música</h3><p class="lead count2">${DB ? `<b>${count().toLocaleString('es')}</b> canciones con estos ajustes` : 'Cargando el catálogo…'}</p>
+  <div class="opts">${opt('level', 'hits', 'Las más conocidas', 'Para jugar todos')}${opt('level', 'todas', 'Todo el catálogo', 'Para quien sabe mucho')}</div>
+  <h4>Años</h4><div class="chips">${ERAS.map(e => btn({ a: 'era', f: e[1], t: e[2] }, e[0], 'chip ' + (cfg.from === e[1] && cfg.to === e[2] ? 'on' : ''), `aria-pressed="${cfg.from === e[1] && cfg.to === e[2]}"`)).join('')}</div>
+  <div class="years"><label class="field">Desde<input type="number" inputmode="numeric" data-year="from" min="1920" max="2030" value="${cfg.from || ''}" placeholder="1985"></label><label class="field">Hasta<input type="number" inputmode="numeric" data-year="to" min="1920" max="2030" value="${cfg.to || ''}" placeholder="1992"></label></div>
+  ${GROUPS.map(g => `<h4>${g[1]}</h4><div class="chips">${CATS.filter(c => c.g === g[0]).map(c => btn({ a: 'cat', id: c.id }, c.name, 'chip ' + (cfg.cats.indexOf(c.id) >= 0 ? 'on' : ''), `aria-pressed="${cfg.cats.indexOf(c.id) >= 0}"`)).join('')}</div>`).join('')}
+  <div class="row left">${btn({ a: 'allCats', on: 1 }, 'Marcar todas', 'mini')}${btn({ a: 'allCats', on: 0 }, 'Quitar todas', 'mini')}</div>
   <label class="field">Vuestros artistas (opcional, separados por comas)<input data-cfg="artists" value="${esc(cfg.artists)}" placeholder="Camela, Estopa, Vetusta Morla" maxlength="300"></label></section>
   <section><h3>Rondas</h3><div class="opts three">${[5, 10, 20].map(n => opt('rounds', n, String(n))).join('')}</div></section>
   ${btn('create', busy ? 'Abriendo la sala…' : S && S.editing && !S.local ? 'Guardar y volver a la sala' : cfg.local ? 'Empezar' : 'Abrir sala', 'red big', busy ? 'disabled' : '')}</main>`;
@@ -345,7 +380,7 @@ function vHost() {
   }
   return `<main class="stage ${S.local ? 'islocal' : ''} ph-${S.phase}">${bar}<div class="mid">${mid}</div>${scores(S, S.phase === 'reveal')}</main>`;
 }
-const songCard = s => `<div class="song">${s.img && /^https:/.test(s.img) ? `<img src="${esc(s.img)}" alt="" onerror="this.remove()">` : ''}<div><h2>${esc(s.t)}</h2><p>${esc(s.a)}</p></div></div>`;
+const songCard = s => `<div class="song">${s.img && /^https:/.test(s.img) ? `<img src="${esc(s.img)}" alt="" onerror="this.remove()">` : ''}<div><h2>${esc(s.t)}</h2><p>${esc(s.a)}${s.y ? `<small>${s.y}</small>` : ''}</p></div></div>`;
 function doneLine(s, full) {
   const who = k => s.claim[k] === undefined ? null : s.teams[s.claim[k]];
   const f = (k, n) => who(k) ? `<span style="--c:${who(k).color}">${n}: ${esc(who(k).name)}</span>` : full ? `<span class="no">${n}: nadie</span>` : '';
@@ -490,16 +525,19 @@ function phoneStart(code) {
   }, ok => { online = ok; render(); }, q => { quiet = q; render(); });
   render();
 }
+const needDb = () => loadDb().then(() => render(), () => toast('No se ha podido cargar el catálogo. Recarga la página.'));
 const UI = {
   home() { role = 'home'; history.replaceState(null, '', location.pathname + location.search); },
-  setup(m) { cfg.local = m.local; role = 'setup'; },
-  settings() { edit(); },
+  setup(m) { cfg.local = m.local; role = 'setup'; needDb(); },
+  settings() { edit(); needDb(); },
   cancelEdit() { if (S.local) { S.editing = false; UI.quit(); } else { S.editing = false; sync(); } },
   selfJoin() { S.selfJoin = true; P = { id: 'tv', code: S.code, name: store.get('pname', '') }; },
   hear() { P.hear = !hearing(); blocked = false; aud = {}; phoneAudio(); },
   hearTap() { aud = {}; phoneAudio(); },
   set(m) { cfg[m.k] = m.v; },
-  pack(m) { const i = cfg.packs.indexOf(m.id); if (i < 0) cfg.packs.push(m.id); else cfg.packs.splice(i, 1); },
+  cat(m) { const i = cfg.cats.indexOf(m.id); if (i < 0) cfg.cats.push(m.id); else cfg.cats.splice(i, 1); },
+  allCats(m) { cfg.cats = m.on ? CATS.map(c => c.id) : []; },
+  era(m) { cfg.from = m.f; cfg.to = m.t; },
   addTeam() { cfg.teams.push(NAMES[cfg.teams.length]); },
   delTeam() { cfg.teams.pop(); },
   goJoin() { role = 'join'; },
@@ -507,7 +545,7 @@ const UI = {
   edit() { P.edit = true; },
   async create() {
     if (busy) return;
-    if (!cfg.packs.length && !cfg.artists.trim()) { toast('Elige al menos un estilo de música'); return; }
+    if (!cfg.artists.trim() && (!DB || !count())) { toast(DB ? 'Con esos ajustes no hay canciones: abre más los años o los estilos' : 'El catálogo aún se está cargando'); return; }
     if (!cfg.local && cfg.teams.length < 2) cfg.teams.push(NAMES[1]);
     if (S && S.editing) { applyCfg(); if (S.local) nextRound(); else sync(); return; }
     S = newGame(); ahead = null;
@@ -515,6 +553,7 @@ const UI = {
     if (await openRoom('')) { role = 'host'; sync(); }
   },
   async resume() {
+    await loadDb().catch(() => {});
     S = store.get('game', null); ahead = null; if (!S || busy) return;
     if (!S.local && !await openRoom(S.code)) return;
     role = 'host'; if (S.players.tv) P = { id: 'tv', code: S.code, name: S.players.tv.name };
@@ -552,8 +591,10 @@ document.addEventListener('input', e => {
   const d = e.target.dataset;
   if (d.team !== undefined) cfg.teams[+d.team] = e.target.value;
   if (d.cfg) cfg[d.cfg] = e.target.value;
+  if (d.year) { const n = +e.target.value; cfg[d.year] = n >= 1900 && n < 2100 ? n : 0; const c = $('.count2 b'); if (c) c.textContent = count().toLocaleString('es'); }
   saveCfg();
 });
+document.addEventListener('change', e => { if (e.target.dataset.year) render(); });
 document.addEventListener('submit', e => {
   e.preventDefault(); const id = e.target.id;
   if (id === 'fcode') {

@@ -21,7 +21,9 @@ def asr_all(songs):
         for tok, t in zip(st.result.tokens, st.result.timestamps):
             if tok.startswith((' ', '▁')) or not w: w.append([tok.strip(' ▁'), t])
             else: w[-1][0] += tok
+        if len(done) % 100 == 99: json.dump(dict(done), open(cache+'.tmp', 'w')); os.replace(cache+'.tmp', cache); print(len(done), flush=True)
         done[k] = [[norm(x).replace(' ', ''), round(t, 2)] for x, t in w if norm(x)]
+    songs = [s for s in songs if s['lrc']]
     with ThreadPoolExecutor(4) as ex: list(ex.map(one, songs))
     json.dump(done, open(cache, 'w')); return done
 
@@ -72,11 +74,11 @@ for s in songs:
         before = [x for x in L[:i] if x[1] and 0 <= x[0]-off < a]
         if any(norm(x[1]) == norm(tx) for x in before): continue      # ya habría salido en pantalla
         if 7 <= a <= 23 and 1.6 <= b-a <= 7 and b <= 27.5 and 3 <= len(ws) <= 10 and heard >= .5 and len(before) >= 2: gaps.append(i)
-    if gaps: res[s['t']+'|'+s['a']] = [s['id'], l['id'], round(off, 2), gaps]
+    if gaps: res[s['id']] = [l['id'], round(off, 2), gaps]
     else: why[s['t']] = 'sin una frase buena para cortar'
 with open(OUT, 'w') as f:
-    f.write('// Generado por tools/. canción: [id Deezer, id LRCLIB, segundo donde empieza el fragmento, líneas que se pueden tapar]\nexport const GAPS = {\n')
-    f.write(',\n'.join(json.dumps(k, ensure_ascii=False)+': '+json.dumps(v) for k, v in res.items())+'\n};\n')
+    f.write('// Generado por tools/. id Deezer: [id LRCLIB, segundo donde empieza el fragmento, líneas que se pueden tapar]\nexport const GAPS = {\n')
+    f.write(',\n'.join(str(k)+':'+json.dumps(v, separators=(',', ':')) for k, v in res.items())+'\n};\n')
 print(len(res), 'canciones con huecos de', len(songs))
 from collections import Counter
 print(Counter(re.sub(r'[:(].*', '', v) for v in why.values()))
