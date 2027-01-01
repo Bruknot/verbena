@@ -591,10 +591,11 @@ document.addEventListener('input', e => {
   const d = e.target.dataset;
   if (d.team !== undefined) cfg.teams[+d.team] = e.target.value;
   if (d.cfg) cfg[d.cfg] = e.target.value;
-  if (d.year) { const n = +e.target.value; cfg[d.year] = n >= 1900 && n < 2100 ? n : 0; const c = $('.count2 b'); if (c) c.textContent = count().toLocaleString('es'); }
+  if (d.year) { const n = +e.target.value; cfg[d.year] = n >= 1900 && n < 2100 ? n : 0; const c = $('.count2 b'); if (c) c.textContent = count().toLocaleString('es');
+    // sin redibujar: se perdería el foco al saltar de una casilla a otra
+    document.querySelectorAll('[data-a*="\\"era\\""]').forEach(x => { const m = JSON.parse(x.dataset.a); x.classList.toggle('on', m.f === cfg.from && m.t === cfg.to); }); }
   saveCfg();
 });
-document.addEventListener('change', e => { if (e.target.dataset.year) render(); });
 document.addEventListener('submit', e => {
   e.preventDefault(); const id = e.target.id;
   if (id === 'fcode') {
