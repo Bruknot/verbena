@@ -24672,32 +24672,32 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 497778212|Ay amor|Bola De Nieve|0|boleros|0
 3220696161|Be Careful It's My Heart|Bola De Nieve|1992|boleros|0
 3350359901|Ay Mamá Inés|Bola De Nieve|1994|boleros|0
-576431|Eye of the Tiger|Rocky III|1982|bso|1f
+99127208|Gonna Fly Now|Rocky|1976|bso|1f
 969252|Ghostbusters|Los Cazafantasmas|1984|bso|1f
 3116046|The Power of Love|Regreso al futuro|1985|bso|1f
-99127208|Gonna Fly Now|Rocky|1976|bso|1f
+576431|Eye of the Tiger|Rocky III|1982|bso|1f
 13128242|Hungry Eyes|Dirty Dancing|1987|bso|1f
 93592720|(I've Had) The Time of My Life|Dirty Dancing|1987|bso|1f
-7675055|Take My Breath Away|Top Gun|1986|bso|1f
 13128241|She's Like the Wind|Dirty Dancing|1987|bso|1f
+7675055|Take My Breath Away|Top Gun|1986|bso|1f
 7675051|Danger Zone|Top Gun|1986|bso|1f
+1468795122|Flashdance... What a Feeling|Flashdance|1983|bso|1f
 540168502|Maniac|Flashdance|1983|bso|1f
 134012978|Footloose|Footloose|1984|bso|1f
-1468795122|Flashdance... What a Feeling|Flashdance|1983|bso|1f
 647797132|Fame|Fama|1980|bso|1f
 781563062|You're the One That I Want|Grease|1978|bso|1f
 781563042|Summer Nights|Grease|1978|bso|1f
 781563102|Greased Lightnin'|Grease|1978|bso|1f
 781563052|Hopelessly Devoted to You|Grease|1978|bso|1f
-139138743|Stayin' Alive|Fiebre del sábado noche|1977|bso|1f
 14552280|My Heart Will Go On|Titanic|1997|bso|1f
+139138743|Stayin' Alive|Fiebre del sábado noche|1977|bso|1f
 7675403|I Will Always Love You|El guardaespaldas|1992|bso|1f
-468253402|Unchained Melody|Ghost|1965|bso|1f
 78033230|Oh, Pretty Woman|Pretty Woman|1964|bso|1f
 3098301|It Must Have Been Love|Pretty Woman|1987|bso|1f
+468253402|Unchained Melody|Ghost|1965|bso|1f
 457273802|(Everything I Do) I Do It for You|Robin Hood, príncipe de los ladrones|1991|bso|1f
-1584416372|Gangsta's Paradise|Mentes peligrosas|1995|bso|1f
 730428|Kiss from a Rose|Batman Forever|1994|bso|1f
+1584416372|Gangsta's Paradise|Mentes peligrosas|1995|bso|1f
 552942362|Streets of Philadelphia|Philadelphia|1994|bso|1f
 70631608|I Don't Want to Miss a Thing|Armageddon|1998|bso|1f
 1109731|Lose Yourself|8 millas|2002|bso|1f
@@ -24709,44 +24709,43 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 561856742|Shallow|Ha nacido una estrella|2018|bso|1f
 137727927|City of Stars|La La Land|2016|bso|1f
 137727911|Another Day of Sun|La La Land|2016|bso|1f
-435175512|This Is Me|El gran showman|2017|bso|1f
 569294552|A Million Dreams|El gran showman|2017|bso|1f
+435175512|This Is Me|El gran showman|2017|bso|1f
 95813354|See You Again|Fast & Furious 7|2015|bso|1f
-701326562|Happy|Gru 2|2013|bso|1f
 2373296535|I'm Just Ken|Barbie|2023|bso|1f
-646290952|You Never Can Tell|Pulp Fiction|1964|bso|1f
-1582164192|Misirlou|Pulp Fiction|1962|bso|1f
-125978155|Girl, You'll Be a Woman Soon|Pulp Fiction|1992|bso|1f
+646290952|You Never Can Tell|Pulp Fiction|1994|bso|1f
+701326562|Happy|Gru 2|2013|bso|1f
+1582164192|Misirlou|Pulp Fiction|1994|bso|1f
+125978155|Girl, You'll Be a Woman Soon|Pulp Fiction|1994|bso|1f
 4136793741|Old Time Rock & Roll|Risky Business|1978|bso|1f
 3991703|Singin' in the Rain|Cantando bajo la lluvia|1952|bso|1f
 647350552|Over the Rainbow|El mago de Oz|1939|bso|1f
 3416697441|Moon River|Desayuno con diamantes|1961|bso|1f
 647944932|As Time Goes By|Casablanca|1942|bso|1f
 1217345832|Do-Re-Mi|Sonrisas y lágrimas|1965|bso|1f
-136710424|Stand by Me|Cuenta conmigo|1961|bso|1f
+136710424|Stand by Me|Cuenta conmigo|1986|bso|1f
 5079647|Don't You (Forget About Me)|El club de los cinco|1985|bso|1f
-540202122|Born to Be Wild|Easy Rider|1968|bso|1f
+540202122|Born to Be Wild|Easy Rider|1969|bso|1f
 4290138|Iris|City of Angels|1998|bso|1f
 103121180|Kissing You|Romeo + Julieta|1996|bso|1f
 720737|Young Hearts Run Free|Romeo + Julieta|1976|bso|1f
 910474|Lovefool|Romeo + Julieta|1996|bso|1f
-764920|I'm a Believer|Shrek|1966|bso|1f
-917717|All Star|Shrek|1999|bso|1f
+917717|All Star|Shrek|2001|bso|1f
 145425722|Accidentally in Love|Shrek 2|2004|bso|1f
-3756677142|I Like to Move It|Madagascar|1993|bso|1f
+917741|I'm a Believer|Shrek|2001|bso|1f
+3756677142|I Like to Move It|Madagascar|2005|bso|1f
 3819736|La Bamba|La Bamba|1987|bso|1f
 14458694|Un año de amor|Tacones lejanos|1991|bso|1f
 13443363|Piensa en mí|Tacones lejanos|1991|bso|1f
-877655|Ameno|Ameno, el meme|1996|bso|1f
 9581200|Mad World|Donnie Darko|2001|bso|1f
-936899|Where Is My Mind?|El club de la lucha|1988|bso|1f
-2173954687|Running Up That Hill (A Deal with God)|Stranger Things|1985|bso|1f
-15439785|Falling Slowly|Once|2006|bso|1f
+936899|Where Is My Mind?|El club de la lucha|1999|bso|1f
+2173954687|Running Up That Hill|Stranger Things|2016|series|1f
+15439785|Falling Slowly|Once|2007|bso|1f
 2947119|Jai Ho|Slumdog Millionaire|2008|bso|1f
 1030652032|No Ordinary Love|Una proposición indecente|1992|bso|1f
 85754574|You Can Leave Your Hat On|Nueve semanas y media|1986|bso|1f
-1413966482|Decode|Crepúsculo|2008|bso|1f
 80274512|Bring Me to Life|Daredevil|2003|bso|1f
+1413966482|Decode|Crepúsculo|2008|bso|1f
 14499484|A Thousand Years|Crepúsculo: Amanecer|2011|bso|1f
 769477|I'll Be There for You|Friends|1995|series|1f
 725274|Californication|Californication|1999|series|1f
@@ -24760,36 +24759,36 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 2121813|Won't Get Fooled Again|CSI: Miami|1971|series|1f
 3260668671|My Life Is Going On|La casa de papel|2017|series|1f
 117729466|Game of Thrones|Juego de Tronos|2011|series|1f
-906590|Miami Vice Theme|Corrupción en Miami|1985|series|1f
 104936008|Way Down We Go|Suits / Lucifer|2015|series|1f
+906590|Miami Vice Theme|Corrupción en Miami|1985|series|1f
 80538212|Axel F|Superdetective en Hollywood|1984|series|1f
 3836544621|Knight Rider|El coche fantástico|1982|series|1f
-13163276|The Pink Panther Theme|La Pantera Rosa|1963|series|1f
 129308090|Mission: Impossible|Misión imposible|1967|series|1f
+13163276|The Pink Panther Theme|La Pantera Rosa|1963|series|1f
 99930576|Tubular Bells|El exorcista|1973|series|1f
 24206451|He's a Pirate|Piratas del Caribe|2003|series|1f
-3089012|The Good, the Bad and the Ugly|El bueno, el feo y el malo|1966|series|1f
 41319291|Chariots of Fire|Carros de fuego|1981|series|1f
-726810|Conquest of Paradise|1492: La conquista del paraíso|1992|series|1f
+3089012|The Good, the Bad and the Ugly|El bueno, el feo y el malo|1966|series|1f
 4242713|Breaking Free|High School Musical|2006|series|1f
+726810|Conquest of Paradise|1492: La conquista del paraíso|1992|series|1f
 4242714|We're All in This Together|High School Musical|2006|series|1f
-4242706|Start of Something New|High School Musical|2006|series|1f
 13275871|The Best of Both Worlds|Hannah Montana|2006|series|1f
+4242706|Start of Something New|High School Musical|2006|series|1f
 73031077|En mi mundo|Violetta|2012|series|1f
 1065541812|Rebelde|Rebelde|2004|series|1f
-3412534581|Golden|Las guerreras k-pop|2025|series|1f
 3105075|Goo Goo Muck|Miércoles|1981|series|1f
-5908224|Jingle Bell Rock|Bobby Helms|1957|navidad|1
+3412534581|Golden|Las guerreras k-pop|2025|series|1f
 24136731|Rockin' Around the Christmas Tree|Brenda Lee|1958|navidad|1
+5908224|Jingle Bell Rock|Bobby Helms|1957|navidad|1
 2261797|Do They Know It's Christmas?|Band Aid|1984|navidad|1
 788295|White Christmas|Bing Crosby|1942|navidad|1
 90728983|Santa Tell Me|Ariana Grande|2014|navidad|1
 15637074|Santa Claus Is Coming to Town|Bruce Springsteen|1975|navidad|1
+640963102|Wonderful Christmastime|Paul McCartney|1979|navidad|1
 71785634|Underneath the Tree|Kelly Clarkson|2013|navidad|1
 674162|Fairytale of New York|The Pogues|1987|navidad|1
-640963102|Wonderful Christmastime|Paul McCartney|1979|navidad|1
-13073002|Christmas (Baby Please Come Home)|Darlene Love|1963|navidad|1
 1132604282|Merry Christmas Everyone|Shakin' Stevens|1985|navidad|1
+13073002|Christmas (Baby Please Come Home)|Darlene Love|1963|navidad|1
 585967|It's the Most Wonderful Time of the Year|Andy Williams|1963|navidad|1
 960351|Santa Baby|Eartha Kitt|1953|navidad|1
 599806692|El burrito sabanero|La Rondallita|1975|navidad|1
@@ -24801,8 +24800,8 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 3685508042|The Rhythm of the Night|Corona|1993|fiesta|1
 2467495|Un ramito de violetas|Cecilia|1975|fiesta|1
 1565453732|Boys (Summertime Love)|Sabrina|1987|fiesta|1
-66764418|Rayos de sol|José de Rico|2012|fiesta|1
 1938537427|Sueño su boca|Raúl|2000|fiesta|1
+66764418|Rayos de sol|José de Rico|2012|fiesta|1
 434625962|Mambo No. 5|Lou Bega|1999|fiesta|1
 3389258|Who Let the Dogs Out|Baha Men|2000|fiesta|1
 60726278|Gangnam Style|PSY|2012|fiesta|1
@@ -24815,20 +24814,280 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 673832662|Spirit in the Sky|Norman Greenbaum|1969|fiesta|1
 1382508|Sugar, Sugar|The Archies|1969|fiesta|1
 70811475|In the Summertime|Mungo Jerry|1970|fiesta|1
-3324866971|Everybody's Free (To Feel Good)|Rozalla|1991|fiesta|1
 75070408|Groove Is in the Heart|Deee-Lite|1990|fiesta|1
+3324866971|Everybody's Free (To Feel Good)|Rozalla|1991|fiesta|1
 2339020575|Infinity|Guru Josh Project|2008|fiesta|1
 67163992|Unbreak My Heart|Toni Braxton|1996|fiesta|1
 72526917|Live Is Life|Opus|1984|fiesta|1
 3533478361|Flying Free|Pont Aeri|1999|fiesta|1
 2570901852|Zorra|Nebulossa|2023|fiesta|1
 3281862341|Esa diva|Melody|2025|fiesta|1
-70715513|El baile del gorila|Melody|2001|fiesta|1
 891171052|Europe's Living a Celebration|Rosa López|2002|fiesta|1
+70715513|El baile del gorila|Melody|2001|fiesta|1
 25592261|Una paloma blanca|George Baker Selection|1975|fiesta|1
-4846879|La Ramona|Fernando Esteso|1976|fiesta|1
 3908627|Saca el güisqui, Cheli|Desmadre 75|1975|fiesta|1
+4846879|La Ramona|Fernando Esteso|1976|fiesta|1
+3460049|Theme from The Apartment|El apartamento|1960|bso|1f
 3544482451|El baile de los pajaritos|María Jesús y su acordeón|1981|fiesta|1
+5417892|Chim Chim Cher-ee|Mary Poppins|1964|bso|1f
+119928454|Cruella De Vil|101 dálmatas|1961|bso|1f
+1383448422|Supercalifragilisticexpialidocious|Mary Poppins|1964|bso|1f
+677778572|A Spoonful of Sugar|Mary Poppins|1964|bso|1f
+3287620|Those Magnificent Men in Their Flying Machines|Aquellos chalados en sus locos cacharros|1965|bso|1f
+130320338|The Bare Necessities|El libro de la selva|1967|bso|1f
+4178149|Also sprach Zarathustra|2001: una odisea del espacio|1968|bso|1f
+130320340|I Wan'na Be Like You|El libro de la selva|1967|bso|1f
+92983118|Foggy Mountain Breakdown|Bonnie y Clyde|1967|bso|1f
+417842972|Everybody's Talkin'|Cowboy de medianoche|1969|bso|1f
+4194411662|In the Heat of the Night|En el calor de la noche|1967|bso|1f
+2122407|Pure Imagination|Un mundo de fantasía|1971|bso|1f
+4639913|Theme from Shaft|Shaft|1971|bso|1f
+724941|Dueling Banjos|Defensa|1972|bso|1f
+3991703|Singin' in the Rain|La naranja mecánica|1971|bso|1f
+1097447|The Entertainer|El golpe|1973|bso|1f
+390562821|Oo-De-Lally|Robin Hood|1973|bso|1f
+61554144|Dune Buggy|Y si no, nos enfadamos|1974|bso|1f
+67490424|Sarabande|Barry Lyndon|1975|bso|1f
+726395|I'm Easy|Nashville|1975|bso|1f
+10114381|Porque te vas|Cría cuervos|1974|bso|1f
+139138751|Night Fever|Fiebre del sábado noche|1977|bso|1f
+3169698|Nobody Does It Better|La espía que me amó|1977|bso|1f
+113944694|Ease on Down the Road|El mago|1978|bso|1f
+427219222|More Than a Woman|Fiebre del sábado noche|1977|bso|1f
+538708842|Last Dance|Por fin ya es viernes|1978|bso|1f
+410625112|Ride of the Valkyries|Apocalypse Now|1979|bso|1f
+3614134|The End|Apocalypse Now|1979|bso|1f
+1761084577|Always Look on the Bright Side of Life|La vida de Brian|1979|bso|1f
+13186216|Let the Sunshine In|Hair|1979|bso|1f
+1130688|Rhapsody in Blue|Manhattan|1979|bso|1f
+3121749|Call Me|American Gigolo|1980|bso|1f
+3838468021|Xanadu|Xanadú|1980|bso|1f
+3838467901|Magic|Xanadú|1980|bso|1f
+63725303|Cavalleria rusticana: Intermezzo|Toro salvaje|1980|bso|1f
+13100386|Everybody Needs Somebody to Love|Granujas a todo ritmo|1980|bso|1f
+4158106|O Fortuna|Excalibur|1981|bso|1f
+68895740|For Your Eyes Only|Solo para sus ojos|1981|bso|1f
+904784|Think|Granujas a todo ritmo|1980|bso|1f
+548862562|Up Where We Belong|Oficial y caballero|1982|bso|1f
+14113314|You're the Best|Karate Kid|1984|bso|1f
+461043312|Heroes|Christiane F.|1977|bso|1f
+1556007012|Tomorrow|Annie|1982|bso|1f
+3518231|Never Ending Story|La historia interminable|1984|bso|1f
+576423|Burning Heart|Rocky IV|1985|bso|1f
+2627636|Glory of Love|Karate Kid II|1986|bso|1f
+576436|Living in America|Rocky IV|1985|bso|1f
+102271990|We Don't Need Another Hero|Mad Max, más allá de la cúpula del trueno|1985|bso|1f
+3130429|A View to a Kill|Panorama para matar|1985|bso|1f
+131271116|Johnny B. Goode|Regreso al futuro|1985|bso|1f
+7398947|The Goonies 'R' Good Enough|Los Goonies|1985|bso|1f
+63680126|Adagio for Strings|Platoon|1986|bso|1f
+4091934451|Princes of the Universe|Los inmortales|1986|bso|1f
+4091936761|Who Wants to Live Forever|Los inmortales|1986|bso|1f
+133578694|Magic Dance|Dentro del laberinto|1986|bso|1f
+602137932|Nothing's Gonna Stop Us Now|Maniquí|1987|bso|1f
+62347641|What a Wonderful World|Good Morning, Vietnam|1987|bso|1f
+82731082|Let the River Run|Armas de mujer|1988|bso|1f
+3091987|Kokomo|Cocktail|1988|bso|1f
+3127387|Don't Worry, Be Happy|Cocktail|1988|bso|1f
+1055631|It Had to Be You|Cuando Harry encontró a Sally|1989|bso|1f
+967369|Day-O (The Banana Boat Song)|Bitelchús|1988|bso|1f
+145187392|Under the Sea|La Sirenita|1989|bso|1f
+70594966|Rags to Riches|Uno de los nuestros|1990|bso|1f
+540169472|The Shoop Shoop Song (It's in His Kiss)|Sirenas|1990|bso|1f
+1016712|Beauty and the Beast|La Bella y la Bestia|1991|bso|1f
+3136393|Addams Groove|La familia Addams|1991|bso|1f
+890307|Mustang Sally|The Commitments|1991|bso|1f
+120917660|Friend Like Me|Aladdín|1992|bso|1f
+1030914|A Whole New World|Aladdín|1992|bso|1f
+7675405|I'm Every Woman|El guardaespaldas|1992|bso|1f
+7675404|I Have Nothing|El guardaespaldas|1992|bso|1f
+2151816747|Por una cabeza|Esencia de mujer|1992|bso|1f
+72923236|I Will Follow Him|Sister Act|1992|bso|1f
+7675348|When I Fall in Love|Algo para recordar|1993|bso|1f
+714313342|Hakuna Matata|El Rey León|1994|disney|1f
+24307691|Circle of Life|El rey león|1994|bso|1f
+3117869|Can You Feel the Love Tonight|El rey león|1994|bso|1f
+1016156092|Canción del mariachi|Desperado|1995|bso|1f
+4306166|Son of a Preacher Man|Pulp Fiction|1994|bso|1f
+2963317|Love Is All Around|Cuatro bodas y un funeral|1994|bso|1f
+530979521|Shape of My Heart|Léon, el profesional|1994|bso|1f
+696962792|You've Got a Friend in Me|Toy Story|1995|bso|1f
+366455951|Lust for Life|Trainspotting|1996|bso|1f
+910474|Lovefool|Romeo + Julieta de William Shakespeare|1996|bso|1f
+82265248|Born Slippy|Trainspotting|1996|bso|1f
+103121180|Kissing You|Romeo + Julieta de William Shakespeare|1996|bso|1f
+629335|I Believe I Can Fly|Space Jam|1996|bso|1f
+2794568|Don't Cry for Me Argentina|Evita|1996|bso|1f
+11554108|La vita è bella|La vida es bella|1997|bso|1f
+7453542|I Say a Little Prayer|La boda de mi mejor amigo|1997|bso|1f
+707345202|Diva Dance|El quinto elemento|1997|bso|1f
+56890761|The Man in Me|El gran Lebowski|1998|bso|1f
+2461244|When You Say Nothing at All|Notting Hill|1999|bso|1f
+62471842|She|Notting Hill|1999|bso|1f
+561875132|You'll Be in My Heart|Tarzán|1999|bso|1f
+15177271|Wake Up|Matrix|1999|bso|1f
+75779409|Can't Fight the Moonlight|Coyote Ugly|2000|bso|1f
+14619138|Cosmic Dancer|Billy Elliot|2000|bso|1f
+15413315|Independent Women|Los ángeles de Charlie|2000|bso|1f
+823759112|Comptine d'un autre été|Amélie|2001|bso|1f
+1412033722|La valse d'Amélie|Amélie|2001|bso|1f
+1750207697|Lady Marmalade|Moulin Rouge|2001|bso|1f
+916368|Come What May|Moulin Rouge|2001|bso|1f
+2680833|There You'll Be|Pearl Harbor|2001|bso|1f
+903448482|May It Be|El señor de los anillos: La comunidad del anillo|2001|bso|1f
+850073|All That Jazz|Chicago|2002|bso|1f
+85562166|Cucurrucucú paloma|Hable con ella|2002|bso|1f
+3866895|Hero|Spider-Man|2002|bso|1f
+1110233612|Bang Bang (My Baby Shot Me Down)|Kill Bill|2003|bso|1f
+3582495171|The Phantom of the Opera|El fantasma de la ópera|2004|bso|1f
+3093563|Battle Without Honor or Humanity|Kill Bill|2003|bso|1f
+11567131|Don't Let Me Be Misunderstood|Kill Bill|2003|bso|1f
+2949927|Dawn|Orgullo y prejuicio|2005|bso|1f
+13443458|Negra sombra|Mar adentro|2004|bso|1f
+584262412|You Know My Name|Casino Royale|2006|bso|1f
+13131062|Listen|Dreamgirls|2006|bso|1f
+128948754|Life Is a Highway|Cars|2006|bso|1f
+3120617|Suddenly I See|El diablo viste de Prada|2006|bso|1f
+128948748|Real Gone|Cars|2006|bso|1f
+140740479|Anyone Else but You|Juno|2007|bso|1f
+884025|Dancing Queen|Mamma Mia!|2008|bso|1f
+92720046|Back in Black|Iron Man|2008|bso|1f
+3822464|Sweet Disposition|500 días juntos|2009|bso|1f
+534375642|Almost There|Tiana y el sapo|2009|bso|1f
+701326562|Happy|Gru 2, mi villano favorito|2013|bso|1f
+82676690|Alice|Alicia en el país de las maravillas|2010|bso|1f
+62496771|Nightcall|Drive|2011|bso|1f
+5092738|A Real Hero|Drive|2011|bso|1f
+487484142|September|Intocable|2011|bso|1f
+3856158791|Una mattina|Intocable|2011|bso|1f
+63041537|I Dreamed a Dream|Los miserables|2012|bso|1f
+16918515|Safe & Sound|Los juegos del hambre|2012|bso|1f
+72371930|Let It Go|Frozen|2013|bso|1f
+66660698|Young and Beautiful|El gran Gatsby|2013|bso|1f
+1948297057|How Long Will I Love You|Una cuestión de tiempo|2013|bso|1f
+2698330762|Far l'amore|La gran belleza|2013|bso|1f
+3402413|Hooked on a Feeling|Guardianes de la galaxia|2014|bso|1f
+647445312|Everything Is Awesome|La LEGO película|2014|bso|1f
+392284592|Come and Get Your Love|Guardianes de la galaxia|2014|bso|1f
+92872170|Immortals|Big Hero 6|2014|bso|1f
+111780476|Love Me Like You Do|Cincuenta sombras de Grey|2015|bso|1f
+92826786|Earned It|Cincuenta sombras de Grey|2015|bso|1f
+107900036|Writing's on the Wall|Spectre|2015|bso|1f
+586860862|Try Everything|Zootrópolis|2016|bso|1f
+136340814|You're Welcome|Vaiana|2016|bso|1f
+136340808|How Far I'll Go|Vaiana|2016|bso|1f
+132635830|Can't Stop the Feeling!|Trolls|2016|bso|1f
+126884459|Heathens|Escuadrón suicida|2016|bso|1f
+435175522|Rewrite the Stars|El gran showman|2017|bso|1f
+424600112|Remember Me|Coco|2017|bso|1f
+419915852|Recuérdame|Coco|2017|disney|1f
+385191371|Bellbottoms|Baby Driver|2017|bso|1f
+436679922|Mystery of Love|Call Me by Your Name|2017|bso|1f
+602456552|Sunflower|Spider-Man: Un nuevo universo|2018|bso|1f
+456965032|All the Stars|Black Panther|2018|bso|1f
+4091937401|Bohemian Rhapsody|Bohemian Rhapsody|2018|bso|1f
+476831682|Este es el momento|Campeones|2018|bso|1f
+682049832|(I'm Gonna) Love Me Again|Rocketman|2019|bso|1f
+803932592|Into the Unknown|Frozen II|2019|bso|1f
+835917882|Invisible|Klaus|2019|bso|1f
+71483074|That's Life|Joker|2019|bso|1f
+1557411292|No se habla de Bruno|Encanto|2021|disney|1f
+1001004222|Husavik|Festival de la Canción de Eurovisión: La historia de Fire Saga|2020|bso|1f
+884774282|The Other Side|Trolls 2|2020|bso|1f
+1550821762|We Don't Talk About Bruno|Encanto|2021|bso|1f
+1550821782|Dos oruguitas|Encanto|2021|bso|1f
+877873612|No Time to Die|Sin tiempo para morir|2021|bso|1f
+1573552612|Just Look Up|No mires arriba|2021|bso|1f
+1738831217|Hold My Hand|Top Gun: Maverick|2022|bso|1f
+1764283667|I Ain't Worried|Top Gun: Maverick|2022|bso|1f
+1988270837|Lift Me Up|Black Panther: Wakanda Forever|2022|bso|1f
+3514044081|Naatu Naatu|RRR|2022|bso|1f
+2299840635|Dance the Night|Barbie|2023|bso|1f
+2373296565|What Was I Made For?|Barbie|2023|bso|1f
+2208355417|Peaches|Super Mario Bros.: La película|2023|bso|1f
+4181750|Murder on the Dancefloor|Saltburn|2023|bso|1f
+2536769101|This Wish|Wish: El poder de los deseos|2023|bso|1f
+2286985327|Part of Your World|La sirenita (2023)|2023|bso|1f
+3100316061|Defying Gravity|Wicked|2024|bso|1f
+3100316021|Popular|Wicked|2024|bso|1f
+2786135332|Ain't No Love in Oklahoma|Twisters|2024|bso|1f
+71183268|Bye Bye Bye|Deadpool y Lobezno|2024|bso|1f
+664507|Like a Prayer|Deadpool y Lobezno|2024|bso|1f
+3662731192|No Good Deed|Wicked: Parte II|2025|bso|1f
+2947516331|Die With a Smile|Joker: Folie à Deux|2024|bso|1f
+3720526402|Zoo|Zootrópolis 2|2025|bso|1f
+3324918551|I Lied to You|Los pecadores|2025|bso|1f
+3434062691|Lose My Mind|F1|2025|bso|1f
+3627746842|Amores perros|Amores perros|2000|bso|1f
+2450760|Resistiré|¡Átame!|1990|bso|1f
+103668128|Campeones|Oliver y Benji|1983|series|1f
+3455302|Volver|Volver|2006|bso|1f
+13443364|No me importa nada|Los abrazos rotos|2009|bso|1f
+102783300|Meet the Flintstones|Los Picapiedra|1960|series|1f
+145432688|Bonanza|Bonanza|1964|series|1f
+94589896|Pipi Calzaslargas|Pippi Calzaslargas|1969|series|1f
+526051662|The Avengers Theme|Los vengadores (serie)|1961|series|1f
+72547206|Marco|Marco, de los Apeninos a los Andes|1977|series|1f
+4223753542|Theme from The Persuaders|Los persuasores|1971|series|1f
+1086768682|Heidi|Heidi|1975|series|1f
+3772036142|Sandokan|Sandokán|1976|series|1f
+735598962|Verano Azul|Verano azul|1981|series|1f
+574454562|Toccata and Fugue in D Minor|Érase una vez el hombre|1978|series|1f
+3065628041|The Love Boat|Vacaciones en el mar|1977|series|1f
+131272498|Soy un gnomo|David el Gnomo|1985|series|1f
+3540686701|Dartacán y los tres mosqueperros|D'Artacán y los tres mosqueperros|1982|series|1f
+756636|Hill Street Blues|Canción triste de Hill Street|1981|series|1f
+2405101315|Pegasus Fantasy|Caballeros del Zodiaco|1986|series|1f
+557602372|Makafushigi Adventure|Dragon Ball|1986|series|1f
+89738959|Luz, fuego, destrucción|Dragon Ball Z|1990|series|1f
+4293125362|Cha-La Head-Cha-La|Dragon Ball Z|1989|series|1f
+97327612|Love and Marriage|Matrimonio con hijos|1987|series|1f
+2352147475|Go Go Power Rangers|Power Rangers|1993|series|1f
+6635899|Falling|Twin Peaks|1990|series|1f
+548862472|With a Little Help from My Friends|Aquellos maravillosos años|1988|series|1f
+397328532|Butter-Fly|Digimon|1999|series|1f
+927545|The X-Files|Expediente X|1993|series|1f
+1143838252|A Cruel Angel's Thesis|Neon Genesis Evangelion|1995|series|1f
+3033808841|We Are!|One Piece|1999|series|1f
+1650732992|Boss of Me|Malcolm|2000|series|1f
+119819712|Where You Lead|Las chicas Gilmore|2000|series|1f
+3664135|Save Me|Smallville|2001|series|1f
+9125239|Superman|Scrubs|2001|series|1f
+12032995|Cuéntame|Cuéntame cómo pasó|2001|series|1f
+3226528541|Sámbame|Un paso adelante|2002|series|1f
+736732|Way Down in the Hole|The Wire|2002|series|1f
+3876478|Uno más uno son 7|Los Serrano|2003|series|1f
+121134202|Blue Bird|Naruto|2002|series|1f
+1100592452|Haruka Kanata|Naruto|2002|series|1f
+88209919|I Don't Want to Be|One Tree Hill|2003|series|1f
+1281417182|Cosy in the Rocket|Anatomía de Grey|2005|series|1f
+2126030287|We Used to Be Friends|Veronica Mars|2004|series|1f
+4006895|Carry On Wayward Son|Sobrenatural|2005|series|1f
+4409250|Little Boxes|Weeds|2005|series|1f
+1000398652|Nada que perder|Los hombres de Paco|2005|series|1f
+3507588621|A Beautiful Mine|Mad Men|2007|series|1f
+13805986|The Big Bang Theory Theme|The Big Bang Theory|2007|series|1f
+758878082|Straight Up and Down|Boardwalk Empire|2010|series|1f
+10686463|Don't Stop Believin'|Glee|2009|series|1f
+3157780971|Greenback Boogie|Suits|2011|series|1f
+3782900242|Red Right Hand|Peaky Blinders|2013|series|1f
+68529043|You've Got Time|Orange Is the New Black|2013|series|1f
+1855670247|If I Had a Heart|Vikingos|2013|series|1f
+472698952|Guren no Yumiya|Attack on Titan|2013|series|1f
+69962764|Should I Stay or Should I Go|Stranger Things|2016|series|1f
+128548959|Cold Little Heart|Big Little Lies|2017|series|1f
+499988832|The Night We Met|Por trece razones|2017|series|1f
+721562812|Goodbye|Dark|2017|series|1f
+857747182|Toss a Coin to Your Witcher|The Witcher|2019|series|1f
+1093334492|Gurenge|Demon Slayer|2019|series|1f
+1143848452|Kaikai Kitan|Jujutsu Kaisen|2020|series|1f
+1627220882|Pink Soldiers|El juego del calamar|2021|series|1f
+1946911957|KICK BACK|Chainsaw Man|2022|series|1f
+1144909952|I Really Want to Stay at Your House|Cyberpunk: Edgerunners|2022|series|1f
+1414907362|Bloody Mary|Miércoles|2022|series|1f
+2124330397|Look at Us Now|Daisy Jones & The Six|2023|series|1f
+2287882757|Idol|Oshi no Ko|2023|series|1f
+3024903811|Otonoke|Dandadan|2024|series|1f
 1727368157|La chica ye-yé|Concha Velasco|1965|es80|1
 3430320851|Paquito el Chocolatero|King Africa|0|fiesta|1
 66784115|El venao|Los Cantantes|1995|fiesta|1
@@ -24837,12 +25096,12 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 7987768|Que la detengan|David Civera|2003|fiesta|1
 1008764|La barbacoa|Georgie Dann|1979|fiesta|1
 120973676|Mayonesa|Chocolate|2001|fiesta|1
-2071874767|Tractor amarillo|Zapato Veloz|1992|fiesta|1
 6472495|Bailando|Paradisio|1996|fiesta|1
+2071874767|Tractor amarillo|Zapato Veloz|1992|fiesta|1
 7600267|Danza Kuduro|Don Omar|2010|fiesta|1
 3138145|Marta, Sebas, Guille y los demás|Amaral|2005|popes|1
-71312434|Me muero|La Quinta Estación|2006|popes|1
 15387503|El sol no regresa|La Quinta Estación|2004|popes|1
+71312434|Me muero|La Quinta Estación|2006|popes|1
 765849012|Bailando|Enrique Iglesias|2014|latino|1
 1096588622|Sofía|Alvaro Soler|2016|latino|1
 427935102|Échame la culpa|Luis Fonsi|2017|latino|1
@@ -24865,28 +25124,2446 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 528330501|Thunder|Imagine Dragons|2017|pop|1
 698905582|Señorita|Shawn Mendes|2019|pop|1
 112662366|Sorry|Justin Bieber|2015|pop|1
-88042431|Suéltalo|Frozen|2013|disney|1f
 5606967|Baby|Justin Bieber|2009|pop|1
+88042431|Suéltalo|Frozen|2013|disney|1f
 123409748|¿Y si hacemos un muñeco?|Frozen|2013|disney|1f
 714313312|El ciclo de la vida|El Rey León|1994|disney|1f
-714313342|Hakuna Matata|El Rey León|1994|disney|1f
 709611502|Voy a ser el rey león|El Rey León|1994|disney|1f
 1761495287|Bajo del mar|La Sirenita|1989|disney|1f
 66158394|Qué festín|La Bella y la Bestia|1991|disney|1f
-668922972|Un mundo ideal|Aladdín|1992|disney|1f
 2267386337|Parte de él|La Sirenita|1989|disney|1f
+668922972|Un mundo ideal|Aladdín|1992|disney|1f
 4207817872|Bella y Bestia son|La Bella y la Bestia|1991|disney|1f
-2443301555|Quiero ser como tú|El Libro de la Selva|1967|disney|1f
 2459208105|Busca lo más vital|El Libro de la Selva|1967|disney|1f
 696955282|Hay un amigo en mí|Toy Story|1995|disney|1f
-419915852|Recuérdame|Coco|2017|disney|1f
+2443301555|Quiero ser como tú|El Libro de la Selva|1967|disney|1f
 424600042|Un poco loco|Coco|2017|disney|1f
-1557411292|No se habla de Bruno|Encanto|2021|disney|1f
 1761471197|Colores en el viento|Pocahontas|1995|disney|1f
 24299201|En mi corazón vivirás|Tarzán|1999|disney|1f
-137259794|Qué hay más allá|Vaiana|2016|disney|1f
 4032126341|Supercalifragilisticoespialidoso|Mary Poppins|1964|disney|1f
+137259794|Qué hay más allá|Vaiana|2016|disney|1f
 137259800|De nada|Vaiana|2016|disney|1f
 66288284|Todos quieren ser ya gato jazz|Los Aristogatos|1970|disney|1f
 12891468|No importa la distancia|Hércules|1997|disney|1f
-1761304747|Mi reflejo|Mulán|1998|disney|1f`;
+1761304747|Mi reflejo|Mulán|1998|disney|1f
+123818686|The Murder|Psicosis|1960|bso|2f
+123818654|Prelude|Psicosis|1960|bso|2f
+123818682|The Peephole|Psicosis|1960|bso|0f
+123818672|The Rainstorm|Psicosis|1960|bso|0f
+123818662|Temptation|Psicosis|1960|bso|0f
+2454762835|Spartacus Love Theme|Espartaco|1960|bso|0f
+2454762875|Hopeful Preparations, Vesuvius Camp|Espartaco|1960|bso|0f
+2454762885|Prelude To Battle: (A) Quiet Interlude (B) The Final Conflict|Espartaco|1960|bso|0f
+2454762915|Headed For Freedom|Espartaco|1960|bso|0f
+2454762825|Main Title|Espartaco|1960|bso|0f
+68072101|Theme of Exodus|Éxodo|1960|bso|0f
+68072111|Prison Break|Éxodo|1960|bso|0f
+68072113|Fight for Peace|Éxodo|1960|bso|0f
+68072112|Dawn|Éxodo|1960|bso|0f
+68072104|Ari|Éxodo|1960|bso|0f
+4204628642|Patricia / Canzonetta / Entrata dei gladiatori / Valzer (Parlami di me)|La dolce vita|1960|bso|0f
+4204628902|Arrivederci Roma|La dolce vita|1960|bso|0f
+4204628972|La Dolce Vita (Fontana di Trevi)|La dolce vita|1960|bso|0f
+4204628612|Titoli di testa / Canzonetta / Notturno II|La dolce vita|1960|bso|0f
+4204628652|Lola (Yes Sir, That's My Baby) / Valzer (Parlami di me) / Stormy Weather|La dolce vita|1960|bso|0f
+15116619|Ballad Of The Alamo|El Álamo|1960|bso|0f
+15116613|The Green Leaves Of Summer|El Álamo|1960|bso|0f
+15116607|Entr'acte|El Álamo|1960|bso|0f
+15116598|Legend Of The Alamo|El Álamo|1960|bso|0f
+15116596|Overture|El Álamo|1960|bso|0f
+2159728797|Main Title and Calvera|Los siete magníficos|1960|bso|0f
+2159728807|Council|Los siete magníficos|1960|bso|0f
+2159728817|Quest|Los siete magníficos|1960|bso|0f
+2159728827|Strange Funeral / After the Brawl|Los siete magníficos|1960|bso|0f
+2159728857|Fiesta|Los siete magníficos|1960|bso|0f
+4204654182|Terra Lontana|Rocco y sus hermanos|1960|bso|0f
+4204654212|L'Amore Di Rocco|Rocco y sus hermanos|1960|bso|0f
+4204654312|Paese Mio|Rocco y sus hermanos|1960|bso|0f
+4204654172|Introduzione - Paese Mio|Rocco y sus hermanos|1960|bso|0f
+4204654262|Il Delitto Di Simone|Rocco y sus hermanos|1960|bso|0f
+71946992|West Side Story: Act I: America|West Side Story|1961|bso|2f
+71946990|West Side Story: Act I: Maria|West Side Story|1961|bso|2f
+71946993|West Side Story: Act I: Tonight|West Side Story|1961|bso|0f
+71946996|West Side Story: Act II: I Feel Pretty|West Side Story|1961|bso|0f
+71946985|West Side Story: Act I: Jet Song|West Side Story|1961|bso|0f
+438777632|Zeibekikos Dance|Nunca en domingo|1960|bso|0f
+438777672|Children of Piraeus|Nunca en domingo|1960|bso|0f
+438777662|Let's Take a Walk on the Moon|Nunca en domingo|1960|bso|0f
+438777612|Prologue|Nunca en domingo|1960|bso|0f
+438777712|Morning|Nunca en domingo|1960|bso|0f
+1749303757|Mongibello|A pleno sol|1960|bso|0f
+1749303857|Plein Soleil (Suite)|A pleno sol|1960|bso|0f
+1749303847|La Plage|A pleno sol|1960|bso|0f
+1749303737|Tarentelle Meurtriere|A pleno sol|1960|bso|0f
+1749303837|Face Au Miroir|A pleno sol|1960|bso|0f
+68991283|Prelude|El Cid|1961|bso|0f
+68991296|The Cid's Death|El Cid|1961|bso|0f
+68991291|Love scene|El Cid|1961|bso|0f
+68991285|Courage and honor|El Cid|1961|bso|0f
+68991292|The Twins|El Cid|1961|bso|0f
+82415620|Breakfast At Tiffany's|Desayuno con diamantes|1961|bso|0f
+82415594|Something for the Cat|Desayuno con diamantes|1961|bso|0f
+82415634|Moon River Cha Cha|Desayuno con diamantes|1961|bso|0f
+82415632|The Big Heist|Desayuno con diamantes|1961|bso|0f
+1260777042|Overture|Los cañones de Navarone|1961|bso|0f
+1260777052|Pax Romano|Los cañones de Navarone|1961|bso|0f
+1260777002|The Guns Of Navarone|Los cañones de Navarone|1961|bso|0f
+1260777022|Rhapsody Of Steel|Los cañones de Navarone|1961|bso|0f
+1260777032|Wild Is The Wind|Los cañones de Navarone|1961|bso|0f
+363780051|Dining Out|El buscavidas|1961|bso|0f
+363780011|Small Time Charlie|El buscavidas|1961|bso|0f
+363779951|Main Title (Stop & Go)|El buscavidas|1961|bso|0f
+363780031|Contract With Depravity|El buscavidas|1961|bso|0f
+363780041|All Thumbs|El buscavidas|1961|bso|0f
+631955|Theme from "Hatari!"|Hatari|1961|bso|2f
+835202|Baby Elephant Walk|Hatari|1961|bso|2f
+631961|Night Side|Hatari|1961|bso|0f
+631972|The Soft Touch|Hatari|1961|bso|0f
+631958|Just for Tonight|Hatari|1961|bso|0f
+2095901837|Overture|Lawrence de Arabia|1962|bso|2f
+2095901957|Docteur Jivago - Suite|Lawrence de Arabia|1962|bso|2f
+2095901847|Main Title|Lawrence de Arabia|1962|bso|0f
+2095901897|The Voice of the Guns|Lawrence de Arabia|1962|bso|0f
+2095901927|Lawrence & Body Guard|Lawrence de Arabia|1962|bso|0f
+123343268|Tree Treasure|Matar a un ruiseñor|1962|bso|0f
+123343258|Remember Mama|Matar a un ruiseñor|1962|bso|0f
+123343264|Ewell's Hatred|Matar a un ruiseñor|1962|bso|0f
+123343260|Atticus Accepts The Case / Roll In The Tire|Matar a un ruiseñor|1962|bso|0f
+123343284|End Title|Matar a un ruiseñor|1962|bso|0f
+3200573|James Bond Theme|Agente 007 contra el Dr. No|1962|bso|2f
+3200584|Kingston Calypso|Agente 007 contra el Dr. No|1962|bso|2f
+3200578|Under The Mango Tree|Agente 007 contra el Dr. No|1962|bso|0f
+3200576|Jump Up|Agente 007 contra el Dr. No|1962|bso|0f
+3200585|The Island Speaks|Agente 007 contra el Dr. No|1962|bso|0f
+2567126052|How The West Was Won|La conquista del Oeste|1962|bso|0f
+2567126092|Cleve And The Mule|La conquista del Oeste|1962|bso|0f
+2567126172|No Goodbye|La conquista del Oeste|1962|bso|0f
+1053490|Theme from "Love Story"|Días de vino y rosas|1962|bso|0f
+1051475|Theme From "The Great Impostor"|Días de vino y rosas|1962|bso|0f
+1595235751|The Days of Wine and Roses|Días de vino y rosas|1962|bso|0f
+1051617|Theme from "The Thief Who Came to Dinner"|Días de vino y rosas|1962|bso|0f
+1051614|Theme From "The Mancini Generation"|Días de vino y rosas|1962|bso|0f
+123810006|Only Yesterday|Cleopatra|1963|bso|0f
+123809992|Overture|Cleopatra|1963|bso|0f
+123810014|Taste Of Death|Cleopatra|1963|bso|0f
+123810012|Moon Gate|Cleopatra|1963|bso|0f
+123809996|Pharsalia|Cleopatra|1963|bso|0f
+13163268|Champagne And Quail|La Pantera Rosa|1963|bso|2f
+13163267|Royal Blue|La Pantera Rosa|1963|bso|0f
+13163266|It Had Better Be Tonight (Meglio stasera)|La Pantera Rosa|1963|bso|0f
+13163274|Piano And Strings|La Pantera Rosa|1963|bso|0f
+3169647|Stalking|Desde Rusia con amor|1963|bso|0f
+3169635|Meeting In St. Sophia|Desde Rusia con amor|1963|bso|0f
+3169643|Spectre Island|Desde Rusia con amor|1963|bso|0f
+3169634|Tania Meets Klebb|Desde Rusia con amor|1963|bso|0f
+3169648|Leila Dances|Desde Rusia con amor|1963|bso|0f
+72391675|Latin Snowfall|Charada|1963|bso|1f
+72391669|Bateau Mouche|Charada|1963|bso|0f
+72391667|Charade (Main Title)|Charada|1963|bso|0f
+72391668|Bistro|Charada|1963|bso|0f
+72391674|Orange Tamoure|Charada|1963|bso|0f
+10108697|Valzer Del Commiato|El gatopardo|1963|bso|0f
+10108689|Angelica E Tancredi|El gatopardo|1963|bso|0f
+10108688|Titoli Di Testa - Viaggio A Donnafugato|El gatopardo|1963|bso|0f
+10108693|Valzer Brillante|El gatopardo|1963|bso|0f
+10108695|Quadriglia|El gatopardo|1963|bso|0f
+73746905|Theme From "Irma La Douce" (Look Again)|Irma la dulce|1963|bso|0f
+3416818271|Main Title / Meet Irma - From Irma La Douce (1963)|Irma la dulce|1963|bso|0f
+4470224482|Main Theme - 8 1/2, 1963|Ocho y medio|1963|bso|0f
+71326662|Help Arrives|55 días en Pekín|1963|bso|0f
+71326651|Welcome Marines|55 días en Pekín|1963|bso|0f
+71326655|Intermission: The Peking Theme (So Little Time)|55 días en Pekín|1963|bso|0f
+71326659|Attack on the French Legation|55 días en Pekín|1963|bso|0f
+71326654|Natasha's Waltz|55 días en Pekín|1963|bso|0f
+4130015981|The Arrival Of The Bomb And Count Down|Goldfinger|1964|bso|0f
+4130015901|Into Miami|Goldfinger|1964|bso|0f
+4130015951|Gassing The Gangsters|Goldfinger|1964|bso|0f
+4130015931|Bond Back In Action Again|Goldfinger|1964|bso|0f
+4130015941|Teasing The Korean|Goldfinger|1964|bso|0f
+15921235|L'uomo dell'armonica|Por un puñado de dólares|1964|bso|0f
+15921230|Canzone di Cockeye|Por un puñado de dólares|1964|bso|0f
+15921236|Il buono, il brutto, il cattivo|Por un puñado de dólares|1964|bso|0f
+15921239|Per un pugno di dollari [Titoli Version]|Por un puñado de dólares|1964|bso|0f
+15921231|Giù la testa|Por un puñado de dólares|1964|bso|0f
+93059780|Zorba's Dance|Zorba el griego|1964|bso|0f
+93059772|The Full Catastrophe (Sirtos Chaniotikos Dance)|Zorba el griego|1964|bso|0f
+93059770|Theme from Zorba the Greek (Cretan Dance)|Zorba el griego|1964|bso|0f
+93059792|That's Me Zorba (Zorba's Dance Reprise)|Zorba el griego|1964|bso|0f
+93059776|The One Unforgivable Sin (Ballos Dance)|Zorba el griego|1964|bso|0f
+3150771261|Générique|Los paraguas de Cherburgo|1964|bso|2f
+3150771281|Devant le magasin|Los paraguas de Cherburgo|1964|bso|2f
+3150771401|La gare (Guy s'en va)|Los paraguas de Cherburgo|1964|bso|0f
+3150771361|Devant le garage|Los paraguas de Cherburgo|1964|bso|0f
+3150771551|Final|Los paraguas de Cherburgo|1964|bso|0f
+70950644|I Could Have Danced All Night|My Fair Lady|1964|bso|0f
+70950637|Wouldn't It Be Loverly|My Fair Lady|1964|bso|0f
+70950635|Overture|My Fair Lady|1964|bso|0f
+70950661|Exit Music*|My Fair Lady|1964|bso|0f
+70950641|Just You Wait|My Fair Lady|1964|bso|0f
+121596312|Marnie|Marnie, la ladrona|1964|bso|0f
+121596310|Prelude|Marnie, la ladrona|1964|bso|0f
+121596384|Blood|Marnie, la ladrona|1964|bso|0f
+121596368|Shock|Marnie, la ladrona|1964|bso|0f
+121596370|The Stairs, The Keys And The Stairway|Marnie, la ladrona|1964|bso|0f
+1525701442|News of the Massacre|Zulú|1964|bso|0f
+1525701562|Four in the Morning|Zulú|1964|bso|0f
+1525701672|Norman Leaves|Zulú|1964|bso|0f
+1525701432|Main Title Theme (Isandhlwana, 1879)|Zulú|1964|bso|0f
+1525701452|Wagons Over|Zulú|1964|bso|0f
+1217345822|My Favorite Things|Sonrisas y lágrimas|1965|bso|2f
+1217345862|The Lonely Goatherd|Sonrisas y lágrimas|1965|bso|0f
+1217345912|Edelweiss|Sonrisas y lágrimas|1965|bso|0f
+1217345872|So Long, Farewell|Sonrisas y lágrimas|1965|bso|0f
+647479082|Doctor Zhivago (Main Title)|Doctor Zhivago|1965|bso|2f
+647479202|Lara Says Goodbye to Yuri (Lara's Theme)|Doctor Zhivago|1965|bso|2f
+647479072|Overture|Doctor Zhivago|1965|bso|0f
+647479502|Lara's Theme|Doctor Zhivago|1965|bso|0f
+647479352|On a Yuriatin Street|Doctor Zhivago|1965|bso|0f
+116348434|And I Love Her|Qué noche la de aquel día|1964|bso|1f
+116348438|Can't Buy Me Love|Qué noche la de aquel día|1964|bso|2f
+116348428|I Should Have Known Better|Qué noche la de aquel día|1964|bso|0f
+116348430|If I Fell|Qué noche la de aquel día|1964|bso|0f
+116348426|A Hard Day's Night|Qué noche la de aquel día|1964|bso|0f
+55131501|For a Few Dollars More (Main Theme)|La muerte tenía un precio|1965|bso|1f
+55131511|For a Few Dollars More: Watch Chimes (Carillon's Theme)|La muerte tenía un precio|1965|bso|2f
+55131541|For a Few Dollars More: Chapel Shootout|La muerte tenía un precio|1965|bso|0f
+55131601|For a Few Dollars More: To el Paso|La muerte tenía un precio|1965|bso|0f
+55131521|For a Few Dollars More: Prison Break|La muerte tenía un precio|1965|bso|0f
+3169709|Thunderball (Main Title)|Operación Trueno|1965|bso|2f
+3169712|Switching The Body|Operación Trueno|1965|bso|2f
+3169720|Mr. Kiss Kiss Bang Bang|Operación Trueno|1965|bso|0f
+3169714|Cafe Martinique|Operación Trueno|1965|bso|0f
+3169723|Street Chase|Operación Trueno|1965|bso|0f
+4223753212|Main Title|Ipcress|1965|bso|0f
+4223753222|The MOD|Ipcress|1965|bso|0f
+4223753272|Meeting with Grandby|Ipcress|1965|bso|0f
+4223753322|Do You Always Wear Your Glasses?|Ipcress|1965|bso|0f
+4223753542|Theme From The Persuaders!|Ipcress|1965|bso|0f
+91441406|The Sweetheart Tree|La carrera del siglo|1965|bso|0f
+91441396|Overture|La carrera del siglo|1965|bso|0f
+91441400|The Royal Waltz|La carrera del siglo|1965|bso|0f
+91441398|Push the Button, Max!|La carrera del siglo|1965|bso|0f
+91441416|Pie-In-the-Face Polka|La carrera del siglo|1965|bso|0f
+116348366|Yesterday|Help!|1965|bso|1f
+116348346|You've Got To Hide Your Love Away|Help!|1965|bso|2f
+116348352|You're Going To Lose That Girl|Help!|1965|bso|0f
+116348342|Help!|Help!|1965|bso|0f
+116348344|The Night Before|Help!|1965|bso|0f
+55133031|The Ecstasy of Gold - L'Estasi dell'Oro|El bueno, el feo y el malo|1966|bso|0f
+55132851|The Sundown - Il Tramonto|El bueno, el feo y el malo|1966|bso|0f
+55133041|The Trio - Il Triello|El bueno, el feo y el malo|1966|bso|0f
+55132901|Chase - Inseguimento|El bueno, el feo y el malo|1966|bso|0f
+2770071231|Main Theme|Lord Jim|1965|bso|0f
+49634671|Un homme et une femme|Un hombre y una mujer|1966|bso|1f
+49634651|Samba Saravah|Un hombre y una mujer|1966|bso|2f
+49634681|Plus fort que nous|Un hombre y una mujer|1966|bso|0f
+49634721|A 200 à l'heure|Un hombre y una mujer|1966|bso|0f
+49634661|Aujourd'hui c'est toi|Un hombre y una mujer|1966|bso|0f
+1400598752|The Greatest Story Ever Told - Jesus Of Nazareth (Main Theme)|La historia más grande jamás contada|1965|bso|0f
+123812446|Main Title - Born Free|Nacida libre|1966|bso|0f
+123812448|The Hunt|Nacida libre|1966|bso|0f
+123812452|Elsa At Play|Nacida libre|1966|bso|0f
+123812454|Playtime|Nacida libre|1966|bso|0f
+123812464|Elephant Stampede|Nacida libre|1966|bso|0f
+124187216|Main Title|¿Quién teme a Virginia Woolf?|1966|bso|0f
+124187214|Moon|¿Quién teme a Virginia Woolf?|1966|bso|0f
+124187228|Prologue|¿Quién teme a Virginia Woolf?|1966|bso|0f
+124187238|End Cast|¿Quién teme a Virginia Woolf?|1966|bso|0f
+124187220|Bergin|¿Quién teme a Virginia Woolf?|1966|bso|0f
+647292762|Bring Down the Birds|Blow-Up|1966|bso|2f
+647292732|Blow-Up (Main Title)|Blow-Up|1966|bso|2f
+647292782|Jane's Theme|Blow-Up|1966|bso|0f
+647292802|The Kiss|Blow-Up|1966|bso|0f
+647292772|The Naked Camera|Blow-Up|1966|bso|0f
+84853779|Django - Main Theme|Django|1966|bso|2f
+84853757|La Corsa (2nd Version)|Django|1966|bso|2f
+84853745|Blue Dark Waltz|Django|1966|bso|0f
+84853751|Espera y ataque|Django|1966|bso|0f
+84853753|Vamonos Muchachos|Django|1966|bso|0f
+3243791921|On Impulse|Alfie|1966|bso|0f
+3243791911|Transition Theme For Minor Blues Or Little Malcolm Loves His Dad|Alfie|1966|bso|0f
+3243791891|He's Younger Than You Are|Alfie|1966|bso|0f
+3243791931|Alfie's Theme Differently|Alfie|1966|bso|0f
+3243791881|Alfie's Theme|Alfie|1966|bso|0f
+2661713|Batman Theme|Batman: la película|1966|bso|2f
+2661718|Eivol Ekdol, The Albanian Genius|Batman: la película|1966|bso|0f
+2661715|Sewer Lady|Batman: la película|1966|bso|0f
+2661714|Evil Plot To Blow Up Batman|Batman: la película|1966|bso|0f
+2661723|Jervis|Batman: la película|1966|bso|0f
+679967372|The Sound of Silence|El graduado|1967|bso|2f
+679967342|The Big Bright Green Pleasure Machine|El graduado|1967|bso|2f
+679967322|Scarborough Fair / Canticle|El graduado|1967|bso|0f
+679967252|The Singleman Party Foxtrot|El graduado|1967|bso|0f
+679967262|Mrs. Robinson|El graduado|1967|bso|0f
+3169728|Capsule In Space|Solo se vive dos veces|1967|bso|2f
+3169738|You Only Live Twice|Solo se vive dos veces|1967|bso|2f
+3169733|Mountains And Sunsets|Solo se vive dos veces|1967|bso|0f
+3169737|Bond Averts World War Three|Solo se vive dos veces|1967|bso|0f
+3169731|A Drop In The Ocean|Solo se vive dos veces|1967|bso|0f
+3382475851|Main Title|La leyenda del indomable|1967|bso|0f
+3382475881|Lucille|La leyenda del indomable|1967|bso|0f
+3382475861|Just A Closer Walk With Thee|La leyenda del indomable|1967|bso|0f
+3382475941|First Morning|La leyenda del indomable|1967|bso|0f
+3382475931|Arletta Blues|La leyenda del indomable|1967|bso|0f
+82550906|To Sir with Love|Rebelión en las aulas|1967|bso|0f
+82550916|Best of Both Worlds|Rebelión en las aulas|1967|bso|0f
+82550926|You And I|Rebelión en las aulas|1967|bso|0f
+82550912|Morning Dew|Rebelión en las aulas|1967|bso|0f
+82550908|The Boat That I Row|Rebelión en las aulas|1967|bso|0f
+118210772|Main Title|El planeta de los simios|1968|bso|0f
+118210774|Crash Landing|El planeta de los simios|1968|bso|0f
+118210776|The Searchers|El planeta de los simios|1968|bso|0f
+118210784|The Hunt|El planeta de los simios|1968|bso|0f
+118210788|The Revelation|El planeta de los simios|1968|bso|0f
+55135521|C'era una volta il West (Main Theme)|Hasta que llegó su hora|1968|bso|2f
+88448793|Bullitt|Bullitt|1968|bso|2f
+88448803|On the Way to San Mateo|Bullitt|1968|bso|2f
+88448813|The First Snowfall|Bullitt|1968|bso|0f
+88448799|The Aftermath of Love|Bullitt|1968|bso|0f
+88448809|Shifting Gears|Bullitt|1968|bso|0f
+1421640862|Main Title|La semilla del diablo|1968|bso|0f
+1421640822|Moment Musical|La semilla del diablo|1968|bso|0f
+1421640842|Christmas|La semilla del diablo|1968|bso|0f
+1421640912|Happy News|La semilla del diablo|1968|bso|0f
+1421640872|Panic|La semilla del diablo|1968|bso|0f
+3196127|Romeo's Foreboding And The Feast At The House Of Capulet (Meeting Of Romeo & Juliet) / What Is A Youth|Romeo y Julieta|1968|bso|0f
+3196128|The Balcony Scene|Romeo y Julieta|1968|bso|0f
+3196129|Romeo & Juliet Are Wed|Romeo y Julieta|1968|bso|0f
+3196131|Farewell Love Scene (Juliet's Bedchamber)|Romeo y Julieta|1968|bso|0f
+3196126|Prologue (Prince)|Romeo y Julieta|1968|bso|0f
+855392|Don't Rain On My Parade|Funny Girl|1968|bso|2f
+848105|My Man|Funny Girl|1968|bso|2f
+857328|I'd Rather Be Blue Over You (Than Happy With Somebody Else)|Funny Girl|1968|bso|0f
+851318|Funny Girl|Funny Girl|1968|bso|0f
+848107|People|Funny Girl|1968|bso|0f
+11634053|Reviewing the Situation|Oliver|1968|bso|0f
+11634040|Where Is Love?|Oliver|1968|bso|0f
+11634045|Oom-Pah-Pah|Oliver|1968|bso|0f
+11634048|I'd Do Anything|Oliver|1968|bso|0f
+11634035|Food, Glorious Food|Oliver|1968|bso|0f
+1761620067|South American Getaway|Dos hombres y un destino|1969|bso|2f
+1761620077|Raindrops Keep Fallin' On My Head|Dos hombres y un destino|1969|bso|2f
+1761620037|The Sundance Kid|Dos hombres y un destino|1969|bso|0f
+1761620057|Not Goin' Home Anymore|Dos hombres y un destino|1969|bso|0f
+1761620097|Come Touch The Sun|Dos hombres y un destino|1969|bso|0f
+74108599|Wiggy|El guateque|1968|bso|0f
+74108597|Party Poop|El guateque|1968|bso|0f
+74108589|The Party|El guateque|1968|bso|0f
+74108592|Chicken Little Was Right|El guateque|1968|bso|0f
+74108594|Birdie Num-Num|El guateque|1968|bso|0f
+1664779762|The Windmills Of Your Mind|El caso de Thomas Crown|1968|bso|0f
+90122431|End Credits|Grupo salvaje|1969|bso|0f
+90122413|Song from "The Wild Bunch"|Grupo salvaje|1969|bso|0f
+90122415|Main Title|Grupo salvaje|1969|bso|0f
+90122417|Aurora Mi Amor|Grupo salvaje|1969|bso|0f
+90122425|Adventures on the High Road|Grupo salvaje|1969|bso|0f
+3169682|On Her Majesty's Secret Service|007 al servicio secreto de su majestad|1969|bso|2f
+3169677|We Have All The Time In The World|007 al servicio secreto de su majestad|1969|bso|2f
+3169681|Do You Know How Christmas Trees Are Grown|007 al servicio secreto de su majestad|1969|bso|0f
+3169678|This Never Happened To The Other Fella|007 al servicio secreto de su majestad|1969|bso|0f
+3169680|Ski Chase|007 al servicio secreto de su majestad|1969|bso|0f
+646330382|Don't Bogart Me (aka Don't Bogart That Joint)|Easy Rider|1969|bso|0f
+95253896|On Days Like These|Un trabajo en Italia|1969|bso|2f
+95253918|Getta Bloomin' Move On! (The Self Preservation Society)|Un trabajo en Italia|1969|bso|2f
+95253908|It's Caper Time (The Self Preservation Society)|Un trabajo en Italia|1969|bso|0f
+95253898|Something's Cookin'|Un trabajo en Italia|1969|bso|0f
+95253902|Britannia And Mr. Bridger - If You Please|Un trabajo en Italia|1969|bso|0f
+816091592|Tema Italiano|El clan de los sicilianos|1969|bso|1f
+816091622|Dialogo No 1|El clan de los sicilianos|1969|bso|2f
+816091632|Jeanne E La Spiaggia|El clan de los sicilianos|1969|bso|0f
+816091642|Dialogo No 2|El clan de los sicilianos|1969|bso|0f
+816091692|Il Clan Dei Siciliani (Finale)|El clan de los sicilianos|1969|bso|0f
+60724644|Wand'rin' Star|La leyenda de la ciudad sin nombre|1969|bso|0f
+75403229|Airport (Main Title)|Aeropuerto|1970|bso|0f
+75403230|Airport Love Theme|Aeropuerto|1970|bso|0f
+75403235|Airport Love Theme #2|Aeropuerto|1970|bso|0f
+75403236|Joe Patroni: Plane Or Plows?|Aeropuerto|1970|bso|0f
+75403233|Ada Quonsett, Stowaway!|Aeropuerto|1970|bso|0f
+958030652|Entr'acte|Patton|1970|bso|0f
+958030572|Main Title|Patton|1970|bso|0f
+958030712|Pensive Patton / End Titles|Patton|1970|bso|0f
+958030662|Attack|Patton|1970|bso|0f
+958030582|The Battle Ground|Patton|1970|bso|0f
+1797315997|Love Story|Love Story|1970|bso|2f
+105413964|Cat's Love Theme|Los aristogatos|1970|bso|0f
+2766878181|Suicide Is Painless|M*A*S*H|1970|bso|2f
+1516275502|Don’t Let Me Down|Let It Be|1970|bso|2f
+1516275262|Two Of Us|Let It Be|1970|bso|2f
+1516275322|Let It Be|Let It Be|1970|bso|0f
+1516275612|Get Back|Let It Be|1970|bso|0f
+1516275292|Across The Universe|Let It Be|1970|bso|0f
+3169612|Diamonds Are Forever|Diamantes para la eternidad|1971|bso|2f
+3169619|Bond Smells A Rat|Diamantes para la eternidad|1971|bso|0f
+3169621|007 And Counting|Diamantes para la eternidad|1971|bso|0f
+3169613|Bond Meets Bambi And Thumper|Diamantes para la eternidad|1971|bso|0f
+3169624|Gunbarrel And Manhunt|Diamantes para la eternidad|1971|bso|0f
+1765767167|Theme From "The French Connection"|Contra el imperio de la droga|1971|bso|0f
+1231895252|Main Title|Harry el sucio|1971|bso|2f
+1231895412|End Titles|Harry el sucio|1971|bso|2f
+1231895282|Scorpio's View|Harry el sucio|1971|bso|0f
+1231895242|Prologue / The Swimming Pool|Harry el sucio|1971|bso|0f
+1231895272|No More Lies, Girl|Harry el sucio|1971|bso|0f
+2134278917|Matchmaker|El violinista en el tejado|1971|bso|0f
+2134278927|If I Were a Rich Man|El violinista en el tejado|1971|bso|0f
+2134278907|Tradition|El violinista en el tejado|1971|bso|0f
+2134279087|Excerpts from "Fiddler On the Roof" - Variations and Cadenza|El violinista en el tejado|1971|bso|0f
+2134278947|To Life|El violinista en el tejado|1971|bso|0f
+55132831|Giù la Testa - A Fistful of Dynamite|¡Agáchate, maldito!|1971|bso|0f
+1097379|Ninna-Nanna A Michele|El padrino|1972|bso|2f
+1097380|The Brothers Mourn|El padrino|1972|bso|2f
+1097369|Main Title/The Immigrant|El padrino|1972|bso|0f
+1097376|Remember Vito Andolini|El padrino|1972|bso|0f
+1097382|End Title|El padrino|1972|bso|0f
+729599352|Maybe This Time|Cabaret|1972|bso|2f
+729599422|Cabaret|Cabaret|1972|bso|2f
+729599332|Mein Herr|Cabaret|1972|bso|0f
+2992806391|Love Theme From "The Getaway" (Faraway Forever)|La huida|1972|bso|0f
+741548|Pusherman|Superfly|1972|bso|1f
+741557|Junkie Chase|Superfly|1972|bso|2f
+741581|Think|Superfly|1972|bso|0f
+741589|Superfly|Superfly|1972|bso|0f
+741542|Little Child Runnin' Wild|Superfly|1972|bso|0f
+3299489421|Aguirre I (l'acrime di rei)|Aguirre, la cólera de Dios|1972|bso|2f
+3299489441|Aguirre II|Aguirre, la cólera de Dios|1972|bso|0f
+3299489431|Morgengruss II|Aguirre, la cólera de Dios|1972|bso|0f
+3299489481|Aguirre III|Aguirre, la cólera de Dios|1972|bso|0f
+3299489461|Vergegenwärtigung|Aguirre, la cólera de Dios|1972|bso|0f
+77738472|Last Tango in Paris - Ultimo Tango a Parigi (Titles)|El último tango en París|1972|bso|2f
+77738478|Vuelta|El último tango en París|1972|bso|0f
+77738481|Why Did She Choose You?|El último tango en París|1972|bso|0f
+77738477|Picture In the Rain|El último tango en París|1972|bso|0f
+77738480|Un Largo Adios|El último tango en París|1972|bso|0f
+3321293031|Theme|Papillon|1973|bso|0f
+3321293181|Farewell (Part 2)|Papillon|1973|bso|0f
+3321293041|The Camp|Papillon|1973|bso|0f
+3321293071|Hospital|Papillon|1973|bso|0f
+3321293091|Freedom|Papillon|1973|bso|0f
+3582497581|Heaven on Their Minds|Jesucristo Superstar|1973|bso|0f
+3582497641|The Temple|Jesucristo Superstar|1973|bso|0f
+3582497651|I Don't Know How to Love Him|Jesucristo Superstar|1973|bso|0f
+3582497681|King Herod's Song|Jesucristo Superstar|1973|bso|0f
+3582497601|Everything's Alright|Jesucristo Superstar|1973|bso|0f
+121927210|San Monique|Vive y deja morir|1973|bso|0f
+121927254|Boat Chase|Vive y deja morir|1973|bso|0f
+121927194|Just A Closer Walk With Thee/New Second Line|Vive y deja morir|1973|bso|0f
+121927230|Solitaire Gets Her Cards|Vive y deja morir|1973|bso|0f
+1029354|The Way We Were|Tal como éramos|1973|bso|2f
+1026746|Remembering|Tal como éramos|1973|bso|2f
+1029440|Did You Know It Was Me?|Tal como éramos|1973|bso|0f
+1027187|Look What I've Got|Tal como éramos|1973|bso|0f
+1029938|Red Sails In The Sunset|Tal como éramos|1973|bso|0f
+1097379|Ninna-Nanna A Michele|El padrino: Parte II|1974|bso|2f
+1097380|The Brothers Mourn|El padrino: Parte II|1974|bso|2f
+1097369|Main Title/The Immigrant|El padrino: Parte II|1974|bso|0f
+1097376|Remember Vito Andolini|El padrino: Parte II|1974|bso|0f
+1097382|End Title|El padrino: Parte II|1974|bso|0f
+106369722|Love Theme From Chinatown (Main Title)|Chinatown|1974|bso|2f
+106369728|Jake And Evelyn|Chinatown|1974|bso|2f
+106369726|Easy Living|Chinatown|1974|bso|0f
+106369724|Noah Cross|Chinatown|1974|bso|0f
+106369732|The Last Of Ida|Chinatown|1974|bso|0f
+6342958|Theme from Enter the Dragon|Operación Dragón|1973|bso|2f
+6342960|Sampans|Operación Dragón|1973|bso|0f
+6342962|The Monk|Operación Dragón|1973|bso|0f
+6342966|The Big Battle|Operación Dragón|1973|bso|0f
+6342972|The Human Fly|Operación Dragón|1973|bso|0f
+4204574832|Le Manine Di Primavera|Amarcord|1973|bso|0f
+4204574822|La Fogaraccia|Amarcord|1973|bso|0f
+4204574812|Amarcord|Amarcord|1973|bso|0f
+4204574842|Lo Struscio /Quel Motivetto Che Mi Piace Tanto /Stormy Weather/La Cucaracha|Amarcord|1973|bso|0f
+4204574872|La Gradisca e il Principe|Amarcord|1973|bso|0f
+55132161|Il Mio Nome è Nessuno (Main Title)|Mi nombre es ninguno|1973|bso|2f
+66003038|Finale|Asesinato en el Orient Express|1974|bso|0f
+66003035|The Knife|Asesinato en el Orient Express|1974|bso|0f
+66003030|Stamboul Ferry|Asesinato en el Orient Express|1974|bso|0f
+66003032|The Body / Remembering Daisy|Asesinato en el Orient Express|1974|bso|0f
+66003033|Entr'acte|Asesinato en el Orient Express|1974|bso|0f
+3169665|The Man With The Golden Gun|El hombre de la pistola de oro|1974|bso|0f
+3169672|Hip's Trip|El hombre de la pistola de oro|1974|bso|0f
+3169670|Goodnight Goodnight|El hombre de la pistola de oro|1974|bso|0f
+3169669|Getting The Bullet|El hombre de la pistola de oro|1974|bso|0f
+3169671|Let's Go Get 'Em|El hombre de la pistola de oro|1974|bso|0f
+121590156|Blown To Bits|Tiburón|1975|bso|0f
+121590094|Main Title|Tiburón|1975|bso|0f
+121590122|A Tug On The Line|Tiburón|1975|bso|0f
+121590112|The Alimentary Canal|Tiburón|1975|bso|0f
+121590098|The First Victim|Tiburón|1975|bso|0f
+1060053|Emmanuelle|Emmanuelle|1974|bso|1f
+3642990062|One Flew Over The Cuckoo's Nest (Closing Theme)|Alguien voló sobre el nido del cuco|1975|bso|2f
+3642989972|Medication Valse|Alguien voló sobre el nido del cuco|1975|bso|0f
+3642990022|Charmaine|Alguien voló sobre el nido del cuco|1975|bso|0f
+3642990032|Play The Game|Alguien voló sobre el nido del cuco|1975|bso|0f
+3642989982|Bus Ride To Paradise|Alguien voló sobre el nido del cuco|1975|bso|0f
+85496006|Faust|El fantasma del Paraíso|1974|bso|2f
+85496008|The Hell Of It|El fantasma del Paraíso|1974|bso|2f
+85495998|Phantom's Theme (Beauty And The Beast)|El fantasma del Paraíso|1974|bso|0f
+647349032|Blazing Saddles (Signature / Main Title)|Sillas de montar calientes|1974|bso|0f
+2185011547|The Man Who Would Be King|El hombre que pudo reinar|1975|bso|0f
+2185011567|Journey To Kafiristan|El hombre que pudo reinar|1975|bso|0f
+2185011627|Dravot's Farewell ("Minstrel Boy")|El hombre que pudo reinar|1975|bso|0f
+2185011577|The Kings March|El hombre que pudo reinar|1975|bso|0f
+2185011607|The Dream|El hombre que pudo reinar|1975|bso|0f
+4208543452|The Time Warp|The Rocky Horror Picture Show|1975|bso|2f
+4208543422|Science Fiction / Double Feature|The Rocky Horror Picture Show|1975|bso|0f
+7458019|Pinball Wizard|Tommy|1975|bso|2f
+7458010|Eyesight To The Blind|Tommy|1975|bso|2f
+7458034|See Me, Feel Me / Listening To You|Tommy|1975|bso|0f
+7458025|I'm Free|Tommy|1975|bso|0f
+7458011|The Acid Queen|Tommy|1975|bso|0f
+99127212|Going The Distance|Rocky|1976|bso|2f
+99127230|The Final Bell|Rocky|1976|bso|0f
+99127210|Philadelphia Morning|Rocky|1976|bso|0f
+99127224|Fanfare For Rocky|Rocky|1976|bso|0f
+97096532|Maybe My Luck Has Changed|King Kong|1976|bso|0f
+97096544|Incomprehensible Captivity|King Kong|1976|bso|0f
+97096552|The End Is at Hand|King Kong|1976|bso|0f
+97096538|Arthusa|King Kong|1976|bso|0f
+97096534|Arrival on the Island|King Kong|1976|bso|0f
+120301884|Ave Satani|La profecía|1976|bso|0f
+120301932|The Altar|La profecía|1976|bso|0f
+120301892|I Was There|La profecía|1976|bso|0f
+120301924|666|La profecía|1976|bso|0f
+120301904|Don't Let Him|La profecía|1976|bso|0f
+1631974322|Main Title|Carrie|1976|bso|2f
+1631974432|I Never Dreamed Someone Like You Could Love Someone Like Me|Carrie|1976|bso|0f
+1631974492|The Crucifixion|Carrie|1976|bso|0f
+1631974512|The Dream / The Nightmare / End Titles|Carrie|1976|bso|0f
+1631974382|Carrie and Miss Collins|Carrie|1976|bso|0f
+1101393|Bad Guys|Bugsy Malone|1976|bso|2f
+1101399|You Give A Little Love|Bugsy Malone|1976|bso|2f
+1101395|My Name Is Tallulah|Bugsy Malone|1976|bso|0f
+1101396|So You Wanna Be A Boxer|Bugsy Malone|1976|bso|0f
+1101392|Tomorrow|Bugsy Malone|1976|bso|0f
+561856792|Always Remember Us This Way|Ha nacido una estrella|2018|bso|2f
+561856962|I'll Never Love Again|Ha nacido una estrella|2018|bso|0f
+561856692|Maybe It's Time|Ha nacido una estrella|2018|bso|0f
+561856822|Look What I Found|Ha nacido una estrella|2018|bso|0f
+17502816|Marathon Man - Theme for Solo Piano|Marathon Man|1976|bso|0f
+440475672|Main Title and Escape|La guerra de las galaxias|1977|bso|2f
+440475842|The Last Jedi|La guerra de las galaxias|1977|bso|0f
+440475852|Peace and Purpose|La guerra de las galaxias|1977|bso|0f
+440475832|The Spark|La guerra de las galaxias|1977|bso|0f
+440475682|Ahch-To Island|La guerra de las galaxias|1977|bso|0f
+89893233|Romanzo|Novecento|1976|bso|0f
+13174903|Wild Signals|Encuentros en la tercera fase|1977|bso|0f
+13174949|The Visitors / Bye / End Titles: The Special Edition|Encuentros en la tercera fase|1977|bso|0f
+13174884|Navy Planes|Encuentros en la tercera fase|1977|bso|0f
+13174936|Opening: Let There Be Light|Encuentros en la tercera fase|1977|bso|0f
+13174902|The Mothership|Encuentros en la tercera fase|1977|bso|0f
+420051882|Black Forest|Suspiria|1977|bso|2f
+420051852|Opening to the Sighs|Suspiria|1977|bso|0f
+420051862|Sighs|Suspiria|1977|bso|0f
+420051832|Suspiria|Suspiria|1977|bso|0f
+420051972|Markos|Suspiria|1977|bso|0f
+3169708|End Titles (Nobody Does It Better)|La espía que me amó|1977|bso|0f
+3169773|New York, New York|New York, New York|1977|bso|1f
+830848|Theme From "New York, New York"|New York, New York|1977|bso|0f
+3169764|There Goes The Ball Game|New York, New York|1977|bso|0f
+3423265541|Last Son|Superman|2025|bso|2f
+3423265531|Home|Superman|2025|bso|2f
+3423265791|Look Up|Superman|2025|bso|0f
+3423265711|Your Choices, Your Actions|Superman|2025|bso|0f
+3423265591|Eyes Up Here|Superman|2025|bso|0f
+925298512|The Deer Hunter - Cavatina|El cazador|1978|bso|2f
+925298522|Middlemarch|El cazador|1978|bso|0f
+925298542|Sammy and Rosie Get Laid|El cazador|1978|bso|0f
+925298602|Wish You Were Here|El cazador|1978|bso|0f
+925298562|Diana|El cazador|1978|bso|0f
+2446608|Chase|El expreso de medianoche|1978|bso|1f
+2446610|Midnight Express|El expreso de medianoche|1978|bso|2f
+2446609|Love's Theme|El expreso de medianoche|1978|bso|0f
+2446612|The Wheel|El expreso de medianoche|1978|bso|0f
+2446611|Istanbul Blues|El expreso de medianoche|1978|bso|0f
+12060291|Drive to Santa Mira|La noche de Halloween|1978|bso|0f
+12060290|Chariots of Pumpkins|La noche de Halloween|1978|bso|0f
+12060289|H3 - Season of The Witch|La noche de Halloween|1978|bso|0f
+12060294|Robots at the Factory|La noche de Halloween|1978|bso|0f
+12060295|Halloween TV Commercial|La noche de Halloween|1978|bso|0f
+1150990|The Journey Begins; Encounter With The Ringwraiths|El señor de los anillos|1978|bso|0f
+1150996|Mithrandir|El señor de los anillos|1978|bso|0f
+1150989|Gandalf Throws Ring|El señor de los anillos|1978|bso|0f
+1150988|History Of The Ring|El señor de los anillos|1978|bso|0f
+1150991|Trying To Kill Hobbits|El señor de los anillos|1978|bso|0f
+93450044|Main Title|Alien, el octavo pasajero|1979|bso|2f
+93450052|The Landing|Alien, el octavo pasajero|1979|bso|2f
+93450058|The Alien Planet|Alien, el octavo pasajero|1979|bso|0f
+93450046|Face Hugger|Alien, el octavo pasajero|1979|bso|0f
+93450048|Breakaway|Alien, el octavo pasajero|1979|bso|0f
+7390090|Star Trek Theme|Star Trek: la película|1979|bso|0f
+1758570637|Look On The Bright Side Of Life (All Things Dull And Ugly)|La vida de Brian|1979|bso|2f
+60808283|Kramer Contra Kramer|Kramer contra Kramer|1979|bso|0f
+3197074|Moonraker|Moonraker|1979|bso|2f
+3197075|Space Lazer Battle|Moonraker|1979|bso|0f
+3197079|Flight Into Space|Moonraker|1979|bso|0f
+3197077|Cable Car And Snake Fight|Moonraker|1979|bso|0f
+3197080|Bond Arrives In Rio And Boat Chase|Moonraker|1979|bso|0f
+1105410342|Main Title (The Shining)|El resplandor|1980|bso|2f
+1105410352|Rocky Mountains|El resplandor|1980|bso|2f
+119058706|Han Solo And The Princess|El Imperio contraataca|1980|bso|0f
+119058714|The Imperial March|El Imperio contraataca|1980|bso|0f
+119058718|Yoda's Theme|El Imperio contraataca|1980|bso|0f
+119058708|The Asteroid Field|El Imperio contraataca|1980|bso|0f
+119058724|Finale|El Imperio contraataca|1980|bso|0f
+13100391|Sweet Home Chicago|Granujas a todo ritmo|1980|bso|0f
+13100383|Peter Gunn Theme|Granujas a todo ritmo|1980|bso|0f
+13100389|Theme from Rawhide|Granujas a todo ritmo|1980|bso|0f
+1109685|Theme From "The Warriors"|The Warriors|1979|bso|2f
+1109694|Baseball Furies Chase|The Warriors|1979|bso|0f
+4091933211|Flash's Theme|Flash Gordon|1980|bso|2f
+4091933421|Flash|Flash Gordon|1980|bso|2f
+4091933231|Ming's Theme (In The Court Of Ming The Merciless)|Flash Gordon|1980|bso|0f
+4091933331|Flash To The Rescue|Flash Gordon|1980|bso|0f
+4091933251|Football Fight|Flash Gordon|1980|bso|0f
+647797142|Out Here On My Own|Fama|1980|bso|2f
+647797152|Hot Lunch Jam|Fama|1980|bso|0f
+1743809807|Love Theme (Emmeline)|El lago azul|1980|bso|0f
+1743809987|The Kiss / Love Montage|El lago azul|1980|bso|0f
+1743810027|Baby Swim|El lago azul|1980|bso|0f
+1743809817|The Blue Lagoon Main Title|El lago azul|1980|bso|0f
+1743809907|Hut Chase|El lago azul|1980|bso|0f
+71756491|The Elephant Man|El hombre elefante|1980|bso|2f
+518486042|Washington Ending / Raiders March|En busca del arca perdida|1981|bso|2f
+518485832|In the Jungle|En busca del arca perdida|1981|bso|2f
+518485852|Escape from the Temple|En busca del arca perdida|1981|bso|0f
+518485892|The Medallion|En busca del arca perdida|1981|bso|0f
+518485842|The Idol Temple|En busca del arca perdida|1981|bso|0f
+624844592|Titles|Carros de fuego|1981|bso|2f
+624844602|Five Circles|Carros de fuego|1981|bso|2f
+624844612|Abraham's Theme|Carros de fuego|1981|bso|0f
+624844622|Eric's Theme|Carros de fuego|1981|bso|0f
+3507334441|Main Title|1997: Rescate en Nueva York|1981|bso|2f
+3507334621|The Duke Arrives / Barricade|1997: Rescate en Nueva York|1981|bso|2f
+3507334451|The Bank Robbery|1997: Rescate en Nueva York|1981|bso|0f
+3507334521|Engulfed Cathedral|1997: Rescate en Nueva York|1981|bso|0f
+3507334631|President At The Train|1997: Rescate en Nueva York|1981|bso|0f
+505540442|On Golden Pond|En el estanque dorado|1981|bso|0f
+505540522|Father - Daughter Relationship|En el estanque dorado|1981|bso|0f
+505540472|Illicit Sex Quesion|En el estanque dorado|1981|bso|0f
+505540492|Lake-Song|En el estanque dorado|1981|bso|0f
+505540452|First Call|En el estanque dorado|1981|bso|0f
+4408323761|Das Boot|Das Boot (El submarino)|1981|bso|0f
+93631702|Flying|E.T., el extraterrestre|1982|bso|2f
+93631694|Three Million Light Years From Home|E.T., el extraterrestre|1982|bso|2f
+93631706|Over The Moon|E.T., el extraterrestre|1982|bso|0f
+93631696|Abandoned And Pursued|E.T., el extraterrestre|1982|bso|0f
+93631698|E.T. And Me|E.T., el extraterrestre|1982|bso|0f
+691086|Love Theme|Blade Runner|1982|bso|1f
+691078|Rachel's Song|Blade Runner|1982|bso|2f
+691062|Main Titles|Blade Runner|1982|bso|0f
+691099|Blade Runner Blues|Blade Runner|1982|bso|0f
+691115|Blade Runner|Blade Runner|1982|bso|0f
+3366080201|It's a Long Road [Vocal]|Acorralado (Rambo)|1982|bso|2f
+3366080031|Homecoming|Acorralado (Rambo)|1982|bso|2f
+3366080041|Last Summer|Acorralado (Rambo)|1982|bso|0f
+3366080051|Back to Town|Acorralado (Rambo)|1982|bso|0f
+3366080021|Theme from First Blood|Acorralado (Rambo)|1982|bso|0f
+1169143302|The Anvil of Crom (Form "CONAN THE BARBARIAN")|Conan el Bárbaro|1982|bso|2f
+647858312|Carol Anne's Theme (End Title)|Poltergeist|1982|bso|0f
+647858202|The Calling / The Neighborhood|Poltergeist|1982|bso|0f
+647858252|The Light|Poltergeist|1982|bso|0f
+647858282|Rebirth|Poltergeist|1982|bso|0f
+647858192|The Star Spangled Banner (Main Title)|Poltergeist|1982|bso|0f
+579929322|Humanity|La cosa|1982|bso|2f
+579929272|Contamination|La cosa|1982|bso|0f
+579929342|Despair|La cosa|1982|bso|0f
+579929292|Solitude|La cosa|1982|bso|0f
+579929282|Beastiality|La cosa|1982|bso|0f
+1851865187|Scarface (Push It To The Limit)|El precio del poder|1983|bso|1f
+1851865217|Vamos A Bailar|El precio del poder|1983|bso|2f
+1851865237|She's On Fire|El precio del poder|1983|bso|0f
+1851864907|Main Title|El precio del poder|1983|bso|0f
+1851865077|The World Is Yours|El precio del poder|1983|bso|0f
+540168452|Lady, Lady, Lady|Flashdance|1983|bso|2f
+540168432|Love Theme From Flashdance|Flashdance|1983|bso|0f
+540168492|I'll Be Here Where The Heart Is|Flashdance|1983|bso|0f
+540168422|He's A Dream|Flashdance|1983|bso|0f
+3239683221|It's a Hard Knock Life|Annie|1982|bso|0f
+3239683211|Maybe|Annie|1982|bso|0f
+3266862951|All Time High|Octopussy|1983|bso|2f
+3266862981|That's My Little Octopussy|Octopussy|1983|bso|0f
+3266862961|Bond Look-Alike|Octopussy|1983|bso|0f
+3266862971|009 Gets The Knife And Gorbinda Attacks|Octopussy|1983|bso|0f
+3266863011|Bond Meets Octopussy|Octopussy|1983|bso|0f
+889852092|Merry Christmas Mr. Lawrence|Feliz Navidad, Mr. Lawrence|1983|bso|1f
+889852282|Forbidden Colors|Feliz Navidad, Mr. Lawrence|1983|bso|2f
+889852182|Father Christmas|Feliz Navidad, Mr. Lawrence|1983|bso|0f
+889852112|Germination|Feliz Navidad, Mr. Lawrence|1983|bso|0f
+889852132|Before The War|Feliz Navidad, Mr. Lawrence|1983|bso|0f
+119874640|Star Wars: Princess Leia's Theme|El retorno del Jedi|1983|bso|0f
+119874650|The Empire Strikes Back: Yoda's Theme|El retorno del Jedi|1983|bso|0f
+406815332|Far From Over|Staying Alive|1983|bso|2f
+406815382|I'm Never Gonna Give You Up|Staying Alive|1983|bso|2f
+124058798|Yeager's Triumph|Elegidos para la gloria|1983|bso|0f
+124058778|Breaking The Sound Barrier|Elegidos para la gloria|1983|bso|0f
+124058800|The Right Stuff (Single)|Elegidos para la gloria|1983|bso|0f
+124058790|Yeager And The F104|Elegidos para la gloria|1983|bso|0f
+124058780|Mach I|Elegidos para la gloria|1983|bso|0f
+681002032|Ghostbusters Theme|Los Cazafantasmas|1984|bso|2f
+681002372|Final Battle|Los Cazafantasmas|1984|bso|0f
+681002042|Library|Los Cazafantasmas|1984|bso|0f
+681002082|Get Her!|Los Cazafantasmas|1984|bso|0f
+681002392|Zuul (Album Version)|Los Cazafantasmas|1984|bso|0f
+518489312|End Credits|Indiana Jones y el templo maldito|1984|bso|2f
+518489102|Anything Goes|Indiana Jones y el templo maldito|1984|bso|2f
+518489252|Slave Children's Crusade|Indiana Jones y el templo maldito|1984|bso|0f
+518489222|The Temple of Doom|Indiana Jones y el templo maldito|1984|bso|0f
+518489162|Short Round's Theme|Indiana Jones y el templo maldito|1984|bso|0f
+889834692|Main Title - The Terminator|Terminator|1984|bso|2f
+889834852|The Terminator Theme (Extended Version)|Terminator|1984|bso|2f
+889834702|Terminator Arrival / Reese Chased / Sarah on Motorbike|Terminator|1984|bso|0f
+889834802|Love Scene|Terminator|1984|bso|0f
+889834772|I'll Be Back / Police Station & Escape|Terminator|1984|bso|0f
+528342201|Deborah's Theme|Érase una vez en América|1984|bso|0f
+528342211|Childhood Memories|Érase una vez en América|1984|bso|0f
+528342181|Once Upon A Time In America|Érase una vez en América|1984|bso|0f
+528342301|Friendship And Love|Érase una vez en América|1984|bso|0f
+528342251|Cockeye's Song|Érase una vez en América|1984|bso|0f
+1790238167|Terry Silver|Karate Kid|1984|bso|0f
+1790238497|Kata Training (Alternate) [Bonus Track]|Karate Kid|1984|bso|0f
+1790238367|The Final Blow|Karate Kid|1984|bso|0f
+1790238197|The Hidden Tree|Karate Kid|1984|bso|0f
+1790238177|The Last Tree|Karate Kid|1984|bso|0f
+647943902|The Gremlin Rag|Gremlins|1984|bso|2f
+647943832|End Title / The Gremlin Rag|Gremlins|1984|bso|2f
+647943592|Fanfare In C / The Shop / The Little One|Gremlins|1984|bso|0f
+647943622|The Gift|Gremlins|1984|bso|0f
+647943602|Late For Work|Gremlins|1984|bso|0f
+60725001|Main Title (I Had A Farm In Africa)|Memorias de África|1985|bso|2f
+60725007|Flying Over Africa|Memorias de África|1985|bso|2f
+60725012|End Title (You Are Karen)|Memorias de África|1985|bso|0f
+60725004|Mozart: Mozart: Concerto For Clarinet And Orchestra In A (K. 622)|Memorias de África|1985|bso|0f
+60725005|Safari|Memorias de África|1985|bso|0f
+109704924|Doubleback|Regreso al futuro|1985|bso|2f
+109704852|Main Title|Regreso al futuro|1985|bso|2f
+109704900|End Credits|Regreso al futuro|1985|bso|0f
+109704850|Back To Back / Court House|Regreso al futuro|1985|bso|0f
+109704866|We're Out Of Gas|Regreso al futuro|1985|bso|0f
+1761216897|Die Entführung aus dem Serail (The Abduction from the Seraglio, K. 384);Turkish Finale|Amadeus|1984|bso|0f
+1761217147|Die Entführung Aus Dem Serail (The Abduction From The Seraglio, K. 384) Chorus Of The Janissaries (Arr.) / Ich Möchte Wohl (Ein De|Amadeus|1984|bso|0f
+6612945|Paris, Texas|Paris, Texas|1984|bso|1f
+123806102|Fratelli Chase|Los Goonies|1985|bso|2f
+123806106|The Goondocks (Goonies Theme)|Los Goonies|1985|bso|2f
+123806104|Map And Willie|Los Goonies|1985|bso|0f
+123806128|Mikey's Vision|Los Goonies|1985|bso|0f
+123806108|Doubloon|Los Goonies|1985|bso|0f
+118993210|Building The Barn|Único testigo|1985|bso|2f
+118993196|Witness (Main Title) / Journey To Baltimore|Único testigo|1985|bso|0f
+118993220|The Amish Are Coming|Único testigo|1985|bso|0f
+118993206|Futility Of An Inside Job / Delerious John|Único testigo|1985|bso|0f
+118993204|Book's Disappearance|Único testigo|1985|bso|0f
+2238201047|One Of The Living|Mad Max, más allá de la cúpula del trueno|1985|bso|0f
+2238201067|Bartertown|Mad Max, más allá de la cúpula del trueno|1985|bso|0f
+2238201097|Coming Home|Mad Max, más allá de la cúpula del trueno|1985|bso|0f
+2238201077|The Children|Mad Max, más allá de la cúpula del trueno|1985|bso|0f
+70857145|Main Title|Lady Halcón|1985|bso|0f
+70857147|The Search for Phillipe|Lady Halcón|1985|bso|0f
+70857158|End Title|Lady Halcón|1985|bso|0f
+70857149|Tavern Fight (Navarre)|Lady Halcón|1985|bso|0f
+70857151|Navarre's Ambush|Lady Halcón|1985|bso|0f
+2777789481|Main Title|Silverado|1985|bso|0f
+2777789571|McKendrick's Men|Silverado|1985|bso|0f
+2777789711|We'll Be Back (End Credits)|Silverado|1985|bso|0f
+2777789531|The Getaway / Riding As One|Silverado|1985|bso|0f
+2777789541|Den of Thieves|Silverado|1985|bso|0f
+115031576|Training Montage|Rocky IV|1985|bso|2f
+115031584|War|Rocky IV|1985|bso|2f
+115031578|Up the Mountain|Rocky IV|1985|bso|0f
+115031568|Drago Suite|Rocky IV|1985|bso|0f
+115031588|Victory|Rocky IV|1985|bso|0f
+3360270|Gabriel's Oboe|La misión|1986|bso|1f
+3360268|On Earth As It Is In Heaven|La misión|1986|bso|2f
+3360278|The Mission|La misión|1986|bso|0f
+3360274|Vita Nostra|La misión|1986|bso|0f
+3360271|Ave Maria Guarani|La misión|1986|bso|0f
+7675060|Top Gun Anthem|Top Gun|1986|bso|1f
+7675061|Memories|Top Gun|1986|bso|2f
+119438682|Main Title|Aliens: el regreso|1986|bso|2f
+119438688|LV-426|Aliens: el regreso|1986|bso|2f
+119438712|The Queen|Aliens: el regreso|1986|bso|0f
+119438696|Med.Lab.|Aliens: el regreso|1986|bso|0f
+119438702|Ripley's Rescue|Aliens: el regreso|1986|bso|0f
+133578708|As The World Falls Down|Dentro del laberinto|1986|bso|1f
+133578730|Underground|Dentro del laberinto|1986|bso|0f
+133578718|Within You|Dentro del laberinto|1986|bso|0f
+133578702|Chilly Down|Dentro del laberinto|1986|bso|0f
+1396764572|Main Titles|El nombre de la rosa|1986|bso|2f
+1396764642|The Confession|El nombre de la rosa|1986|bso|2f
+1396764692|End Titles|El nombre de la rosa|1986|bso|0f
+1396764682|Epilogue|El nombre de la rosa|1986|bso|0f
+1396764582|Beata Viscera|El nombre de la rosa|1986|bso|0f
+505069332|Betty et Zorg|Betty Blue|1986|bso|2f
+505069432|C'est le vent, Betty|Betty Blue|1986|bso|2f
+505069342|Des orages pour la nuit|Betty Blue|1986|bso|0f
+505069352|Cargo voyage|Betty Blue|1986|bso|0f
+505069482|37°2 le matin|Betty Blue|1986|bso|0f
+136710426|This Magic Moment|Cuenta conmigo|1986|bso|2f
+136710428|Spanish Harlem|Cuenta conmigo|1986|bso|0f
+136710430|Supernatural Thing|Cuenta conmigo|1986|bso|0f
+136710432|Dream Lover|Cuenta conmigo|1986|bso|0f
+124995502|Death Theme|Los intocables de Eliot Ness|1987|bso|0f
+124995496|The Untouchables (End Title)|Los intocables de Eliot Ness|1987|bso|0f
+124995518|Four Friends|Los intocables de Eliot Ness|1987|bso|0f
+124995512|Ness And His Family|Los intocables de Eliot Ness|1987|bso|0f
+124995510|The Strength Of The Righteous (Main Title)|Los intocables de Eliot Ness|1987|bso|0f
+66001424|Suddenly Seymour|La pequeña tienda de los horrores|1986|bso|2f
+66001410|Skid Row (Downtown)|La pequeña tienda de los horrores|1986|bso|2f
+66001409|Prologue / Little Shop Of Horrors|La pequeña tienda de los horrores|1986|bso|0f
+66001419|Feed Me (Git It!)|La pequeña tienda de los horrores|1986|bso|0f
+66001417|Dentist!|La pequeña tienda de los horrores|1986|bso|0f
+1496654582|Van Chase|Robocop|1987|bso|0f
+1496654592|RoboCop In Pursuit / RoboCop Saves Lewis|Robocop|1987|bso|0f
+1496654612|Robo Recalls / Murphy Is It You?|Robocop|1987|bso|0f
+1496654782|Sayonara McDaggit|Robocop|1987|bso|0f
+1496654542|Delta City / Media Break / Nikko|Robocop|1987|bso|0f
+2805850532|End Title|Depredador|1987|bso|0f
+2805850432|Main Title|Depredador|1987|bso|0f
+2805850442|First Carnage|Depredador|1987|bso|0f
+2805850522|Dem Bones|Depredador|1987|bso|0f
+2805850462|Truly Dead|Depredador|1987|bso|0f
+3195041|Where Is Armo?|El último emperador|1987|bso|2f
+3195044|Rain (I Want A Divorce)|El último emperador|1987|bso|2f
+3195039|First Coronation|El último emperador|1987|bso|0f
+3195040|Open The Door|El último emperador|1987|bso|0f
+3195042|Picking Up Brides|El último emperador|1987|bso|0f
+97232788|The Dance of the Witches|Las brujas de Eastwick|1987|bso|2f
+97232786|The Township of Eastwick|Las brujas de Eastwick|1987|bso|0f
+97232790|Maleficio|Las brujas de Eastwick|1987|bso|0f
+97232800|The Tennis Game|Las brujas de Eastwick|1987|bso|0f
+97232796|The Seduction of Suki and the Ballroom Scene|Las brujas de Eastwick|1987|bso|0f
+85563586|Florin Dance|La princesa prometida|1987|bso|0f
+85563604|Storybook Love|La princesa prometida|1987|bso|0f
+85563592|The Cliffs of Insanity|La princesa prometida|1987|bso|0f
+85563582|Once Upon a Time... Storybook Love|La princesa prometida|1987|bso|0f
+85563588|Morning Ride|La princesa prometida|1987|bso|0f
+75643388|Love Theme|Cinema Paradiso|1988|bso|2f
+75643408|Cinema Paradiso|Cinema Paradiso|1988|bso|2f
+75643389|Childhood and Manhood|Cinema Paradiso|1988|bso|0f
+75643395|Love Theme for Nata|Cinema Paradiso|1988|bso|0f
+75643393|Toto and Alfredo|Cinema Paradiso|1988|bso|0f
+4210321|These Boots Are Made for Walkin'|La chaqueta metálica|1987|bso|1f
+4210322|Surfin' Bird|La chaqueta metálica|1987|bso|2f
+4210316|Full Metal Jacket|La chaqueta metálica|1987|bso|0f
+4210320|I Like It Like That|La chaqueta metálica|1987|bso|0f
+4210325|Transition|La chaqueta metálica|1987|bso|0f
+391669642|Meet Martin Riggs|Arma letal|1987|bso|2f
+391669632|Amanda|Arma letal|1987|bso|2f
+391669622|Lethal Weapon|Arma letal|1987|bso|0f
+391669652|Roger|Arma letal|1987|bso|0f
+391669712|The Weapon|Arma letal|1987|bso|0f
+900438202|The Runway|Jungla de cristal|1988|bso|0f
+900438152|Baggage Handling|Jungla de cristal|1988|bso|0f
+900438162|General Esperanza|Jungla de cristal|1988|bso|0f
+900438222|Icicle|Jungla de cristal|1988|bso|0f
+900438142|Colonel Stuart|Jungla de cristal|1988|bso|0f
+84605675|Main Titles|Bitelchús|1988|bso|2f
+84605681|Enter ... "The Family" / Sand Worm Planet|Bitelchús|1988|bso|2f
+84605679|The Book! / Obituaries|Bitelchús|1988|bso|0f
+84605677|Travel Music|Bitelchús|1988|bso|0f
+84605707|The Wedding|Bitelchús|1988|bso|0f
+2069009777|Abandoned Post|Willow|1988|bso|0f
+2069009747|Succeed or Fail|Willow|1988|bso|0f
+2069009697|One Day|Willow|1988|bso|0f
+2069009997|Back in the Wagon|Willow|1988|bso|0f
+2069009927|Epic Tales|Willow|1988|bso|0f
+4732998|Leaving Wallbrook/On The Road|Rain Man|1988|bso|1f
+66137531|Zimmer: Main Theme [Rain Man]|Rain Man|1988|bso|2f
+422232462|Main Theme|Rain Man|1988|bso|0f
+3085243|All Shook Up|Cocktail|1988|bso|2f
+3085240|Hippy Hippy Shake|Cocktail|1988|bso|2f
+3117362881|The Big Blue|El gran azul|1988|bso|1f
+3117362891|Deep Blue Dream|El gran azul|1988|bso|2f
+3117362921|La Raya|El gran azul|1988|bso|0f
+3117362901|Sailing To Death|El gran azul|1988|bso|0f
+3117362941|Water Works|El gran azul|1988|bso|0f
+722927|The Batman Theme|Batman|1989|bso|2f
+722972|Descent into Mystery|Batman|1989|bso|2f
+722932|Roof Fight|Batman|1989|bso|0f
+722994|Charge of the Batmobile|Batman|1989|bso|0f
+723010|Up the Cathedral|Batman|1989|bso|0f
+1761763037|Jessica's Theme|¿Quién engañó a Roger Rabbit?|1988|bso|0f
+1761763057|Eddie's Theme|¿Quién engañó a Roger Rabbit?|1988|bso|0f
+2304871025|Eric's Decision|La Sirenita|1989|bso|0f
+2304871035|Vanessa's Trick|La Sirenita|1989|bso|0f
+2304871065|Finale|La Sirenita|1989|bso|0f
+518465872|Scherzo for Motorcycle and Orchestra|Indiana Jones y la última cruzada|1989|bso|2f
+518465972|Finale & End Credits|Indiana Jones y la última cruzada|1989|bso|2f
+518465792|Indy's Very First Adventure|Indiana Jones y la última cruzada|1989|bso|0f
+518465882|Alarm!|Indiana Jones y la última cruzada|1989|bso|0f
+518465892|No Ticket|Indiana Jones y la última cruzada|1989|bso|0f
+2112921527|Keating's Triumph|El club de los poetas muertos|1989|bso|2f
+2112921497|Carpe Diem|El club de los poetas muertos|1989|bso|2f
+2112921537|Football Training|El club de los poetas muertos|1989|bso|0f
+2112921507|Neal|El club de los poetas muertos|1989|bso|0f
+2112921517|To The Cave|El club de los poetas muertos|1989|bso|0f
+1055010|Winter Wonderland|Cuando Harry encontró a Sally|1989|bso|2f
+1054652|I Could Write a Book|Cuando Harry encontró a Sally|1989|bso|0f
+1054137|Stompin' at the Savoy|Cuando Harry encontró a Sally|1989|bso|0f
+1055688|Love Is Here to Stay|Cuando Harry encontró a Sally|1989|bso|0f
+118189560|Driving|Paseando a Miss Daisy|1989|bso|2f
+118189566|End Titles|Paseando a Miss Daisy|1989|bso|0f
+118189562|Home|Paseando a Miss Daisy|1989|bso|0f
+118189564|Georgia|Paseando a Miss Daisy|1989|bso|0f
+1153007422|End Credits|Ghost|1990|bso|2f
+1153007362|Ghost|Ghost|1990|bso|0f
+1153007432|Fire Escape|Ghost|1990|bso|0f
+1153007402|Molly|Ghost|1990|bso|0f
+944804432|Main Title|Abyss|1989|bso|0f
+944804532|Bud on the Ledge|Abyss|1989|bso|0f
+944804442|Search the Montana|Abyss|1989|bso|0f
+944804552|Finale|Abyss|1989|bso|0f
+944804542|Back on the Air|Abyss|1989|bso|0f
+581575|The John Dunbar Theme|Bailando con lobos|1990|bso|2f
+581665|Two Socks / The Wolf Theme|Bailando con lobos|1990|bso|2f
+581634|Main Title / Looks Like a Suicide|Bailando con lobos|1990|bso|0f
+581589|Falling In Love|Bailando con lobos|1990|bso|0f
+581578|Two Socks at Play|Bailando con lobos|1990|bso|0f
+8146560|Theme|Nacido el cuatro de julio|1989|bso|0f
+1031959|Suite from "Born on the Fourth of July": I. Theme from "Born on the Fourth of July"|Nacido el cuatro de julio|1989|bso|0f
+110148734|Main Title "Somewhere in My Memory"|Solo en casa|1990|bso|1f
+110148770|We Wish You a Merry Christmas / End Title|Solo en casa|1990|bso|2f
+110148756|Carol of the Bells|Solo en casa|1990|bso|0f
+110148754|O Holy Night|Solo en casa|1990|bso|0f
+110148768|Have Yourself a Merry Little Christmas|Solo en casa|1990|bso|0f
+360121641|The Dream|Desafío total|1990|bso|2f
+360122061|Mutant Dancing|Desafío total|1990|bso|0f
+360121881|The Reactor / The Hologram|Desafío total|1990|bso|0f
+360121841|The Mutant|Desafío total|1990|bso|0f
+360121771|Identification|Desafío total|1990|bso|0f
+109704924|Doubleback|Regreso al futuro III|1990|bso|2f
+109704852|Main Title|Regreso al futuro III|1990|bso|2f
+109704900|End Credits|Regreso al futuro III|1990|bso|0f
+109704850|Back To Back / Court House|Regreso al futuro III|1990|bso|0f
+109704866|We're Out Of Gas|Regreso al futuro III|1990|bso|0f
+2069017937|The Godfather Waltz|El padrino: Parte III|1990|bso|0f
+2069018037|Promise Me You'll Remember|El padrino: Parte III|1990|bso|0f
+2069017967|The Immigrant/Love Theme From The Godfather Part III|El padrino: Parte III|1990|bso|0f
+2069017987|To Each His Own|El padrino: Parte III|1990|bso|0f
+2069018087|Coda: The Godfather Finale|El padrino: Parte III|1990|bso|0f
+1188953|Ice Dance|Eduardo Manostijeras|1990|bso|2f
+1188936|Prologue|Eduardo Manostijeras|1990|bso|0f
+1188942|A Portrait Of Kim|Eduardo Manostijeras|1990|bso|0f
+1188949|Topiary Garden|Eduardo Manostijeras|1990|bso|0f
+1188952|Christmas In Hope Springs|Eduardo Manostijeras|1990|bso|0f
+2523696|Main Title|El silencio de los corderos|1991|bso|2f
+2523705|Belvedere, Ohio|El silencio de los corderos|1991|bso|2f
+2523698|Clarice|El silencio de los corderos|1991|bso|0f
+2523701|Quid Pro Quo|El silencio de los corderos|1991|bso|0f
+2523708|Shore: Finale|El silencio de los corderos|1991|bso|0f
+142745594|Main Title Terminator 2 Theme|Terminator 2|1991|bso|2f
+142745632|It's Over|Terminator 2|1991|bso|2f
+142745596|Sarah On The Run|Terminator 2|1991|bso|0f
+142745608|Trust Me|Terminator 2|1991|bso|0f
+142745600|Desert Suite|Terminator 2|1991|bso|0f
+1761077207|Training - Robin Hood, Prince Of Thieves|Robin Hood, príncipe de los ladrones|1991|bso|0f
+1761077177|Little John And The Band In The Forest|Robin Hood, príncipe de los ladrones|1991|bso|0f
+1761077187|The Sheriff And His Witch|Robin Hood, príncipe de los ladrones|1991|bso|0f
+1761077197|Maid Marian|Robin Hood, príncipe de los ladrones|1991|bso|0f
+1065782|You Are the Pan|Hook|1991|bso|2f
+1066804|Prologue|Hook|1991|bso|2f
+1065769|Remembering Childhood|Hook|1991|bso|0f
+1066801|Farewell Neverland|Hook|1991|bso|0f
+1066803|Granny Wendy|Hook|1991|bso|0f
+890313|Try A Little Tenderness|The Commitments|1991|bso|2f
+890312|I Can't Stand The Rain|The Commitments|1991|bso|0f
+890310|The Dark End Of The Street|The Commitments|1991|bso|0f
+890309|Chain Of Fools|The Commitments|1991|bso|0f
+7675406|Run to You|El guardaespaldas|1992|bso|0f
+7675407|Queen of the Night|El guardaespaldas|1992|bso|0f
+92873408|Thunderbird|Thelma y Louise|1991|bso|2f
+3499472191|Monastery of La Rabida|1492: La conquista del paraíso|1992|bso|0f
+3499472271|Twenty Eighth Parallel|1492: La conquista del paraíso|1992|bso|0f
+3499472261|Moxica and the Horse|1492: La conquista del paraíso|1992|bso|0f
+3499472171|Opening|1492: La conquista del paraíso|1992|bso|0f
+1762454587|The Kiss|El último mohicano|1992|bso|0f
+1762454507|Main Title|El último mohicano|1992|bso|0f
+1762454627|Promontory|El último mohicano|1992|bso|0f
+1762454517|Elk Hunt|El último mohicano|1992|bso|0f
+1762454557|The Glade|El último mohicano|1992|bso|0f
+359792981|Main Title / The First Victim|Instinto básico|1992|bso|2f
+359793201|Main Theme|Instinto básico|1992|bso|2f
+359793191|An Unending Story / End Titles|Instinto básico|1992|bso|0f
+359793041|Night Life|Instinto básico|1992|bso|0f
+359793111|Morning After|Instinto básico|1992|bso|0f
+1068248|Love Song for a Vampire|Drácula de Bram Stoker|1992|bso|2f
+1068104|Mina's Photo|Drácula de Bram Stoker|1992|bso|2f
+1068071|Dracula- The Beginning|Drácula de Bram Stoker|1992|bso|0f
+1068977|Love Remembered|Drácula de Bram Stoker|1992|bso|0f
+1066214|Mina/Dracula|Drácula de Bram Stoker|1992|bso|0f
+118290494|Claudia's Theme|Sin perdón|1992|bso|2f
+118290450|Will Looks Off|Sin perdón|1992|bso|0f
+118290472|Get Up|Sin perdón|1992|bso|0f
+118290452|Davey Leading Horses|Sin perdón|1992|bso|0f
+118290466|Give It To Him|Sin perdón|1992|bso|0f
+117960244|Stuck In The Middle With You|Reservoir Dogs|1992|bso|1f
+117960246|Harvest Moon|Reservoir Dogs|1992|bso|2f
+117960236|Magic Carpet Ride|Reservoir Dogs|1992|bso|0f
+117960232|Bohemiath|Reservoir Dogs|1992|bso|0f
+117960238|Madonna Speech|Reservoir Dogs|1992|bso|0f
+135006426|Theme From Jurassic Park|Parque Jurásico|1993|bso|2f
+135006424|Opening Titles|Parque Jurásico|1993|bso|2f
+135006430|Journey To The Island|Parque Jurásico|1993|bso|0f
+135006436|Welcome To Jurassic Park|Parque Jurásico|1993|bso|0f
+135006428|Incident At Isla Nublar|Parque Jurásico|1993|bso|0f
+3358366|The Heart Asks Pleasure First|El piano|1993|bso|1f
+3358382|The Heart Asks Pleasure First / The Promise|El piano|1993|bso|2f
+3358368|The Promise|El piano|1993|bso|0f
+3358377|The Sacrifice|El piano|1993|bso|0f
+3358364|Big My Secret|El piano|1993|bso|0f
+6066638|Theme From Schindler's List|La lista de Schindler|1993|bso|1f
+2456345|Oyf'n Pripetshok / Nacht Aktion|La lista de Schindler|1993|bso|2f
+2456341|Jewish Town (Krakow Ghetto, Winter '41)|La lista de Schindler|1993|bso|0f
+2456351|Yerushalaim Shel Zahav (Jerusalem of Gold)|La lista de Schindler|1993|bso|0f
+2456346|I Could Have Done More|La lista de Schindler|1993|bso|0f
+929177662|Mrs. Doubtfire|Señora Doubtfire|1993|bso|0f
+929177712|Dinner Is Served|Señora Doubtfire|1993|bso|0f
+929177682|My Name Is Elsa Immelman|Señora Doubtfire|1993|bso|0f
+929177702|Tea Time With Mrs. Sellner|Señora Doubtfire|1993|bso|0f
+929177692|Meeting Mrs. Doubtfire|Señora Doubtfire|1993|bso|0f
+1901245167|Nabbed|Pesadilla antes de Navidad|1993|bso|0f
+63618869|Pennsylvania Polka|Atrapado en el tiempo|1993|bso|0f
+14896327|Quartet No. 1 in D - The Ground Hog|Atrapado en el tiempo|1993|bso|0f
+14896328|Take Me Round Again|Atrapado en el tiempo|1993|bso|0f
+13240884|Drunks|Atrapado en el tiempo|1993|bso|0f
+13240889|Sometimes People Just Die|Atrapado en el tiempo|1993|bso|0f
+1014549|I'm Forrest... Forrest Gump|Forrest Gump|1994|bso|1f
+1012977|Suite from Forrest Gump|Forrest Gump|1994|bso|2f
+1012974|Jenny Returns|Forrest Gump|1994|bso|0f
+1012981|You Can't Sit Here|Forrest Gump|1994|bso|0f
+1015424|Pray With Me|Forrest Gump|1994|bso|0f
+7390204|End Credits|La edad de la inocencia|1993|bso|0f
+7389959|Roses Montage|La edad de la inocencia|1993|bso|0f
+7390113|The Age of Innocence|La edad de la inocencia|1993|bso|0f
+7390202|Archer's Books|La edad de la inocencia|1993|bso|0f
+7390230|At The Opera ("Faust" Opera)|La edad de la inocencia|1993|bso|0f
+4273195|Shawshank Prison|Cadena perpetua|1994|bso|2f
+1029388|The Ludlows|Leyendas de pasión|1994|bso|1f
+1029782|Legends of the Fall|Leyendas de pasión|1994|bso|2f
+1030143|Off to War|Leyendas de pasión|1994|bso|0f
+1025945|The Wedding|Leyendas de pasión|1994|bso|0f
+1027566|Farewell/Descent Into Madness|Leyendas de pasión|1994|bso|0f
+4204588062|Il Postino (Titoli)|El cartero (y Pablo Neruda)|1994|bso|2f
+4204588072|In Bicicletta|El cartero (y Pablo Neruda)|1994|bso|2f
+4204588132|I Suoni dell'isola|El cartero (y Pablo Neruda)|1994|bso|0f
+4204588142|I Sogni del Postino|El cartero (y Pablo Neruda)|1994|bso|0f
+4204588182|Il Postino Poeta|El cartero (y Pablo Neruda)|1994|bso|0f
+696944422|Recruiting Duke Caboom|Toy Story|1995|bso|0f
+696944532|I Can't Let You Throw Yourself Away|Toy Story|1995|bso|0f
+696944462|Operation Harmony|Toy Story|1995|bso|0f
+696944272|The Ballad of the Lonesome Cowboy|Toy Story|1995|bso|0f
+696944292|Operation Pull Toy|Toy Story|1995|bso|0f
+65442214|For The Love Of A Princess|Braveheart|1995|bso|1f
+65442205|A Gift Of A Thistle|Braveheart|1995|bso|2f
+65442207|The Secret Wedding|Braveheart|1995|bso|0f
+65442204|Main Title|Braveheart|1995|bso|0f
+65442206|Wallace Courts Murron|Braveheart|1995|bso|0f
+1032601|My Father's Favourite|Sentido y sensibilidad|1995|bso|2f
+1034555|Weep You No More Sad Fountains|Sentido y sensibilidad|1995|bso|2f
+1032211|All The Better For Her|Sentido y sensibilidad|1995|bso|0f
+1031911|Devonshire|Sentido y sensibilidad|1995|bso|0f
+1033433|The Dreame|Sentido y sensibilidad|1995|bso|0f
+647366702|Wrath|Seven|1995|bso|2f
+647366562|Gluttony|Seven|1995|bso|0f
+647366582|Somerset|Seven|1995|bso|0f
+647366592|Greed|Seven|1995|bso|0f
+647366662|Lust|Seven|1995|bso|0f
+549305982|All Systems Go - The Launch|Apolo 13|1995|bso|2f
+549306122|End Titles / Apollo 13 / James Horner|Apolo 13|1995|bso|2f
+549305902|Main Title / Apollo 13 / James Horner|Apolo 13|1995|bso|0f
+549306112|Re-Entry And Splashdown|Apolo 13|1995|bso|0f
+549306062|Darkside Of The Moon|Apolo 13|1995|bso|0f
+2436643|Train Time|Misión: Imposible|1996|bso|2f
+2436633|Love Theme?|Misión: Imposible|1996|bso|0f
+2436631|Red Handed|Misión: Imposible|1996|bso|0f
+2436634|Mole Hunt|Misión: Imposible|1996|bso|0f
+13200368|Bella|Desperado|1995|bso|2f
+3085680421|Atmos Main Theme (Demo)|El paciente inglés|1996|bso|0f
+3085680321|Second Demo For Anthony (Demo)|El paciente inglés|1996|bso|0f
+3085680481|The Book (Demo)|El paciente inglés|1996|bso|0f
+3085680561|Christmas Party (Demo)|El paciente inglés|1996|bso|0f
+3085680451|Why Picton (Demo)|El paciente inglés|1996|bso|0f
+3599497|Another Suitcase in Another Hall|Evita|1996|bso|2f
+3599496|Buenos Aires|Evita|1996|bso|0f
+3599509|Rainbow High|Evita|1996|bso|0f
+1076721822|Snuff|Tesis|1996|bso|0f
+1076721772|Bosco|Tesis|1996|bso|0f
+1076721922|Títulos Finales|Tesis|1996|bso|0f
+1076721742|Títulos Iniciales|Tesis|1996|bso|0f
+1076721862|Ángela Encuentra la Cámara|Tesis|1996|bso|0f
+17000056|Hymn to the Sea|Titanic|1997|bso|2f
+17000045|Rose|Titanic|1997|bso|0f
+17000058|An Irish Party in Third Class (includes "John Ryan's Polka" and "Blarney Pilgrim")|Titanic|1997|bso|0f
+17000060|The Portrait|Titanic|1997|bso|0f
+690404882|Logos|Men in Black|1997|bso|0f
+690405062|Where's The Weapon?|Men in Black|1997|bso|0f
+690405132|End Credits|Men in Black|1997|bso|0f
+690404912|Job Interview|Men in Black|1997|bso|0f
+690405112|Promotions|Men in Black|1997|bso|0f
+3086351781|The Rock Suite|La Roca|1996|bso|2f
+1758543037|Jade|La Roca|1996|bso|2f
+444053992|Main Title|El indomable Will Hunting|1997|bso|2f
+444054092|Times Up|El indomable Will Hunting|1997|bso|0f
+444054012|First Calculation|El indomable Will Hunting|1997|bso|0f
+444054102|Oliver Twist|El indomable Will Hunting|1997|bso|0f
+444054192|End Titles|El indomable Will Hunting|1997|bso|0f
+3875403801|The Morrow|Gattaca|1997|bso|2f
+3875404021|The Departure|Gattaca|1997|bso|0f
+3875403841|The Arrival|Gattaca|1997|bso|0f
+3875404011|The Other Side|Gattaca|1997|bso|0f
+3875403821|The One Moment|Gattaca|1997|bso|0f
+531228911|I Won't Say (I'm In Love)|Hércules|1997|bso|1f
+531228901|Zero To Hero|Hércules|1997|bso|2f
+531228861|Go the Distance|Hércules|1997|bso|0f
+531228831|The Gospel Truth I / Main Titles - Hercules|Hércules|1997|bso|0f
+531228921|A Star Is Born|Hércules|1997|bso|0f
+888669262|Créditos Finales|Abre los ojos|1997|bso|0f
+888669192|La Única Explicación|Abre los ojos|1997|bso|0f
+888669102|Abre los Ojos|Abre los ojos|1997|bso|0f
+888669152|El Parque|Abre los ojos|1997|bso|0f
+888669122|Soñar Es una Mierda|Abre los ojos|1997|bso|0f
+70632898|I Want to Spend My Lifetime Loving You (with Marc Anthony)|La máscara del Zorro|1998|bso|1f
+70632893|Zorro's Theme|La máscara del Zorro|1998|bso|2f
+70632886|The Plaza of Execution|La máscara del Zorro|1998|bso|0f
+70632897|Diego's Goodbye|La máscara del Zorro|1998|bso|0f
+70632887|Elena and Esperanza|La máscara del Zorro|1998|bso|0f
+1108040|Hymn To The Fallen|Salvar al soldado Ryan|1998|bso|2f
+1108042|Omaha Beach|Salvar al soldado Ryan|1998|bso|2f
+1108041|Revisiting Normandy|Salvar al soldado Ryan|1998|bso|0f
+1108043|Finding Private Ryan|Salvar al soldado Ryan|1998|bso|0f
+1108047|High School Teacher|Salvar al soldado Ryan|1998|bso|0f
+1166571822|Dreaming of Fiji|El show de Truman|1998|bso|2f
+1166571842|Anthem - Part 2|El show de Truman|1998|bso|2f
+1166571952|Raising the Sail|El show de Truman|1998|bso|0f
+1166571962|Father Kolbe's Preaching|El show de Truman|1998|bso|0f
+1166571802|It's a Life|El show de Truman|1998|bso|0f
+613917652|Haircut|Mulán|1998|bso|0f
+613917682|Mulan's Decision|Mulán|1998|bso|0f
+917700092|Deliver Us|El príncipe de Egipto|1998|bso|2f
+917700262|The Plagues|El príncipe de Egipto|1998|bso|2f
+917700292|When You Believe|El príncipe de Egipto|1998|bso|0f
+917700182|Through Heaven's Eyes|El príncipe de Egipto|1998|bso|0f
+917700152|All I Ever Wanted|El príncipe de Egipto|1998|bso|0f
+958678|God Yu Tekem Laef Blong Mi|La delgada línea roja|1998|bso|1f
+958673|Journey to the Line|La delgada línea roja|1998|bso|2f
+960474|Light|La delgada línea roja|1998|bso|0f
+958676|Silence|La delgada línea roja|1998|bso|0f
+958669|The Coral Atoll|La delgada línea roja|1998|bso|0f
+908144|Over The Rainbow / What A Wonderful World|¿Conoces a Joe Black?|1998|bso|1f
+908123|Whisper Of A Thrill|¿Conoces a Joe Black?|1998|bso|2f
+908130|Served It's Purpose|¿Conoces a Joe Black?|1998|bso|0f
+908116|Walkaway|¿Conoces a Joe Black?|1998|bso|0f
+908138|That Next Place|¿Conoces a Joe Black?|1998|bso|0f
+1156994762|Main Title / Trinity Infinity|Matrix|1999|bso|0f
+1156994782|Unable To Speak|Matrix|1999|bso|0f
+1156994772|Neo On The Edge|Matrix|1999|bso|0f
+1156995032|That's Gotta Hurt|Matrix|1999|bso|0f
+1156994802|Switched For Life|Matrix|1999|bso|0f
+78479821|Just Dropped In (To See What Condition My Condition Is In)|El gran Lebowski|1998|bso|2f
+78479817|Ataypura!|El gran Lebowski|1998|bso|2f
+78479816|My Mood Swings|El gran Lebowski|1998|bso|0f
+78479826|Technopop|El gran Lebowski|1998|bso|0f
+3880637|What Is Fight Club?|El club de la lucha|1999|bso|2f
+3880650|This Is Your Life (feat. Tyler Durden)|El club de la lucha|1999|bso|2f
+3880635|Who Is Tyler Durden?|El club de la lucha|1999|bso|0f
+3880638|Single Serving Jack|El club de la lucha|1999|bso|0f
+3880636|Homework|El club de la lucha|1999|bso|0f
+561867002|American Beauty|American Beauty|1999|bso|1f
+561866932|Dead Already|American Beauty|1999|bso|2f
+561867102|Any Other Name|American Beauty|1999|bso|0f
+561866942|Arose|American Beauty|1999|bso|0f
+561867112|Still Dead|American Beauty|1999|bso|0f
+493895402|Duel of the Fates|Star Wars: La amenaza fantasma|1999|bso|2f
+493895412|Anakin's Theme|Star Wars: La amenaza fantasma|1999|bso|0f
+493895392|Star Wars Main Title and the Arrival at Naboo|Star Wars: La amenaza fantasma|1999|bso|0f
+493895542|The High Council Meeting and Qui-Gon's Funeral|Star Wars: La amenaza fantasma|1999|bso|0f
+493895522|The Droid Invasion and the Appearance of Darth Maul|Star Wars: La amenaza fantasma|1999|bso|0f
+120306838|Run To The Church|El sexto sentido|1999|bso|2f
+120306840|De Profundis|El sexto sentido|1999|bso|2f
+120306850|Hanging Ghosts|El sexto sentido|1999|bso|0f
+120306864|Malcolm Is Dead|El sexto sentido|1999|bso|0f
+120306852|Tape Of Vincent|El sexto sentido|1999|bso|0f
+68247004|Imhotep|La momia|1999|bso|2f
+68247009|The Caravan|La momia|1999|bso|2f
+68247015|Crowd Control|La momia|1999|bso|0f
+68247007|Giza Port|La momia|1999|bso|0f
+68247018|The Sand Volcano|La momia|1999|bso|0f
+7337320|No Exceptions|La milla verde|1999|bso|2f
+7337321|The Green Mile|La milla verde|1999|bso|2f
+7337309|Danger of Hell|La milla verde|1999|bso|0f
+7337316|Coffey on the Mile|La milla verde|1999|bso|0f
+7337317|Punishment|La milla verde|1999|bso|0f
+1529125762|Dir gehört mein Herz|Tarzán|1999|bso|2f
+1529125752|Zwei Welten|Tarzán|1999|bso|2f
+1529125772|So Ein Mann|Tarzán|1999|bso|0f
+1529125792|Fremde Wie Ich|Tarzán|1999|bso|0f
+1529125842|Son of Man|Tarzán|1999|bso|0f
+5416678|Lux Aeterna|Réquiem por un sueño|2000|bso|1f
+5416647|Summer Overture|Réquiem por un sueño|2000|bso|2f
+5416666|Marion Barfs|Réquiem por un sueño|2000|bso|0f
+5416662|Cleaning Apartment|Réquiem por un sueño|2000|bso|0f
+5416659|Hope Overture|Réquiem por un sueño|2000|bso|0f
+3807152432|Now We Are Free|Gladiator|2000|bso|0f
+3807152402|Honor Him|Gladiator|2000|bso|0f
+3807152282|Earth|Gladiator|2000|bso|0f
+3807152262|The Wheat|Gladiator|2000|bso|0f
+3807152392|Elysium|Gladiator|2000|bso|0f
+853486|Yearning of the Sword|Tigre y dragón|2000|bso|0f
+856498|Silk Road|Tigre y dragón|2000|bso|0f
+854045|Farewell|Tigre y dragón|2000|bso|0f
+849430|A Wedding Interrupted|Tigre y dragón|2000|bso|0f
+2531026|Soy Manuela|Todo sobre mi madre|1999|bso|0f
+2531032|Todo Sobre Mi Madre|Todo sobre mi madre|1999|bso|0f
+2531030|Otra Vez Huyendo Y Sin Despedirme|Todo sobre mi madre|1999|bso|0f
+2531028|All About Eve|Todo sobre mi madre|1999|bso|0f
+2531029|No Me Gusta Que Escribas Sobre Mi|Todo sobre mi madre|1999|bso|0f
+70603366|Main Title|Chocolat|2000|bso|2f
+70603370|Vianne Sets Up Shop|Chocolat|2000|bso|2f
+70603364|Minor Swing|Chocolat|2000|bso|0f
+70603381|Passage of Time|Chocolat|2000|bso|0f
+70603391|Caravan|Chocolat|2000|bso|0f
+1102902|Electricity|Billy Elliot|2000|bso|2f
+1102894|Solidarity|Billy Elliot|2000|bso|2f
+1102896|The Letter|Billy Elliot|2000|bso|0f
+1102891|The Stars Look Down|Billy Elliot|2000|bso|0f
+1102899|Merry Christmas Maggie Thatcher|Billy Elliot|2000|bso|0f
+1012514882|Injection|Misión: Imposible 2|2000|bso|2f
+1012514922|Bare Island|Misión: Imposible 2|2000|bso|2f
+1012515092|Nyah and Ethan|Misión: Imposible 2|2000|bso|0f
+1012514692|Seville|Misión: Imposible 2|2000|bso|0f
+1012514752|Mission: Impossible Theme|Misión: Imposible 2|2000|bso|0f
+2888202982|Theme|El patriota|2000|bso|0f
+1095748742|Coyote Ugly (Dave Audé MegaMix)|Coyote Ugly|2000|bso|2f
+14628816|Concerning Hobbits|El señor de los anillos: La comunidad del anillo|2001|bso|2f
+14628831|The Breaking of the Fellowship (feat. "In Dreams")|El señor de los anillos: La comunidad del anillo|2001|bso|0f
+14628827|The Bridge of Khazad Dum|El señor de los anillos: La comunidad del anillo|2001|bso|0f
+14628824|The Council of Elrond (feat. "Aniron") [Theme for Aragorn and Arwen]|El señor de los anillos: La comunidad del anillo|2001|bso|0f
+3598719|Tennessee|Pearl Harbor|2001|bso|1f
+3598721|...And Then I Kissed Him|Pearl Harbor|2001|bso|2f
+3598720|Brothers|Pearl Harbor|2001|bso|0f
+3598723|Attack|Pearl Harbor|2001|bso|0f
+128946466|Monsters, Inc.|Monstruos, S.A.|2001|bso|2f
+128946464|If I Didn't Have You|Monstruos, S.A.|2001|bso|2f
+128946496|The Scream Extractor|Monstruos, S.A.|2001|bso|0f
+128946476|Enter The Heroes|Monstruos, S.A.|2001|bso|0f
+128946484|Boo's Tired|Monstruos, S.A.|2001|bso|0f
+661779|Hedwig's Theme|Harry Potter y la piedra filosofal|2001|bso|1f
+661767|Christmas at Hogwarts|Harry Potter y la piedra filosofal|2001|bso|2f
+661749|Harry's Wondrous World|Harry Potter y la piedra filosofal|2001|bso|0f
+661747|Prologue|Harry Potter y la piedra filosofal|2001|bso|0f
+661777|Leaving Hogwarts|Harry Potter y la piedra filosofal|2001|bso|0f
+557736492|A Kaleidoscope Of Mathematics|Una mente maravillosa|2001|bso|2f
+557736532|Cracking The Russian Codes|Una mente maravillosa|2001|bso|2f
+557736632|All Love Can Be|Una mente maravillosa|2001|bso|0f
+557736522|Creating "Governing Dynamics"|Una mente maravillosa|2001|bso|0f
+557736602|Saying Goodbye To Those You So Love|Una mente maravillosa|2001|bso|0f
+1120335972|One Summer Day|El viaje de Chihiro|2001|bso|1f
+1120336172|Always with Me|El viaje de Chihiro|2001|bso|2f
+1120336062|Day Of The River|El viaje de Chihiro|2001|bso|0f
+1120336012|The Dragon Boy|El viaje de Chihiro|2001|bso|0f
+1120336152|Reprise|El viaje de Chihiro|2001|bso|0f
+586314|Spider-Man 2 Main Title|Spider-Man|2002|bso|2f
+586330|He's Back!|Spider-Man|2002|bso|2f
+586348|At Long Last, Love|Spider-Man|2002|bso|0f
+586327|The Bank / Saving May|Spider-Man|2002|bso|0f
+586316|M.J.'s New Life / Spidus Interruptus|Spider-Man|2002|bso|0f
+783579|Evenstar|El señor de los anillos: Las dos torres|2002|bso|1f
+783549|The Riders of Rohan|El señor de los anillos: Las dos torres|2002|bso|2f
+783658|Gollum's Song|El señor de los anillos: Las dos torres|2002|bso|0f
+783635|Forth Eorlingas|El señor de los anillos: Las dos torres|2002|bso|0f
+783559|The Uruk-hai|El señor de los anillos: Las dos torres|2002|bso|0f
+70710243|Reunion|Los otros|2001|bso|0f
+70710240|Old Times|Los otros|2001|bso|0f
+70710237|The Others|Los otros|2001|bso|0f
+70710253|End Credits|Los otros|2001|bso|0f
+70710244|Changes|Los otros|2001|bso|0f
+5079409|The Christmas Song (Merry Christmas To You)|Atrápame si puedes|2002|bso|1f
+5079408|Come Fly With Me|Atrápame si puedes|2002|bso|2f
+2228692|The Look Of Love|Atrápame si puedes|2002|bso|0f
+2228680|Catch Me If You Can|Atrápame si puedes|2002|bso|0f
+2228687|Embraceable You|Atrápame si puedes|2002|bso|0f
+649758372|Road To Perdition|Camino a la perdición|2002|bso|2f
+649758182|Road To Chicago|Camino a la perdición|2002|bso|2f
+649758352|Ghosts|Camino a la perdición|2002|bso|0f
+649758332|Cathedral|Camino a la perdición|2002|bso|0f
+649758242|The Farm|Camino a la perdición|2002|bso|0f
+742397|The Poet Acts|Las horas|2002|bso|1f
+742481|The Hours|Las horas|2002|bso|2f
+742406|Morning Passages|Las horas|2002|bso|0f
+742443|Dead Things|Las horas|2002|bso|0f
+742429|I'm Going to Make a Cake|Las horas|2002|bso|0f
+920598112|Hable con ella|Hable con ella|2002|bso|2f
+920598162|María Santísima de Araceli|Hable con ella|2002|bso|2f
+920598222|Alicia vive|Hable con ella|2002|bso|0f
+920598122|El grito|Hable con ella|2002|bso|0f
+920598132|La mesita de noche|Hable con ella|2002|bso|0f
+24206311|The Medallion Calls|Piratas del Caribe|2003|bso|1f
+24206321|The Black Pearl|Piratas del Caribe|2003|bso|0f
+24206331|Will And Elizabeth|Piratas del Caribe|2003|bso|0f
+24206361|Barbossa Is Hungry|Piratas del Caribe|2003|bso|0f
+678628|The Return of the King (feat. Sir James Galway, Viggo Mortensen and Renee Fleming)|El señor de los anillos: El retorno del rey|2003|bso|1f
+678635|Into the West|El señor de los anillos: El retorno del rey|2003|bso|2f
+678600|Twilight and Shadow (feat. Renee Fleming)|El señor de los anillos: El retorno del rey|2003|bso|0f
+678582|A Storm Is Coming|El señor de los anillos: El retorno del rey|2003|bso|0f
+678598|The Ride of the Rohirrim|El señor de los anillos: El retorno del rey|2003|bso|0f
+5167350|Nemo Egg (Main Title)|Buscando a Nemo|2003|bso|2f
+5167352|Field Trip|Buscando a Nemo|2003|bso|2f
+5167348|Wow|Buscando a Nemo|2003|bso|0f
+5167385|Finding Nemo|Buscando a Nemo|2003|bso|0f
+5167351|First Day|Buscando a Nemo|2003|bso|0f
+606870322|28 Days Later Main Theme|28 días después|2002|bso|2f
+3599180|A Way of Life|El último samurái|2003|bso|1f
+3599190|A Small Measure of Peace|El último samurái|2003|bso|2f
+3599185|Idyll's End|El último samurái|2003|bso|0f
+3599183|A Hard Teacher|El último samurái|2003|bso|0f
+3599182|Taken|El último samurái|2003|bso|0f
+1540441292|Christmas Is All Around|Love Actually|2003|bso|1f
+1540441122|Glasgow Love Theme|Love Actually|2003|bso|2f
+1540441282|PM's Love Theme|Love Actually|2003|bso|0f
+1540440972|Opening Titles|Love Actually|2003|bso|0f
+1540440992|First Day|Love Actually|2003|bso|0f
+7271887|City Girl|Lost in Translation|2003|bso|0f
+24185291|Life's Incredible Again|Los increíbles|2004|bso|2f
+24185241|The Glory Days|Los increíbles|2004|bso|2f
+24185421|The Incredits|Los increíbles|2004|bso|0f
+24185321|Kronos Unveiled|Los increíbles|2004|bso|0f
+24185301|Off to Work|Los increíbles|2004|bso|0f
+785785|Theme from Mystic River|Mystic River|2003|bso|2f
+785672|Mystic River-Main Title|Mystic River|2003|bso|0f
+785686|Communion / Katie's Absence|Mystic River|2003|bso|0f
+785679|Abduction|Mystic River|2003|bso|0f
+785710|Orchestral Variation #1 Of The Music From Mystic River|Mystic River|2003|bso|0f
+611052|Big Fish (Titles)|Big Fish|2003|bso|2f
+611112|Jenny's Theme|Big Fish|2003|bso|2f
+3190828|Ich bin unterwegs|Hermano oso|2003|bso|2f
+3190830|Kein Weg Zurück|Hermano oso|2003|bso|0f
+3190834|Willkommen|Hermano oso|2003|bso|0f
+3190831|Look Through My Eyes|Hermano oso|2003|bso|0f
+3190829|Welcome|Hermano oso|2003|bso|0f
+871107372|Títulos Finales|Mar adentro|2004|bso|0f
+871107312|Huida al Mar|Mar adentro|2004|bso|0f
+871107352|Agonía|Mar adentro|2004|bso|0f
+871107212|Por Qué Morir|Mar adentro|2004|bso|0f
+871107282|Irnos Juntos|Mar adentro|2004|bso|0f
+2170355777|Vois sur ton chemin|Los chicos del coro|2004|bso|1f
+2170355797|Caresse sur l'océan|Los chicos del coro|2004|bso|2f
+2170355737|Les choristes|Los chicos del coro|2004|bso|0f
+2170355817|Cerf volant|Los chicos del coro|2004|bso|0f
+2170355857|La nuit|Los chicos del coro|2004|bso|0f
+121594904|Blue Morgan (End Credits)|Million Dollar Baby|2004|bso|2f
+121594868|It's Nice Viewing|Million Dollar Baby|2004|bso|2f
+121594872|Boxing Montage|Million Dollar Baby|2004|bso|0f
+121594874|Pick Up Money|Million Dollar Baby|2004|bso|0f
+121594880|Blue Diner|Million Dollar Baby|2004|bso|0f
+70994200|Mary Goes to Jesus|La pasión de Cristo|2004|bso|2f
+70994197|Song of Complaint|La pasión de Cristo|2004|bso|0f
+70994204|It Is Done|La pasión de Cristo|2004|bso|0f
+70994199|Flagellation / Dark Choir / Disciples|La pasión de Cristo|2004|bso|0f
+70994202|Crucifixion|La pasión de Cristo|2004|bso|0f
+7289303|Theme|Olvídate de mí|2004|bso|2f
+7289321|Phone Call|Olvídate de mí|2004|bso|2f
+3598707|Troy|Troya|2004|bso|2f
+3598716|Through the Fires, Achilles...And Immortality|Troya|2004|bso|2f
+3598708|Achilles Leads the Myrmidons|Troya|2004|bso|0f
+3598711|The Greek Army and Its Defeat|Troya|2004|bso|0f
+3598712|Briseis and Achilles|Troya|2004|bso|0f
+3582495141|Think of Me|El fantasma de la ópera|2004|bso|2f
+3582495131|Overture|El fantasma de la ópera|2004|bso|0f
+3582495181|The Music of the Night|El fantasma de la ópera|2004|bso|0f
+3582495201|All I Ask of You|El fantasma de la ópera|2004|bso|0f
+96217890|The Wings|Brokeback Mountain|2005|bso|2f
+96217864|A Love That Will Never Grow Old|Brokeback Mountain|2005|bso|2f
+96217862|Brokeback Mountain 1|Brokeback Mountain|2005|bso|0f
+96217860|He Was A Friend Of Mine|Brokeback Mountain|2005|bso|0f
+96217874|Brokeback Mountain 2|Brokeback Mountain|2005|bso|0f
+647841032|Main Title (The Notebook)|El diario de Noa|2004|bso|2f
+647841122|On the Lake|El diario de Noa|2004|bso|2f
+647841072|Allie Returns|El diario de Noa|2004|bso|0f
+647841042|Overture|El diario de Noa|2004|bso|0f
+647841172|Our Love Can Do Miracles|El diario de Noa|2004|bso|0f
+2794921|A Window to the Past|Harry Potter y el prisionero de Azkaban|2004|bso|1f
+2794920|Buckbeak's Flight|Harry Potter y el prisionero de Azkaban|2004|bso|2f
+2794915|Lumos! (Hedwig's Theme)|Harry Potter y el prisionero de Azkaban|2004|bso|0f
+2794919|Double Trouble|Harry Potter y el prisionero de Azkaban|2004|bso|0f
+2794923|Secrets of the Castle|Harry Potter y el prisionero de Azkaban|2004|bso|0f
+647300572|Molossus|Batman Begins|2005|bso|1f
+647300492|Eptesicus|Batman Begins|2005|bso|2f
+647300582|Corynorhinus|Batman Begins|2005|bso|0f
+647300512|Barbastella|Batman Begins|2005|bso|0f
+647300482|Vespertilio|Batman Begins|2005|bso|0f
+647414792|Main Titles (Charlie and the Chocolate Factory)|Charlie y la fábrica de chocolate|2005|bso|1f
+647414752|Augustus Gloop|Charlie y la fábrica de chocolate|2005|bso|2f
+647414742|Wonka's Welcome Song|Charlie y la fábrica de chocolate|2005|bso|0f
+647414762|Violet Beauregarde|Charlie y la fábrica de chocolate|2005|bso|0f
+647414772|Veruca Salt|Charlie y la fábrica de chocolate|2005|bso|0f
+11233271|The Battle|Las crónicas de Narnia|2005|bso|1f
+11233272|Only The Beginning of The Adventure|Las crónicas de Narnia|2005|bso|2f
+11233261|Evacuating London|Las crónicas de Narnia|2005|bso|0f
+11233262|The Wardrobe|Las crónicas de Narnia|2005|bso|0f
+11233268|To Aslan's Camp|Las crónicas de Narnia|2005|bso|0f
+70579981|Sayuri's Theme|Memorias de una geisha|2005|bso|2f
+70579996|Confluence|Memorias de una geisha|2005|bso|0f
+70579983|Going to School|Memorias de una geisha|2005|bso|0f
+70579998|Sayuri's Theme and End Credits|Memorias de una geisha|2005|bso|0f
+70579986|Becoming a Geisha|Memorias de una geisha|2005|bso|0f
+493883802|Anakin's Betrayal|Star Wars: La venganza de los Sith|2005|bso|2f
+493883792|Battle of the Heroes|Star Wars: La venganza de los Sith|2005|bso|2f
+493883862|Anakin's Dark Deeds|Star Wars: La venganza de los Sith|2005|bso|0f
+493883782|Anakin's Dream|Star Wars: La venganza de los Sith|2005|bso|0f
+493883882|The Immolation Scene|Star Wars: La venganza de los Sith|2005|bso|0f
+1103774552|Long, Long Time Ago|El laberinto del fauno|2006|bso|2f
+1103774752|A Princess|El laberinto del fauno|2006|bso|2f
+1103774682|A Tale|El laberinto del fauno|2006|bso|0f
+1103774572|The Labyrinth|El laberinto del fauno|2006|bso|0f
+1103774622|Guerrilleros|El laberinto del fauno|2006|bso|0f
+634474342|Hawaii Five-O|Madagascar|2005|bso|0f
+634474372|Chariots Of Fire|Madagascar|2005|bso|0f
+634474432|What A Wonderful World|Madagascar|2005|bso|0f
+634474382|Stayin' Alive|Madagascar|2005|bso|0f
+788986|Remains of the Day|La novia cadáver|2005|bso|2f
+789030|The Wedding Song|La novia cadáver|2005|bso|2f
+646332202|Evey Reborn|V de Vendetta|2005|bso|2f
+646332252|Knives And Bullets (And Cannons Too)|V de Vendetta|2005|bso|0f
+646332232|The Dominoes Fall|V de Vendetta|2005|bso|0f
+646332192|Valerie|V de Vendetta|2005|bso|0f
+646332132|Remember Remember|V de Vendetta|2005|bso|0f
+2511688|Chevaliers De Sangreal|El código Da Vinci|2006|bso|1f
+2511681|Malleus Maleficarum|El código Da Vinci|2006|bso|2f
+2511689|Kyrie For The Magdalene|El código Da Vinci|2006|bso|0f
+2511676|Dies Mercurii I Martius|El código Da Vinci|2006|bso|0f
+2511680|Ad Arcana|El código Da Vinci|2006|bso|0f
+1761672487|Caught|El truco final|2006|bso|0f
+1761672417|The Light Field|El truco final|2006|bso|0f
+1761672397|Are You Watching Closely?|El truco final|2006|bso|0f
+1761672457|The Journal|El truco final|2006|bso|0f
+1761672427|Borden Meets Sarah|El truco final|2006|bso|0f
+674038|Together We Will Live Forever|La fuente de la vida|2006|bso|1f
+674034|Death Is the Road to Awe (feat. Kronos Quartet)|La fuente de la vida|2006|bso|2f
+674014|The Last Man|La fuente de la vida|2006|bso|0f
+674027|First Snow (feat. Kronos Quartet)|La fuente de la vida|2006|bso|0f
+674025|Xibalba (feat. Kronos Quartet)|La fuente de la vida|2006|bso|0f
+1116689|Deportation/Iguazu|Babel|2006|bso|2f
+1116718|Morning Pray|Babel|2006|bso|2f
+1516113442|The Winner Is|Pequeña Miss Sunshine|2006|bso|1f
+1516113482|We're Gonna Make It|Pequeña Miss Sunshine|2006|bso|2f
+1516113472|No One Gets Left Behind|Pequeña Miss Sunshine|2006|bso|0f
+1516113462|Let's Go|Pequeña Miss Sunshine|2006|bso|0f
+1516113492|Do You Think There's a Heaven?|Pequeña Miss Sunshine|2006|bso|0f
+3981930651|Timeless|El diablo viste de Prada|2006|bso|0f
+3981930841|Forever My Girl|El diablo viste de Prada|2006|bso|0f
+3981930701|Figure It Out|El diablo viste de Prada|2006|bso|0f
+3981930721|The Holy Grail|El diablo viste de Prada|2006|bso|0f
+3981930711|If It Happens|El diablo viste de Prada|2006|bso|0f
+5167605|Le Festin|Ratatouille|2007|bso|1f
+5167607|This Is Me|Ratatouille|2007|bso|2f
+5167628|Ratatouille Main Theme|Ratatouille|2007|bso|0f
+5167606|Welcome to Gusteau's|Ratatouille|2007|bso|0f
+5167627|End Creditouilles|Ratatouille|2007|bso|0f
+80548496|Tessa|Transformers|2007|bso|1f
+80548498|Autobots Reunite|Transformers|2007|bso|2f
+80548500|Lockdown|Transformers|2007|bso|0f
+80548494|Hunted|Transformers|2007|bso|0f
+407643972|Society|Hacia rutas salvajes|2007|bso|1f
+407644002|Guaranteed|Hacia rutas salvajes|2007|bso|2f
+407643942|Long Nights|Hacia rutas salvajes|2007|bso|0f
+407643962|Hard Sun|Hacia rutas salvajes|2007|bso|0f
+407643932|Rise|Hacia rutas salvajes|2007|bso|0f
+680194|Returns a King|300|2007|bso|2f
+680208|Come and Get Them|300|2007|bso|2f
+680225|Remember Us|300|2007|bso|0f
+680190|The Agoge|300|2007|bso|0f
+680209|No Mercy|300|2007|bso|0f
+2919235|Marianelli: Elegy For Dunkirk|Expiación|2007|bso|2f
+2919240|Suite bergamasque, CD 82 : Debussy: Suite bergamasque, CD 82: III. Clair de lune|Expiación|2007|bso|0f
+2919239|Marianelli: Atonement|Expiación|2007|bso|0f
+2919238|Marianelli: The Cottage On The Beach|Expiación|2007|bso|0f
+2919232|Marianelli: Love Letters|Expiación|2007|bso|0f
+904641|A Dark Knight|El caballero oscuro|2008|bso|1f
+904635|Like a Dog Chasing Cars|El caballero oscuro|2008|bso|2f
+904629|I'm Not a Hero|El caballero oscuro|2008|bso|0f
+904628|Why so Serious?|El caballero oscuro|2008|bso|0f
+904631|Aggressive Expansion|El caballero oscuro|2008|bso|0f
+647340942|Good Morning Baltimore|Hairspray|2007|bso|2f
+4234135|Drink Up Me Hearties Yo Ho|Piratas del Caribe: En el fin del mundo|2007|bso|2f
+4234134|One Day|Piratas del Caribe: En el fin del mundo|2007|bso|2f
+4234127|Up Is Down|Piratas del Caribe: En el fin del mundo|2007|bso|0f
+4234123|Hoist the Colours|Piratas del Caribe: En el fin del mundo|2007|bso|0f
+4234125|At Wit's End|Piratas del Caribe: En el fin del mundo|2007|bso|0f
+602439802|Wall-E|WALL·E|2008|bso|2f
+602439992|Define Dancing|WALL·E|2008|bso|2f
+602439822|EVE|WALL·E|2008|bso|0f
+602439882|First Date|WALL·E|2008|bso|0f
+602440012|All That Love's About|WALL·E|2008|bso|0f
+2684441|I Know What You Are|Crepúsculo|2008|bso|2f
+2684440|I Dreamt Of Edward|Crepúsculo|2008|bso|0f
+2684436|Who Are They?|Crepúsculo|2008|bso|0f
+2684444|The Lion Fell In Love With The Lamb|Crepúsculo|2008|bso|0f
+2684435|How I Would Die|Crepúsculo|2008|bso|0f
+3185022431|Latika's Theme|Slumdog Millionaire|2008|bso|2f
+3185022371|Ringa Ringa|Slumdog Millionaire|2008|bso|0f
+3185022391|O Saya|Slumdog Millionaire|2008|bso|0f
+3185022461|Dreams On Fire|Slumdog Millionaire|2008|bso|0f
+2674697362|...Baby One More Time|Kung Fu Panda|2008|bso|1f
+2674697152|Journey|Kung Fu Panda|2008|bso|2f
+2674697352|Crazy Train|Kung Fu Panda|2008|bso|0f
+2674697232|Looking for Po|Kung Fu Panda|2008|bso|0f
+2674697162|Opening Day|Kung Fu Panda|2008|bso|0f
+647659662|Gran Torino|Gran Torino|2008|bso|2f
+3687619072|Caravan in the Crossfire|Avatar|2009|bso|0f
+3687619082|Lo’ak’s Choice|Avatar|2009|bso|0f
+3687619092|Battle over the Factory Ship|Avatar|2009|bso|0f
+3687619112|Dream in Galaxies (feat. Sefio)|Avatar|2009|bso|0f
+3687619012|Mangkwan Skyfire|Avatar|2009|bso|0f
+4232526|Married Life|Up|2009|bso|2f
+4232544|The Ellie Badge|Up|2009|bso|2f
+4232538|Stuff We Did|Up|2009|bso|0f
+4232525|We're In the Club Now|Up|2009|bso|0f
+4232529|Paradise Found|Up|2009|bso|0f
+647954492|Tick Tock|Sherlock Holmes|2009|bso|2f
+647954632|The End?|Sherlock Holmes|2009|bso|2f
+647954522|Romanian Wind|Sherlock Holmes|2009|bso|0f
+647954472|I See Everything|Sherlock Holmes|2009|bso|0f
+647954562|To The Opera!|Sherlock Holmes|2009|bso|0f
+92010096|Il mercenario - Ripresa|Malditos bastardos|2009|bso|2f
+70798916|The Verdict (Dopo la Condanna) (Inglourious Basterds's Theme)|Malditos bastardos|2009|bso|0f
+114529386|The Surrender (La resa)|Malditos bastardos|2009|bso|0f
+1157010962|Star Trek|Star Trek|2009|bso|2f
+1157011042|Hella Bar Talk|Star Trek|2009|bso|0f
+1157011092|Enterprising Young Men|Star Trek|2009|bso|0f
+1157011012|Main Title|Star Trek|2009|bso|0f
+1157011022|Head To Heart Conversation|Star Trek|2009|bso|0f
+66025019|Exploration|Los mundos de Coraline|2009|bso|2f
+66025015|End Credits|Los mundos de Coraline|2009|bso|2f
+66025016|Dreaming|Los mundos de Coraline|2009|bso|0f
+66025027|Dreams Are Dangerous|Los mundos de Coraline|2009|bso|0f
+66025026|Mice Circus|Los mundos de Coraline|2009|bso|0f
+6524423|Time|Origen|2010|bso|1f
+6524407|Dream Is Collapsing|Origen|2010|bso|2f
+6524412|Mombasa|Origen|2010|bso|0f
+6524411|528491|Origen|2010|bso|0f
+6524416|Dream Within a Dream|Origen|2010|bso|0f
+1217503262|Hay que saber llegar al fondo|Tiana y el sapo|2009|bso|0f
+1217503212|Ya llegaré|Tiana y el sapo|2009|bso|0f
+3057658|160 BPM|Ángeles y demonios|2009|bso|2f
+3057662|Black Smoke|Ángeles y demonios|2009|bso|2f
+119437636|Test Drive|Cómo entrenar a tu dragón|2010|bso|1f
+119437644|Romantic Flight|Cómo entrenar a tu dragón|2010|bso|2f
+119437616|This Is Berk|Cómo entrenar a tu dragón|2010|bso|0f
+119437630|Forbidden Friendship|Cómo entrenar a tu dragón|2010|bso|0f
+119437660|Coming Back Around|Cómo entrenar a tu dragón|2010|bso|0f
+887427692|You've Got a Friend in Me (para el Buzz Español)|Toy Story 3|2010|bso|2f
+887427682|We Belong Together|Toy Story 3|2010|bso|2f
+887427832|So Long|Toy Story 3|2010|bso|0f
+887427842|Zu-Zu (Ken's Theme)|Toy Story 3|2010|bso|0f
+887427712|Garbage?|Toy Story 3|2010|bso|0f
+900437532|Perfection|Cisne negro|2010|bso|2f
+900437392|Nina's Dream|Cisne negro|2010|bso|2f
+900437522|A Swan Is Born|Cisne negro|2010|bso|0f
+900437462|Power, Seduction, Cries|Cisne negro|2010|bso|0f
+900437482|Opposites Attract|Cisne negro|2010|bso|0f
+57428321|In Motion|La red social|2010|bso|2f
+57428351|Intriguing Possibilities|La red social|2010|bso|2f
+57428331|A Familiar Taste|La red social|2010|bso|0f
+57428491|Soft Trees Break the Fall|La red social|2010|bso|0f
+57428341|It Catches up With You|La red social|2010|bso|0f
+1173629942|End of Line|Tron: Legacy|2010|bso|1f
+1173629832|The Son of Flynn|Tron: Legacy|2010|bso|2f
+1173629952|Derezzed|Tron: Legacy|2010|bso|0f
+1173629912|Outlands|Tron: Legacy|2010|bso|0f
+1173629922|Adagio For TRON|Tron: Legacy|2010|bso|0f
+1763219557|The Royal Household|El discurso del rey|2010|bso|0f
+1763219497|The King's Speech|El discurso del rey|2010|bso|0f
+1763219587|The Rehearsal|El discurso del rey|2010|bso|0f
+1763219487|Lionel and Bertie|El discurso del rey|2010|bso|0f
+559673732|Kingdom Dance|Enredados|2010|bso|0f
+647444312|Farewell to Dobby|Harry Potter y las reliquias de la muerte|2011|bso|1f
+647444072|Obliviate|Harry Potter y las reliquias de la muerte|2011|bso|2f
+647444322|The Elder Wand|Harry Potter y las reliquias de la muerte|2011|bso|0f
+647444082|Snape to Malfoy Manor|Harry Potter y las reliquias de la muerte|2011|bso|0f
+647444122|Harry and Ginny|Harry Potter y las reliquias de la muerte|2011|bso|0f
+37189871|Fly|Intocable|2011|bso|0f
+1762434397|Upside-Down Cake|Criadas y señoras|2011|bso|0f
+1762434567|Constantine|Criadas y señoras|2011|bso|0f
+1762434427|The Help|Criadas y señoras|2011|bso|0f
+1762434527|Not To Die|Criadas y señoras|2011|bso|0f
+1762434597|Amen|Criadas y señoras|2011|bso|0f
+14241686|The Adventures of Tintin|Las aventuras de Tintín|2011|bso|2f
+14241694|Red Rackham's Curse and the Treasure|Las aventuras de Tintín|2011|bso|2f
+14241692|Sir Francis and the Unicorn|Las aventuras de Tintín|2011|bso|0f
+14241688|The Secret of the Scrolls|Las aventuras de Tintín|2011|bso|0f
+14241689|Introducing the Thompsons and Snowy's Chase|Las aventuras de Tintín|2011|bso|0f
+4465591872|The End Of The World|Los Vengadores|2012|bso|1f
+4465592142|Avengers: Doomsday End Credits|Los Vengadores|2012|bso|2f
+4465591882|Apprehensive Journey|Los Vengadores|2012|bso|0f
+4465591892|Detonator to Society|Los Vengadores|2012|bso|0f
+4465592122|New World?|Los Vengadores|2012|bso|0f
+1521086622|Los vestidos desgarrados|La piel que habito|2011|bso|0f
+1521086562|La identidad inaccesible|La piel que habito|2011|bso|0f
+133647360|El asalto del hombre tigre|La piel que habito|2011|bso|0f
+133647456|En el calor de la noche|La piel que habito|2011|bso|0f
+647248372|Misty Mountains|El hobbit: Un viaje inesperado|2012|bso|1f
+647248332|Old Friends|El hobbit: Un viaje inesperado|2012|bso|2f
+647248582|Song of the Lonely Mountain|El hobbit: Un viaje inesperado|2012|bso|0f
+647248392|The World is Ahead|El hobbit: Un viaje inesperado|2012|bso|0f
+647248322|My Dear Frodo|El hobbit: Un viaje inesperado|2012|bso|0f
+61543246|Tsimtsum|La vida de Pi|2012|bso|2f
+61543244|Leaving India|La vida de Pi|2012|bso|2f
+61543248|First Night, First Day|La vida de Pi|2012|bso|0f
+61543236|Piscine Molitor Patel / Sous le Ciel de Paris|La vida de Pi|2012|bso|0f
+61543238|Meeting Krishna|La vida de Pi|2012|bso|0f
+62953943|Django|Django desencadenado|2012|bso|1f
+78710624|His Name is King (Lo Chiamavano King) [Django Unchained 's Theme]|Django desencadenado|2012|bso|0f
+70798830|La Corsa (2nd Version)|Django desencadenado|2012|bso|0f
+647709092|Why Do We Fall?|El caballero oscuro: La leyenda renace|2012|bso|1f
+647709132|Rise|El caballero oscuro: La leyenda renace|2012|bso|2f
+647709112|Imagine The Fire|El caballero oscuro: La leyenda renace|2012|bso|0f
+647709012|Gotham's Reckoning|El caballero oscuro: La leyenda renace|2012|bso|0f
+647709002|On Thin Ice|El caballero oscuro: La leyenda renace|2012|bso|0f
+61489835|Modigliani|Skyfall|2012|bso|2f
+61489856|Breadcrumbs|Skyfall|2012|bso|2f
+61489833|Jellyfish|Skyfall|2012|bso|0f
+61489826|Grand Bazaar, Istanbul|Skyfall|2012|bso|0f
+61489830|Severine|Skyfall|2012|bso|0f
+647434832|Cloud Atlas End Title|El atlas de las nubes|2012|bso|0f
+647434722|Temple Of Sacrifice|El atlas de las nubes|2012|bso|0f
+647434812|Cloud Atlas Finale|El atlas de las nubes|2012|bso|0f
+647434822|The Cloud Atlas Sextet for Orchestra|El atlas de las nubes|2012|bso|0f
+647434752|New Direction|El atlas de las nubes|2012|bso|0f
+4411340251|Reunion|Los juegos del hambre|2012|bso|1f
+4411339651|Launch|Los juegos del hambre|2012|bso|2f
+4411339401|Midnight Dreary|Los juegos del hambre|2012|bso|0f
+4411339561|Haymitch Meets Snow|Los juegos del hambre|2012|bso|0f
+4411339411|Lenore Dove|Los juegos del hambre|2012|bso|0f
+647272712|Gravity|Gravity|2013|bso|1f
+647272702|Shenzou|Gravity|2013|bso|2f
+647272622|ISS|Gravity|2013|bso|0f
+647272662|Aurora Borealis|Gravity|2013|bso|0f
+647272672|Aningaaq|Gravity|2013|bso|0f
+1999802717|The Impossible Main Titles|Lo imposible|2012|bso|2f
+1999802877|He Looked So Happy|Lo imposible|2012|bso|0f
+1999802887|The Impossible End Titles|Lo imposible|2012|bso|0f
+1999802857|Am I Dead?|Lo imposible|2012|bso|0f
+1999802847|Let's Go, No Need To Wait|Lo imposible|2012|bso|0f
+1761591227|Marshmallow Attack!|Frozen|2013|bso|0f
+1761591307|The Great Thaw (Vuelie Reprise)|Frozen|2013|bso|0f
+1761591277|Treason|Frozen|2013|bso|0f
+1761591217|We Were So Close|Frozen|2013|bso|0f
+1761591147|Heimr Àrnadalr|Frozen|2013|bso|0f
+647235962|Flight|El hombre de acero|2013|bso|2f
+647235882|Terraforming|El hombre de acero|2013|bso|2f
+647235932|I Will Find Him|El hombre de acero|2013|bso|0f
+647235812|Look to the Stars|El hombre de acero|2013|bso|0f
+647235982|Man of Steel|El hombre de acero|2013|bso|0f
+1239914852|Dimensions|Her|2013|bso|1f
+1239914822|Photograph|Her|2013|bso|2f
+1239914752|Loneliness #3 (Night Talking)|Her|2013|bso|0f
+1239914792|Song on the Beach|Her|2013|bso|0f
+1239914782|Some Other Place|Her|2013|bso|0f
+72089302|Fare Thee Well (Dink's Song)|A propósito de Llewyn Davis|2013|bso|2f
+72089306|Green, Green Rocky Road|A propósito de Llewyn Davis|2013|bso|2f
+71853023|"One Small Fact"|La ladrona de libros|2013|bso|2f
+71853026|Ilsa's Library|La ladrona de libros|2013|bso|0f
+71853044|The Book Thief|La ladrona de libros|2013|bso|0f
+71853028|Learning to Read|La ladrona de libros|2013|bso|0f
+71853024|The Journey to Himmel Street|La ladrona de libros|2013|bso|0f
+1137370842|Cornfield Chase|Interstellar|2014|bso|1f
+1137370862|Day One (Interstellar Theme)|Interstellar|2014|bso|2f
+1137370902|Mountains|Interstellar|2014|bso|0f
+1137370972|S.T.A.Y.|Interstellar|2014|bso|0f
+1137371042|No Time for Caution|Interstellar|2014|bso|0f
+888607622|The Theory of Everything|La teoría del todo|2014|bso|1f
+888607412|Domestic Pressures|La teoría del todo|2014|bso|2f
+888607452|A Game of Croquet|La teoría del todo|2014|bso|0f
+888607532|Forces of Attraction|La teoría del todo|2014|bso|0f
+888607612|A Model of the Universe|La teoría del todo|2014|bso|0f
+88725241|The Imitation Game|The Imitation Game|2014|bso|1f
+88725281|Alan Turing's Legacy|The Imitation Game|2014|bso|2f
+88725245|Alan|The Imitation Game|2014|bso|0f
+88725251|Mission|The Imitation Game|2014|bso|0f
+88725263|Running|The Imitation Game|2014|bso|0f
+74929085|Mr. Moustafa|El gran hotel Budapest|2014|bso|2f
+74929090|Daylight Express To Lutz|El gran hotel Budapest|2014|bso|2f
+74929114|Traditional Arrangement: "Moonshine"|El gran hotel Budapest|2014|bso|0f
+74929109|Canto At Gabelmeister's Peak|El gran hotel Budapest|2014|bso|0f
+74929088|The New Lobby Boy|El gran hotel Budapest|2014|bso|0f
+78105755|Once Upon a Dream|Maléfica|2014|bso|2f
+78105751|True Love's Kiss|Maléfica|2014|bso|2f
+78105744|Aurora in Faerieland|Maléfica|2014|bso|0f
+78105734|Maleficent Flies|Maléfica|2014|bso|0f
+78105732|Maleficent Suite|Maléfica|2014|bso|0f
+1398706582|Fletcher's Song In Club|Whiplash|2014|bso|1f
+1398706572|Whiplash|Whiplash|2014|bso|2f
+1398706592|Caravan|Whiplash|2014|bso|0f
+1398706552|Overture - From "Whiplash"|Whiplash|2014|bso|0f
+1398706562|Too Hip To Retire|Whiplash|2014|bso|0f
+3247108971|La Isla Mínima|La isla mínima|2014|bso|0f
+3247109031|Vigilando a Quini|La isla mínima|2014|bso|0f
+3247109221|Todo en Orden|La isla mínima|2014|bso|0f
+3247109181|Camino a la Isla Mínima|La isla mínima|2014|bso|0f
+3247109141|El Hombre del Sombrero|La isla mínima|2014|bso|0f
+647841602|Brothers In Arms|Mad Max: Furia en la carretera|2015|bso|2f
+647841632|Many Mothers|Mad Max: Furia en la carretera|2015|bso|2f
+647841612|The Bog|Mad Max: Furia en la carretera|2015|bso|0f
+647841542|Blood Bag|Mad Max: Furia en la carretera|2015|bso|0f
+647841662|My Name Is Max|Mad Max: Furia en la carretera|2015|bso|0f
+115709934|Rey's Theme|Star Wars: El despertar de la fuerza|2015|bso|2f
+115709954|March of the Resistance|Star Wars: El despertar de la fuerza|2015|bso|2f
+115709948|Kylo Ren Arrives at the Battle|Star Wars: El despertar de la fuerza|2015|bso|0f
+115709926|The Scavenger|Star Wars: El despertar de la fuerza|2015|bso|0f
+115709968|The Jedi Steps and Finale|Star Wars: El despertar de la fuerza|2015|bso|0f
+101112858|Bundle of Joy|Del revés|2015|bso|1f
+101112866|Free Skating|Del revés|2015|bso|2f
+101112862|Nomanisone Island/National Movers|Del revés|2015|bso|0f
+101112904|The Joy of Credits|Del revés|2015|bso|0f
+101112896|Tears of Joy|Del revés|2015|bso|0f
+908907182|Welcome to Jurassic World|Jurassic World|2015|bso|2f
+908907342|The Park is Closed|Jurassic World|2015|bso|2f
+908907192|As the Jurassic World Turns|Jurassic World|2015|bso|0f
+908907162|Bury the Hatchling|Jurassic World|2015|bso|0f
+908907332|Nine to Survival Job|Jurassic World|2015|bso|0f
+108463002|Making Water|Marte|2015|bso|2f
+108462998|Mars|Marte|2015|bso|2f
+108463018|Crossing Mars|Marte|2015|bso|0f
+108463006|Science the S*** Out of This|Marte|2015|bso|0f
+108463008|Messages from Hermes|Marte|2015|bso|0f
+4100327361|The Beast|Sicario|2015|bso|0f
+4100327421|Convoy|Sicario|2015|bso|0f
+4100327521|Soccer Game|Sicario|2015|bso|0f
+4100327511|Balcony|Sicario|2015|bso|0f
+4100327441|Surveillance|Sicario|2015|bso|0f
+137728471|City Of Stars / May Finally Come True|La La Land|2016|bso|2f
+137728457|Mia & Sebastian’s Theme (Late For The Date)|La La Land|2016|bso|2f
+137728515|Credits|La La Land|2016|bso|0f
+137728447|Bogart & Bergman|La La Land|2016|bso|0f
+137728487|Boise|La La Land|2016|bso|0f
+4172660952|Along The Way|Vaiana|2016|bso|0f
+4172660902|Shiny|Vaiana|2016|bso|0f
+105680412|Go Hard or Go Home (Pt. 2)|Fast & Furious 7|2015|bso|2f
+135871038|Heptapod B|La llegada|2016|bso|2f
+135871034|Arrival|La llegada|2016|bso|2f
+135871050|First Encounter|La llegada|2016|bso|0f
+135871096|Kangaru|La llegada|2016|bso|0f
+135871080|Properties of Explosive Materials|La llegada|2016|bso|0f
+647335452|A Close Friend|Animales fantásticos y dónde encontrarlos|2016|bso|1f
+647335342|Main Titles (Fantastic Beasts and Where to Find Them)|Animales fantásticos y dónde encontrarlos|2016|bso|2f
+647335492|Newt Says Goodbye to Tina / Jacob's Bakery|Animales fantásticos y dónde encontrarlos|2016|bso|0f
+647335362|Tina Takes Newt In / Macusa Headquarters|Animales fantásticos y dónde encontrarlos|2016|bso|0f
+647335472|He's Listening to You Tina|Animales fantásticos y dónde encontrarlos|2016|bso|0f
+138166339|Your Father Would Be Proud|Rogue One|2016|bso|2f
+138166343|Jyn Erso & Hope Suite|Rogue One|2016|bso|2f
+138166345|The Imperial Suite|Rogue One|2016|bso|0f
+138166321|Rogue One|Rogue One|2016|bso|0f
+138166299|When Has Become Now|Rogue One|2016|bso|0f
+900661942|End Credits|Un monstruo viene a verme|2016|bso|2f
+900661832|Big Dreams|Un monstruo viene a verme|2016|bso|2f
+900661882|Montage|Un monstruo viene a verme|2016|bso|0f
+900661902|I Wish I Had a Hundred Years|Un monstruo viene a verme|2016|bso|0f
+900661922|The Truth|Un monstruo viene a verme|2016|bso|0f
+900299772|Just Sing (Trolls World Tour)|Trolls|2016|bso|0f
+900299742|Perfect for Me|Trolls|2016|bso|0f
+137729351|Don't You Worry 'Bout A Thing|Canta|2016|bso|1f
+647839432|End Titles (Dunkirk)|Dunkerque|2017|bso|2f
+647839362|Supermarine|Dunkerque|2017|bso|2f
+647839422|Variation 15|Dunkerque|2017|bso|0f
+647839332|The Mole|Dunkerque|2017|bso|0f
+647839412|The Oil|Dunkerque|2017|bso|0f
+429988482|The Shape Of Water|La forma del agua|2017|bso|2f
+424600082|La Llorona|Coco|2017|bso|0f
+424600102|Proud Corazón|Coco|2017|bso|0f
+424600202|El Latido de mi Corazón|Coco|2017|bso|0f
+569294642|From Now On|El gran showman|2017|bso|2f
+569294542|The Greatest Show|El gran showman|2017|bso|2f
+413733132|Suspicious Minds|Blade Runner 2049|2017|bso|1f
+413733002|2049|Blade Runner 2049|2017|bso|2f
+413733212|Tears in the Rain|Blade Runner 2049|2017|bso|0f
+413733052|Wallace|Blade Runner 2049|2017|bso|0f
+413733012|Sapper's Tree|Blade Runner 2049|2017|bso|0f
+647432922|To Be Human (feat. Labrinth)|Wonder Woman|2017|bso|1f
+647432852|Wonder Woman's Wrath|Wonder Woman|2017|bso|2f
+647432832|No Man's Land|Wonder Woman|2017|bso|0f
+647432892|Lightning Strikes|Wonder Woman|2017|bso|0f
+647432782|Amazons Of Themyscira|Wonder Woman|2017|bso|0f
+647378442|Every 27 Years|It|2017|bso|2f
+647378142|Beverly|It|2017|bso|2f
+647378152|Come Join The Clown, Eds|It|2017|bso|0f
+647378102|Georgie, Meet Pennywise|It|2017|bso|0f
+647378092|Paper Boat|It|2017|bso|0f
+350923291|Gabriella's Video|Logan|2017|bso|0f
+350923241|Old Man Logan|Logan|2017|bso|0f
+350923211|Main Titles|Logan|2017|bso|0f
+350923421|X Marks the Plot|Logan|2017|bso|0f
+350923251|Alternate Route to Mexico|Logan|2017|bso|0f
+4091936641|Killer Queen|Bohemian Rhapsody|2018|bso|1f
+4091936611|Somebody To Love|Bohemian Rhapsody|2018|bso|2f
+4091936691|Crazy Little Thing Called Love|Bohemian Rhapsody|2018|bso|0f
+4091936761|Who Wants to Live Forever|Bohemian Rhapsody|2018|bso|0f
+4091936741|I Want To Break Free|Bohemian Rhapsody|2018|bso|0f
+424359162|Visions of Gideon|Call Me by Your Name|2017|bso|2f
+462106672|Wakanda|Black Panther|2018|bso|2f
+462106712|Ancestral Plane|Black Panther|2018|bso|2f
+462106722|Killmonger|Black Panther|2018|bso|0f
+462106922|United Nations / End Titles|Black Panther|2018|bso|0f
+462106892|A King's Sunset|Black Panther|2018|bso|0f
+491889432|Forge|Vengadores: Infinity War|2018|bso|2f
+491889382|Even for You|Vengadores: Infinity War|2018|bso|2f
+491889502|Porch|Vengadores: Infinity War|2018|bso|0f
+491889512|Infinity War|Vengadores: Infinity War|2018|bso|0f
+491889322|Help Arrives|Vengadores: Infinity War|2018|bso|0f
+889750352|881 7th Ave|Green Book|2018|bso|1f
+889750342|That Old Black Magic|Green Book|2018|bso|2f
+889750462|Water Boy|Green Book|2018|bso|0f
+889750392|A Letter From My Baby|Green Book|2018|bso|0f
+889750592|The Lonesome Road|Green Book|2018|bso|0f
+505511542|Six Months Later + Dog Fight|Isla de perros|2018|bso|0f
+505511522|Shinto Shrine|Isla de perros|2018|bso|0f
+505511572|Second Crash-Landing + Bath House + Beach Attack|Isla de perros|2018|bso|0f
+505511652|Re-Election Night, Parts 1-3|Isla de perros|2018|bso|0f
+505511552|The Hero Pack|Isla de perros|2018|bso|0f
+767121772|Bathroom Dance|Joker|2019|bso|1f
+767121812|Call Me Joker|Joker|2019|bso|2f
+767121662|Defeated Clown|Joker|2019|bso|0f
+767121702|Meeting Bruce Wayne|Joker|2019|bso|0f
+767121722|A Bad Comedian|Joker|2019|bso|0f
+882820012|The Landing|First Man|2018|bso|1f
+882819902|The Armstrongs|First Man|2018|bso|2f
+882820052|Quarantine|First Man|2018|bso|0f
+882819832|Sextant|First Man|2018|bso|0f
+882820042|Crater|First Man|2018|bso|0f
+669424052|Portals|Vengadores: Endgame|2019|bso|1f
+669424122|Main on End|Vengadores: Endgame|2019|bso|2f
+669424092|The Real Hero|Vengadores: Endgame|2019|bso|0f
+669423892|One Shot|Vengadores: Endgame|2019|bso|0f
+669423782|Totally Fine|Vengadores: Endgame|2019|bso|0f
+599959432|Achtervolging door de bank|El regreso de Mary Poppins|2018|bso|0f
+599959352|Thema van Mary Poppins Returns|El regreso de Mary Poppins|2018|bso|0f
+599959362|Vlieger vliegt weg|El regreso de Mary Poppins|2018|bso|0f
+823113702|Come Back to Us|1917|2019|bso|2f
+823113562|The Night Window|1917|2019|bso|2f
+823113682|Sixteen Hundred Men|1917|2019|bso|0f
+823113522|1917|1917|2019|bso|0f
+823113592|A Bit of Tin|1917|2019|bso|0f
+682049822|I'm Still Standing|Rocketman|2019|bso|1f
+682049682|Your Song|Rocketman|2019|bso|2f
+682049772|Rocket Man|Rocketman|2019|bso|0f
+682049642|Saturday Night's Alright (For Fighting)|Rocketman|2019|bso|0f
+682049712|Tiny Dancer|Rocketman|2019|bso|0f
+651213232|Come sinfonia|Dolor y gloria|2019|bso|2f
+651213042|Salvador sumergido|Dolor y gloria|2019|bso|0f
+651213152|Piano Bar y coro infantil|Dolor y gloria|2019|bso|0f
+651213132|Salvador en la torre|Dolor y gloria|2019|bso|0f
+651213302|Encore II|Dolor y gloria|2019|bso|0f
+813352852|Christmas Morning|Mujercitas|2019|bso|2f
+813352822|Little Women|Mujercitas|2019|bso|2f
+813352832|Plumfield|Mujercitas|2019|bso|0f
+813352862|Dance on the Porch|Mujercitas|2019|bso|0f
+813352892|Father Comes Home|Mujercitas|2019|bso|0f
+1130197902|SATOR|Tenet|2020|bso|2f
+1130197962|POSTERITY|Tenet|2020|bso|2f
+1130197812|RAINY NIGHT IN TALLINN|Tenet|2020|bso|0f
+1130197862|FREEPORT|Tenet|2020|bso|0f
+1130197872|747|Tenet|2020|bso|0f
+1173673832|It's All Right|Soul|2020|bso|0f
+1173673442|Bigger Than Us|Soul|2020|bso|0f
+885908922|Carried Me With You|Onward|2020|bso|2f
+885909002|Wish I Could Spend The Day With You|Onward|2020|bso|2f
+885909212|Dance Fight|Onward|2020|bso|0f
+885908932|Quests Of Yore|Onward|2020|bso|0f
+885909302|Sacrifice|Onward|2020|bso|0f
+1176148422|Themyscira|Wonder Woman 1984|2020|bso|2f
+1176148512|Open Road|Wonder Woman 1984|2020|bso|0f
+1176148442|1984|Wonder Woman 1984|2020|bso|0f
+1176148432|Games|Wonder Woman 1984|2020|bso|0f
+1176148592|Lost and Found|Wonder Woman 1984|2020|bso|0f
+1065571812|Four Ounces Can Move a Thousand Pounds|Mulán (2020)|2020|bso|0f
+1065572052|Loyal Brave True|Mulán (2020)|2020|bso|0f
+1065571832|Honghui|Mulán (2020)|2020|bso|0f
+1065571642|Tulou Courtyard|Mulán (2020)|2020|bso|0f
+1065572022|Mulan & The Emperor|Mulán (2020)|2020|bso|0f
+1245197192|Oltremare|Nomadland|2020|bso|0f
+1245197272|Seven Days Walking / Day 3 : Einaudi: Seven Days Walking / Day 3: Low Mist|Nomadland|2020|bso|0f
+1245197262|Petricor|Nomadland|2020|bso|0f
+1480164932|Dream of Arrakis|Dune|2021|bso|1f
+1480164982|Leaving Caladan|Dune|2021|bso|2f
+1480164942|Herald of the Change|Dune|2021|bso|0f
+1480165002|Ripples in the Sand|Dune|2021|bso|0f
+1480164962|Gom Jabbar|Dune|2021|bso|0f
+900299632|One More Time|Trolls 2|2020|bso|0f
+900299772|Just Sing (Trolls World Tour)|Trolls 2|2020|bso|0f
+900299742|Perfect for Me|Trolls 2|2020|bso|0f
+900299682|Born to Die|Trolls 2|2020|bso|0f
+900299752|Rock You Like a Hurricane|Trolls 2|2020|bso|0f
+1550821752|Surface Pressure|Encanto|2021|bso|2f
+1550821732|The Family Madrigal|Encanto|2021|bso|0f
+1550821772|What Else Can I Do?|Encanto|2021|bso|0f
+875005012|Emma Woodhouse|Emma|2020|bso|2f
+875005132|O Waly, Waly|Emma|2020|bso|2f
+875005032|Mr. Knightley|Emma|2020|bso|0f
+875005022|Poor Miss Taylor|Emma|2020|bso|0f
+875005352|Emma Suite|Emma|2020|bso|0f
+1575418782|Exit Through the Lobby|Spider-Man: No Way Home|2021|bso|2f
+1575418872|Peter Parker Picked a Perilously Precarious Profession|Spider-Man: No Way Home|2021|bso|2f
+1575418862|Forget Me Knots|Spider-Man: No Way Home|2021|bso|0f
+1575418882|Arachnoverture|Spider-Man: No Way Home|2021|bso|0f
+1575418712|All Spell Breaks Loose|Spider-Man: No Way Home|2021|bso|0f
+1402006662|Go Find Out for Me|Luca|2021|bso|2f
+1402006362|Meet Luca|Luca|2021|bso|2f
+1402006452|That's the Dream|Luca|2021|bso|0f
+1402006652|How to Find the Good Ones|Luca|2021|bso|0f
+1402006582|Telescope|Luca|2021|bso|0f
+1377693882|Call me Cruella|Cruella|2021|bso|2f
+1525464002|Therapy|Tick, Tick... Boom!|2021|bso|1f
+1525463932|30/90|Tick, Tick... Boom!|2021|bso|2f
+1525463942|Boho Days|Tick, Tick... Boom!|2021|bso|0f
+1525463972|Johnny Can't Decide|Tick, Tick... Boom!|2021|bso|0f
+1525464072|Green Green Dress|Tick, Tick... Boom!|2021|bso|0f
+1378683382|Blackout|En un barrio de Nueva York|2021|bso|2f
+1378683282|In The Heights|En un barrio de Nueva York|2021|bso|2f
+1378683412|Carnaval Del Barrio|En un barrio de Nueva York|2021|bso|0f
+1378683312|Breathe (feat. Rubén Blades and Doreen Montalvo)|En un barrio de Nueva York|2021|bso|0f
+1378683322|No Me Diga|En un barrio de Nueva York|2021|bso|0f
+1764283617|Main Titles (You’ve Been Called Back to Top Gun)|Top Gun: Maverick|2022|bso|2f
+1764283727|Top Gun Anthem|Top Gun: Maverick|2022|bso|0f
+1764283697|The Man, The Legend / Touchdown|Top Gun: Maverick|2022|bso|0f
+1764283647|Great Balls Of Fire|Top Gun: Maverick|2022|bso|0f
+1676658747|The Batman|The Batman|2022|bso|2f
+1676658497|Can't Fight City Halloween|The Batman|2022|bso|2f
+1676658777|Sonata in Darkness|The Batman|2022|bso|0f
+1676658517|It's Raining Vengeance|The Batman|2022|bso|0f
+1676658757|Catwoman|The Batman|2022|bso|0f
+1489422662|En procesión / La fosa|Madres paralelas|2021|bso|0f
+1489422502|Sesión de fotos|Madres paralelas|2021|bso|0f
+1489422512|El visillo volante|Madres paralelas|2021|bso|0f
+1489422522|Las visitas|Madres paralelas|2021|bso|0f
+1489422572|Madre de día|Madres paralelas|2021|bso|0f
+2069246347|Nothing Is Lost (You Give Me Strength)|Avatar: El sentido del agua|2022|bso|1f
+2069246557|The Songcord|Avatar: El sentido del agua|2022|bso|2f
+2069246367|Happiness Is Simple|Avatar: El sentido del agua|2022|bso|0f
+2069246427|The Way of Water|Avatar: El sentido del agua|2022|bso|0f
+2069246417|Leaving Home|Avatar: El sentido del agua|2022|bso|0f
+4143468791|In Another Life|Todo a la vez en todas partes|2022|bso|2f
+4143468811|Clair de Lune (Pied au Piano)|Todo a la vez en todas partes|2022|bso|2f
+4143468411|This Is A Life (Extended)|Todo a la vez en todas partes|2022|bso|0f
+4143468421|Wang Family Portrait|Todo a la vez en todas partes|2022|bso|0f
+4143468631|Everything Bagel|Todo a la vez en todas partes|2022|bso|0f
+2054762587|Better Tomorrows|Pinocho de Guillermo del Toro|2022|bso|1f
+2054762737|Ciao Papa|Pinocho de Guillermo del Toro|2022|bso|0f
+2054762607|My Son|Pinocho de Guillermo del Toro|2022|bso|0f
+2054762597|Carlo's Theme|Pinocho de Guillermo del Toro|2022|bso|0f
+2054762777|Fatherland March|Pinocho de Guillermo del Toro|2022|bso|0f
+2006031137|Alone|Black Panther: Wakanda Forever|2022|bso|1f
+2006031167|Con La Brisa|Black Panther: Wakanda Forever|2022|bso|2f
+2006031197|Coming Back For You|Black Panther: Wakanda Forever|2022|bso|0f
+2006031147|No Woman No Cry|Black Panther: Wakanda Forever|2022|bso|0f
+2048083737|Coke Room|Babylon|2022|bso|1f
+2048083767|Voodoo Mama|Babylon|2022|bso|2f
+2048083707|Manny and Nellie's Theme|Babylon|2022|bso|0f
+2048083997|Call Me Manny|Babylon|2022|bso|0f
+2048083697|Welcome|Babylon|2022|bso|0f
+1793590087|If I Can Dream|Elvis|2022|bso|1f
+1793590127|Suspicious Minds (Film Edit)|Elvis|2022|bso|2f
+1793590187|Unchained Melody|Elvis|2022|bso|0f
+1793590077|Sometimes I Feel Like A Motherless Child|Elvis|2022|bso|0f
+1793589827|Vegas|Elvis|2022|bso|0f
+2028032967|Hueso|As bestas|2022|bso|0f
+2028032957|A Rapa|As bestas|2022|bso|0f
+2028032987|Plomo|As bestas|2022|bso|0f
+2028033047|Assaut|As bestas|2022|bso|0f
+2028033067|Souto|As bestas|2022|bso|0f
+2364462315|Can You Hear The Music|Oppenheimer|2023|bso|1f
+2364462385|American Prometheus|Oppenheimer|2023|bso|2f
+2364462335|Quantum Mechanics|Oppenheimer|2023|bso|0f
+2364462525|Destroyer Of Worlds|Oppenheimer|2023|bso|0f
+2364462535|Oppenheimer|Oppenheimer|2023|bso|0f
+2550041932|"Poor Things" Finale and End Credits|Pobres criaturas|2023|bso|2f
+2550041832|Portuguese Dance II|Pobres criaturas|2023|bso|0f
+2550041812|O Quarto|Pobres criaturas|2023|bso|0f
+2550041892|London|Pobres criaturas|2023|bso|0f
+2550041862|Alexandria|Pobres criaturas|2023|bso|0f
+2306334975|Across the Spider-Verse (Intro)|Spider-Man: Cruzando el multiverso|2023|bso|2f
+2306335045|My Name Is... Miles Morales|Spider-Man: Cruzando el multiverso|2023|bso|2f
+2306334985|Spider-Woman (Gwen Stacy)|Spider-Man: Cruzando el multiverso|2023|bso|0f
+2306335005|Spider-Man 2099 (Miguel O'Hara)|Spider-Man: Cruzando el multiverso|2023|bso|0f
+2306335015|Guggenheim Assemble|Spider-Man: Cruzando el multiverso|2023|bso|0f
+2563710462|Pure Imagination|Wonka|2023|bso|1f
+2563710302|A Hatful of Dreams|Wonka|2023|bso|2f
+2563710432|A World of Your Own|Wonka|2023|bso|0f
+2563710412|You've Never Had Chocolate Like This|Wonka|2023|bso|0f
+2541071301|Felix Amica|Saltburn|2023|bso|2f
+2541071421|The Maze|Saltburn|2023|bso|2f
+2541071281|I Loved Him/ Oliver Quick!|Saltburn|2023|bso|0f
+2541071331|Felix's Tour|Saltburn|2023|bso|0f
+2541071441|Almost None|Saltburn|2023|bso|0f
+2670920782|A Time of Quiet Between the Storms|Dune: Parte dos|2024|bso|1f
+2670920742|Beginnings Are Such Delicate Times|Dune: Parte dos|2024|bso|2f
+2670920962|Kiss the Ring|Dune: Parte dos|2024|bso|0f
+2670920802|Worm Ride|Dune: Parte dos|2024|bso|0f
+2670920972|Only I Will Remain|Dune: Parte dos|2024|bso|0f
+2841116822|Outside Intro|Del revés 2|2024|bso|1f
+2841117072|Inside Outro|Del revés 2|2024|bso|2f
+2841116832|Go Team!|Del revés 2|2024|bso|0f
+2841117052|Glide and Joy|Del revés 2|2024|bso|0f
+2841116842|The Life of Riley|Del revés 2|2024|bso|0f
+3080635301|Gladiator II Overture|Gladiator II|2024|bso|2f
+3080635531|Now We Are Free|Gladiator II|2024|bso|2f
+3080635521|The Dream Is Lost|Gladiator II|2024|bso|0f
+3080635371|Strength And Honor|Gladiator II|2024|bso|0f
+3080635311|Lucius, Arishat And The Roman Invasion|Gladiator II|2024|bso|0f
+2929612271|I Could Use a Boost|Robot salvaje|2024|bso|1f
+2929612011|Kiss the Sky|Robot salvaje|2024|bso|2f
+2929612021|Even When I’m Not|Robot salvaje|2024|bso|0f
+2929612401|Roz’s Story|Robot salvaje|2024|bso|0f
+2929612281|Task Complete|Robot salvaje|2024|bso|0f
+2747554981|Challengers: Match Point|Rivales|2024|bso|2f
+2747554831|Challengers|Rivales|2024|bso|2f
+2747554841|"I Know"|Rivales|2024|bso|0f
+2747554851|Yeah x10|Rivales|2024|bso|0f
+2747554881|Brutalizer|Rivales|2024|bso|0f
+3180104411|Mi Camino|Emilia Pérez|2024|bso|2f
+3180104491|Las Damas que Pasan|Emilia Pérez|2024|bso|2f
+3180104361|Para|Emilia Pérez|2024|bso|0f
+3180104501|Fierro Viejo|Emilia Pérez|2024|bso|0f
+3180104251|Deseo|Emilia Pérez|2024|bso|0f
+3434062861|F1|F1|2025|bso|1f
+3434062721|Just Keep Watching|F1|2025|bso|0f
+3434062821|DOUBLE C|F1|2025|bso|0f
+3434062761|Grandma Calls The Boy Bad News|F1|2025|bso|0f
+3310668351|Mound Bayou / Proper Black Folks (feat. Christone "Kingfish" Ingram)|Los pecadores|2025|bso|1f
+3310668341|Magic What We Do (Surreal Montage) (feat. Miles Caton)|Los pecadores|2025|bso|2f
+3310668281|Smokestack Twins|Los pecadores|2025|bso|0f
+3310668431|Elijah (feat. Eric Gales)|Los pecadores|2025|bso|0f
+3310668391|Together Forever|Los pecadores|2025|bso|0f
+3541756641|How It’s Done|Las guerreras k-pop|2025|bso|1f
+3541756711|What It Sounds Like|Las guerreras k-pop|2025|bso|0f
+3541756681|Takedown|Las guerreras k-pop|2025|bso|0f
+3683157592|Dream As One|Avatar: Fuego y ceniza|2025|bso|2f
+3683157602|Brothers|Avatar: Fuego y ceniza|2025|bso|2f
+3683157612|Mourning|Avatar: Fuego y ceniza|2025|bso|0f
+3683157952|The Future and the Past|Avatar: Fuego y ceniza|2025|bso|0f
+3683157652|Mangkwan Attack|Avatar: Fuego y ceniza|2025|bso|0f
+3272583461|Steve's Lava Chicken|Una película de Minecraft|2025|bso|1f
+3272583391|I Feel Alive|Una película de Minecraft|2025|bso|2f
+3272583471|Birthday Rap|Una película de Minecraft|2025|bso|0f
+3662731222|For Good|Wicked: Parte II|2025|bso|1f
+3662731182|As Long As You’re Mine|Wicked: Parte II|2025|bso|0f
+3662731142|No Place Like Home|Wicked: Parte II|2025|bso|0f
+3369469641|Experiment 626|Lilo y Stitch|2025|bso|2f
+3369469661|Practically a Kid Yourself|Lilo y Stitch|2025|bso|2f
+145432626|The Untouchables|Los intocables|1960|series|2f
+1758581237|Captain Kronos, Vampire Hunter: Main Title|Los vengadores (serie)|1961|series|0f
+1758581097|First Men In The Moon: The Selinites|Los vengadores (serie)|1961|series|0f
+9492548|Medley - Theme From "The Dick Van Dyke Show" / Theme From "The Dobie Gilliis Tv Show"|El show de Dick Van Dyke|1961|series|0f
+7958183|The Saint Theme (El Santo)|El Santo|1962|series|0f
+10395828|The Addams Family Theme|La familia Addams (serie)|1964|series|2f
+7526273|Main Theme: The Addams Family|La familia Addams (serie)|1964|series|0f
+7526265|Lurch's Theme|La familia Addams (serie)|1964|series|0f
+3704597|Top Cat Theme|Don Gato|1961|series|0f
+3507373791|Doctor Who Theme|Doctor Who|1963|series|2f
+76015081|Bewitched Theme|Embrujada|1964|series|0f
+1123404582|Bewitched|Embrujada|1964|series|0f
+2422611235|The Munsters Main Title (Season 2)|La familia Monster|1964|series|2f
+2422611265|Herman, The Master Spy|La familia Monster|1964|series|0f
+2422611285|Bronco-Bustin' Munster|La familia Monster|1964|series|0f
+3594580922|The Man From U.N.C.L.E. Season 1 End Title Theme|El agente de CIPOL|1964|series|0f
+5741011|Star Trek Theme (Main Title)|Star Trek (serie)|1966|series|2f
+876484|Mannix|Misión imposible (serie)|1966|series|0f
+2661718|Eivol Ekdol, The Albanian Genius|Batman (serie)|1966|series|0f
+15750374|Lost In Space (Theme)|Perdidos en el espacio|1965|series|2f
+876484|Mannix|Mannix|1967|series|2f
+96981834|Fear|Mannix|1967|series|0f
+10109529|Hawaii Five-O (1968 Tv Series Theme)|Hawái 5-0|1968|series|0f
+6812115|The Long Wait|Hawái 5-0|1968|series|0f
+4187264|Ironside|Ironside|1967|series|2f
+3454990901|Theme from The Prisoner|El prisionero|1967|series|2f
+86853875|Scooby Doo Theme|Scooby-Doo|1969|series|2f
+10568981|Columbo|Colombo|1968|series|2f
+1900030617|Liberty Bell|Monty Python's Flying Circus|1969|series|0f
+21582791|"Yakety Sax"- Theme from the "Benny Hill Show"|El show de Benny Hill|1969|series|2f
+4014292|Theme From the Streets of San Francisco|Las calles de San Francisco|1972|series|0f
+4923891|Theme From Little House On the Prairie|La casa de la pradera|1974|series|0f
+3321739801|The Rockford Files Theme Song|Los casos de Rockford|1974|series|0f
+3508893801|Space: 1999|Espacio: 1999|1975|series|2f
+3508893881|Dragon's Domain - The Ultra Probe|Espacio: 1999|1975|series|0f
+758527|Happy Days|Días felices|1974|series|1f
+1080232|Gotcha|Starsky y Hutch|1975|series|2f
+357426631|Wonder Woman Main Theme|Wonder Woman (serie)|1975|series|2f
+3506652631|Charlie's Angels Theme|Los ángeles de Charlie|1976|series|0f
+3807637302|The Muppet Show Theme (2026)|El show de los Teleñecos|1976|series|2f
+3227696461|Sintonía de Curro Jiménez|Curro Jiménez|1975|series|0f
+470724222|Quanto Sei Bella Stasera|Sandokán|1976|series|0f
+470724262|Lulù|Sandokán|1976|series|0f
+104279864|Love Boat Theme|Vacaciones en el mar|1977|series|0f
+104279866|Reasons|Vacaciones en el mar|1977|series|0f
+3822072221|Chips Theme|CHiPs|1977|series|2f
+81670576|Dallas (Générique original de la série télévisée)|Dallas|1978|series|2f
+1998961407|Love Theme From The Incredible Hulk|El increíble Hulk|1978|series|2f
+1987536747|Main Title (Version 1)|El increíble Hulk|1978|series|0f
+119438012|Battlestar Galactica Theme|Galáctica|1978|series|2f
+119438010|Prologue / Main Title|Galáctica|1978|series|0f
+13174979|Theme from the TV Series "Cosmos" (Heaven and Hell, 3rd Movement)|Cosmos|1979|series|2f
+2964778771|Dynasty Theme|Dinastía|1981|series|0f
+735599052|Fortunata y Jacinta|Fortunata y Jacinta|1979|series|0f
+105433208|Ulysses 31 Theme|Ulises 31|1981|series|0f
+1053752862|Main Title|El coche fantástico|1982|series|2f
+1053752902|Test Drive|El coche fantástico|1982|series|0f
+101782407|Falcon Crest|Falcon Crest|1981|series|2f
+2083623|Where Everybody Knows Your Name (Cheers Theme)|Cheers|1982|series|2f
+64301897|"Cheers" Theme (Full Length Record)|Cheers|1982|series|0f
+64301894|My Kind of People (Gary's 1st Cheers Theme Attempt)|Cheers|1982|series|0f
+1617083582|Fraggle Rock Theme|Fraggle Rock|1983|series|2f
+508094712|Crockett's Theme|Corrupción en Miami|1984|series|0f
+508095012|Original Miami Vice Theme|Corrupción en Miami|1984|series|0f
+2041818197|Main Title|V|1984|series|2f
+2041818367|Wedding Fanfare / Banquet Music|V|1984|series|0f
+2899140181|Murder, She Wrote: Main Theme|Se ha escrito un crimen|1984|series|0f
+13207752|The Transformers (Theme)|Transformers (dibujos)|1984|series|2f
+1198102422|Macgyver Theme|MacGyver|1985|series|2f
+14637931|Moonlighting (Theme)|Luz de luna|1985|series|2f
+120309588|Main Title|Norte y Sur|1985|series|2f
+120309654|Friends Farewell|Norte y Sur|1985|series|0f
+115956412|The Cosby Show Theme|El show de Bill Cosby|1984|series|0f
+531016221|Thundercats - Main Theme|ThunderCats|1985|series|2f
+648481312|The Golden Girls Theme|Las chicas de oro|1985|series|0f
+115956400|L.A. Law Theme|La ley de Los Ángeles|1986|series|0f
+3669266362|The Theme From L.A. Law|La ley de Los Ángeles|1986|series|0f
+3669266392|Silver Fox (The Theme For Phil Donahue)|La ley de Los Ángeles|1986|series|0f
+510931222|Alf Theme|Alf|1986|series|2f
+7695319|Star Trek: The Next Generation - Main Title|Star Trek: La nueva generación|1987|series|2f
+7695435|Star Trek: The Next Generation Main Title|Star Trek: La nueva generación|1987|series|0f
+7695440|Borg Take Picard|Star Trek: La nueva generación|1987|series|0f
+108475686|Teenage Mutant Ninja Turtles Cartoon Opening Theme (1987)|Las Tortugas Ninja|1987|series|2f
+80057126|Full House|Padres forzosos|1987|series|0f
+1405392672|Seinfeld Theme|Seinfeld|1989|series|2f
+1405392742|John Jermaine Jazz #1 (feat. Bob Sheppard)|Seinfeld|1989|series|0f
+4247120101|Elfman: The Simpsons: Main Theme|Los Simpson|1989|series|2f
+1794243007|Chip 'n Dale Rescue Rangers Theme|Chip y Chop|1988|series|2f
+64570774|I'm Always Here|Los vigilantes de la playa|1989|series|2f
+711454602|Tales From The Crypt Main Title Theme|Historias de la cripta|1989|series|2f
+7337260|Twin Peaks Theme|Twin Peaks|1990|series|1f
+694233842|Josie And Truman|Twin Peaks|1990|series|0f
+694233812|Just You|Twin Peaks|1990|series|0f
+14630815|Theme from Beverly Hills, 90210|Sensación de vivir|1990|series|2f
+2133471537|The Fresh Prince of Bel-Air - The Main Title Theme|El príncipe de Bel-Air|1990|series|2f
+3461080451|Northern Exposure Theme|Doctor en Alaska|1990|series|0f
+2243905217|X-Men Theme|X-Men (dibujos)|1992|series|0f
+1790706147|Melrose Place Main Theme|Melrose Place|1992|series|0f
+859300152|Sailor Moon - Theme|Sailor Moon|1992|series|0f
+648243962|Batman: The Animated Series (Main Title)|Batman: la serie animada|1992|series|2f
+101991809|The X Files Theme|Expediente X|1993|series|2f
+927525|Moonrise (X-Files: I Want To Believe OST)|Expediente X|1993|series|0f
+3353248631|The Nanny Theme (The Nanny Named Fran)|La niñera|1993|series|0f
+3569553111|The Nanny Named Fran|La niñera|1993|series|0f
+1449158212|Main Title (Animaniacs)|Animaniacs|1993|series|0f
+3934235171|Main Title 2nd Season|Babylon 5|1994|series|2f
+120306068|End Credits|Babylon 5|1994|series|0f
+120306054|Prepare|Babylon 5|1994|series|0f
+694309862|Theme From N.Y.P.D. Blue|Canción triste: Policías de Nueva York|1993|series|0f
+118995676|Main Title|Xena, la princesa guerrera|1995|series|2f
+118995684|Burial|Xena, la princesa guerrera|1995|series|0f
+889803782|The Cruel Angel's Thesis (Director's Edit Version)|Neon Genesis Evangelion|1995|series|0f
+2133455137|Sabrina the Teenage Witch - The Main Title Theme|Sabrina, cosas de brujas|1996|series|0f
+4271034332|3rd Rock from the Sun TV Theme Song|Cosas de marcianos|1996|series|0f
+1030570172|Dexter's Laboratory Main Theme|Dexter's Laboratory|1996|series|0f
+1198093972|Detective Conan Main Theme|Detective Conan|1996|series|2f
+3504033041|Pokémon Theme|Pokémon|1997|series|1f
+433396562|Pokémon Theme-New Studio Recording|Pokémon|1997|series|0f
+570308072|Buffy The Vampire Slayer: Theme|Buffy, cazavampiros|1997|series|2f
+2576775422|South Park Theme|South Park|1997|series|2f
+1198104222|Ally Mcbeal Theme|Ally McBeal|1997|series|0f
+998811882|This Christmas|Ally McBeal|1997|series|0f
+7696696|Stargate SG-1: Main Title|Stargate SG-1|1997|series|2f
+7696706|Stargate SG-1: End Credits|Stargate SG-1|1997|series|0f
+4315934|Sex And The City Theme|Sexo en Nueva York|1998|series|2f
+368141091|Futurama Theme|Futurama|1999|series|0f
+913656212|Futurama Main Theme|Futurama|1999|series|0f
+1214090552|The Powerpuff Girls End Title Theme|Las Supernenas|1998|series|0f
+41172221|The Sopranos: "Woke Up This Morning"|Los Soprano|1999|series|2f
+1117133692|Main Title (The West Wing)|El ala oeste de la Casa Blanca|1999|series|2f
+1117133712|One Down In Gaza|El ala oeste de la Casa Blanca|1999|series|0f
+1392116072|Will & Grace Main Theme|Will y Grace|1998|series|0f
+903770442|Family Guy Main Title|Padre de familia|1999|series|2f
+2958441|SpongeBob SquarePants Theme Song|Bob Esponja|1999|series|2f
+983826822|Digimon Theme|Digimon|1999|series|0f
+530974921|Corona|Jackass|2000|series|0f
+3720395792|Theme|CSI|2000|series|0f
+891187922|24 Theme|24|2001|series|2f
+891170482|24 Symphonic Suite|24|2001|series|0f
+891170602|CTU Shootout|24|2001|series|0f
+70784948|Main Titles|Hermanos de sangre|2001|series|2f
+70784967|Band of Brothers - Requiem|Hermanos de sangre|2001|series|0f
+2497129821|Kim Possible Theme Song|Kim Possible|2002|series|0f
+855956772|Call Me, Beep Me! (The Kim Possible Song)|Kim Possible|2002|series|0f
+6865445|Without A Trace|Sin rastro|2002|series|0f
+1501228072|Theme from Two and a Half Men|Dos hombres y medio|2003|series|0f
+5093741|California 2005|The O.C.|2003|series|0f
+1268050262|The Lost Theme|Perdidos|2004|series|2f
+119872742|Life And Death|Perdidos|2004|series|0f
+119872740|Locke'd Out Again|Perdidos|2004|series|0f
+1869287757|Main Title (Uk Version)|Battlestar Galactica|2004|series|2f
+1869288987|All Along the Watchtower|Battlestar Galactica|2004|series|0f
+1869288827|Storming New Caprica|Battlestar Galactica|2004|series|0f
+4242620|Desperate Housewives Theme|Mujeres desesperadas|2004|series|2f
+118207582|Main Title Season 3|Prison Break|2005|series|2f
+118207594|Just Business|Prison Break|2005|series|0f
+118207588|Aim For The Heart|Prison Break|2005|series|0f
+688309322|Deadwood Main Title Theme|Deadwood|2004|series|2f
+3495964911|Rome (Main Title Theme)|Roma|2005|series|2f
+3495965271|Children by Vorenus|Roma|2005|series|0f
+923204312|Hey Beautiful|Cómo conocí a vuestra madre|2005|series|2f
+11967189|The Office (Main Theme)|The Office|2005|series|2f
+2536848011|Avatar: The Last Airbender|Avatar: la leyenda de Aang|2005|series|2f
+900440372|Bones Theme|Bones|2005|series|0f
+3510478011|Elephants in the Okavango|Planeta Tierra|2006|series|0f
+3510477991|The Journey of the Sun|Planeta Tierra|2006|series|0f
+1103540622|Dexter Main Title|Dexter|2006|series|2f
+2665292402|Death Note Theme|Death Note|2006|series|2f
+3399168961|Sólo Quédate En Silencio|Rebelde|2006|series|0f
+3399169001|Futuro Ex-Novio|Rebelde|2006|series|0f
+26344981|Gossip Girl|Gossip Girl|2007|series|0f
+98965360|Theme|Californication|2007|series|2f
+3391396481|Phineas and Ferb Theme Song (2025)|Phineas y Ferb|2007|series|2f
+3855485701|Skins Theme (Series 1)|Skins|2007|series|2f
+108858146|The Tudors Main Theme|Los Tudor|2007|series|0f
+4271447|Leave It All To Me (feat. Drake Bell)|iCarly|2007|series|2f
+69838319|Breaking Bad Main Title Theme (Extended)|Breaking Bad|2008|series|2f
+69838323|The Morning After|Breaking Bad|2008|series|0f
+647861942|Main Title Theme (The Mentalist)|El mentalista|2008|series|2f
+647862192|Prelude In C|El mentalista|2008|series|0f
+923212342|This Life|Sons of Anarchy|2008|series|1f
+62247901|Bad Things|True Blood|2008|series|2f
+118188506|Fringe Main Title Theme|Fringe|2008|series|2f
+13100074|Ain't No Way|Glee|2009|series|0f
+4088503|Física o química|Física o química|2008|series|2f
+2140139067|The Good Wife (Theme)|The Good Wife|2009|series|2f
+2140139077|Hitting the Fan|The Good Wife|2009|series|0f
+564960472|No Life Without You|Spartacus|2009|series|0f
+564960422|Leaving Sura|Spartacus|2009|series|0f
+95926274|The Vampire Diaries Theme|Crónicas vampíricas|2009|series|0f
+4271401172|Modern Family TV Theme|Modern Family|2009|series|0f
+3507519741|Opening Titles|Sherlock|2010|series|2f
+3507519751|The Game is On|Sherlock|2010|series|0f
+4320479072|At Least It Was Here ("Community" Main Title) (Full Length Version)|Community|2009|series|2f
+114389502|Downton Abbey - The Suite|Downton Abbey|2010|series|2f
+1728101007|A New Era|Downton Abbey|2010|series|0f
+65174007|Lead Me Home|The Walking Dead|2010|series|1f
+414308552|The Day Will Come|The Walking Dead|2010|series|0f
+414308332|Theme from the Walking Dead|The Walking Dead|2010|series|0f
+472517562|FAIRY TAIL Main Theme|Fairy Tail|2009|series|1f
+5610919|Honor|The Pacific|2010|series|1f
+5610920|With The Old Breed [End Title Theme From "The Pacific"]|The Pacific|2010|series|0f
+118994814|The Borgias Main Title|Los Borgia|2010|series|2f
+118994842|Sulphur Bath Assassination|Los Borgia|2010|series|0f
+118208418|The Luck You Got (Main Title)|Shameless|2010|series|2f
+3711542912|Main Theme (Adventure Time: Fionna and Cake - Season 2)|Hora de aventuras|2010|series|2f
+84522523|Treme Song|Treme|2010|series|2f
+681291492|Main Title|Juego de Tronos|2011|series|1f
+117729430|Goodbye Brother|Juego de Tronos|2011|series|0f
+2964778721|Black Mirror Theme|Black Mirror|2011|series|0f
+4151078842|American Horror Story (The Name Game) - The Main Title Theme|American Horror Story|2011|series|2f
+958034982|Hey Girl|New Girl|2011|series|2f
+4271401182|Person of Interest TV Theme|Person of Interest|2011|series|0f
+119438636|I Always Told Cal To Be Careful|Person of Interest|2011|series|0f
+119438622|Shaw|Person of Interest|2011|series|0f
+113756256|Suits Theme|Suits|2011|series|2f
+540488772|Leaving Storybrooke|Érase una vez|2011|series|0f
+540488712|Rescue and Reunion|Érase una vez|2011|series|0f
+2608999752|Gravity Falls Main Title Theme|Gravity Falls|2012|series|1f
+104724370|Arrow Main Theme "Five Years" (Long Version)|Arrow|2012|series|0f
+647740092|Setting Up the Lair|Arrow|2012|series|0f
+647740072|Returning Home / Scars|Arrow|2012|series|0f
+117728240|House Of Cards Main Title Theme|House of Cards|2013|series|2f
+117728262|I've Known Everything|House of Cards|2013|series|0f
+65476221|Lizbeth Theme|Sword Art Online|2012|series|0f
+611532112|The Newsroom - Main Theme|The Newsroom|2012|series|0f
+345956811|Allelujah from the Great Red Dragon (feat. Micha Luna)|Hannibal|2013|series|0f
+345956841|And the Woman Clothed with the Sun... Pt. 2|Hannibal|2013|series|0f
+367620991|Attack on Titan|Attack on Titan|2013|series|1f
+92830742|Beth's Theme|Broadchurch|2013|series|2f
+92830740|So Far|Broadchurch|2013|series|0f
+92830724|So Close|Broadchurch|2013|series|0f
+1392861552|Rick and Morty Theme|Rick y Morty|2013|series|2f
+835949112|Hungry Face|Les Revenants|2013|series|0f
+835949172|Special N|Les Revenants|2013|series|0f
+108604222|Brooklyn Nine Nine Main Theme|Brooklyn Nine-Nine|2013|series|0f
+2107325797|Theme of Velvet|Velvet|2013|series|2f
+79266197|Bemidji, MN (Fargo Series Main Theme)|Fargo|2014|series|2f
+384559681|Fargo Main Theme (Season 3)|Fargo|2014|series|0f
+384559691|Ship of Fools|Fargo|2014|series|0f
+93764870|Outlander - The Skye Boat Song (Castle Leoch Version) [feat. Raya Yarbrough]|Outlander|2014|series|1f
+132975186|Faith|Outlander|2014|series|0f
+132975200|Moch Sa Mhadainn (feat. Griogair Labhruidh)|Outlander|2014|series|0f
+74541684|Far From Any Road|True Detective|2014|series|2f
+881800812|Demimonde (Main Title)|Penny Dreadful|2014|series|2f
+881801092|Reborn|Penny Dreadful|2014|series|0f
+647303232|Best Friends Since Childhood|The Flash|2014|series|0f
+647303222|The Fastest Man Alive (Always Late)|The Flash|2014|series|0f
+398065032|BoJack's Theme (Full Length)|BoJack Horseman|2014|series|2f
+951106512|Love Like You (feat. Rebecca Sugar)|Steven Universe|2014|series|1f
+647285412|The Leftovers (Main Title Theme)|The Leftovers|2014|series|2f
+647227872|The Quality of Mercy|The Leftovers|2014|series|0f
+647227722|The Departure|The Leftovers|2014|series|0f
+4273631592|Mr. Robot Main TV Theme|Mr. Robot|2015|series|0f
+129353224|1.0_8-whatsyourask.m4p|Mr. Robot|2015|series|0f
+129353254|1.3_5-da3m0nsneverstop.caf|Mr. Robot|2015|series|0f
+585426702|Tuyo (Narcos Theme) [Extended Version]|Narcos|2015|series|1f
+105863724|Main Title|Daredevil|2015|series|2f
+568158902|The Motorcade|Daredevil|2015|series|0f
+134797774|Better Call Saul Main Title Theme (Extended)|Better Call Saul|2015|series|2f
+125970195|Jessica Jones Main Title|Jessica Jones|2015|series|2f
+471577462|It Didn't Have to Be You|Jessica Jones|2015|series|0f
+647307872|Theme from Supergirl|Supergirl|2015|series|0f
+647307742|Harnessing Anger|Supergirl|2015|series|0f
+125375684|The Expanse|The Expanse|2015|series|2f
+712067592|The Ocean|The Expanse|2015|series|0f
+712067532|Sacrifice|The Expanse|2015|series|0f
+923204092|Love Is a Drug V.2|Empire|2015|series|2f
+3377242291|Theme of ONE PUNCH MAN: Seigi Shikko|One-Punch Man|2015|series|2f
+130871168|Stranger Things|Stranger Things|2016|series|1f
+130871170|Kids|Stranger Things|2016|series|0f
+647367982|Main Title Theme - Westworld|Westworld|2016|series|1f
+647368012|Paint It, Black|Westworld|2016|series|0f
+802290592|The Car Theme (The Car, The Beginning Is The End Is The Beginning)|This Is Us|2016|series|2f
+1786531797|Jack's Mom (Don't Let Me Keep You)|This Is Us|2016|series|0f
+1786531947|For Joyce (The Train)|This Is Us|2016|series|0f
+4350772332|The Crown Main Title|The Crown|2016|series|2f
+2677380732|Luke Cage - Main Titles Theme|Luke Cage|2016|series|0f
+1187314932|The Handmaid's Tale - Main Theme|The Handmaid's Tale|2017|series|2f
+355226331|He's Alive|The Handmaid's Tale|2017|series|0f
+355226201|Ofglen and Offred|The Handmaid's Tale|2017|series|0f
+2464155665|Finale (Our Song) [feat. Casey Cott, KJ Apa, Lili Reinhart, Camila Mendes, Madelaine Petsch, Vanessa Morgan, Karl Walcott, Abby Ro|Riverdale|2017|series|0f
+2464155685|Who Will Love Me as I Am? (feat. Shannon Purser)|Riverdale|2017|series|0f
+404203982|Lamentation for a Lost Life|Taboo|2017|series|0f
+404203842|Openings|Taboo|2017|series|0f
+898821372|The Confession|Ozark|2017|series|0f
+898821572|Power Of Community|Ozark|2017|series|0f
+867318572|Main Titles - Mindhunter|Mindhunter|2017|series|2f
+867318702|Rose Confession|Mindhunter|2017|series|0f
+378086011|Main Title|Castlevania|2017|series|2f
+2465702495|Divine Bloodlines (feat. Ari Mason)|Castlevania|2017|series|0f
+2465702705|Divine Bloodlines Reprise (feat. Ari Mason)|Castlevania|2017|series|0f
+890421312|Succession (Main Title Theme)|Succession|2018|series|1f
+890421322|Adagio in C Minor|Succession|2018|series|0f
+882063802|The Good Doctor Main Theme|The Good Doctor|2017|series|0f
+668232732|Like a Dance|Cobra Kai|2018|series|0f
+668232962|Hallway Hellscape|Cobra Kai|2018|series|0f
+563121482|The Haunting of Hill House (Main Titles)|The Haunting of Hill House|2018|series|2f
+563121722|Beginning of the End Movement III|The Haunting of Hill House|2018|series|0f
+563121702|Beginning of the End Movement I|The Haunting of Hill House|2018|series|0f
+537878752|Yellowstone Theme|Yellowstone|2018|series|1f
+537878872|Adagio|Yellowstone|2018|series|0f
+931517792|Strange Effect (Killing Eve)|Killing Eve|2018|series|1f
+457828602|Altered Carbon Main Titles|Altered Carbon|2018|series|2f
+473067332|The Next Screen (Bonus)|Altered Carbon|2018|series|0f
+473067272|Consciousness|Altered Carbon|2018|series|0f
+798742662|The Mandalorian|The Mandalorian|2019|series|1f
+1144672762|Mando Is Back|The Mandalorian|2019|series|0f
+1144672862|Back Together|The Mandalorian|2019|series|0f
+501136172|Brétema|Fariña|2018|series|0f
+501136212|O pobo|Fariña|2018|series|0f
+854475262|Her Sweet Kiss|The Witcher|2019|series|0f
+685828172|Bridge of Death|Chernobyl|2019|series|0f
+685828162|The Door|Chernobyl|2019|series|0f
+761653142|Formula|Euphoria|2019|series|1f
+761653242|Still Don't Know My Name|Euphoria|2019|series|0f
+624225192|Vanya's Orchestra|The Umbrella Academy|2019|series|0f
+624225122|The Umbrella Academy|The Umbrella Academy|2019|series|0f
+850296972|Every Feeling|Sex Education|2019|series|0f
+850296962|Love You So Bad|Sex Education|2019|series|0f
+1815529737|I Can Do Anything / Finale|The Boys|2019|series|0f
+1815529627|A-Train and Turbo Rush|The Boys|2019|series|0f
+3508353851|End Titles - The Theme That Got Left in the Car|Good Omens|2019|series|2f
+3987000361|Angel in Soho|Good Omens|2019|series|0f
+3987000521|In The Garden|Good Omens|2019|series|0f
+3508435671|His Dark Materials|His Dark Materials|2019|series|2f
+3508860741|Lee's Choice|His Dark Materials|2019|series|0f
+3508860551|A Once Great City|His Dark Materials|2019|series|0f
+1187314332|Watchmen - Rescue Mission - Main Theme|Watchmen|2019|series|0f
+3624115062|NUN WITH A MOTHERF*&*ING GUN|Watchmen|2019|series|0f
+3624115122|THE BRICK|Watchmen|2019|series|0f
+1110338182|Main Title|Gambito de dama|2020|series|1f
+1110338192|Beth's Story|Gambito de dama|2020|series|0f
+1124438322|Ted Lasso Theme|Ted Lasso|2020|series|2f
+1503196992|Richmond Reveal|Ted Lasso|2020|series|0f
+1503197052|Football Is Mostly Life|Ted Lasso|2020|series|0f
+946957772|Much Prettier Girls in School|Normal People|2020|series|0f
+946957732|A Quick Getaway|Normal People|2020|series|0f
+1218441232|Main Theme|Los Bridgerton|2020|series|2f
+1616198152|String Quartet No. 2 in D Major: III. Notturno - Andante|Los Bridgerton|2020|series|0f
+1616198162|String Quartet in C Major, Op. 76/3 "Emperor Quartet": I. Allegro|Los Bridgerton|2020|series|0f
+1591205432|Mon Soleil - from "Emily in Paris Season 3" Soundtrack|Emily en París|2020|series|1f
+1093607442|LOST IN PARADISE (Jujutsu Kaisen Ending Theme Song)|Jujutsu Kaisen|2020|series|1f
+1206632682|Miren y Bittori|Patria|2020|series|0f
+1206632442|Patria|Patria|2020|series|0f
+1419957322|Raised By Wolves Main Theme|Raised by Wolves|2020|series|0f
+1419402922|Opening Titles|Raised by Wolves|2020|series|0f
+1246451682|Let's Keep It Going|WandaVision|2021|series|0f
+2030184287|Renaissance (Main Title Theme)|The White Lotus|2021|series|1f
+1422928642|Aloha! (Main Title Theme)|The White Lotus|2021|series|0f
+1422928702|Courtship|The White Lotus|2021|series|0f
+1535046792|Enemy|Arcane|2021|series|1f
+1418010072|Loki Green Theme|Loki|2021|series|1f
+2542237881|Purpose Is Glorious|Loki|2021|series|0f
+2542237891|History Is Now|Loki|2021|series|0f
+1490893482|Foundation Main Title|Foundation|2021|series|2f
+1490893612|The Chant Of The Luminous|Foundation|2021|series|0f
+4280590532|Chez Charmerace|Lupin|2021|series|0f
+4280590552|L'Arc de Triomphe|Lupin|2021|series|0f
+1470227982|Main Title|Solo asesinatos en el edificio|2021|series|2f
+1875006197|The Boxer's Lover (Sparring Partners)|Solo asesinatos en el edificio|2021|series|0f
+1875006027|Bunny's Painting (Persons of Interest)|Solo asesinatos en el edificio|2021|series|0f
+1609268322|No Return (Main Title Theme) [Single from "Yellowjackets Showtime Original Series Soundtrack"]|Yellowjackets|2021|series|2f
+1555528932|Like a Raging Sun|The Wheel of Time|2021|series|0f
+1555528972|Humble Beginnings|The Wheel of Time|2021|series|0f
+2355750635|Wednesday Main Titles|Miércoles|2022|series|2f
+2005660867|Dress Shopping|Miércoles|2022|series|0f
+4192073352|Main Title|La casa del dragón|2022|series|2f
+1965783167|The Power of Prophecy|La casa del dragón|2022|series|0f
+1965783447|The Crown of Jaehaerys|La casa del dragón|2022|series|0f
+1644141492|Main Titles|Severance|2022|series|2f
+1644141642|The Four Tempers|Severance|2022|series|0f
+3400206981|NIAMOS! (Chandrilian Club Mix)|Andor|2022|series|2f
+2057039967|Forming Up/Unto Stone We Are|Andor|2022|series|0f
+2057039977|Eulogy|Andor|2022|series|0f
+1937372717|The Lord of the Rings: The Rings of Power Main Title|Los anillos de poder|2022|series|1f
+4374928091|Morning Shall Come|Los anillos de poder|2022|series|0f
+2947327371|Rhûn (feat. The Mystery of the Bulgarian Voices)|Los anillos de poder|2022|series|0f
+1840579797|The Kingdom of Dreams (Main Title Theme)|The Sandman|2022|series|2f
+1840579877|A Kind Word and a Friendly Face|The Sandman|2022|series|0f
+67770820|The Last of Us|The Last of Us|2023|series|1f
+988981112|The Last of Us Part II|The Last of Us|2023|series|0f
+988981132|Longing|The Last of Us|2023|series|0f
+1728976967|Moon Knight|Moon Knight|2022|series|2f
+1728977107|Constellation|Moon Knight|2022|series|0f
+2395847165|My Sails Are Set|One Piece (Netflix)|2023|series|1f
+2395847175|Wanted Dead Or Alive|One Piece (Netflix)|2023|series|0f
+2008273477|SPY x FAMILY Main Theme (STRIX)|SPY x FAMILY|2022|series|0f
+2253118487|Main Title|Queen Charlotte|2023|series|2f
+2253118567|I Am Venus|Queen Charlotte|2023|series|0f
+2736301081|Journey of a Lifetime ~ Frieren Main Theme|Frieren|2023|series|2f
+2736301421|Zoltraak|Frieren|2023|series|0f
+2736301161|Time Flows Ever Onward|Frieren|2023|series|0f
+2420773315|Ahsoka - End Credits|Ahsoka|2023|series|2f
+2448996165|Witch Ruins|Ahsoka|2023|series|0f
+2448996155|Ezra's Recording|Ahsoka|2023|series|0f
+2664910302|Main Title (Shōgun)|Shogun|2024|series|2f
+2664910312|Osaka Castle|Shogun|2024|series|0f
+2244054137|SILO Main Title|Silo|2023|series|2f
+2244054197|Spoken Request|Silo|2023|series|0f
+2664801872|Main Title|El problema de los tres cuerpos|2024|series|2f
+2664802082|3 Body Problem|El problema de los tres cuerpos|2024|series|0f
+2664801972|Origami Boats|El problema de los tres cuerpos|2024|series|0f
+2700796462|Sicily|Ripley|2024|series|0f
+2700796732|The Talented Mr. Ripley - FIN|Ripley|2024|series|0f
+2706106402|Brotherhood of Steel (Full Version)|Fallout|2024|series|0f
+2706106602|T-60|Fallout|2024|series|0f
+3071735401|Scherzo for a Flightless Bird (The Penguin Theme)|El pingüino|2024|series|0f
+3071735661|Sofia's Suite|El pingüino|2024|series|0f
+2634463542|John & Jane|Mr. & Mrs. Smith|2024|series|0f
+2634463322|Meet Cute|Mr. & Mrs. Smith|2024|series|0f
+3264471221|Bascombe Reflects|Adolescencia|2025|series|0f
+3264471161|Jamie In the Van|Adolescencia|2025|series|0f
+1252880262|Agatha All Along|Agatha, ¿quién si no?|2024|series|2f
+3557134771|Opening (105)|Alien: Planeta Tierra|2025|series|0f
+3557134781|Briefing Morrow|Alien: Planeta Tierra|2025|series|0f
+3666588962|Beverly’s Theme|It: Bienvenidos a Derry|2025|series|2f
+3666588722|The Shine|It: Bienvenidos a Derry|2025|series|0f
+3635681992|Pluribus Theme|Pluribus|2025|series|2f
+3650599652|600 Light Years Away|Pluribus|2025|series|0f
+3824964121|Need Someone|The Pitt|2025|series|1f`;

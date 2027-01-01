@@ -1,0 +1,305 @@
+# Canciones de cine y series elegidas a mano donde la búsqueda automática no acierta. Título|Película o serie|año|artista real
+[bso]
+Theme from The Apartment|El apartamento|1960|Ferrante & Teicher
+Cruella De Vil|101 dálmatas|1961|Bill Lee
+Supercalifragilisticexpialidocious|Mary Poppins|1964|Julie Andrews
+A Spoonful of Sugar|Mary Poppins|1964|Julie Andrews
+Chim Chim Cher-ee|Mary Poppins|1964|Dick Van Dyke|5417892
+Those Magnificent Men in Their Flying Machines|Aquellos chalados en sus locos cacharros|1965|Ron Goodwin
+The Bare Necessities|El libro de la selva|1967|Phil Harris
+I Wan'na Be Like You|El libro de la selva|1967|Louis Prima
+In the Heat of the Night|En el calor de la noche|1967|Ray Charles
+Foggy Mountain Breakdown|Bonnie y Clyde|1967|Flatt & Scruggs
+Also sprach Zarathustra|2001: una odisea del espacio|1968|Strauss|4178149
+Everybody's Talkin'|Cowboy de medianoche|1969|Harry Nilsson
+Born to Be Wild|Easy Rider|1969|Steppenwolf
+Singin' in the Rain|La naranja mecánica|1971|Gene Kelly
+Pure Imagination|Un mundo de fantasía|1971|Gene Wilder
+Theme from Shaft|Shaft|1971|Isaac Hayes
+Dueling Banjos|Defensa|1972|Eric Weissberg
+The Entertainer|El golpe|1973|Marvin Hamlisch
+Oo-De-Lally|Robin Hood|1973|Roger Miller
+Dune Buggy|Y si no, nos enfadamos|1974|Oliver Onions
+Sarabande|Barry Lyndon|1975|Handel
+Time Warp|The Rocky Horror Picture Show|1975|Little Nell
+Porque te vas|Cría cuervos|1975|Jeanette
+I'm Easy|Nashville|1975|Keith Carradine
+Night Fever|Fiebre del sábado noche|1977|Bee Gees
+More Than a Woman|Fiebre del sábado noche|1977|Tavares
+Nobody Does It Better|La espía que me amó|1977|Carly Simon
+Down Deep Inside|Abismo|1977|Donna Summer
+Ease on Down the Road|El mago|1978|Diana Ross
+Last Dance|Por fin ya es viernes|1978|Donna Summer
+Ride of the Valkyries|Apocalypse Now|1979|Wagner
+The End|Apocalypse Now|1979|The Doors
+Always Look on the Bright Side of Life|La vida de Brian|1979|Monty Python
+Let the Sunshine In|Hair|1979|The 5th Dimension
+Rhapsody in Blue|Manhattan|1979|George Gershwin
+Call Me|American Gigolo|1980|Blondie
+Xanadu|Xanadú|1980|Olivia Newton-John
+Magic|Xanadú|1980|Olivia Newton-John
+Cavalleria rusticana: Intermezzo|Toro salvaje|1980|Mascagni
+Everybody Needs Somebody to Love|Granujas a todo ritmo|1980|The Blues Brothers
+Think|Granujas a todo ritmo|1980|Aretha Franklin
+For Your Eyes Only|Solo para sus ojos|1981|Sheena Easton
+Heroes|Christiane F.|1981|David Bowie
+O Fortuna|Excalibur|1981|Carl Orff|4158106
+Up Where We Belong|Oficial y caballero|1982|Joe Cocker
+Tomorrow|Annie|1982|Aileen Quinn
+Never Ending Story|La historia interminable|1984|Limahl
+You're the Best|Karate Kid|1984|Joe Esposito|14113314
+Glory of Love|Karate Kid II|1986|Peter Cetera
+Burning Heart|Rocky IV|1985|Survivor
+Living in America|Rocky IV|1985|James Brown
+We Don't Need Another Hero|Mad Max, más allá de la cúpula del trueno|1985|Tina Turner
+A View to a Kill|Panorama para matar|1985|Duran Duran
+Johnny B. Goode|Regreso al futuro|1985|Chuck Berry
+The Goonies 'R' Good Enough|Los Goonies|1985|Cyndi Lauper
+Aquarela do Brasil|Brazil|1985|Geoff Muldaur
+Adagio for Strings|Platoon|1986|Samuel Barber
+Who Wants to Live Forever|Los inmortales|1986|Queen
+Princes of the Universe|Los inmortales|1986|Queen
+Magic Dance|Dentro del laberinto|1986|David Bowie
+Stand by Me|Cuenta conmigo|1986|Ben E. King
+Nothing's Gonna Stop Us Now|Maniquí|1987|Starship
+La Bamba|La Bamba|1987|Los Lobos
+What a Wonderful World|Good Morning, Vietnam|1987|Louis Armstrong
+Let the River Run|Armas de mujer|1988|Carly Simon
+Kokomo|Cocktail|1988|The Beach Boys
+Don't Worry, Be Happy|Cocktail|1988|Bobby McFerrin
+Day-O (The Banana Boat Song)|Bitelchús|1988|Harry Belafonte
+It Had to Be You|Cuando Harry encontró a Sally|1989|Harry Connick Jr.
+Under the Sea|La Sirenita|1989|Samuel E. Wright
+Rags to Riches|Uno de los nuestros|1990|Tony Bennett
+The Shoop Shoop Song (It's in His Kiss)|Sirenas|1990|Cher
+Beauty and the Beast|La Bella y la Bestia|1991|Céline Dion
+Addams Groove|La familia Addams|1991|MC Hammer
+Piensa en mí|Tacones lejanos|1991|Luz Casal
+Un año de amor|Tacones lejanos|1991|Luz Casal
+Mustang Sally|The Commitments|1991|The Commitments
+Friend Like Me|Aladdín|1992|Robin Williams
+A Whole New World|Aladdín|1992|Peabo Bryson
+I'm Every Woman|El guardaespaldas|1992|Whitney Houston
+I Have Nothing|El guardaespaldas|1992|Whitney Houston
+Por una cabeza|Esencia de mujer|1992|Carlos Gardel
+I Will Follow Him|Sister Act|1992|Peggy March
+When I Fall in Love|Algo para recordar|1993|Céline Dion
+Hakuna Matata|El rey león|1994|Nathan Lane
+Circle of Life|El rey león|1994|Elton John
+Can You Feel the Love Tonight|El rey león|1994|Elton John
+Misirlou|Pulp Fiction|1994|Dick Dale
+You Never Can Tell|Pulp Fiction|1994|Chuck Berry
+Girl, You'll Be a Woman Soon|Pulp Fiction|1994|Urge Overkill
+Son of a Preacher Man|Pulp Fiction|1994|Dusty Springfield
+Shape of My Heart|Léon, el profesional|1994|Sting
+Love Is All Around|Cuatro bodas y un funeral|1994|Wet Wet Wet
+Canción del mariachi|Desperado|1995|Antonio Banderas|1016156092
+You've Got a Friend in Me|Toy Story|1995|Randy Newman
+GoldenEye|GoldenEye|1995|Tina Turner
+Lust for Life|Trainspotting|1996|Iggy Pop
+Born Slippy|Trainspotting|1996|Underworld
+Lovefool|Romeo + Julieta de William Shakespeare|1996|The Cardigans
+Kissing You|Romeo + Julieta de William Shakespeare|1996|Des'ree
+I Believe I Can Fly|Space Jam|1996|R. Kelly
+Don't Cry for Me Argentina|Evita|1996|Madonna
+La vita è bella|La vida es bella|1997|Nicola Piovani
+Men in Black|Men in Black|1997|Will Smith
+You Can Leave Your Hat On|Nueve semanas y media|1986|Joe Cocker|85754574
+I Say a Little Prayer|La boda de mi mejor amigo|1997|Diana King
+Diva Dance|El quinto elemento|1997|Éric Serra
+Iris|City of Angels|1998|Goo Goo Dolls
+The Man in Me|El gran Lebowski|1998|Bob Dylan
+When You Say Nothing at All|Notting Hill|1999|Ronan Keating
+She|Notting Hill|1999|Elvis Costello
+You'll Be in My Heart|Tarzán|1999|Phil Collins
+Where Is My Mind?|El club de la lucha|1999|Pixies
+Wake Up|Matrix|1999|Rage Against the Machine
+Can't Fight the Moonlight|Coyote Ugly|2000|LeAnn Rimes
+Cosmic Dancer|Billy Elliot|2000|T. Rex
+Independent Women|Los ángeles de Charlie|2000|Destiny's Child
+Comptine d'un autre été|Amélie|2001|Yann Tiersen
+La valse d'Amélie|Amélie|2001|Yann Tiersen
+Lady Marmalade|Moulin Rouge|2001|Christina Aguilera
+Come What May|Moulin Rouge|2001|Nicole Kidman
+All Star|Shrek|2001|Smash Mouth
+I'm a Believer|Shrek|2001|Smash Mouth
+There You'll Be|Pearl Harbor|2001|Faith Hill
+May It Be|El señor de los anillos: La comunidad del anillo|2001|Enya
+Lose Yourself|8 millas|2002|Eminem
+All That Jazz|Chicago|2002|Catherine Zeta-Jones
+Cucurrucucú paloma|Hable con ella|2002|Caetano Veloso
+Hero|Spider-Man|2002|Chad Kroeger
+Bang Bang (My Baby Shot Me Down)|Kill Bill|2003|Nancy Sinatra
+Battle Without Honor or Humanity|Kill Bill|2003|Tomoyasu Hotei
+Don't Let Me Be Misunderstood|Kill Bill|2003|Santa Esmeralda
+Accidentally in Love|Shrek 2|2004|Counting Crows
+The Phantom of the Opera|El fantasma de la ópera|2004|Emmy Rossum|3582495171
+Negra sombra|Mar adentro|2004|Luz Casal
+I Like to Move It|Madagascar|2005|Reel 2 Real
+Dawn|Orgullo y prejuicio|2005|Dario Marianelli|2949927
+You Know My Name|Casino Royale|2006|Chris Cornell
+Listen|Dreamgirls|2006|Beyoncé
+Suddenly I See|El diablo viste de Prada|2006|KT Tunstall
+Life Is a Highway|Cars|2006|Rascal Flatts
+Real Gone|Cars|2006|Sheryl Crow
+Falling Slowly|Once|2007|Glen Hansard
+Anyone Else but You|Juno|2007|The Moldy Peaches
+Jai Ho|Slumdog Millionaire|2008|A.R. Rahman
+Dancing Queen|Mamma Mia!|2008|ABBA
+Decode|Crepúsculo|2008|Paramore
+Back in Black|Iron Man|2008|AC/DC
+Sweet Disposition|500 días juntos|2009|The Temper Trap
+Almost There|Tiana y el sapo|2009|Anika Noni Rose
+Happy|Gru 2, mi villano favorito|2013|Pharrell Williams
+Alice|Alicia en el país de las maravillas|2010|Avril Lavigne
+Nightcall|Drive|2011|Kavinsky
+A Real Hero|Drive|2011|College
+Una mattina|Intocable|2011|Ludovico Einaudi
+September|Intocable|2011|Earth, Wind & Fire
+Skyfall|Skyfall|2012|Adele
+I Dreamed a Dream|Los miserables|2012|Anne Hathaway
+Safe & Sound|Los juegos del hambre|2012|Taylor Swift
+Let It Go|Frozen|2013|Idina Menzel
+Young and Beautiful|El gran Gatsby|2013|Lana Del Rey
+How Long Will I Love You|Una cuestión de tiempo|2013|Ellie Goulding
+Far l'amore|La gran belleza|2013|Bob Sinclar
+Hooked on a Feeling|Guardianes de la galaxia|2014|Blue Swede
+Come and Get Your Love|Guardianes de la galaxia|2014|Redbone
+Everything Is Awesome|La LEGO película|2014|Tegan and Sara
+Immortals|Big Hero 6|2014|Fall Out Boy
+See You Again|Fast & Furious 7|2015|Wiz Khalifa
+Love Me Like You Do|Cincuenta sombras de Grey|2015|Ellie Goulding
+Earned It|Cincuenta sombras de Grey|2015|The Weeknd
+Writing's on the Wall|Spectre|2015|Sam Smith
+Try Everything|Zootrópolis|2016|Shakira
+How Far I'll Go|Vaiana|2016|Auliʻi Cravalho
+You're Welcome|Vaiana|2016|Dwayne Johnson
+Can't Stop the Feeling!|Trolls|2016|Justin Timberlake
+Heathens|Escuadrón suicida|2016|twenty one pilots
+City of Stars|La La Land|2016|Ryan Gosling
+Another Day of Sun|La La Land|2016|La La Land Cast
+This Is Me|El gran showman|2017|Keala Settle
+Rewrite the Stars|El gran showman|2017|Zac Efron
+A Million Dreams|El gran showman|2017|Ziv Zaifman
+Remember Me|Coco|2017|Miguel
+Recuérdame|Coco|2017|Carlos Rivera
+Bellbottoms|Baby Driver|2017|The Jon Spencer Blues Explosion
+Mystery of Love|Call Me by Your Name|2017|Sufjan Stevens
+Shallow|Ha nacido una estrella|2018|Lady Gaga
+Sunflower|Spider-Man: Un nuevo universo|2018|Post Malone
+All the Stars|Black Panther|2018|Kendrick Lamar
+Bohemian Rhapsody|Bohemian Rhapsody|2018|Queen
+Este es el momento|Campeones|2018|Coque Malla
+Into the Unknown|Frozen II|2019|Idina Menzel
+(I'm Gonna) Love Me Again|Rocketman|2019|Elton John
+Invisible|Klaus|2019|Zara Larsson
+That's Life|Joker|2019|Frank Sinatra
+Husavik|Festival de la Canción de Eurovisión: La historia de Fire Saga|2020|Will Ferrell
+The Other Side|Trolls 2|2020|SZA
+We Don't Talk About Bruno|Encanto|2021|Carolina Gaitán
+No se habla de Bruno|Encanto|2021|Olga Lucía Vives|1557411292
+Dos oruguitas|Encanto|2021|Sebastián Yatra
+No Time to Die|Sin tiempo para morir|2021|Billie Eilish
+Just Look Up|No mires arriba|2021|Ariana Grande
+Hold My Hand|Top Gun: Maverick|2022|Lady Gaga
+I Ain't Worried|Top Gun: Maverick|2022|OneRepublic
+Lift Me Up|Black Panther: Wakanda Forever|2022|Rihanna
+Naatu Naatu|RRR|2022|Rahul Sipligunj
+Dance the Night|Barbie|2023|Dua Lipa
+What Was I Made For?|Barbie|2023|Billie Eilish
+I'm Just Ken|Barbie|2023|Ryan Gosling
+Peaches|Super Mario Bros.: La película|2023|Jack Black
+Murder on the Dancefloor|Saltburn|2023|Sophie Ellis-Bextor
+This Wish|Wish: El poder de los deseos|2023|Ariana DeBose
+Part of Your World|La sirenita (2023)|2023|Halle Bailey
+Defying Gravity|Wicked|2024|Cynthia Erivo
+Popular|Wicked|2024|Ariana Grande
+Ain't No Love in Oklahoma|Twisters|2024|Luke Combs
+Bye Bye Bye|Deadpool y Lobezno|2024|*NSYNC
+Like a Prayer|Deadpool y Lobezno|2024|Madonna
+Die With a Smile|Joker: Folie à Deux|2024|Lady Gaga
+No Good Deed|Wicked: Parte II|2025|Cynthia Erivo
+Zoo|Zootrópolis 2|2025|Shakira
+I Lied to You|Los pecadores|2025|Miles Caton
+Lose My Mind|F1|2025|Don Toliver
+Amores perros|Amores perros|2000|Gustavo Santaolalla
+Resistiré|¡Átame!|1990|Dúo Dinámico
+Volver|Volver|2006|Estrella Morente
+Ay, Carmela|¡Ay, Carmela!|1990|Carmen Maura
+No me importa nada|Los abrazos rotos|2009|Luz Casal
+[series]
+Campeones|Oliver y Benji|1983|Oliver y Benji|103668128
+Meet the Flintstones|Los Picapiedra|1960|Hoyt Curtin
+The Avengers Theme|Los vengadores (serie)|1961|Laurie Johnson
+Jetsons Main Theme|Los supersónicos|1962|Hoyt Curtin
+Bonanza|Bonanza|1964|Al Caiola|145432688
+Pipi Calzaslargas|Pippi Calzaslargas|1969|Grupo Infantil Colorín|94589896
+Theme from The Persuaders|Los persuasores|1971|John Barry
+Heidi|Heidi|1975|Heidi
+Marco|Marco, de los Apeninos a los Andes|1977|Marco|72547206
+Sandokan|Sandokán|1976|Oliver Onions
+The Love Boat|Vacaciones en el mar|1977|Jack Jones
+Toccata and Fugue in D Minor|Érase una vez el hombre|1978|Bach
+Verano Azul|Verano azul|1981|Orquesta RTVE|735598962
+Soy un gnomo|David el Gnomo|1985|David el Gnomo
+Dartacán y los tres mosqueperros|D'Artacán y los tres mosqueperros|1982|Popitos
+La vuelta al mundo de Willy Fog|La vuelta al mundo de Willy Fog|1983|Mocedades
+Theme from The A-Team|El equipo A|1983|Mike Post
+Hill Street Blues|Canción triste de Hill Street|1981|Mike Post
+Pegasus Fantasy|Caballeros del Zodiaco|1986|MAKE-UP
+Cha-La Head-Cha-La|Dragon Ball Z|1989|Hironobu Kageyama
+Makafushigi Adventure|Dragon Ball|1986|Hiroki Takahashi|557602372
+Luz, fuego, destrucción|Dragon Ball Z|1990|Dragon Ball|89738959
+Love and Marriage|Matrimonio con hijos|1987|Frank Sinatra
+With a Little Help from My Friends|Aquellos maravillosos años|1988|Joe Cocker
+Falling|Twin Peaks|1990|Julee Cruise
+The X-Files|Expediente X|1993|Mark Snow
+Go Go Power Rangers|Power Rangers|1993|Ron Wasserman|2352147475
+A Cruel Angel's Thesis|Neon Genesis Evangelion|1995|Yoko Takahashi
+How Soon Is Now?|Embrujadas|1998|Love Spit Love
+Butter-Fly|Digimon|1999|Koji Wada|397328532
+We Are!|One Piece|1999|Hiroshi Kitadani
+Boss of Me|Malcolm|2000|They Might Be Giants
+Where You Lead|Las chicas Gilmore|2000|Carole King
+Save Me|Smallville|2001|Remy Zero
+Superman|Scrubs|2001|Lazlo Bane
+Cuéntame|Cuéntame cómo pasó|2001|Fórmula V
+Sámbame|Un paso adelante|2002|UPA Dance
+Una más|Un paso adelante|2002|UPA Dance
+Way Down in the Hole|The Wire|2002|The Blind Boys of Alabama
+Blue Bird|Naruto|2002|Ikimono Gakari
+Haruka Kanata|Naruto|2002|Asian Kung-Fu Generation
+Uno más uno son 7|Los Serrano|2003|Fran Perea|3876478
+I Don't Want to Be|One Tree Hill|2003|Gavin DeGraw
+A Perfect Lie|Nip/Tuck|2003|The Engine Room
+Aquí no hay quien viva|Aquí no hay quien viva|2003|Aquí no hay quien viva
+We Used to Be Friends|Veronica Mars|2004|The Dandy Warhols
+Cosy in the Rocket|Anatomía de Grey|2005|Psapp|1281417182
+Carry On Wayward Son|Sobrenatural|2005|Kansas
+Little Boxes|Weeds|2005|Malvina Reynolds
+Nada que perder|Los hombres de Paco|2005|Pignoise
+A Beautiful Mine|Mad Men|2007|RJD2
+The Big Bang Theory Theme|The Big Bang Theory|2007|Barenaked Ladies
+Don't Stop Believin'|Glee|2009|Glee Cast
+Straight Up and Down|Boardwalk Empire|2010|The Brian Jonestown Massacre
+Greenback Boogie|Suits|2011|Ima Robot
+Red Right Hand|Peaky Blinders|2013|Nick Cave & The Bad Seeds
+You've Got Time|Orange Is the New Black|2013|Regina Spektor
+If I Had a Heart|Vikingos|2013|Fever Ray
+Guren no Yumiya|Attack on Titan|2013|Linked Horizon
+Running Up That Hill|Stranger Things|2016|Kate Bush
+Should I Stay or Should I Go|Stranger Things|2016|The Clash
+Alas|Soy Luna|2016|Karol Sevilla
+Cold Little Heart|Big Little Lies|2017|Michael Kiwanuka
+Goodbye|Dark|2017|Apparat
+The Night We Met|Por trece razones|2017|Lord Huron
+Toss a Coin to Your Witcher|The Witcher|2019|Sonya Belousova
+Gurenge|Demon Slayer|2019|LiSA
+Kaikai Kitan|Jujutsu Kaisen|2020|Eve
+Pink Soldiers|El juego del calamar|2021|23
+KICK BACK|Chainsaw Man|2022|Kenshi Yonezu
+I Really Want to Stay at Your House|Cyberpunk: Edgerunners|2022|Rosa Walton
+Bloody Mary|Miércoles|2022|Lady Gaga
+Look at Us Now|Daisy Jones & The Six|2023|Daisy Jones & The Six
+Idol|Oshi no Ko|2023|YOASOBI
+Otonoke|Dandadan|2024|Creepy Nuts

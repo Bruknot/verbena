@@ -31,6 +31,28 @@ for (const x of M) {
   if (!x.film && auto) { auto.hit = true; if (x.y) auto.y = x.y; if (['fiesta', 'navidad'].indexOf(c) >= 0 && auto.c.indexOf(c) < 0) auto.c.push(c); continue; }
   out[k + (x.film ? '|f' : '')] = { id: x.id, t: x.t, a: x.a, main: x.ra, y, c: [c], hit: true, f: x.film ? 1 : 0 };
 }
+// Bandas sonoras por año (0e y 0f). Solo entran si el compositor coincide o el disco está revisado a mano.
+const st = s => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+const same = (a, b) => { const x = st(a), y = st(b); return !!y && (x.indexOf(y) >= 0 || x.split(' ').some(k => k.length > 3 && y.split(' ').indexOf(k) >= 0)); };
+const rev = {}; fs.readFileSync(new URL('./descartes.txt', import.meta.url), 'utf8').split('\n').forEach(l => { const m = /^(si|no): (.*)/.exec(l); if (m) m[2].split(';').forEach(t => { rev[m[1] + t] = 1; }); });
+const TV = /tv|theme|orchestra|players|soundtrack|geek music|hollywood|dominik hauser|g[eé]n[eé]rique|cinemati/i, have = {}, pelis = { bso: {}, series: {} };
+Object.values(out).forEach(x => { if (x.f) { have[key(x.a) + '|' + key(x.t)] = 1; have[x.a + x.id] = 1; } });
+function addFilm(s, x, lv) {
+  const t = clean(x.t).replace(/\s*[([](from|de |de:|music from|theme from|original|main title theme from|tv )[^)\]]*[)\]]/gi, '').trim() || clean(x.t), k = key(s.t) + '|' + key(t);
+  if (!key(t) || have[k] || have[s.t + x.id]) return; have[k] = have[s.t + x.id] = 1; pelis[s.cat][s.t] = 1;
+  out['f|' + k] = { id: x.id, t, a: s.t, main: x.a, y: s.y, c: [s.cat], hit: lv === 1, mid: lv === 2, f: 1 };
+}
+const SB = load('bandas.json', {}), SI = load('sintonias.json', {});
+for (const s of Object.values(SB)) {
+  const good = s.tr.filter(x => same(x.a, s.who) || ((same(s.from, s.who) || rev['si' + s.t]) && x.r > 60000 && (x.r < 99000 || x.r > 101000)));
+  if (s.cat === 'bso') good.slice(0, 5).forEach((x, n) => addFilm(s, x, n === 0 && x.r > 480000 ? 1 : n < 2 && x.r > 200000 ? 2 : 0));
+  else {
+    const h = SI[s.t]; if (h && !rev['no' + s.t] && (h.w || TV.test(h.a) || h.r < 99000 || h.r > 101000)) addFilm(s, h, h.r > 450000 ? 1 : h.r > 150000 || h.w ? 2 : 0);
+    good.filter(x => same(x.a, s.who)).slice(0, 2).forEach(x => addFilm(s, x, 0));
+  }
+}
+M.forEach(x => { if (x.film && pelis[x.cat]) pelis[x.cat][x.a] = 1; });
+console.log('películas', Object.keys(pelis.bso).length, 'series', Object.keys(pelis.series).length);
 const XMAS = /navidad|christmas|xmas|santa claus|silent night|noche de paz|villancico|no[eë]l\b|jingle|burrito sabanero|tamborilero|peces en el r[ií]o|winter wonderland|let it snow|vive le vent|weihnacht|natale|reyes magos|campana sobre|deck the hall|holy night|sleigh|little drummer|joy to the world|mistletoe|adeste/i;
 Object.values(out).forEach(x => { if (!x.f && XMAS.test(x.t) && x.c.indexOf('navidad') < 0) { x.c = ['navidad']; x.hit = false; } });
 const L = Object.values(out).filter(x => x.a && titleOk(x.t, x.t) && artistOk(x.a, x.a));
