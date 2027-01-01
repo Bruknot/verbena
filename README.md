@@ -7,4 +7,4 @@ Juego de adivinar canciones para la familia. Son archivos estáticos: basta con 
 - **Instalarlo en el móvil**: menú del navegador, «Añadir a pantalla de inicio».
 - **Añadir canciones**: `songs.js`, una por línea: `Título|Artista`.
 
-La música son fragmentos de 30 segundos de Deezer (o iTunes si falla). Los móviles y la tele se comunican por un servidor público de mensajes (EMQX, HiveMQ o Mosquitto). Por ahí pasan los nombres y las respuestas, y quien supiera el código de la sala podría leerlos: mejor apodos que datos personales.
+La música son fragmentos de 30 segundos de Deezer (o iTunes si falla). Los móviles y la tele se comunican por servidores públicos de mensajes (Eclipse, EMQX, HiveMQ y Mosquitto). Por ahí pasan los nombres y las respuestas, y quien supiera el código de la sala podría leerlos: mejor apodos que datos personales.

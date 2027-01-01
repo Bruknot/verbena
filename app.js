@@ -1,7 +1,7 @@
 import { PACKS } from './songs.js';
 import { titleOk, artistOk } from './match.js';
 import { resolve, byArtist } from './music.js';
-import * as net from './net.js';
+import * as net from './net.js?v=2';
 
 const $ = q => document.querySelector(q), app = $('#app');
 const COLORS = ['#ff5a3c', '#ffc233', '#4cc9a4', '#5aa9ff', '#ff8fc0', '#b79cff'];
@@ -18,6 +18,7 @@ const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.f
 
 let role = 'home';            // home | setup | host | join | phone
 let S = null, link = null, online = true, busy = false;
+let quiet = false;             // la tele lleva un rato callada
 let P = null, got = null;     // móvil: sesión y último estado recibido
 let cfg = Object.assign({ kind: 'mezcla', rounds: 10, answer: 'texto', packs: PACKS.map(p => p.id), artists: '', teams: NAMES.slice(0, 2), local: false }, store.get('cfg', {}));
 
@@ -292,9 +293,14 @@ function vJoin() {
 }
 function vPhone() {
   const s = got, wait = (h, p) => `<main class="phone"><div class="center"><h2>${h}</h2>${p ? `<p class="lead">${p}</p>` : ''}</div></main>`;
-  if (!s) return `<main class="phone"><div class="center"><h2>Buscando la sala ${esc(P.code)}…</h2><p class="lead">Si tarda, revisa el código y que la tele siga con la partida abierta.</p>${btn('leave', 'Cambiar código', 'mini')}</div></main>`;
+  if (!s) {
+    const why = !online ? ['Conectando…', 'Si no avanza, prueba a cambiar entre wifi y datos.']
+      : quiet ? [`La sala ${esc(P.code)} no responde`, 'Comprueba que el código es el que sale ahora en la tele. Si lleva rato abierta, recarga la tele y crea otra sala.']
+        : [`Buscando la sala ${esc(P.code)}…`, 'Un momento.'];
+    return `<main class="phone"><div class="center"><h2>${why[0]}</h2><p class="lead">${why[1]}</p>${btn('leave', 'Cambiar código', 'mini')}</div></main>`;
+  }
   if (s.gone) return `<main class="phone"><div class="center"><h2>La sala se ha cerrado</h2>${btn('leave', 'Volver', 'mini')}</div></main>`;
-  if (s.off) return wait('La tele se ha desconectado', 'En cuanto vuelva, seguimos donde estabais.');
+  if (quiet) return wait('La tele se ha desconectado', 'En cuanto vuelva, seguimos donde estabais.');
   const me = s.players[P.id];
   if (!me || P.edit) return `<main class="phone"><form id="fjoin" class="center stack"><label class="field">Tu nombre<input id="pname" maxlength="14" value="${esc(P.name)}" autocomplete="off"></label><h3>Elige equipo</h3>${s.teams.map((t, i) => `<button class="b team" name="team" value="${i}" style="--c:${t.color}">${esc(t.name)}</button>`).join('')}</form></main>`;
   const t = s.teams[me.team], top = `<header class="bar me" style="--c:${t.color}"><span>${esc(me.name)}, ${esc(t.name)}</span><b>${t.score}</b></header>`;
@@ -347,13 +353,12 @@ async function openRoom(code) {
 }
 function phoneStart(code) {
   P = { code, id: store.get('pid', '') || Math.random().toString(36).slice(2, 12) + Date.now().toString(36), name: store.get('pname', ''), edit: false };
-  store.set('pid', P.id); role = 'phone'; got = null;
+  store.set('pid', P.id); role = 'phone'; got = null; online = false; quiet = false;
   link = net.join(code, s => {
     const was = got; got = s;
     if (s.phase === 'buzz' && (!was || was.phase !== 'buzz') && s.buzz.id === P.id) { dead = Date.now() + s.secs * 1000; if (navigator.vibrate) navigator.vibrate(120); }
     render();
-  }, ok => { online = ok; render(); });
-  if (!link) { toast('Ese código no es válido'); role = 'join'; }
+  }, ok => { online = ok; render(); }, q => { quiet = q; render(); });
   render();
 }
 const UI = {
