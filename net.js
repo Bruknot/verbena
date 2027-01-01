@@ -30,13 +30,13 @@ function pool(sub, onMsg, onUp, onLink) {
   };
 }
 
-export function host(code, onMsg, onLink) {
+export function host(code, onMsg, onLink, getState) {
   return new Promise(done => {
     const id = code || rnd(5), seen = [];
-    let last = null, n = 0, beat = 0;
+    let n = 0, beat = 0;
     // n crece siempre, también si la tele recarga: así el móvil descarta copias y estados viejos
-    const push = s => { last = s; n = Math.max(n + 1, Date.now()); p.send(topic(id, 's'), Object.assign({ n }, s)); };
-    const again = () => { if (last) push(last); };
+    const push = s => { n = Math.max(n + 1, Date.now()); p.send(topic(id, 's'), Object.assign({ n }, s)); };
+    const again = () => { const s = getState(); if (s) push(s); };
     const room = {
       code: id, push,
       close() { clearInterval(beat); push({ gone: 1 }); setTimeout(p.close, 400); }

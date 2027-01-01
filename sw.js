@@ -1,5 +1,5 @@
 // Red primero: siempre la última versión; la copia guardada solo si no hay conexión.
-const C = 'verbena-2';
+const C = 'verbena-3';
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', e => {

@@ -18,7 +18,7 @@ const BAD = /karaoke|tribut|cover|instrumental|8.?bit|lullaby|made famous|origin
 async function deezer(q) {
   const r = await jsonp('https://api.deezer.com/search?q=' + e(q) + '&limit=25&output=jsonp');
   if (r.error) throw new Error(r.error.message || 'deezer');
-  return (r.data || []).map(x => ({ t: x.title, a: x.artist.name, al: x.album.title, url: x.preview, img: x.album.cover_big }));
+  return (r.data || []).map(x => ({ t: x.title, a: x.artist.name, al: x.album.title, url: x.preview, img: x.album.cover_big, id: x.id, dur: x.duration }));
 }
 async function itunes(q) {
   const r = await jsonp('https://itunes.apple.com/search?term=' + e(q) + '&media=music&entity=song&country=ES&limit=25');
@@ -45,6 +45,22 @@ export async function resolve(s) {
   }
   if (failed === 2) throw new Error('red');
   return null;
+}
+// Modo huecos. La letra se pide a LRCLIB en el momento; aquí solo guardamos tiempos (gaps.js).
+export async function resolveGap(g) {
+  const [id, lrc, off, gaps] = g;
+  const [tr, ly] = await Promise.all([jsonp('https://api.deezer.com/track/' + id + '?output=jsonp'),
+    fetch('https://lrclib.net/api/get/' + lrc).then(r => { if (!r.ok) throw new Error('letra'); return r.json(); })]);
+  if (!tr.preview || !ly.syncedLyrics) return null;
+  const L = [];
+  ly.syncedLyrics.split('\n').forEach(row => {
+    const x = row.replace(/\[[^\]]*\]/g, '').trim(), re = /\[(\d+):(\d+(?:\.\d+)?)\]/g; let m;
+    while ((m = re.exec(row))) L.push([m[1] * 60 + Number(m[2]) - off, x]);
+  });
+  L.sort((a, b) => a[0] - b[0] || (a[1] < b[1] ? -1 : 1));
+  const i = gaps[Math.floor(Math.random() * gaps.length)];
+  if (!L[i] || !L[i + 1] || !L[i][1]) return null;
+  return { url: tr.preview, img: tr.album && tr.album.cover_big, gap: { text: L[i][1], a: Math.max(3, L[i][0] - 0.12), b: L[i + 1][0], lines: L.slice(0, i).filter(x => x[0] > -4) } };
 }
 export async function byArtist(name) {
   const out = [], seen = {};
