@@ -61,7 +61,7 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 113942346|Llegó Navidad|Raphael|0|navidad|0
 16928738|No puedo arrancarte de mí|Raphael|1986|es60,boleros|0
 16642279|A la huella, a la huella|Raphael|0|es60,boleros|0
-133101334|Escándalo|Raphael|1992|es60,boleros|1
+133101334|Escándalo|Raphael|1992|es60,boleros,es90|1
 1110220402|Me Olvidé De Vivir|Raphael y Manuel Carrasco|0|es60,boleros|0
 561329|Con la Misma Piedra|Julio Iglesias|1982|es60,boleros|1
 834390|Me Olvide De Vivir|Julio Iglesias|1979|es60,boleros|1
@@ -77,27 +77,27 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 75820477|Me Va, Me Va|Julio Iglesias|1984|es60,boleros|2
 561327|Quijote|Julio Iglesias|1982|es60,boleros|2
 75820460|Para Todas las Chicas|Julio Iglesias y Willie Nelson|1984|es60,boleros|2
-75820474|Por el Amor de una Mujer|Julio Iglesias|1994|es60,boleros|2
-107832266|Oh la la amour|Julio Iglesias|1993|es60,boleros|2
+75820474|Por el Amor de una Mujer|Julio Iglesias|1994|es60,boleros,es90|2
+107832266|Oh la la amour|Julio Iglesias|1993|es60,boleros,es90|2
 372618481|Vous les femmes (Pobre Diablo)|Julio Iglesias|1979|es60,boleros|2
-1029261|Mammy Blue|Julio Iglesias|1993|es60,boleros|2
+1029261|Mammy Blue|Julio Iglesias|1993|es60,boleros,es90|2
 75820492|Ni Te Tengo Ni Te Olvido|Julio Iglesias|1985|es60,boleros|0
 561324|La Paloma|Julio Iglesias|1982|es60,boleros|0
 75820483|Amor|Julio Iglesias|1982|es60,boleros|0
 75820462|All of You|Julio Iglesias y Diana Ross|1984|es60,boleros|0
 75820478|Un Canto a Galicia|Julio Iglesias|0|es60,boleros|0
 75820482|Momentos|Julio Iglesias|1982|es60,boleros|0
-75820471|Caruso|Julio Iglesias|1994|es60,boleros|0
+75820471|Caruso|Julio Iglesias|1994|es60,boleros,es90|0
 372618501|Il faut toujours un perdant (Hey)|Julio Iglesias|1980|es60,boleros|0
 3257593111|Quién Será|Julio Iglesias y Thalia|0|es60,boleros|0
 561322|Nathalie|Julio Iglesias|1982|es60,boleros|0
-75820463|Crazy|Julio Iglesias|1994|es60,boleros|0
+75820463|Crazy|Julio Iglesias|1994|es60,boleros,es90|0
 75820475|Moonlight Lady|Julio Iglesias|1984|es60,boleros|0
 75820464|My Love|Julio Iglesias y Stevie Wonder|1988|es60,boleros|0
 3257593151|Y Nos Dieron las Diez|Julio Iglesias y Joaquín Sabina|0|es60,boleros|0
 75820484|De Niña a Mujer|Julio Iglesias|1981|es60,boleros|0
 75820489|Abrázame|Julio Iglesias|0|es60,boleros|0
-75820467|When I Need You|Julio Iglesias|1990|es60,boleros|0
+75820467|When I Need You|Julio Iglesias|1990|es60,boleros,es90|0
 561328|No Me Vuelvo A Enamorar (I Won't Fall In Love Again)|Julio Iglesias|1982|es60,boleros|0
 15388501|Tarde ó Temprano|Camilo Sesto|1981|es60,boleros|1
 1045172|El Amor de Mi Vida|Camilo Sesto|1978|es60,boleros|1
@@ -118,7 +118,7 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 15388508|Miénteme...|Camilo Sesto|1977|es60,boleros|2
 599807592|Corazón Encadenado|Camilo Sesto y Lani Hall|0|es60,boleros|2
 67696189|Has Nacido Libre|Camilo Sesto|1979|es60,boleros|0
-132628610|Amor Mío ¿Qué Me Has Hecho?|Camilo Sesto|1991|es60,boleros|0
+132628610|Amor Mío ¿Qué Me Has Hecho?|Camilo Sesto|1991|es60,boleros,es90|0
 15400505|Mientras Me Sigas Necesitando|Camilo Sesto|1982|es60,boleros|0
 1068816302|Te Quiero Así|Camilo Sesto|0|es60,boleros|0
 15389553|Llueve Sobre Mojado|Camilo Sesto|1974|es60,boleros|0
@@ -135,42 +135,42 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 15388487|Callados|Camilo Sesto y Angela Carrasco|1978|es60,boleros|0
 1059184|Sin Remedio|Camilo Sesto|1973|es60,boleros|0
 1059123|Como Cada Noche|Camilo Sesto|1972|es60,boleros|0
-972948|A La Orilla de la Chimenea|Joan Manuel Serrat y Joaquín Sabina|1990|es60|1
-972942|Quien Me Ha Robado El Mes De Abril|Joan Manuel Serrat y Joaquín Sabina|1988|es60|1
-970057|Mediterraneo|Joan Manuel Serrat|1971|es60|1
-970021|Cantares|Joan Manuel Serrat|1969|es60|1
-972970|Cantares / Y Nos Dieron las Diez|Joan Manuel Serrat y Joaquín Sabina|0|es60|1
-972941|No Hago Otra Cosa Que Pensar en Ti|Joan Manuel Serrat y Joaquín Sabina|1987|es60|1
-970061|La Mujer Que Yo Quiero|Joan Manuel Serrat|0|es60|2
-972945|Contigo|Joan Manuel Serrat y Joaquín Sabina|0|es60|2
-968266|Ocupen Su Localidad/Hoy Puede Ser un Gran Dia|Joan Manuel Serrat y Joaquín Sabina|0|es60|2
-970065|Lucia|Joan Manuel Serrat|0|es60|2
-972963|19 Dias y 500 Noches|Joan Manuel Serrat y Joaquín Sabina|0|es60|2
-972974|Lucia/La Del Pirata Cojo|Joan Manuel Serrat y Joaquín Sabina|0|es60|2
-972940|Y Sin Embargo|Joan Manuel Serrat y Joaquín Sabina|0|es60|2
-88448257|Algo Personal|Joan Manuel Serrat y Calle 13|0|es60|2
-972964|Penelope|Joan Manuel Serrat y Joaquín Sabina|0|es60|2
-972959|Noche de Bodas|Joan Manuel Serrat y Joaquín Sabina|0|es60|0
-972978|Que Se Llama Soledad/Para La Libertad|Joan Manuel Serrat y Joaquín Sabina|0|es60|0
-970067|Vagabundear|Joan Manuel Serrat|0|es60|2
-88448291|Hoy Puede Ser un Gran Dia|Joan Manuel Serrat, Ana Belén y Miguel Rios|0|es60|0
-972953|Es Caprichoso El Azar|Joan Manuel Serrat y Joaquín Sabina|0|es60|0
-972947|Tu Nombre Me Sabe a Yerba|Joan Manuel Serrat y Joaquín Sabina|0|es60|0
-972968|Pastillas Para No Soñar|Joan Manuel Serrat y Joaquín Sabina|0|es60|0
-972957|Pacto Entre Caballeros|Joan Manuel Serrat y Joaquín Sabina|0|es60|0
-1019955|Romance de Curro "El Palmo"|Joan Manuel Serrat|0|es60|0
-972956|Poema De Amor|Joan Manuel Serrat y Joaquín Sabina|0|es60|0
-972973|Paraules D'Amor|Joan Manuel Serrat y Joaquín Sabina|0|es60|0
-972943|Princesa|Joan Manuel Serrat y Joaquín Sabina|0|es60|0
-968268|Pueblo Blanco|Joan Manuel Serrat y Joaquín Sabina|0|es60|0
-970069|Vencidos|Joan Manuel Serrat|0|es60|0
-972950|Señora|Joan Manuel Serrat y Joaquín Sabina|0|es60|0
-1020013|Nanas de la Cebolla|Joan Manuel Serrat|0|es60|0
-969969|Cancion Infantil... (Para despertar a una paloma morena de tres primaveras)|Joan Manuel Serrat|0|es60|0
-1131317|Los Macarras de la Moral|Joan Manuel Serrat|1981|es60|0
-972967|Fiesta|Joan Manuel Serrat y Joaquín Sabina|0|es60|0
-972972|Despedida|Joan Manuel Serrat y Joaquín Sabina|0|es60|0
-969967|... De Carton Piedra|Joan Manuel Serrat|0|es60|0
+972948|A La Orilla de la Chimenea|Joan Manuel Serrat y Joaquín Sabina|1990|es60,cantau,es90|1
+972942|Quien Me Ha Robado El Mes De Abril|Joan Manuel Serrat y Joaquín Sabina|1988|es60,cantau|1
+970057|Mediterraneo|Joan Manuel Serrat|1971|es60,cantau|1
+970021|Cantares|Joan Manuel Serrat|1969|es60,cantau|1
+972970|Cantares / Y Nos Dieron las Diez|Joan Manuel Serrat y Joaquín Sabina|0|es60,cantau|1
+972941|No Hago Otra Cosa Que Pensar en Ti|Joan Manuel Serrat y Joaquín Sabina|1987|es60,cantau|1
+970061|La Mujer Que Yo Quiero|Joan Manuel Serrat|0|es60,cantau|2
+972945|Contigo|Joan Manuel Serrat y Joaquín Sabina|0|es60,cantau|2
+968266|Ocupen Su Localidad/Hoy Puede Ser un Gran Dia|Joan Manuel Serrat y Joaquín Sabina|0|es60,cantau|2
+970065|Lucia|Joan Manuel Serrat|0|es60,cantau|2
+972963|19 Dias y 500 Noches|Joan Manuel Serrat y Joaquín Sabina|0|es60,cantau|2
+972974|Lucia/La Del Pirata Cojo|Joan Manuel Serrat y Joaquín Sabina|0|es60,cantau|2
+972940|Y Sin Embargo|Joan Manuel Serrat y Joaquín Sabina|0|es60,cantau|2
+88448257|Algo Personal|Joan Manuel Serrat y Calle 13|0|es60,cantau|2
+972964|Penelope|Joan Manuel Serrat y Joaquín Sabina|0|es60,cantau|2
+972959|Noche de Bodas|Joan Manuel Serrat y Joaquín Sabina|0|es60,cantau|0
+972978|Que Se Llama Soledad/Para La Libertad|Joan Manuel Serrat y Joaquín Sabina|0|es60,cantau|0
+970067|Vagabundear|Joan Manuel Serrat|0|es60,cantau|2
+88448291|Hoy Puede Ser un Gran Dia|Joan Manuel Serrat, Ana Belén y Miguel Rios|0|es60,cantau|0
+972953|Es Caprichoso El Azar|Joan Manuel Serrat y Joaquín Sabina|0|es60,cantau|0
+972947|Tu Nombre Me Sabe a Yerba|Joan Manuel Serrat y Joaquín Sabina|0|es60,cantau|0
+972968|Pastillas Para No Soñar|Joan Manuel Serrat y Joaquín Sabina|0|es60,cantau|0
+972957|Pacto Entre Caballeros|Joan Manuel Serrat y Joaquín Sabina|0|es60,cantau|0
+1019955|Romance de Curro "El Palmo"|Joan Manuel Serrat|0|es60,cantau|0
+972956|Poema De Amor|Joan Manuel Serrat y Joaquín Sabina|0|es60,cantau|0
+972973|Paraules D'Amor|Joan Manuel Serrat y Joaquín Sabina|0|es60,cantau|0
+972943|Princesa|Joan Manuel Serrat y Joaquín Sabina|0|es60,cantau|0
+968268|Pueblo Blanco|Joan Manuel Serrat y Joaquín Sabina|0|es60,cantau|0
+970069|Vencidos|Joan Manuel Serrat|0|es60,cantau|0
+972950|Señora|Joan Manuel Serrat y Joaquín Sabina|0|es60,cantau|0
+1020013|Nanas de la Cebolla|Joan Manuel Serrat|0|es60,cantau|0
+969969|Cancion Infantil... (Para despertar a una paloma morena de tres primaveras)|Joan Manuel Serrat|0|es60,cantau|0
+1131317|Los Macarras de la Moral|Joan Manuel Serrat|1981|es60,cantau|0
+972967|Fiesta|Joan Manuel Serrat y Joaquín Sabina|0|es60,cantau|0
+972972|Despedida|Joan Manuel Serrat y Joaquín Sabina|0|es60,cantau|0
+969967|... De Carton Piedra|Joan Manuel Serrat|0|es60,cantau|0
 870527852|Es para Ti|Los Brincos|0|es60|2
 1008781|Mejor|Los Brincos|1966|es60|2
 516454552|Tu Me Dijiste Adiós|Los Brincos|1965|es60|0
@@ -265,22 +265,22 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 68935582|Asi Fue Nuestro Amor "Annie's Song"|Mocedades|1983|es60|0
 451659672|México En La Piel|Mocedades|0|es60|0
 68935584|La Musica|Mocedades|1983|es60|0
-65039782|¿Y Cómo Es Él?|Jose Luis Perales|1982|es60|1
-3513842|¿Qué Pasará Mañana?|Jose Luis Perales|1982|es60|2
-130415716|Me Llamas|Jose Luis Perales|1979|es60|2
-130415688|Un Velero Llamado Libertad|Jose Luis Perales|1979|es60|1
-65039975|Y Te Vas|Jose Luis Perales|1975|es60|2
-2246517|Amor Sin Límite|Jose Luis Perales|0|es60|0
-2246501|Quisiera Decir Tu Nombre|Jose Luis Perales|0|es60|2
-70289298|No Resulta Fácil|Jose Luis Perales|1986|es60|0
-2170799|Dime|Jose Luis Perales|0|es60|0
-2246514|Le Llamaban Loca|Jose Luis Perales|0|es60|0
-130415722|Te Quiero|Jose Luis Perales|1981|es60|0
-130415726|Ella y Él|Jose Luis Perales|1981|es60|0
-2246507|Morir de Amor|Jose Luis Perales|0|es60|0
+65039782|¿Y Cómo Es Él?|Jose Luis Perales|1982|es60,cantau|1
+3513842|¿Qué Pasará Mañana?|Jose Luis Perales|1982|es60,cantau|2
+130415716|Me Llamas|Jose Luis Perales|1979|es60,cantau|2
+130415688|Un Velero Llamado Libertad|Jose Luis Perales|1979|es60,cantau|1
+65039975|Y Te Vas|Jose Luis Perales|1975|es60,cantau|2
+2246517|Amor Sin Límite|Jose Luis Perales|0|es60,cantau|0
+2246501|Quisiera Decir Tu Nombre|Jose Luis Perales|0|es60,cantau|2
+70289298|No Resulta Fácil|Jose Luis Perales|1986|es60,cantau|0
+2170799|Dime|Jose Luis Perales|0|es60,cantau|0
+2246514|Le Llamaban Loca|Jose Luis Perales|0|es60,cantau|0
+130415722|Te Quiero|Jose Luis Perales|1981|es60,cantau|0
+130415726|Ella y Él|Jose Luis Perales|1981|es60,cantau|0
+2246507|Morir de Amor|Jose Luis Perales|0|es60,cantau|0
 79934226|Canción para la Navidad|Jose Luis Perales|1994|navidad|0
-3513843|Como Siempre|Jose Luis Perales|1970|es60|0
-41391181|Tentación|Jose Luis Perales|1984|es60|0
+3513843|Como Siempre|Jose Luis Perales|1970|es60,cantau|0
+41391181|Tentación|Jose Luis Perales|1984|es60,cantau|0
 7559180|Santa Lucia|Miguel Ríos|0|es60|2
 2330992|Nos Siguen Pegando Abajo|Miguel Ríos|0|es60|2
 2264950|El Ruido De Fondo|Miguel Ríos|0|es60|0
@@ -323,7 +323,7 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 85519332|Costumbres|Rocio Durcal|1989|es60,rumba,latino,mexico|1
 13186748|Como Tu Mujer|Rocio Durcal|1988|es60,rumba,latino,mexico|1
 122885958|Déjame Vivir|Rocio Durcal|1989|es60,rumba,latino,mexico|1
-122885962|Y Nos Dieron las Diez|Rocio Durcal y Joaquín Sabina|1993|es60,rumba,latino,mexico|2
+122885962|Y Nos Dieron las Diez|Rocio Durcal y Joaquín Sabina|1993|es60,rumba,latino,mexico,es90|2
 13231554|Me Gustas Mucho|Rocio Durcal|1983|es60,rumba,latino,mexico|2
 13186759|Cómo Han Pasado los Años|Rocio Durcal|0|es60,rumba,latino,mexico|2
 13237829|Asi Son los Hombres|Rocio Durcal|0|es60,rumba,latino,mexico|2
@@ -335,72 +335,72 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 85519330|Me Nace del Corazón|Rocio Durcal|1978|es60,rumba,latino,mexico|0
 13237831|No Me Digas|Rocio Durcal|0|es60,rumba,latino,mexico|2
 13303652|Frente a Frente|Rocio Durcal|1984|es60,rumba,latino,mexico|2
-515963022|Nadie Es Como Tú|Rocio Durcal|1991|es60,rumba,latino,mexico|0
+515963022|Nadie Es Como Tú|Rocio Durcal|1991|es60,rumba,latino,mexico,es90|0
 13186749|Quédate Conmigo Esta Noche|Rocio Durcal|1986|es60,rumba,latino,mexico|0
 15399473|Yo Te Perdono|Rocio Durcal|1989|es60,rumba,latino,mexico|0
 13186745|Para Toda la Vida|Rocio Durcal|0|es60,rumba,latino,mexico|0
-13186755|Jamás Te Dejaré|Rocio Durcal|1993|es60,rumba,latino,mexico|0
-85519400|Si Te Pudiera Mentir|Rocio Durcal|1990|es60,rumba,latino,mexico|0
+13186755|Jamás Te Dejaré|Rocio Durcal|1993|es60,rumba,latino,mexico,es90|0
+85519400|Si Te Pudiera Mentir|Rocio Durcal|1990|es60,rumba,latino,mexico,es90|0
 85519338|Jamás Me Cansaré de Ti|Rocio Durcal|1977|es60,rumba,latino,mexico|0
 13231560|Fue Tan Poco Tu Cariño|Rocio Durcal|1983|es60,rumba,latino,mexico|0
 15390210|Te Recuerdo Dulcemente|Rocio Durcal|1977|es60,rumba,latino,mexico|0
 85519370|La Guirnalda|Rocio Durcal|1986|es60,rumba,latino,mexico|0
 85519380|Vestida de Blanco|Rocio Durcal|0|es60,rumba,latino,mexico|0
 13320242|Me Gusta Estar Contigo|Rocio Durcal|1979|es60,rumba,latino,mexico|0
-13186757|No Lastimes Más|Rocio Durcal|1991|es60,rumba,latino,mexico|0
+13186757|No Lastimes Más|Rocio Durcal|1991|es60,rumba,latino,mexico,es90|0
 85519354|Caminito|Rocio Durcal|0|es60,rumba,latino,mexico|0
 15390141|Diferentes|Rocio Durcal|1989|es60,rumba,latino,mexico|0
 6237378|Perdóname, Olvídalo|Rocio Durcal y Juan Gabriel|0|es60,rumba,latino,mexico|0
 15399474|El Más Querido|Rocio Durcal|1984|es60,rumba,latino,mexico|0
 13303654|Cuando Te Vayas|Rocio Durcal|1984|es60,rumba,latino,mexico|0
-2311533|Sin Tu Latido|Luis Eduardo Aute|0|es60|2
-2311540|Slowly|Luis Eduardo Aute|0|es60|2
-2311562|Al Alba|Luis Eduardo Aute|0|es60|2
-2311531|Siento Que Te Estoy Perdiendo|Luis Eduardo Aute|0|es60|0
-3543491|Imán de mujer|Luis Eduardo Aute|0|es60|2
-139450119|Hemingway delira|Luis Eduardo Aute|0|es60|2
-2311505|Volver a Verte|Luis Eduardo Aute|0|es60|2
-3543490|Alevosía|Luis Eduardo Aute|0|es60|0
-2311651|Anda|Luis Eduardo Aute|0|es60|0
-1374440292|Quiereme|Luis Eduardo Aute|0|es60|0
-3543516|Me va la vida en ello|Luis Eduardo Aute|0|es60|0
-2311537|Las Cuatro y Diez|Luis Eduardo Aute|0|es60|0
-4315702452|Qué Hago Ahora|Luis Eduardo Aute y Silvio Rodríguez|0|es60|0
-3543504|Prefiero amar|Luis Eduardo Aute|0|es60|0
-2311518|La Belleza|Luis Eduardo Aute|0|es60|0
-7564003|Abrázame|Luis Eduardo Aute|0|es60|0
-78910091|Nada Sabe Tan Dulce Como Su Boca|Victor Manuel|1986|es60|0
-1044104|Yolanda|Victor Manuel y Pablo Milanés|0|es60|2
-15251268|Ay Amor|Victor Manuel|1980|es60|0
-78910080|Quiero Abrazarte Tanto|Victor Manuel|1980|es60|2
-15258051|Soy un Corazón Tendido al Sol|Victor Manuel|1978|es60|2
-1047878|En Blanco Y Negro|Victor Manuel y Pablo Milanés|0|es60|0
-78910069|Solo Pienso en Ti|Victor Manuel|1978|es60|2
-1044068|La Vida No Vale Nada|Victor Manuel y Pablo Milanés|0|es60|0
-1047078|De Que Callada Manera|Victor Manuel y Pablo Milanés|0|es60|0
-1044070|No Hemos Inventado Nada|Victor Manuel y Pablo Milanés|0|es60|0
-1044108|Dos Colores: Blanco Y Negro|Victor Manuel y Pablo Milanés|0|es60|0
-78910066|A Donde Iran los Besos|Victor Manuel|1993|es60|0
-1044094|Yo Pisare Las Calles Nuevamente|Victor Manuel y Pablo Milanés|0|es60|0
-1044075|Pobre Del Cantor|Victor Manuel|0|es60|0
-1044091|Un Ramito De Violetas|Victor Manuel y Pablo Milanés|0|es60|0
-1044078|Sube Al Desvan|Victor Manuel|0|es60|0
-78910064|La Puerta de Alcalá|Ana Belén y Victor Manuel|1986|es60|1
-665662962|Fina Estampa|Ana Belén, Niña Pastori y Rozalén|0|es60|2
-15785649|Amanecí en Tus Brazos|Ana Belén y Chavela Vargas|0|es60|0
-425052162|Algo Contigo|Ana Belén y Ruben Blades|0|es60|0
-1062180|La Mentira|Ana Belén|1993|es60|2
-13230048|No Se por Que Te Quiero|Ana Belén y Antonio Banderas|0|es60|0
-966317|Peces de Ciudad|Ana Belén|0|es60|2
-1021552|Pequeño Vals Vienes|Ana Belén|0|es60|0
-1021543|Son de Negros en Cuba|Ana Belén|0|es60|0
-981712|Agapimu|Ana Belén|1979|es60|0
-1059349|Caruso|Ana Belén y Lucio Dalla|0|es60|0
-3395206901|Bachátame|Ana Belén|0|es60|0
-3509008591|Todo Cambia|Ana Belén y Victor Manuel|0|es60|0
-1021556|Nocturnos De La Ventana|Ana Belén|0|es60|0
-1021548|Herido de Amor|Ana Belén|0|es60|0
-1059330|Entre Dos Amores|Ana Belén|0|es60|0
+2311533|Sin Tu Latido|Luis Eduardo Aute|0|es60,cantau|2
+2311540|Slowly|Luis Eduardo Aute|0|es60,cantau|2
+2311562|Al Alba|Luis Eduardo Aute|0|es60,cantau|2
+2311531|Siento Que Te Estoy Perdiendo|Luis Eduardo Aute|0|es60,cantau|0
+3543491|Imán de mujer|Luis Eduardo Aute|0|es60,cantau|2
+139450119|Hemingway delira|Luis Eduardo Aute|0|es60,cantau|2
+2311505|Volver a Verte|Luis Eduardo Aute|0|es60,cantau|2
+3543490|Alevosía|Luis Eduardo Aute|0|es60,cantau|0
+2311651|Anda|Luis Eduardo Aute|0|es60,cantau|0
+1374440292|Quiereme|Luis Eduardo Aute|0|es60,cantau|0
+3543516|Me va la vida en ello|Luis Eduardo Aute|0|es60,cantau|0
+2311537|Las Cuatro y Diez|Luis Eduardo Aute|0|es60,cantau|0
+4315702452|Qué Hago Ahora|Luis Eduardo Aute y Silvio Rodríguez|0|es60,cantau|0
+3543504|Prefiero amar|Luis Eduardo Aute|0|es60,cantau|0
+2311518|La Belleza|Luis Eduardo Aute|0|es60,cantau|0
+7564003|Abrázame|Luis Eduardo Aute|0|es60,cantau|0
+78910091|Nada Sabe Tan Dulce Como Su Boca|Victor Manuel|1986|es60,cantau|0
+1044104|Yolanda|Victor Manuel y Pablo Milanés|0|es60,cantau|2
+15251268|Ay Amor|Victor Manuel|1980|es60,cantau|0
+78910080|Quiero Abrazarte Tanto|Victor Manuel|1980|es60,cantau|2
+15258051|Soy un Corazón Tendido al Sol|Victor Manuel|1978|es60,cantau|2
+1047878|En Blanco Y Negro|Victor Manuel y Pablo Milanés|0|es60,cantau|0
+78910069|Solo Pienso en Ti|Victor Manuel|1978|es60,cantau|2
+1044068|La Vida No Vale Nada|Victor Manuel y Pablo Milanés|0|es60,cantau|0
+1047078|De Que Callada Manera|Victor Manuel y Pablo Milanés|0|es60,cantau|0
+1044070|No Hemos Inventado Nada|Victor Manuel y Pablo Milanés|0|es60,cantau|0
+1044108|Dos Colores: Blanco Y Negro|Victor Manuel y Pablo Milanés|0|es60,cantau|0
+78910066|A Donde Iran los Besos|Victor Manuel|1993|es60,cantau,es90|0
+1044094|Yo Pisare Las Calles Nuevamente|Victor Manuel y Pablo Milanés|0|es60,cantau|0
+1044075|Pobre Del Cantor|Victor Manuel|0|es60,cantau|0
+1044091|Un Ramito De Violetas|Victor Manuel y Pablo Milanés|0|es60,cantau|0
+1044078|Sube Al Desvan|Victor Manuel|0|es60,cantau|0
+78910064|La Puerta de Alcalá|Ana Belén y Victor Manuel|1986|es60,cantau|1
+665662962|Fina Estampa|Ana Belén, Niña Pastori y Rozalén|0|es60,cantau|2
+15785649|Amanecí en Tus Brazos|Ana Belén y Chavela Vargas|0|es60,cantau|0
+425052162|Algo Contigo|Ana Belén y Ruben Blades|0|es60,cantau|0
+1062180|La Mentira|Ana Belén|1993|es60,cantau,es90|2
+13230048|No Se por Que Te Quiero|Ana Belén y Antonio Banderas|0|es60,cantau|0
+966317|Peces de Ciudad|Ana Belén|0|es60,cantau|2
+1021552|Pequeño Vals Vienes|Ana Belén|0|es60,cantau|0
+1021543|Son de Negros en Cuba|Ana Belén|0|es60,cantau|0
+981712|Agapimu|Ana Belén|1979|es60,cantau|0
+1059349|Caruso|Ana Belén y Lucio Dalla|0|es60,cantau|0
+3395206901|Bachátame|Ana Belén|0|es60,cantau|0
+3509008591|Todo Cambia|Ana Belén y Victor Manuel|0|es60,cantau|0
+1021556|Nocturnos De La Ventana|Ana Belén|0|es60,cantau|0
+1021548|Herido de Amor|Ana Belén|0|es60,cantau|0
+1059330|Entre Dos Amores|Ana Belén|0|es60,cantau|0
 88937213|María Isabel|Los Payos|0|es60|2
 88937217|Pequeña Anita|Los Payos|1971|es60|0
 88937215|Compasión|Los Payos|1971|es60|2
@@ -414,7 +414,7 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 93485194|El Porompompero|Manolo Escobar|0|es60,rumba|0
 11914110|Y Viva España|Manolo Escobar|1988|es60,rumba|2
 828380992|Campana Sobre Campana - los Peces en el Río - Ande, Ande, Ande - Arre Borriquito - Ya Viene la Vieja|Manolo Escobar|0|navidad|0
-3542173391|A La Nana Mi Amor|Manolo Escobar|1990|es60,rumba|0
+3542173391|A La Nana Mi Amor|Manolo Escobar|1990|es60,rumba,es90|0
 87177417|Que Niño Tan Bonito|Manolo Escobar|0|es60,rumba|2
 3542173381|Los Peces En El Rio|Manolo Escobar|1990|navidad|2
 3540784421|Arre Borriquito|Manolo Escobar|0|es60,rumba|2
@@ -510,18 +510,18 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 81175392|Serenata nº13 - Allegro|Waldo de los Ríos|1971|es60|0
 81205394|Sinfonía n. 5 en mi menor|Waldo de los Ríos|1970|es60|0
 81175104|Aida, Act II: Marcha triunfal|Waldo de los Ríos|1973|es60|0
-3348907|Te amaré, te amo, y te querré|Mari Trini|1981|es60,es80|2
-65629908|Yo no soy esa|Mari Trini|0|es60,es80|2
-3348919|Ayúdala|Mari Trini|1980|es60,es80|2
-82742550|El recuerdo de una isla|Mari Trini|1986|es60,es80|2
-3348903|Una estrella en mi jardín|Mari Trini|0|es60,es80|2
-836632|Ne me quitte pas|Mari Trini|1971|es60,es80|2
-82738818|Escúchame|Mari Trini|1971|es60,es80|0
+3348907|Te amaré, te amo, y te querré|Mari Trini|1981|es60,es80,cantau|2
+65629908|Yo no soy esa|Mari Trini|0|es60,es80,cantau|2
+3348919|Ayúdala|Mari Trini|1980|es60,es80,cantau|2
+82742550|El recuerdo de una isla|Mari Trini|1986|es60,es80,cantau|2
+3348903|Una estrella en mi jardín|Mari Trini|0|es60,es80,cantau|2
+836632|Ne me quitte pas|Mari Trini|1971|es60,es80,cantau|2
+82738818|Escúchame|Mari Trini|1971|es60,es80,cantau|0
 3117410731|Paloma Blanca|Georgie Dann|0|es60|2
 4425568531|Moscu|Georgie Dann|0|es60|2
 1008641|El Chiringuito|Georgie Dann|1988|es60,fiesta|1
 3960405901|Campesino (Ballerina)|Georgie Dann|0|es60|2
-658110202|La Raspa|Georgie Dann|1991|es60|0
+658110202|La Raspa|Georgie Dann|1991|es60,es90|0
 1008766|El Negro No Puede|Georgie Dann|0|es60|2
 15087678|Cama y Mesa|Roberto Carlos|1981|es60,boleros|1
 71017859|El Gato Que Está Triste y Azul|Roberto Carlos|1988|es60,boleros|1
@@ -591,13 +591,13 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 3786029622|Mujer Contra Mujer|Mecano|1988|es80|1
 3803077412|Un Año Mas|Mecano|1988|es80,navidad|1
 3786028032|Maquillaje|Mecano|1982|es80|2
-3786202372|Tu|Mecano|1991|es80|0
-3786202312|El 7 de Septiembre|Mecano|1991|es80|2
+3786202372|Tu|Mecano|1991|es80,es90|0
+3786202312|El 7 de Septiembre|Mecano|1991|es80,es90|2
 3786029832|Fabula|Mecano|1988|es80|0
-3786202422|J.C.|Mecano|1991|es80|0
+3786202422|J.C.|Mecano|1991|es80,es90|0
 3786028052|Me Colé en una Fiesta|Mecano|1982|es80|1
-3786202442|Sentía|Mecano|1991|es80|0
-3803077642|Dalai Lama|Mecano|1991|es80|0
+3786202442|Sentía|Mecano|1991|es80,es90|0
+3803077642|Dalai Lama|Mecano|1991|es80,es90|0
 3786029812|Heroes de la Antartida|Mecano|1988|es80|0
 3786029562|El Cine|Mecano|1988|es80|0
 3786029712|Laika|Mecano|1988|es80|0
@@ -609,7 +609,7 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 3803077552|Ésto No Es una Canción|Mecano|0|es80|0
 3803077402|Aire|Mecano|0|es80|0
 3803077372|Cuerpo y Corazón|Mecano|0|es80|0
-3786202322|Naturaleza Muerta|Mecano|1991|es80|0
+3786202322|Naturaleza Muerta|Mecano|1991|es80,es90|0
 3786028782|No Tienes Nada Que Perder|Mecano|1986|es80|0
 14932729|Devuélveme a mi chica|Hombres G|1985|es80,popes,rocklat|1
 704354|Te quiero|Hombres G|1985|es80,popes,rocklat|1
@@ -627,12 +627,12 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 100597846|Un par de palabras|Hombres G|0|es80,popes,rocklat|2
 100597884|Qué soy yo para ti|Hombres G|0|es80,popes,rocklat|2
 3918200|Visite nuestro bar|Hombres G|1986|es80,popes,rocklat|2
-3870943|Estoy pintando tu sonrisa|Hombres G|1991|es80,popes,rocklat|0
+3870943|Estoy pintando tu sonrisa|Hombres G|1991|es80,popes,rocklat,es90|0
 3918211|No te escaparás|Hombres G|0|es80,popes,rocklat|2
 814944|En mi coche|Hombres G|1987|es80,popes,rocklat|0
 3918207|Te necesito|Hombres G|1989|es80,popes,rocklat|0
 3963083671|Los mejores años de nuestra vida|Hombres G|0|es80,popes,rocklat|0
-14655800|Nassau|Hombres G|1993|es80,popes,rocklat|0
+14655800|Nassau|Hombres G|1993|es80,popes,rocklat,es90|0
 97715760|Vuelve a mí|Hombres G|1985|es80,popes,rocklat|0
 97715766|No lloraré|Hombres G|1985|es80,popes,rocklat|0
 14932754|Tengo una chica|Hombres G|1988|es80,popes,rocklat|0
@@ -651,74 +651,74 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 3370753|La línea se cortó|Alaska Y Los Pegamoides|1982|es80|0
 3370775|Horror en el hipermercado|Alaska Y Los Pegamoides|1982|es80|2
 3370757|Tokyo|Alaska Y Los Pegamoides|1982|es80|0
-987632|Veneno en la Piel|Radio Futura|1990|es80|1
+987632|Veneno en la Piel|Radio Futura|1990|es80,es90|1
 988180|Escuela de Calor|Radio Futura|1984|es80|1
 3123478|Enamorado de la moda juvenil|Radio Futura|1980|es80|1
 963309|Paseo Con la Negra Flor|Radio Futura|0|es80|1
 988194|A Cara o Cruz|Radio Futura|1987|es80|1
-987689|Semilla Negra|Radio Futura|1992|es80|1
+987689|Semilla Negra|Radio Futura|1984|es80|1
 3301992|La estatua del jardín botánico|Radio Futura|1980|es80|2
-124989498|Corazón de Tiza|Radio Futura|1990|es80|0
+124989498|Corazón de Tiza|Radio Futura|1990|es80,es90|0
 67943542|Annabel Lee|Radio Futura|1987|es80|0
-2268735|Lucha De Gigantes|Nacha Pop|0|es80|2
-2268730|Vístete|Nacha Pop|0|es80|2
-2268731|Asustado Estoy|Nacha Pop|0|es80|2
-2268736|Lágrimas Al Suelo|Nacha Pop|0|es80|2
+2268735|Lucha De Gigantes|Nacha Pop|0|es80|1
+2268730|Vístete|Nacha Pop|0|es80|1
+2268731|Asustado Estoy|Nacha Pop|0|es80|1
+2268736|Lágrimas Al Suelo|Nacha Pop|0|es80|1
 3232164|Chica de ayer|Nacha Pop|1980|es80|1
-353287321|Grité una noche|Nacha Pop|0|es80|0
+353287321|Grité una noche|Nacha Pop|0|es80|1
 2268737|Puertas Abiertas|Nacha Pop|0|es80|0
 3232161|Antes que salga el sol|Nacha Pop|1973|es80|0
 695379|Una décima de segundo|Nacha Pop|1983|es80|0
 2268733|Persiguiendo Sombras|Nacha Pop|0|es80|0
 2268732|Desordenada Habitación|Nacha Pop|0|es80|0
-943441012|Pero a tu lado 2020|Los Secretos, Andrés Suárez y Ara Malikian|0|es80|2
-99238304|Échame a mi la culpa|Los Secretos|0|es80|2
-6632316|Déjame|Los Secretos|0|es80|2
-420168862|Por el bulevar de los sueños rotos|Los Secretos|0|es80|2
-693174|Ojos de gata|Los Secretos|1991|es80|2
-3891595|Pero a tu lado|Los Secretos|0|es80|2
+943441012|Pero a tu lado 2020|Los Secretos, Andrés Suárez y Ara Malikian|0|es80|1
+99238304|Échame a mi la culpa|Los Secretos|0|es80|1
+6632316|Déjame|Los Secretos|0|es80|1
+420168862|Por el bulevar de los sueños rotos|Los Secretos|0|es80|1
+693174|Ojos de gata|Los Secretos|1991|es80,es90|1
+3891595|Pero a tu lado|Los Secretos|0|es80|1
 768217|Buena chica|Los Secretos y Manolo Tena|0|es80|0
-705942|Sobre Un Vidrio Mojado|Los Secretos|0|es80|0
-768128|Agárrate a mí María|Los Secretos y Antonio Vega|0|es80|0
-705965|La calle del olvido|Los Secretos|1989|es80|0
+705942|Sobre Un Vidrio Mojado|Los Secretos|0|es80|2
+768128|Agárrate a mí María|Los Secretos y Antonio Vega|0|es80|2
+705965|La calle del olvido|Los Secretos|1989|es80|2
 768147|Quiero beber hasta perder el control|Los Secretos y Revolver|0|es80|0
 674813|En algún lugar|Duncan Dhu|1987|es80|1
-3903703|A tientas|Duncan Dhu|1994|es80|2
-3894270|A tu lado|Duncan Dhu|1994|es80|2
+3903703|A tientas|Duncan Dhu|1991|es80,es90|1
+3894270|A tu lado|Duncan Dhu|1994|es80,es90|1
 3871594|Cien gaviotas|Duncan Dhu|1986|es80|1
-3871596|No puedo evitar|Duncan Dhu|1986|es80|0
-3903704|Si no eres tú|Duncan Dhu|1994|es80|0
+3871596|No puedo evitar|Duncan Dhu|1986|es80|1
+3903704|Si no eres tú|Duncan Dhu|1994|es80,es90|1
 3871598|Jardín de rosas|Duncan Dhu|1986|es80|2
 66245284|Acuérdate|Duncan Dhu|0|es80|0
 3871605|Esos ojos negros|Duncan Dhu|1986|es80|0
 674825|Al caer la noche|Duncan Dhu|1987|es80|0
-674836|Una calle de París|Duncan Dhu|1987|es80|0
+674836|Una calle de París|Duncan Dhu|1987|es80|2
 674844|El sentido de tu canción|Duncan Dhu|1987|es80|0
 674830|No debes marchar|Duncan Dhu|1987|es80|0
-3903705|Rey de la luna|Duncan Dhu|1994|es80|0
+3903705|Rey de la luna|Duncan Dhu|1994|es80,es90|0
 3876828|El día que fue|Duncan Dhu|1989|es80|0
 985222222|Llanto de pasión|El Último de la Fila|1988|es80|2
-354651641|Como un burro amarrado en la puerta del baile|El Último de la Fila|1993|es80|2
+354651641|Como un burro amarrado en la puerta del baile|El Último de la Fila|1993|es80,es90|2
 985222172|A veces se enciende|El Último de la Fila|1988|es80|2
 129894788|Sin Llaves|El Último de la Fila|0|es80|0
 985213062|Aviones plateados|El Último de la Fila|1986|es80|2
 362497431|Querida Milagros|El Último de la Fila|0|es80|2
 985222142|Sara|El Último de la Fila|1988|es80|2
 985219002|Insurrección|El Último de la Fila|1987|es80|1
-2471353141|Lápiz y tinta|El Último de la Fila|1993|es80|0
+2471353141|Lápiz y tinta|El Último de la Fila|1993|es80,es90|0
 985219562|El loco de la calle|El Último de la Fila|1985|es80|0
-2471420861|Canta por mí|El Último de la Fila|1990|es80|0
-2471420911|Cuando el mar te tenga|El Último de la Fila|1990|es80|0
-2471353251|Hagámoslo|El Último de la Fila|1993|es80|0
-2471353221|Mar antiguo|El Último de la Fila|1993|es80|0
-2471353211|Vino dulce|El Último de la Fila|1993|es80|0
-2471353151|Remando sobre el polvo|El Último de la Fila|1993|es80|0
+2471420861|Canta por mí|El Último de la Fila|1990|es80,es90|0
+2471420911|Cuando el mar te tenga|El Último de la Fila|1990|es80,es90|0
+2471353251|Hagámoslo|El Último de la Fila|1993|es80,es90|0
+2471353221|Mar antiguo|El Último de la Fila|1993|es80,es90|0
+2471353211|Vino dulce|El Último de la Fila|1993|es80,es90|0
+2471353151|Remando sobre el polvo|El Último de la Fila|1993|es80,es90|0
 3899862|Lobo-hombre en París|La Unión|1984|es80|2
 3899852|Negrita|La Unión|0|es80|2
 698345|Sildavia|La Unión|1984|es80|0
 3899858|Vivir al este del edén|La Unión|1988|es80|2
 810317|Vuelve el amor|La Unión|0|es80|0
-3870183|Ella es un volcán|La Unión|1990|es80|0
+3870183|Ella es un volcán|La Unión|1990|es80,es90|0
 3899846|Falso amor|La Unión|0|es80|0
 692479|El calor del amor en un bar|Gabinete Caligari|1986|es80|2
 13464351|Suite nupcial|Gabinete Caligari|1987|es80|0
@@ -742,7 +742,7 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 731066|A este lado de la carretera|Danza Invisible|1988|es80|0
 3860664|Reina del Caribe|Danza Invisible|1989|es80|0
 4104100|Ocio y negocio|Danza Invisible|1986|es80|0
-1009174|Cuando Brille el Sol|La Guardia|1990|es80|2
+1009174|Cuando Brille el Sol|La Guardia|1990|es80,es90|2
 1009166|Mil Calles Llevan Hacia Ti|La Guardia|1988|es80|1
 1022072|El Mundo Tras el Cristal|La Guardia|1988|es80|2
 2270598|El Limite|La Frontera|1988|es80|1
@@ -756,17 +756,17 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 78162553|Travesuras de Till|Golpes Bajos|0|es80|0
 78162550|Desconocido|Golpes Bajos|0|es80|0
 78162551|La Virgen Loca|Golpes Bajos|0|es80|0
-986863|Bailare Sobre Tu Tumba|Siniestro Total|1992|es80,rockes|2
+986863|Bailare Sobre Tu Tumba|Siniestro Total|1992|es80,rockes,es90|2
 807914|Purdey|Siniestro Total|1982|es80,rockes|2
 808382|Más vale ser punkie que maricón de playa|Siniestro Total|1983|es80,rockes|2
 807904|Ayatolah!|Siniestro Total|1982|es80,rockes|2
-986775|Alegrame el Dia|Siniestro Total|1992|es80,rockes|2
+986775|Alegrame el Dia|Siniestro Total|1992|es80,rockes,es90|2
 807924|Me pica un huevo|Siniestro Total|1982|es80,rockes|2
 10028348|Eloise|Tino Casal|1987|es80,fiesta|1
 96533896|Embrujada|Tino Casal|1983|es80,fiesta|1
 3180872|Pánico en el Edén|Tino Casal|1984|es80|2
-5596985|Morenamía (Dueto 2007)|Miguel Bosé y Julieta Venegas|2007|es80|1
-3876204|Si tú no vuelves|Miguel Bosé|1993|es80|2
+5596985|Morenamía (Dueto 2007)|Miguel Bosé y Julieta Venegas|2007|es80,es00|1
+3876204|Si tú no vuelves|Miguel Bosé|1993|es80,es90|2
 9942929|Amante Bandido|Miguel Bosé|1984|es80,fiesta|1
 5596994|Como un lobo (Dueto 2007)|Miguel Bosé y Bimba Bosé|0|es80|2
 56710081|Amor del bueno|Miguel Bosé y Reyli Barba|0|es80|2
@@ -780,11 +780,11 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 5596987|Bambú (Dueto 2007)|Miguel Bosé y Ricky Martin|0|es80|0
 988314|Mi Libertad|Miguel Bosé|1977|es80|0
 72395386|Este mundo va|Miguel Bosé|0|es80|0
-3876205|Nada particular|Miguel Bosé|1993|es80|0
-73979955|Con sólo una mirada|Ole Ole|1990|es80|0
+3876205|Nada particular|Miguel Bosé|1993|es80,es90|0
+73979955|Con sólo una mirada|Ole Ole|1990|es80,es90|0
 41356411|Sola|Ole Ole|1987|es80|2
 489311382|Bailando sin salir de casa|Ole Ole|1986|es80|2
-67448061|La chica yeyé|Ole Ole|1990|es80|2
+67448061|La chica yeyé|Ole Ole|1990|es80,es90|2
 73979945|Voy a mil|Ole Ole|0|es80|0
 67448104|Supernatural|Ole Ole|1988|es80|2
 88640321|No Controles|Ole Ole|0|es80|2
@@ -834,89 +834,126 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 2067132587|Esto no es|Paralisis Permanente|1982|es80|0
 3913386|El imperio contraataca|Los Nikis|1985|es80|2
 693009|Por el interés te quiero Andrés|Los Nikis|1989|es80|2
-693027|Enrique el ultrasur|Los Nikis|1992|es80|2
+693027|Enrique el ultrasur|Los Nikis|1992|es80,es90|2
 134030332|Me Estoy Volviendo Loco|Azul Y Negro|0|es80|2
 3321466291|The Night|Azul Y Negro|0|es80|2
-111969270|Cosas de la Edad|Modestia Aparte|1990|es80|2
-4115348|Retales de una vida|Celtas Cortos|0|es80|2
-722710|20 de abril|Celtas Cortos|1989|es80|2
-722721|Cuéntame un cuento|Celtas Cortos|1989|es80|2
-707506432|Tranquilo majete|Celtas Cortos|1993|es80|0
-3629630932|Haz turismo|Celtas Cortos|1990|es80|0
-3629630912|La senda del tiempo|Celtas Cortos|1989|es80|0
-3629630922|¿Qué voy a hacer yo?|Celtas Cortos|1990|es80|0
-722692|El alquimista loco|Celtas Cortos|1991|es80|0
+111969270|Cosas de la Edad|Modestia Aparte|1990|es80,es90|1
+4115348|Retales de una vida|Celtas Cortos|0|es80|1
+722710|20 de abril|Celtas Cortos|1989|es80|1
+722721|Cuéntame un cuento|Celtas Cortos|1989|es80|1
+707506432|Tranquilo majete|Celtas Cortos|1993|es80,es90|1
+3629630932|Haz turismo|Celtas Cortos|1990|es80,es90|1
+3629630912|La senda del tiempo|Celtas Cortos|1989|es80|1
+3629630922|¿Qué voy a hacer yo?|Celtas Cortos|1990|es80,es90|0
+722692|El alquimista loco|Celtas Cortos|1991|es80,es90|2
 3629631092|Blues del pescador|Celtas Cortos|0|es80|0
 84883079|Salieron las estrellas|Celtas Cortos|0|es80|0
 3866638|Hacha de guerra|Celtas Cortos|0|es80|0
-13749973|Si es cierto tu amor|Presuntos Implicados|0|es80,popes|2
-3084064|Como hemos cambiado|Presuntos Implicados|1991|es80,popes|2
-3084080|Nunca es para siempre|Presuntos Implicados|0|es80,popes|2
-751999|Gente|Presuntos Implicados|0|es80,popes|2
-3866896|Mi pequeño tesoro|Presuntos Implicados|1994|es80,popes|0
-3866903|La flor de la mañana|Presuntos Implicados|1994|es80,popes|2
+13749973|Si es cierto tu amor|Presuntos Implicados|0|es80,popes|1
+3084064|Como hemos cambiado|Presuntos Implicados|1991|es80,popes,es90|1
+3084080|Nunca es para siempre|Presuntos Implicados|0|es80,popes|1
+751999|Gente|Presuntos Implicados|0|es80,popes|1
+3866896|Mi pequeño tesoro|Presuntos Implicados|1994|es80,popes,es90|1
+3866903|La flor de la mañana|Presuntos Implicados|1994|es80,popes,es90|1
 782599|Todas las flores|Presuntos Implicados|0|es80,popes|2
-3084082|Nadie como tú|Presuntos Implicados|0|es80,popes|0
-3866654|Al atardecer|Presuntos Implicados|1991|es80,popes|0
-13749971|Vuelvo a pensar en ti|Presuntos Implicados|0|es80,popes|0
-3866648|Mil mariposas|Presuntos Implicados|1991|es80,popes|0
+3084082|Nadie como tú|Presuntos Implicados|0|es80,popes|2
+3866654|Al atardecer|Presuntos Implicados|1991|es80,popes,es90|2
+13749971|Vuelvo a pensar en ti|Presuntos Implicados|0|es80,popes|2
+3866648|Mil mariposas|Presuntos Implicados|1991|es80,popes,es90|0
 762854|Alma de blues|Presuntos Implicados|1989|es80,popes|0
-751949|En la oscuridad|Presuntos Implicados|1990|es80,popes|0
+751949|En la oscuridad|Presuntos Implicados|1990|es80,popes,es90|0
 13749978|Mañana de carnaval|Presuntos Implicados|0|es80,popes|0
-3866899|Un día de abril|Presuntos Implicados|1994|es80,popes|0
-3084084|Esperaré|Presuntos Implicados y Armando Manzanero|0|es80,popes|0
-13443363|Piensa en mí|Luz Casal|0|es80|2
-14458694|Un Año De Amor|Luz Casal|0|es80|2
-94462894|Besaré el suelo|Luz Casal|0|es80|0
-14310616|Historia de un amor|Luz Casal|0|es80|2
-4260070|Que quieres tú de mi|Luz Casal|0|es80|0
-13443364|No me importa nada|Luz Casal|1989|es80|2
+3866899|Un día de abril|Presuntos Implicados|1994|es80,popes,es90|0
+3084084|Esperaré|Presuntos Implicados y Armando Manzanero|0|es80,popes|2
+3866898|Satélite|Presuntos Implicados|1994|es80,popes,es90|2
+3084069|Llovió|Presuntos Implicados|1991|es80,popes,es90|0
+13749975|Solo tú|Presuntos Implicados|0|es80,popes|0
+13749972|She|Presuntos Implicados|0|es80,popes|0
+762849|Me das el mar|Presuntos Implicados|1989|es80,popes|0
+3084075|Tu tierra y mis semillas|Presuntos Implicados|1994|es80,popes,es90|0
+13443363|Piensa en mí|Luz Casal|0|es80|1
+14458694|Un Año De Amor|Luz Casal|0|es80|1
+94462894|Besaré el suelo|Luz Casal|0|es80|1
+14310616|Historia de un amor|Luz Casal|0|es80|1
+4260070|Que quieres tú de mi|Luz Casal|0|es80|1
+13443364|No me importa nada|Luz Casal|1989|es80|1
 709331492|Morna|Luz Casal y Buika|0|es80|2
-72394836|Jardin d'hiver|Luz Casal|0|es80|0
+72394836|Jardin d'hiver|Luz Casal|0|es80|2
 453030012|Entre mis recuerdos|Luz Casal|0|es80|0
-14933064|Je reviens te chercher|Luz Casal|0|es80|0
-3355128|Te dejé marchar|Luz Casal|1989|es80|0
+14933064|Je reviens te chercher|Luz Casal|0|es80|2
+3355128|Te dejé marchar|Luz Casal|1989|es80|2
 13443370|Eres tú|Luz Casal|1987|es80|0
-13443373|Negra Sombra|Luz Casal|0|es80|0
-13443368|Es por ti|Luz Casal|0|es80|0
+13443373|Negra Sombra|Luz Casal|0|es80|2
+13443368|Es por ti|Luz Casal|0|es80|2
 13443372|Un día marrón|Luz Casal|0|es80|0
 14458699|Con mil desengaños|Luz Casal|0|es80|0
-78909935|Y Nos Dieron las Diez|Joaquín Sabina|1992|es80|1
-78909954|19 Dias y 500 Noches|Joaquín Sabina|1999|es80|1
-78909939|Contigo|Joaquín Sabina|0|es80|2
-78909936|Por el Bulevar de los Sueños Rotos|Joaquín Sabina|1994|es80|2
-78909946|Quién Me Ha Robado el Mes de Abril|Joaquín Sabina|1988|es80|2
-966474|69 Punto G|Joaquín Sabina|0|es80|2
-986834|Princesa|Joaquín Sabina y Viceversa|1985|es80|2
-742599002|La Canción Más Hermosa del Mundo|Joaquín Sabina|0|es80|0
-2176608647|Contra Todo Pronóstico|Joaquín Sabina|0|es80|0
-966622|Y Sin Embargo|Joaquín Sabina|0|es80|0
-78909942|Medias Negras|Joaquín Sabina|1990|es80|0
-13784775|Noches de Boda|Joaquín Sabina|0|es80|0
-966469|No Permita la Virgen|Joaquín Sabina|0|es80|0
-967762|Donde Habita el Olvido|Joaquín Sabina|0|es80|0
-573775|Resumiendo|Joaquín Sabina|0|es80|0
-1947204797|Sintiéndolo Mucho|Joaquín Sabina y Leiva|0|es80|0
-634085|Es por Ti|Cómplices|1990|es80|2
+3355082|Un pedazo de cielo|Luz Casal|1987|es80|0
+2195211527|Hola, Qué Tal|Luz Casal|0|es80|0
+13443366|Lo eres todo|Luz Casal|1987|es80|0
+13443375|Entre mes souvenirs (My Heart Is Failing Me)|Luz Casal|0|es80|0
+136865076|Me gustaría que comprendieras|Luz Casal|0|es80|0
+366340491|Ciao amore ciao|Luz Casal|0|es80|0
+13443371|Es mejor que te vayas|Luz Casal|1987|es80|0
+14458692|Gracias a la vida|Luz Casal|0|es80|0
+4260069|Encadenados|Luz Casal|0|es80|0
+3355183|Rufino|Luz Casal|1985|es80|0
+4260064|A dónde va nuestro amor|Luz Casal|0|es80|0
+3355083|Se verá|Luz Casal|1991|es80,es90|0
+3355196|A cada paso|Luz Casal|1987|es80|0
+14458702|Inesperadamente|Luz Casal|0|es80|0
+4260063|Cenizas|Luz Casal|0|es80|0
+14458700|Un nuevo día brillará|Luz Casal|0|es80|0
+78909935|Y Nos Dieron las Diez|Joaquín Sabina|1992|es80,cantau,es90|1
+78909954|19 Dias y 500 Noches|Joaquín Sabina|1999|es80,cantau,es90|1
+78909939|Contigo|Joaquín Sabina|0|es80,cantau|1
+78909936|Por el Bulevar de los Sueños Rotos|Joaquín Sabina|1994|es80,cantau,es90|1
+78909946|Quién Me Ha Robado el Mes de Abril|Joaquín Sabina|1988|es80,cantau|1
+966474|69 Punto G|Joaquín Sabina|0|es80,cantau|1
+986834|Princesa|Joaquín Sabina y Viceversa|1985|es80,cantau|2
+742599002|La Canción Más Hermosa del Mundo|Joaquín Sabina|0|es80,cantau|0
+2176608647|Contra Todo Pronóstico|Joaquín Sabina|0|es80,cantau|2
+966622|Y Sin Embargo|Joaquín Sabina|0|es80,cantau|2
+78909942|Medias Negras|Joaquín Sabina|1990|es80,cantau,es90|2
+13784775|Noches de Boda|Joaquín Sabina|0|es80,cantau|2
+966469|No Permita la Virgen|Joaquín Sabina|0|es80,cantau|2
+967762|Donde Habita el Olvido|Joaquín Sabina|0|es80,cantau|2
+573775|Resumiendo|Joaquín Sabina|0|es80,cantau|2
+1947204797|Sintiéndolo Mucho|Joaquín Sabina y Leiva|0|es80,cantau|2
+1082228|Pastillas para No Soñar|Joaquín Sabina|1992|es80,cantau,es90|2
+2032384427|Pacto Entre Caballeros|Joaquín Sabina|1987|es80,cantau|0
+966477|Peces de Ciudad|Joaquín Sabina|0|es80,cantau|0
+143793676|Lo Niego Todo|Joaquín Sabina|0|es80,cantau|0
+4762439|Tiramisu de Limon|Joaquín Sabina|0|es80,cantau|0
+78909982|A la Orilla de la Chimenea|Joaquín Sabina|1992|es80,cantau,es90|0
+1043680|El Blues de Lo Que Pasa en Mi Escalera|Joaquín Sabina|1994|es80,cantau,es90|0
+78909977|Asi Estoy Yo Sin Ti|Joaquín Sabina|1987|es80,cantau|0
+987659|Y Si Amanece por Fin|Joaquín Sabina|1990|es80,cantau,es90|0
+78909971|Con la Frente Marchita|Joaquín Sabina|1990|es80,cantau,es90|0
+78909985|Mentiras Piadosas|Joaquín Sabina|1990|es80,cantau,es90|0
+1082225|Amor Se Llama el Juego|Joaquín Sabina|1992|es80,cantau,es90|0
+1082215|La del Pirata Cojo|Joaquín Sabina|1992|es80,cantau,es90|0
+143793672|Quien Más, Quien Menos|Joaquín Sabina|0|es80,cantau|0
+967863|Nos Sobran los Motivos|Joaquín Sabina|0|es80,cantau|0
+634085|Es por Ti|Cómplices|1990|es80,es90|2
 3869863|Hoy necesito|Cómplices|0|es80|2
-634086|Cuando Duermes|Cómplices|1991|es80|2
+634086|Cuando Duermes|Cómplices|1991|es80,es90|2
 634087|Seras Mi Complice|Cómplices|1987|es80|0
-634089|Los Tejados|Cómplices|1990|es80|0
+634089|Los Tejados|Cómplices|1990|es80,es90|0
 13378569|El Baile del Sapito|Cómplices|0|es80|2
 13378576|Cómplices al Rescate|Cómplices|0|es80|0
 3877330|Lo que me mata|Cómplices|0|es80|0
-634091|El Pintor De Arco Iris|Cómplices|1993|es80|0
+634091|El Pintor De Arco Iris|Cómplices|1993|es80,es90|0
 2177006577|Mi Secreto|Los Refrescos|0|es80|2
 663461|Capturado|La Dama Se Esconde|1989|es80|2
-3875946|Fugaces|La Dama Se Esconde|1993|es80|0
-3875944|Coleccióname|La Dama Se Esconde|1993|es80|0
+3875946|Fugaces|La Dama Se Esconde|1993|es80,es90|0
+3875944|Coleccióname|La Dama Se Esconde|1993|es80,es90|0
 663472|Princesa|La Dama Se Esconde|1989|es80|0
 3891586|Cuatro direcciones|La Dama Se Esconde|1987|es80|2
 3891585|La tierra de los sueños|La Dama Se Esconde|1987|es80|2
-3875950|Magia|La Dama Se Esconde|1993|es80|0
+3875950|Magia|La Dama Se Esconde|1993|es80,es90|0
 77385884|Un regalo|La Dama Se Esconde|1985|es80|0
 3861129|Tucán|Esclarecidos|1989|es80|0
-692618|No quiero|Esclarecidos|1994|es80|2
+692618|No quiero|Esclarecidos|1994|es80,es90|2
 4182469852|Música para convenios colectivos|Esclarecidos|0|es80|2
 4182469732|El muro acabo con Matt (Berlín)|Esclarecidos|0|es80|2
 78243898|Cita en Hawaii|La Mode|0|es80|0
@@ -944,13 +981,13 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 78578299|Haciéndome el Loco|Ilegales|0|es80,latino|0
 13230573|Sigan Bailando|Ilegales|0|es80,latino|0
 13239358|Rebotando|Ilegales|0|es80,latino|0
-820945|Quiero tener tu presencia|Seguridad Social|1989|es80|2
-820942|Wish You Were Here|Seguridad Social|1989|es80|2
-693380|Chiquilla|Seguridad Social|1991|es80,fiesta|1
-3868805|Un beso y una flor|Seguridad Social|0|es80|2
-3868798|Acuarela|Seguridad Social|0|es80|0
-3868806|Salta|Seguridad Social|0|es80|0
-693451|Acción|Seguridad Social|1990|es80|0
+820945|Quiero tener tu presencia|Seguridad Social|1989|es80|1
+820942|Wish You Were Here|Seguridad Social|1989|es80|1
+693380|Chiquilla|Seguridad Social|1991|es80,fiesta,es90|1
+3868805|Un beso y una flor|Seguridad Social|0|es80|1
+3868798|Acuarela|Seguridad Social|0|es80|1
+3868806|Salta|Seguridad Social|0|es80|1
+693451|Acción|Seguridad Social|1990|es80,es90|0
 3222052521|Nuclear Sí|Aviador Dro|0|es80|2
 3222052531|Programa en Espiral|Aviador Dro|0|es80|0
 3222052601|Himno Aéreo|Aviador Dro|0|es80|2
@@ -965,12 +1002,12 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 78162871|Lo Estás Haciendo Muy Bien|Semen Up|0|es80|2
 3878868|Aprenda alemán en 7 días|Derribos Arias|1983|es80|2
 2274678817|Branquias bajo el agua|Derribos Arias|1982|es80|0
-1081971|Echo de Menos|Kiko Veneno|1992|es80|2
-1081928|Lobo Lopez|Kiko Veneno|1992|es80|0
-4316749292|Llovió|Kiko Veneno|0|es80|0
-9489589|Dice la gente|Kiko Veneno|0|es80|2
-33542131|Volando Voy|Kiko Veneno|1994|es80|2
-1081969|El Mensajero|Kiko Veneno|1992|es80|0
+1081971|Echo de Menos|Kiko Veneno|1992|es80,cantau,es90|2
+1081928|Lobo Lopez|Kiko Veneno|1992|es80,cantau,es90|0
+4316749292|Llovió|Kiko Veneno|0|es80,cantau|0
+9489589|Dice la gente|Kiko Veneno|0|es80,cantau|2
+33542131|Volando Voy|Kiko Veneno|1994|es80,cantau,es90|2
+1081969|El Mensajero|Kiko Veneno|1992|es80,cantau,es90|0
 722986|Metadona|Pistones|1989|es80|2
 92644328|El Pistolero|Pistones|1983|es80|2
 680602562|Amor de Todos Mis Amores|Bertín Osborne, Nora González y Instituto Mexicano del Mariachi|0|es80,boleros|2
@@ -980,7 +1017,7 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 3396477|Ámame|Bertín Osborne|1982|es80,boleros|2
 3396473|Noches de San Juan|Bertín Osborne|1984|es80,boleros|0
 72294246|María Bonita|Bertín Osborne|0|es80,boleros|0
-3859009|Qué nos pasa esta mañana|Bertín Osborne|1991|es80,boleros|0
+3859009|Qué nos pasa esta mañana|Bertín Osborne|1991|es80,boleros,es90|0
 2432922|La Cura|Franco Battiato|0|es80,italia|2
 1036513472|Nòmadas|Franco Battiato|0|es80,italia|2
 827446502|Era De Maggio|Franco Battiato|0|es80,italia|2
@@ -1001,12 +1038,12 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 15257312|Te Quiero Tanto|Ivan|0|es80|2
 823307712|Mucha Mujer para Ti|Vicky Larraz|1989|es80|2
 820787732|Bravo Samurai|Vicky Larraz|0|es80|2
-1571804002|Desesperada|Marta Sánchez|0|es80,popes|2
-1571804092|Tal Vez|Marta Sánchez|0|es80,popes|2
-1571804012|Arena y Sol|Marta Sánchez|0|es80,popes|2
-13653737|De Mujer A Mujer|Marta Sánchez|0|es80,popes|2
-1571804072|La Belleza|Marta Sánchez|0|es80,popes|2
-2976084491|Soy Yo|Marta Sánchez|0|es80,popes|2
+1571804002|Desesperada|Marta Sánchez|0|es80,popes|1
+1571804092|Tal Vez|Marta Sánchez|0|es80,popes|1
+1571804012|Arena y Sol|Marta Sánchez|0|es80,popes|1
+13653737|De Mujer A Mujer|Marta Sánchez|0|es80,popes|1
+1571804072|La Belleza|Marta Sánchez|0|es80,popes|1
+2976084491|Soy Yo|Marta Sánchez|0|es80,popes|1
 7373845|Con Sólo Una Mirada|Marta Sánchez y Bebe|0|es80,popes|0
 3247137961|La Que Nunca Se Rinde|Marta Sánchez|0|es80,popes|0
 2976084791|Desperate Lovers|Marta Sánchez y Paulo Ricardo|0|es80,popes|0
@@ -1018,19 +1055,19 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 1008869|¿Quién Compra Una Canción?|Sergio Y Estibaliz|0|es80|0
 1008875|Alfonsina Y El Mar|Sergio Y Estibaliz|0|es80|2
 70537195|Amándote|Sergio Y Estibaliz|0|es80|0
-3543904671|Arre Borriquito|Parchis|1992|es80|2
-3543904661|Rin Rin|Parchis|1992|es80|2
-3543904701|Ande Ande Ande|Parchis|1992|es80|2
-3543904681|¡ay! Del Chiquirritin|Parchis|1992|es80|2
+3543904671|Arre Borriquito|Parchis|1992|es80,es90|2
+3543904661|Rin Rin|Parchis|1992|es80,es90|2
+3543904701|Ande Ande Ande|Parchis|1992|es80,es90|2
+3543904681|¡ay! Del Chiquirritin|Parchis|1992|es80,es90|2
 3543904641|Los Peces en el Río|Parchis|1992|navidad|2
 3540674801|Feliz Navidad|Parchis|1992|navidad|2
-3540559971|Cumpleaños Feliz|Parchis|1994|es80|2
-3540674951|Ya Viene La Vieja|Parchis|1992|es80|0
-3540675011|Tan Tan De Los Reyes|Parchis|1992|es80|0
-3540674841|Pastores Venid|Parchis|1992|es80|0
-3543904721|Dime Niño ¿De Quien Eres?|Parchis|1992|es80|0
+3540559971|Cumpleaños Feliz|Parchis|1994|es80,es90|2
+3540674951|Ya Viene La Vieja|Parchis|1992|es80,es90|0
+3540675011|Tan Tan De Los Reyes|Parchis|1992|es80,es90|0
+3540674841|Pastores Venid|Parchis|1992|es80,es90|0
+3543904721|Dime Niño ¿De Quien Eres?|Parchis|1992|es80,es90|0
 3543904631|Campana Sobre Campana|Parchis|1992|navidad|0
-3540674891|La NoragÜena|Parchis|1992|es80|0
+3540674891|La NoragÜena|Parchis|1992|es80,es90|0
 3540682051|Vamos a Bailar Un Twist|Parchis|0|es80|0
 3543904691|Noche De Paz|Parchis|1992|navidad|0
 3544316451|Fin De Curso|Parchis|0|es80|0
@@ -1047,764 +1084,968 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 29195211|Caca-Culo-Pedo-Pis|Enrique Y Ana|1981|es80|0
 29099101|Haz ruido|Enrique Y Ana|0|es80|0
 29098591|Garabatos|Enrique Y Ana|0|es80|0
-597823|Rosas|La Oreja de Van Gogh|2003|popes|1
-597820|La Playa|La Oreja de Van Gogh|2000|popes|1
-868063|Paris|La Oreja de Van Gogh|2000|popes|1
-2221410|Jueves|La Oreja de Van Gogh|2008|popes|1
-71587163|El Primer Día del Resto de Mi Vida|La Oreja de Van Gogh|2013|popes|1
-597818|Cuídate|La Oreja de Van Gogh|2000|popes|1
+597823|Rosas|La Oreja de Van Gogh|2003|popes,es00|1
+597820|La Playa|La Oreja de Van Gogh|2000|popes,es00|1
+868063|Paris|La Oreja de Van Gogh|2000|popes,es00|1
+2221410|Jueves|La Oreja de Van Gogh|2008|popes,es00|1
+71587163|El Primer Día del Resto de Mi Vida|La Oreja de Van Gogh|2013|popes,es10|1
+597818|Cuídate|La Oreja de Van Gogh|2000|popes,es00|1
 138739411|Campana Sobre Campana|La Oreja de Van Gogh|2016|navidad|2
-597817|Puedes Contar Conmigo|La Oreja de Van Gogh|2003|popes|1
+597817|Puedes Contar Conmigo|La Oreja de Van Gogh|2003|popes,es00|1
 1920860757|Blanca Navidad|La Oreja de Van Gogh|2021|navidad|2
-534916|Muñeca de Trapo|La Oreja de Van Gogh|2005|popes|2
-1066229062|Sirenas|La Oreja de Van Gogh|2020|popes|2
-534917|Dulce Locura|La Oreja de Van Gogh|2005|popes|1
-2221409|Inmortal|La Oreja de Van Gogh|2008|popes|2
-868070|Mariposa|La Oreja de Van Gogh|2000|popes|2
-597822|Deseos de Cosas Imposibles|La Oreja de Van Gogh|2003|popes|2
-534915|Noche|La Oreja de Van Gogh|2005|popes|2
-871761|Cuéntame al Oido|La Oreja de Van Gogh|1998|popes|2
-868066|Pop|La Oreja de Van Gogh|2000|popes|2
-3713017612|Todos Estamos Bailando La Misma Canción|La Oreja de Van Gogh|2025|popes|0
-868068|Dicen Que Dicen|La Oreja de Van Gogh|2000|popes|0
-868061|Soledad|La Oreja de Van Gogh|2000|popes|0
-988828|20 de Enero|La Oreja de Van Gogh|2003|popes|1
-871765|La Estrella y la Luna|La Oreja de Van Gogh|1998|popes|0
-1066229012|Abrázame|La Oreja de Van Gogh|2020|popes|0
-534924|Apareces Tu|La Oreja de Van Gogh|2005|popes|0
-597829|Nadie Como Tú|La Oreja de Van Gogh|2003|popes|0
-871760|El 28|La Oreja de Van Gogh|1998|popes|0
-135386232|Cuando Menos Lo Merezca|La Oreja de Van Gogh|2016|popes|0
-1066229022|Durante una Mirada|La Oreja de Van Gogh|2020|popes|0
-2221408|El Ultimo Vals|La Oreja de Van Gogh|2008|popes|0
-988850|Historia de un Sueño|La Oreja de Van Gogh|2000|popes|0
-988835|Un Mundo Mejor|La Oreja de Van Gogh|2000|popes|0
-13621025|La Niña Que Llora en Tus Fiestas|La Oreja de Van Gogh|2011|popes|0
-135386238|Tan Guapa (bonustrack)|La Oreja de Van Gogh|2016|popes|0
-988844|Perdóname|La Oreja de Van Gogh|2000|popes|0
-135386220|Verano|La Oreja de Van Gogh|2016|popes|0
-14496773|Amiga mía|Alejandro Sanz|1997|popes|1
-14496771|Corazón partío|Alejandro Sanz|1997|popes|1
-14496776|Y, ¿Si fuera ella?|Alejandro Sanz|1997|popes|1
-3461463641|El vino de tu boca|Alejandro Sanz y Carín León|2025|popes|1
-726326|Te lo agradezco, pero no|Alejandro Sanz y Shakira|2006|popes|1
-60688243|No es lo mismo|Alejandro Sanz|2003|popes|1
-14620223|Mi soledad y yo|Alejandro Sanz|1995|popes|2
-60688251|La fuerza del corazón|Alejandro Sanz|1995|popes|2
-4164550962|Yo Era Poesía|Alejandro Sanz y Edén Muñoz|2025|popes|2
-779924|Siempre es de noche|Alejandro Sanz|1997|popes|2
-60688245|Pisando fuerte|Alejandro Sanz|1991|popes|2
-60688250|Cuando nadie me ve|Alejandro Sanz|2000|popes|2
-60900476|No Me Compares|Alejandro Sanz|2012|popes|2
-3878510|Si tú me miras|Alejandro Sanz|1993|popes|2
-14953998|Ay Haiti!|Alejandro Sanz, Aleks Syntek y Bebe|2010|popes|2
-3147292481|Hoy no me siento bien|Alejandro Sanz y Grupo Frontera|2024|popes|2
-103299730|A Que No Me Dejas|Alejandro Sanz y Alejandro Fernández|2015|popes|2
-60688254|El alma al aire|Alejandro Sanz|2000|popes|2
-7632011|Desde cuando|Alejandro Sanz|2009|popes|0
-3535620441|No me tires flores|Alejandro Sanz y rels b|2025|popes|0
-14496778|Aquello que me diste|Alejandro Sanz|1997|popes|0
-2195211637|Correcaminos|Alejandro Sanz y Danny Ocean|2023|popes|0
-128552581|Deja Que Te Bese|Alejandro Sanz y Marc Anthony|2016|popes|0
-779908|Ese último momento|Alejandro Sanz|1997|popes|0
-3352226541|Bésame|Alejandro Sanz y Shakira|2025|popes|0
-60688247|Viviendo deprisa|Alejandro Sanz|1991|popes|0
-653728922|Mi Persona Favorita|Alejandro Sanz y Camila Cabello|2018|popes|0
-1167562632|Contigo|Alejandro Sanz|2019|popes|0
-14620225|Quiero morir en tu veneno|Alejandro Sanz|1995|popes|0
-14496772|¿Lo ves?|Alejandro Sanz|1995|popes|0
-3352226581|Cómo sería|Alejandro Sanz y Manuel Turizo|2025|popes|0
-14620202|Regálame la silla donde te esperé|Alejandro Sanz|2003|popes|0
-3615690322|Las guapas|Alejandro Sanz|2025|popes|0
-14620195|He sido tan feliz contigo|Alejandro Sanz|2003|popes|0
-60688242|Looking for Paradise|Alejandro Sanz y Alicia Keys|2009|popes|0
-779973|Si hay Dios...|Alejandro Sanz|1997|popes|0
-4761629|Contigo|El Canto del Loco y Natalia Lafourcade|2009|popes|1
-2451661|Una Foto en Blanco y Negro|El Canto del Loco|2002|popes|1
-2451647|Tal Como Eres|El Canto del Loco|2002|popes|1
-2451637|Volvera|El Canto del Loco|2002|popes|1
-2451654|Ya Nada Volvera a Ser Como Antes|El Canto del Loco|2002|popes|1
-4761632|La Suerte de Mi Vida|El Canto del Loco|2009|popes|1
-998238|Puede Ser|El Canto del Loco y Amaia Montero|2002|popes|2
-2451640|Besos|El Canto del Loco|2002|popes|1
-2451653|La Madre de Jose|El Canto del Loco|2002|popes|1
-4802736|Un Millon de Cicatrices|El Canto del Loco|2009|popes|2
-13235671|Llueve en Mi|El Canto del Loco|2000|popes|2
-998378|A Contracorriente|El Canto del Loco|2002|popes|2
-2312515|Peter Pan|El Canto del Loco|2004|popes|1
-2451655|Insoportable|El Canto del Loco|2002|popes|2
-998385|Aquellos Años Locos (Bonus Track)|El Canto del Loco|2002|popes|2
-4764561|Aunque Tu No Lo Sepas|El Canto del Loco|2009|popes|1
-533695|Personas|El Canto del Loco|2008|popes|0
-13235670|Pequeñita|El Canto del Loco|2000|popes|0
-2451646|Desaparece|El Canto del Loco|2002|popes|0
-13235679|Y Si el Miedo|El Canto del Loco|2000|popes|0
-4764566|Se Acabo|El Canto del Loco|2009|popes|0
-4764567|Feo, Fuerte y Formal|El Canto del Loco|2009|popes|0
-999174|Una Salida|El Canto del Loco|2002|popes|0
-2312514|Eres Tonto|El Canto del Loco|2004|popes|0
-998373|Son Sueños|El Canto del Loco|2002|popes|0
-2451639|Sera|El Canto del Loco|2002|popes|0
-4764563|No Puedo Vivir Sin Ti|El Canto del Loco|2009|popes|0
-2451638|Zapatillas|El Canto del Loco|2005|popes,fiesta|1
-2312512|Corazon|El Canto del Loco|2004|popes|0
-2451641|Vuelve|El Canto del Loco|2002|popes|0
-2451652|Volver a Disfrutar|El Canto del Loco|2002|popes|0
-2451648|Por Ti|El Canto del Loco|2002|popes|0
-13235672|Eres un Canalla|El Canto del Loco|2000|popes|0
-998241|Crash|El Canto del Loco|2002|popes|0
-2451663|Te Recuerdo (Bonus Track)|El Canto del Loco|2002|popes|0
-998374|Preguntas|El Canto del Loco|2002|popes|0
-2824555962|Si tú no lo vuelves|Amaral y Chetes|2006|popes|1
-3138142|Días de verano|Amaral|2005|popes|1
-3376631|Sin ti no soy nada|Amaral|2001|popes|1
-4488210052|No lo Entiendo|Amaral y Leiva|2026|popes|1
-3085372761|Los Demonios del Fuego|Amaral|2024|popes|1
-3376533|Moriría por vos|Amaral|2002|popes|1
-3085372791|Hasta que la Música se Acabe|Amaral|2024|popes|2
-3220361791|Cuando Suba La Marea|Amaral|2011|popes|2
-3376835|El blues de la generación perdida|Amaral|2008|popes|2
-3240263341|Lo Que Nos Mantiene Unidos|Amaral|2015|popes|2
-3138143|Revolución|Amaral|2005|popes|2
-3085372691|Ahí Estás|Amaral|2024|popes|2
-3220361591|Hacia Lo Salvaje|Amaral|2011|popes|2
-61877795|Resurrección|Amaral|2012|popes|2
-3085372781|La Suerte|Amaral|2024|popes|2
-3085372771|En el Centro de un Tornado|Amaral|2024|popes|2
-3376824|Kamikaze|Amaral|2008|popes|2
-3376738|Tardes|Amaral|1998|popes|0
-3376633|Toda la noche en la calle|Amaral|2002|popes|0
-3085372821|Pájaros|Amaral|2024|popes|0
-4457476502|Eso que te Vuela la Cabeza|Amaral y Repion|2026|popes|0
-3085372711|Rompehielos|Amaral|2024|popes|0
-3138141|El universo sobre mí|Amaral|2005|popes|1
-4488210602|Podría Haber Sido Yo|Amaral y Amanda Jara|2026|popes|0
-3085372751|Dolce Vita|Amaral|2024|popes|0
-3085372671|Libre|Amaral|2024|popes|0
-3376749|Cómo hablar|Amaral|2000|popes|0
-708373532|Mares Igual Que Tú|Amaral|2019|popes|0
-3376636|Salir corriendo|Amaral|2002|popes|0
-3085372681|Tal y Como Soy|Amaral|2024|popes|0
-3085372811|La Unidad del Dolor|Amaral|2024|popes|0
-3240263291|Llévame Muy Lejos|Amaral|2015|popes|0
-3085372741|Viernes Santo|Amaral|2024|popes|0
-4005572401|No Quiero Más Canciones Tristes|Amaral|2026|popes|0
-3376828|Esta noche|Amaral|2008|popes|0
-3138146|Esta madrugada|Amaral|2005|popes|0
-492181922|Destino o casualidad|Melendi y Ha*Ash|2017|popes,rumba|1
-61929986|Tu jardín con enanitos|Melendi|2012|popes,rumba|1
-433127012|La promesa|Melendi|2014|popes,rumba|1
-790390632|Tan Tonto Como Tú|Melendi|2019|popes,rumba|1
-61929989|Cheque al portamor|Melendi|2012|popes,rumba|1
-1524754742|El Único Habitante de tu Piel|Melendi y Carlos Rivera|2021|popes,rumba|1
-3339455|Un violinista en tu tejado|Melendi|2008|popes,rumba|2
-61929993|Autofotos|Melendi|2012|popes,rumba|2
-790390622|Sin Remitente|Melendi|2019|popes,rumba|2
-135891132|Desde Que Estamos Juntos|Melendi|2016|popes,rumba|2
-790390662|La Chica Perfecta|Melendi|2019|popes,rumba|2
-775580342|El Ciego|Melendi y Cali Y El Dandee|2019|popes,rumba|2
-3339653|Caminando por la vida|Melendi|2006|popes,rumba|1
-84898423|Tocado y hundido|Melendi|2014|popes,rumba|2
-10202177|Barbie de extrarradio|Melendi|2010|popes,rumba|2
-446771722|El Arrepentido|Melendi y Carlos Vives|2017|popes,rumba|2
-3339457|Piratas del bar Caribe|Melendi|2008|popes,rumba|2
-1524754792|La Electricidad|Melendi y Aitana|2021|popes,rumba|2
-3850035621|Fecha de Caducidad|Melendi|2026|popes,rumba|0
-135891138|Un Amor Tan Grande|Melendi|2016|popes,rumba|0
-3931009261|Mentiras Arriesgadas|Melendi|2026|popes,rumba|0
-1398025382|Saraluna|Melendi|2014|popes,rumba|0
-460592292|Lo Que Nos Merecemos|Melendi|2018|popes,rumba|0
-3339714|Con sólo una sonrisa|Melendi|2006|popes,rumba|0
-1524754752|Por si las Moscas|Melendi y Guaynaa|2021|popes,rumba|0
-433126842|Loco|Melendi|2006|popes,rumba|0
-61929992|Aprendiz de caballero|Melendi|2012|popes,rumba|0
-3339989|Carlota|Melendi|2005|popes,rumba|0
-3919408451|No Me Des la Tabarra|Melendi|2026|popes,rumba|0
+534916|Muñeca de Trapo|La Oreja de Van Gogh|2005|popes,es00|2
+1066229062|Sirenas|La Oreja de Van Gogh|2020|popes,es20|2
+534917|Dulce Locura|La Oreja de Van Gogh|2005|popes,es00|1
+2221409|Inmortal|La Oreja de Van Gogh|2008|popes,es00|2
+868070|Mariposa|La Oreja de Van Gogh|2000|popes,es00|2
+597822|Deseos de Cosas Imposibles|La Oreja de Van Gogh|2003|popes,es00|2
+534915|Noche|La Oreja de Van Gogh|2005|popes,es00|2
+871761|Cuéntame al Oido|La Oreja de Van Gogh|1998|popes,es90|2
+868066|Pop|La Oreja de Van Gogh|2000|popes,es00|2
+3713017612|Todos Estamos Bailando La Misma Canción|La Oreja de Van Gogh|2025|popes,es20|0
+868068|Dicen Que Dicen|La Oreja de Van Gogh|2000|popes,es00|0
+868061|Soledad|La Oreja de Van Gogh|2000|popes,es00|0
+988828|20 de Enero|La Oreja de Van Gogh|2003|popes,es00|1
+871765|La Estrella y la Luna|La Oreja de Van Gogh|1998|popes,es90|0
+1066229012|Abrázame|La Oreja de Van Gogh|2020|popes,es20|0
+534924|Apareces Tu|La Oreja de Van Gogh|2005|popes,es00|0
+597829|Nadie Como Tú|La Oreja de Van Gogh|2003|popes,es00|0
+871760|El 28|La Oreja de Van Gogh|1998|popes,es90|0
+135386232|Cuando Menos Lo Merezca|La Oreja de Van Gogh|2016|popes,es10|0
+1066229022|Durante una Mirada|La Oreja de Van Gogh|2020|popes,es20|0
+2221408|El Ultimo Vals|La Oreja de Van Gogh|2008|popes,es00|0
+988850|Historia de un Sueño|La Oreja de Van Gogh|2000|popes,es00|0
+988835|Un Mundo Mejor|La Oreja de Van Gogh|2000|popes,es00|0
+13621025|La Niña Que Llora en Tus Fiestas|La Oreja de Van Gogh|2011|popes,es10|0
+135386238|Tan Guapa (bonustrack)|La Oreja de Van Gogh|2016|popes,es10|0
+988844|Perdóname|La Oreja de Van Gogh|2000|popes,es00|0
+135386220|Verano|La Oreja de Van Gogh|2016|popes,es10|0
+14496773|Amiga mía|Alejandro Sanz|1997|popes,cantau,es90|1
+14496771|Corazón partío|Alejandro Sanz|1997|popes,cantau,es90|1
+14496776|Y, ¿Si fuera ella?|Alejandro Sanz|1997|popes,cantau,es90|1
+3461463641|El vino de tu boca|Alejandro Sanz y Carín León|2025|popes,cantau,es20|1
+726326|Te lo agradezco, pero no|Alejandro Sanz y Shakira|2006|popes,cantau,es00|1
+60688243|No es lo mismo|Alejandro Sanz|2003|popes,cantau,es00|1
+14620223|Mi soledad y yo|Alejandro Sanz|1995|popes,cantau,es90|2
+60688251|La fuerza del corazón|Alejandro Sanz|1995|popes,cantau,es90|2
+4164550962|Yo Era Poesía|Alejandro Sanz y Edén Muñoz|2025|popes,cantau,es20|2
+779924|Siempre es de noche|Alejandro Sanz|1997|popes,cantau,es90|2
+60688245|Pisando fuerte|Alejandro Sanz|1991|popes,cantau,es90|2
+60688250|Cuando nadie me ve|Alejandro Sanz|2000|popes,cantau,es00|2
+60900476|No Me Compares|Alejandro Sanz|2012|popes,cantau,es10|2
+3878510|Si tú me miras|Alejandro Sanz|1993|popes,cantau,es90|2
+14953998|Ay Haiti!|Alejandro Sanz, Aleks Syntek y Bebe|2010|popes,cantau,es10|2
+3147292481|Hoy no me siento bien|Alejandro Sanz y Grupo Frontera|2024|popes,cantau,es20|2
+103299730|A Que No Me Dejas|Alejandro Sanz y Alejandro Fernández|2015|popes,cantau,es10|2
+60688254|El alma al aire|Alejandro Sanz|2000|popes,cantau,es00|2
+7632011|Desde cuando|Alejandro Sanz|2009|popes,cantau,es00|0
+3535620441|No me tires flores|Alejandro Sanz y rels b|2025|popes,cantau,es20|0
+14496778|Aquello que me diste|Alejandro Sanz|1997|popes,cantau,es90|0
+2195211637|Correcaminos|Alejandro Sanz y Danny Ocean|2023|popes,cantau,es20|0
+128552581|Deja Que Te Bese|Alejandro Sanz y Marc Anthony|2016|popes,cantau,es10|0
+779908|Ese último momento|Alejandro Sanz|1997|popes,cantau,es90|0
+3352226541|Bésame|Alejandro Sanz y Shakira|2025|popes,cantau,es20|0
+60688247|Viviendo deprisa|Alejandro Sanz|1991|popes,cantau,es90|0
+653728922|Mi Persona Favorita|Alejandro Sanz y Camila Cabello|2018|popes,cantau,es10|0
+1167562632|Contigo|Alejandro Sanz|2019|popes,cantau,es10|0
+14620225|Quiero morir en tu veneno|Alejandro Sanz|1995|popes,cantau,es90|0
+14496772|¿Lo ves?|Alejandro Sanz|1995|popes,cantau,es90|0
+3352226581|Cómo sería|Alejandro Sanz y Manuel Turizo|2025|popes,cantau,es20|0
+14620202|Regálame la silla donde te esperé|Alejandro Sanz|2003|popes,cantau,es00|0
+3615690322|Las guapas|Alejandro Sanz|2025|popes,cantau,es20|0
+14620195|He sido tan feliz contigo|Alejandro Sanz|2003|popes,cantau,es00|0
+60688242|Looking for Paradise|Alejandro Sanz y Alicia Keys|2009|popes,cantau,es00|0
+779973|Si hay Dios...|Alejandro Sanz|1997|popes,cantau,es90|0
+4761629|Contigo|El Canto del Loco y Natalia Lafourcade|2009|popes,es00|1
+2451661|Una Foto en Blanco y Negro|El Canto del Loco|2002|popes,es00|1
+2451647|Tal Como Eres|El Canto del Loco|2002|popes,es00|1
+2451637|Volvera|El Canto del Loco|2002|popes,es00|1
+2451654|Ya Nada Volvera a Ser Como Antes|El Canto del Loco|2002|popes,es00|1
+4761632|La Suerte de Mi Vida|El Canto del Loco|2009|popes,es00|1
+998238|Puede Ser|El Canto del Loco y Amaia Montero|2002|popes,es00|2
+2451640|Besos|El Canto del Loco|2002|popes,es00|1
+2451653|La Madre de Jose|El Canto del Loco|2002|popes,es00|1
+4802736|Un Millon de Cicatrices|El Canto del Loco|2009|popes,es00|2
+13235671|Llueve en Mi|El Canto del Loco|2000|popes,es00|2
+998378|A Contracorriente|El Canto del Loco|2002|popes,es00|2
+2312515|Peter Pan|El Canto del Loco|2004|popes,es00|1
+2451655|Insoportable|El Canto del Loco|2002|popes,es00|2
+998385|Aquellos Años Locos (Bonus Track)|El Canto del Loco|2002|popes,es00|2
+4764561|Aunque Tu No Lo Sepas|El Canto del Loco|2009|popes,es00|1
+533695|Personas|El Canto del Loco|2008|popes,es00|0
+13235670|Pequeñita|El Canto del Loco|2000|popes,es00|0
+2451646|Desaparece|El Canto del Loco|2002|popes,es00|0
+13235679|Y Si el Miedo|El Canto del Loco|2000|popes,es00|0
+4764566|Se Acabo|El Canto del Loco|2009|popes,es00|0
+4764567|Feo, Fuerte y Formal|El Canto del Loco|2009|popes,es00|0
+999174|Una Salida|El Canto del Loco|2002|popes,es00|0
+2312514|Eres Tonto|El Canto del Loco|2004|popes,es00|0
+998373|Son Sueños|El Canto del Loco|2002|popes,es00|0
+2451639|Sera|El Canto del Loco|2002|popes,es00|0
+4764563|No Puedo Vivir Sin Ti|El Canto del Loco|2009|popes,es00|0
+2451638|Zapatillas|El Canto del Loco|2005|popes,fiesta,es00|1
+2312512|Corazon|El Canto del Loco|2004|popes,es00|0
+2451641|Vuelve|El Canto del Loco|2002|popes,es00|0
+2451652|Volver a Disfrutar|El Canto del Loco|2002|popes,es00|0
+2451648|Por Ti|El Canto del Loco|2002|popes,es00|0
+13235672|Eres un Canalla|El Canto del Loco|2000|popes,es00|0
+998241|Crash|El Canto del Loco|2002|popes,es00|0
+2451663|Te Recuerdo (Bonus Track)|El Canto del Loco|2002|popes,es00|0
+998374|Preguntas|El Canto del Loco|2002|popes,es00|0
+2824555962|Si tú no lo vuelves|Amaral y Chetes|2006|popes,es00|1
+3138142|Días de verano|Amaral|2005|popes,es00|1
+3376631|Sin ti no soy nada|Amaral|2001|popes,es00|1
+4488210052|No lo Entiendo|Amaral y Leiva|2026|popes,es20|1
+3085372761|Los Demonios del Fuego|Amaral|2024|popes,es20|1
+3376533|Moriría por vos|Amaral|2002|popes,es00|1
+3085372791|Hasta que la Música se Acabe|Amaral|2024|popes,es20|2
+3220361791|Cuando Suba La Marea|Amaral|2011|popes,es10|2
+3376835|El blues de la generación perdida|Amaral|2008|popes,es00|2
+3240263341|Lo Que Nos Mantiene Unidos|Amaral|2015|popes,es10|2
+3138143|Revolución|Amaral|2005|popes,es00|2
+3085372691|Ahí Estás|Amaral|2024|popes,es20|2
+3220361591|Hacia Lo Salvaje|Amaral|2011|popes,es10|2
+61877795|Resurrección|Amaral|2012|popes,es10|2
+3085372781|La Suerte|Amaral|2024|popes,es20|2
+3085372771|En el Centro de un Tornado|Amaral|2024|popes,es20|2
+3376824|Kamikaze|Amaral|2008|popes,es00|2
+3376738|Tardes|Amaral|1998|popes,es90|0
+3376633|Toda la noche en la calle|Amaral|2002|popes,es00|0
+3085372821|Pájaros|Amaral|2024|popes,es20|0
+4457476502|Eso que te Vuela la Cabeza|Amaral y Repion|2026|popes,es20|0
+3085372711|Rompehielos|Amaral|2024|popes,es20|0
+3138141|El universo sobre mí|Amaral|2005|popes,es00|1
+4488210602|Podría Haber Sido Yo|Amaral y Amanda Jara|2026|popes,es20|0
+3085372751|Dolce Vita|Amaral|2024|popes,es20|0
+3085372671|Libre|Amaral|2024|popes,es20|0
+3376749|Cómo hablar|Amaral|2000|popes,es00|0
+708373532|Mares Igual Que Tú|Amaral|2019|popes,es10|0
+3376636|Salir corriendo|Amaral|2002|popes,es00|0
+3085372681|Tal y Como Soy|Amaral|2024|popes,es20|0
+3085372811|La Unidad del Dolor|Amaral|2024|popes,es20|0
+3240263291|Llévame Muy Lejos|Amaral|2015|popes,es10|0
+3085372741|Viernes Santo|Amaral|2024|popes,es20|0
+4005572401|No Quiero Más Canciones Tristes|Amaral|2026|popes,es20|0
+3376828|Esta noche|Amaral|2008|popes,es00|0
+3138146|Esta madrugada|Amaral|2005|popes,es00|0
+492181922|Destino o casualidad|Melendi y Ha*Ash|2017|popes,rumba,es10|1
+61929986|Tu jardín con enanitos|Melendi|2012|popes,rumba,es10|1
+433127012|La promesa|Melendi|2014|popes,rumba,es10|1
+790390632|Tan Tonto Como Tú|Melendi|2019|popes,rumba,es10|1
+61929989|Cheque al portamor|Melendi|2012|popes,rumba,es10|1
+1524754742|El Único Habitante de tu Piel|Melendi y Carlos Rivera|2021|popes,rumba,es20|1
+3339455|Un violinista en tu tejado|Melendi|2008|popes,rumba,es00|2
+61929993|Autofotos|Melendi|2012|popes,rumba,es10|2
+790390622|Sin Remitente|Melendi|2019|popes,rumba,es10|2
+135891132|Desde Que Estamos Juntos|Melendi|2016|popes,rumba,es10|2
+790390662|La Chica Perfecta|Melendi|2019|popes,rumba,es10|2
+775580342|El Ciego|Melendi y Cali Y El Dandee|2019|popes,rumba,es10|2
+3339653|Caminando por la vida|Melendi|2006|popes,rumba,es00|1
+84898423|Tocado y hundido|Melendi|2014|popes,rumba,es10|2
+10202177|Barbie de extrarradio|Melendi|2010|popes,rumba,es10|2
+446771722|El Arrepentido|Melendi y Carlos Vives|2017|popes,rumba,es10|2
+3339457|Piratas del bar Caribe|Melendi|2008|popes,rumba,es00|2
+1524754792|La Electricidad|Melendi y Aitana|2021|popes,rumba,es20|2
+3850035621|Fecha de Caducidad|Melendi|2026|popes,rumba,es20|0
+135891138|Un Amor Tan Grande|Melendi|2016|popes,rumba,es10|0
+3931009261|Mentiras Arriesgadas|Melendi|2026|popes,rumba,es20|0
+1398025382|Saraluna|Melendi|2014|popes,rumba,es10|0
+460592292|Lo Que Nos Merecemos|Melendi|2018|popes,rumba,es10|0
+3339714|Con sólo una sonrisa|Melendi|2006|popes,rumba,es00|0
+1524754752|Por si las Moscas|Melendi y Guaynaa|2021|popes,rumba,es20|0
+433126842|Loco|Melendi|2006|popes,rumba,es00|0
+61929992|Aprendiz de caballero|Melendi|2012|popes,rumba,es10|0
+3339989|Carlota|Melendi|2005|popes,rumba,es00|0
+3919408451|No Me Des la Tabarra|Melendi|2026|popes,rumba,es20|0
 2582535042|Llegó la Navidad|Melendi|2023|navidad|0
-1440744552|La Boca Junta|Melendi y Mau y Ricky|2021|popes,rumba|0
-3931009241|La Única Puerta Abierta|Melendi|2026|popes,rumba|0
-61929988|Lágrimas desordenadas|Melendi|2012|popes,rumba|0
-3931009221|Veneno y Arena|Melendi|2026|popes,rumba|0
-460592322|Déjala Que Baile|Melendi, Alejandro Sanz y Arkano|2018|popes,rumba|0
-3339464|Curiosa la cara de tu padre|Melendi|2008|popes,rumba|0
-72089392|Dónde está el amor|Pablo Alboran y Jesse & Joy|2013|popes|1
-398773972|Saturno|Pablo Alboran|2017|popes|1
-361103291|Y, ¿Si Fuera Ella?|Pablo Alboran, David Bisbal y Antonio Carmona|2017|popes|1
-66693262|Quién|Pablo Alboran|2012|popes|1
-4450947431|Mis 36|Pablo Alboran|2026|popes|1
-4450947421|Por Fin|Pablo Alboran|2026|popes|1
-72089400|Solamente tú|Pablo Alboran|2010|popes|1
-4450947381|Hablemos De Amor|Pablo Alboran|2026|popes|2
-122818898|Se puede amar|Pablo Alboran|2016|popes|2
-4450947391|Está Permitido|Pablo Alboran|2026|popes|2
-4450947441|Planta 7|Pablo Alboran|2026|popes|2
-72089402|Perdóname|Pablo Alboran|2010|popes|2
-4450947611|Recuérdame|Pablo Alboran|2026|popes|2
-798485432|Tabú|Pablo Alboran y Ava Max|2019|popes|2
-4450947461|Te He Echado De Menos|Pablo Alboran|2026|popes|2
-4450947471|Si Hubieras Querido|Pablo Alboran|2026|popes|2
-109272130|Pasos de cero|Pablo Alboran|2014|popes|0
-4450947531|No Vaya A Ser|Pablo Alboran|2026|popes|2
-4450947511|Tanto|Pablo Alboran|2026|popes|0
-4450947481|Amigos|Pablo Alboran|2026|popes|0
-4450947401|Desencuentro|Pablo Alboran|2026|popes|0
-1517482552|Llueve sobre mojado|Pablo Alboran, Aitana y Alvaro De Luna|2021|popes|0
-4450947521|Si Quisieras|Pablo Alboran|2026|popes|0
-501789262|La llave|Pablo Alboran y Piso 21|2018|popes|0
-424688732|Tu refugio|Pablo Alboran|2017|popes|0
-4450947551|Prometo|Pablo Alboran|2026|popes|0
-4450947541|La Vida Que Nos Espera|Pablo Alboran|2026|popes|0
-1168269442|Que siempre sea verano|Pablo Alboran|2020|popes|0
-3367171981|KM0|Pablo Alboran|2025|popes|0
-3567616421|Me quedo|Pablo Alboran|2025|popes|0
-3843643651|Algo de mí|Pablo Alboran|2026|popes|0
-3275692451|CLICKBAIT|Pablo Alboran|2025|popes|0
-103468178|Inséparables|Pablo Alboran y ZAZ|2015|popes|0
-63460906|Dígale|David Bisbal|2002|popes|1
-2192575|Esta Ausencia|David Bisbal|2004|popes|1
-412567642|Si No Te Hubieras Ido|David Bisbal y Juan Luis Guerra 4.40|2017|popes|1
-1110327|Ave María|David Bisbal|2002|popes,fiesta|1
-2192572|Bulería|David Bisbal|2004|popes,fiesta|1
-1110333|Lloraré Las Penas|David Bisbal|2002|popes|1
-470745192|A Partir De Hoy|David Bisbal y Sebastián Yatra|2018|popes|2
+1440744552|La Boca Junta|Melendi y Mau y Ricky|2021|popes,rumba,es20|0
+3931009241|La Única Puerta Abierta|Melendi|2026|popes,rumba,es20|0
+61929988|Lágrimas desordenadas|Melendi|2012|popes,rumba,es10|0
+3931009221|Veneno y Arena|Melendi|2026|popes,rumba,es20|0
+460592322|Déjala Que Baile|Melendi, Alejandro Sanz y Arkano|2018|popes,rumba,es10|0
+3339464|Curiosa la cara de tu padre|Melendi|2008|popes,rumba,es00|0
+72089392|Dónde está el amor|Pablo Alboran y Jesse & Joy|2013|popes,cantau,es10|1
+398773972|Saturno|Pablo Alboran|2017|popes,cantau,es10|1
+361103291|Y, ¿Si Fuera Ella?|Pablo Alboran, David Bisbal y Antonio Carmona|2017|popes,cantau,es10|1
+66693262|Quién|Pablo Alboran|2012|popes,cantau,es10|1
+4450947431|Mis 36|Pablo Alboran|2026|popes,cantau,es20|1
+4450947421|Por Fin|Pablo Alboran|2026|popes,cantau,es20|1
+72089400|Solamente tú|Pablo Alboran|2010|popes,cantau,es10|1
+4450947381|Hablemos De Amor|Pablo Alboran|2026|popes,cantau,es20|2
+122818898|Se puede amar|Pablo Alboran|2016|popes,cantau,es10|2
+4450947391|Está Permitido|Pablo Alboran|2026|popes,cantau,es20|2
+4450947441|Planta 7|Pablo Alboran|2026|popes,cantau,es20|2
+72089402|Perdóname|Pablo Alboran|2010|popes,cantau,es10|2
+4450947611|Recuérdame|Pablo Alboran|2026|popes,cantau,es20|2
+798485432|Tabú|Pablo Alboran y Ava Max|2019|popes,cantau,es10|2
+4450947461|Te He Echado De Menos|Pablo Alboran|2026|popes,cantau,es20|2
+4450947471|Si Hubieras Querido|Pablo Alboran|2026|popes,cantau,es20|2
+109272130|Pasos de cero|Pablo Alboran|2014|popes,cantau,es10|0
+4450947531|No Vaya A Ser|Pablo Alboran|2026|popes,cantau,es20|2
+4450947511|Tanto|Pablo Alboran|2026|popes,cantau,es20|0
+4450947481|Amigos|Pablo Alboran|2026|popes,cantau,es20|0
+4450947401|Desencuentro|Pablo Alboran|2026|popes,cantau,es20|0
+1517482552|Llueve sobre mojado|Pablo Alboran, Aitana y Alvaro De Luna|2021|popes,cantau,es20|0
+4450947521|Si Quisieras|Pablo Alboran|2026|popes,cantau,es20|0
+501789262|La llave|Pablo Alboran y Piso 21|2018|popes,cantau,es10|0
+424688732|Tu refugio|Pablo Alboran|2017|popes,cantau,es10|0
+4450947551|Prometo|Pablo Alboran|2026|popes,cantau,es20|0
+4450947541|La Vida Que Nos Espera|Pablo Alboran|2026|popes,cantau,es20|0
+1168269442|Que siempre sea verano|Pablo Alboran|2020|popes,cantau,es20|0
+3367171981|KM0|Pablo Alboran|2025|popes,cantau,es20|0
+3567616421|Me quedo|Pablo Alboran|2025|popes,cantau,es20|0
+3843643651|Algo de mí|Pablo Alboran|2026|popes,cantau,es20|0
+3275692451|CLICKBAIT|Pablo Alboran|2025|popes,cantau,es20|0
+103468178|Inséparables|Pablo Alboran y ZAZ|2015|popes,cantau,es10|0
+63460906|Dígale|David Bisbal|2002|popes,ot,es00|1
+2192575|Esta Ausencia|David Bisbal|2004|popes,ot,es00|1
+412567642|Si No Te Hubieras Ido|David Bisbal y Juan Luis Guerra 4.40|2017|popes,ot,es10|1
+1110327|Ave María|David Bisbal|2002|popes,fiesta,ot,es00|1
+2192572|Bulería|David Bisbal|2004|popes,fiesta,ot,es00|1
+1110333|Lloraré Las Penas|David Bisbal|2002|popes,ot,es00|1
+470745192|A Partir De Hoy|David Bisbal y Sebastián Yatra|2018|popes,ot,es10|2
 3080707411|Todo Es Posible En Navidad|David Bisbal|2024|navidad|2
-4287015|Esclavo De Sus Besos|David Bisbal|2009|popes|2
-2320966975|Ay, Ay, Ay|David Bisbal|2023|popes|2
-704691102|Bésame|David Bisbal y Juan Magán|2019|popes|2
-3960988021|Vivir Así Es Morir De Amor|David Bisbal|2026|popes|2
+4287015|Esclavo De Sus Besos|David Bisbal|2009|popes,ot,es00|2
+2320966975|Ay, Ay, Ay|David Bisbal|2023|popes,ot,es20|2
+704691102|Bésame|David Bisbal y Juan Magán|2019|popes,ot,es10|2
+3960988021|Vivir Así Es Morir De Amor|David Bisbal|2026|popes,ot,es20|2
 3080707481|El Burrito Sabanero|David Bisbal|2024|navidad|2
 3630250112|Navidad Sin Ti|David Bisbal|2025|navidad|2
-1721542307|Se Nos Rompió El Amor|David Bisbal|2022|popes|2
+1721542307|Se Nos Rompió El Amor|David Bisbal|2022|popes,ot,es20|2
 3080707421|Navidad Junto A Ti|David Bisbal|2024|navidad|2
-79083710|Diez Mil Maneras|David Bisbal|2013|popes|0
-118188160|Me Enamoré De Ti|David Bisbal|2016|popes|2
+79083710|Diez Mil Maneras|David Bisbal|2013|popes,ot,es10|0
+118188160|Me Enamoré De Ti|David Bisbal|2016|popes,ot,es10|2
 3080707441|Te Deseo Muy Felices Fiestas (Have Yourself A Merry Little Christmas)|David Bisbal|2024|navidad|0
 3080707471|Jingle Bell Rock|David Bisbal|2024|navidad|0
-4304786882|Abrázame Muy Fuerte|David Bisbal|2026|popes|0
+4304786882|Abrázame Muy Fuerte|David Bisbal|2026|popes,ot,es20|0
 3080707431|Blanca Navidad (White Christmas)|David Bisbal|2024|navidad|0
-3080707461|Siempre Te Recordaré (Always On My Mind)|David Bisbal|2024|popes|0
-1110335|Quiero Perderme En Tu Cuerpo|David Bisbal|2002|popes|0
+3080707461|Siempre Te Recordaré (Always On My Mind)|David Bisbal|2024|popes,ot,es20|0
+1110335|Quiero Perderme En Tu Cuerpo|David Bisbal|2002|popes,ot,es00|0
 3080707491|The Christmas Song (Merry Christmas To You)|David Bisbal|2024|navidad|0
-916172752|Si Tú La Quieres|David Bisbal y Aitana|2020|popes|0
-1155925452|Tears Of Gold|David Bisbal y Carrie Underwood|2020|popes|0
+916172752|Si Tú La Quieres|David Bisbal y Aitana|2020|popes,ot,es20|0
+1155925452|Tears Of Gold|David Bisbal y Carrie Underwood|2020|popes,ot,es20|0
 3080707451|Los Peces En El Río|David Bisbal|2024|navidad|0
-7725295|Te Miro A Ti|David Bisbal y Miley Cyrus|2010|popes|0
-4304786832|Adoro|David Bisbal|2026|popes|0
-4304786892|Qué Sabe Nadie|David Bisbal|2026|popes|0
-63460910|Me Derrumbo|David Bisbal|2004|popes|0
-4304786852|Frente A Frente|David Bisbal|2026|popes|0
-2144365017|Ajedrez|David Bisbal|2022|popes|0
-3080707501|Santa La Noche|David Bisbal|2024|popes|0
-137200556|Lo Tenga O No|David Bisbal|2016|popes|0
-3682527242|VILLA & ZIKO|Estopa|2025|popes,rumba|1
-849839|Paseo|Estopa|2005|popes,rumba|1
-861115|Vino Tinto|Estopa|2001|popes,rumba|1
-9943121|Como Camarón|Estopa|1999|popes,rumba|1
-9943114|Tu Calorro|Estopa|1999|popes,rumba|1
-9943117|Tan Solo|Estopa|1999|popes,rumba|1
-613651|Estrella Fugaz|Estopa|2004|popes,rumba|2
-614811|Pastillas de Freno|Estopa|2004|popes,rumba|2
-614805|Tanta Tinta Tonta|Estopa|2004|popes,rumba|2
-613614|Tragicomedia|Estopa|2004|popes,rumba|2
-9943115|Por la Raja de Tu Falda|Estopa|1999|popes,rumba|2
-613609|Fuente de Energia|Estopa|2004|popes,rumba|2
-9943123|Estopa|Estopa|1999|popes,rumba|2
-1655179982|Camiseta de Rokanrol|Estopa y Fito y Fitipaldis|2021|popes,rumba|2
-614800|Penas Con Rumba|Estopa|2004|popes,rumba|2
-613616|Cuando Cae la Luna|Estopa|2004|popes,rumba|2
-9943116|Me Falta el Aliento|Estopa|1999|popes,rumba|2
-614801|Corazón Aerodinámico|Estopa|2004|popes,rumba|2
-630319|Ya No Me Acuerdo|Estopa|2004|popes,rumba|0
-4763439|El Run Run|Estopa y Rosario|2009|popes,rumba|0
-9943125|Bossanova|Estopa|1999|popes,rumba|0
-2677975212|El Día Que Tú Te Marches|Estopa|2023|popes,rumba|0
-4350898332|Andar|Estopa|2026|popes,rumba|0
-4350898302|Sentir diferente|Estopa|2026|popes,rumba|0
-4350898352|Miriam|Estopa|2026|popes,rumba|0
-4350898312|Me irrito|Estopa|2026|popes,rumba|0
-849823|Monstruos|Estopa|2005|popes,rumba|0
-1017127|Mi Primera Cana|Estopa|2001|popes,rumba|0
-849814|Lunes|Estopa|2005|popes,rumba|0
-2677975222|Ké Más Nos Da|Estopa|2023|popes,rumba|0
-9943124|Cacho a Cacho|Estopa|1999|popes,rumba|0
-682507312|Fuego|Estopa|2019|popes,rumba|0
-4324440742|Bicho raro|Estopa|2026|popes,rumba|0
-124991586|Pastillas para Dormir|Estopa|2015|popes,rumba|0
-124991584|Cuando Amanece|Estopa|2007|popes,rumba|0
-124991600|Demonios|Estopa|2001|popes,rumba|0
-778626|Como pollo sin cabeza|Fito & Fitipaldis|2006|popes|1
-778608|Por la boca vive el pez|Fito & Fitipaldis|2006|popes|1
-3864863|Las nubes de tu pelo|Fito & Fitipaldis|2003|popes|1
-778615|Me equivocaría otra vez|Fito & Fitipaldis|2006|popes|1
-3864859|Corazón oxidado|Fito & Fitipaldis|2003|popes|1
-3864854|La casa por el tejado|Fito & Fitipaldis|2003|popes|1
-3864858|Soldadito marinero|Fito & Fitipaldis|2003|popes|1
-3539198421|Como un ataúd|Fito & Fitipaldis|2025|popes|2
-1483134042|Las palabras arden|Fito & Fitipaldis|2021|popes|2
-3872199|Ni negro ni blanco|Fito & Fitipaldis y Robe|2001|popes|2
-88210131|Lo que sobra de mí|Fito & Fitipaldis|2014|popes|2
-1483134002|Cada vez cadáver|Fito & Fitipaldis|2021|popes|2
-778668|Acabo de llegar|Fito & Fitipaldis|2006|popes|2
-757198|Barra americana|Fito & Fitipaldis|1998|popes|0
-408992562|Entre dos mares|Fito & Fitipaldis|2017|popes|0
-778696|Abrazado a la tristeza|Fito & Fitipaldis|2006|popes|2
-3872197|Cerca de las vías|Fito & Fitipaldis|2001|popes|2
-4116675|Viene y va|Fito & Fitipaldis y Andrés Calamaro|2008|popes|0
-757190|Trozos de cristal|Fito & Fitipaldis y Robe|1998|popes|0
-7841652|Me acordé de ti|Fito & Fitipaldis|2009|popes|0
-13558002|Catorce vidas son dos gatos|Fito & Fitipaldis|2009|popes|0
-757203|Mirando al cielo|Fito & Fitipaldis|1998|popes|0
-88210129|Entre la espada y la pared|Fito & Fitipaldis|2014|popes|0
-757209|Quiero beber hasta perder el control|Fito & Fitipaldis|1998|popes|0
-1463694922|Cielo hermético|Fito & Fitipaldis|2021|popes|0
-757183|Rojitas las orejas|Fito & Fitipaldis|1998|popes|0
-3539198321|Los cuervos se lo pasan bien|Fito & Fitipaldis|2025|popes|0
-3872198|A la luna se le ve el ombligo|Fito & Fitipaldis|2001|popes|0
-3864856|Feo|Fito & Fitipaldis|2003|popes|0
-3864861|Nada que decir|Fito & Fitipaldis|2003|popes|0
-778633|Sobra la luz|Fito & Fitipaldis|2006|popes|0
-13557999|Antes de que cuente diez|Fito & Fitipaldis|2009|popes|1
-3864855|Un buen castigo|Fito & Fitipaldis|2003|popes|0
-3539198661|Mentira y verdad|Fito & Fitipaldis|2025|popes|0
-1483134092|Transporte|Fito & Fitipaldis|2021|popes|0
-88210139|El vencido|Fito & Fitipaldis|2014|popes|0
-3036157791|Carpe Diem|Dani Martin|2024|popes|1
-3036157761|El Último Día de Nuestras Vidas|Dani Martin|2024|popes|1
-3036157771|Me Vuelves Puto Loco|Dani Martin|2024|popes|1
-3036157781|Novedades Viernes|Dani Martin|2024|popes|1
-70524672|Cero|Dani Martin|2013|popes|1
-70524677|Caminar|Dani Martin|2013|popes|1
-3713448422|La Suerte de Mi Vida|Dani Martin|2025|popes|0
-3713448092|Puede Ser|Dani Martin|2025|popes|0
-910302732|Portales|Dani Martin|2019|popes|2
-4426346661|Puta Vida|Dani Martin|2026|popes|2
-2659805962|Ester Expósito|Dani Martin|2024|popes|2
-132625532|París|Dani Martin|2016|popes|2
-4467812732|Papá|Dani Martin|2026|popes|2
-1531889472|No, No Vuelve|Dani Martin|2021|popes|0
-912162852|Los Huesos|Dani Martin y Juanes|2019|popes|2
-70524673|Emocional|Dani Martin|2013|popes|2
-7453342|Mi Lamento|Dani Martin|2010|popes|2
-1531889372|Volverá|Dani Martin|2021|popes|2
-3599169862|Veinticinco|Dani Martin|2025|popes|0
-353555761|Que Se Mueran de Envidia|Dani Martin y Carla Morrison|2017|popes|0
-910302802|Avioncito de Papel|Dani Martin y Camilo|2019|popes|0
-3036157851|El Silencio|Dani Martin|2024|popes|0
-7453340|16 Añitos|Dani Martin|2010|popes|0
-70524676|Mi Teatro|Dani Martin|2013|popes|0
-3036157811|Malasaña|Dani Martin|2024|popes|0
-3036157831|Frank|Dani Martin|2024|popes|0
-1531889382|Son Sueños|Dani Martin|2021|popes|0
-132625528|Los Charcos|Dani Martin|2016|popes|0
-910302752|Cómo Me Gustaría Contarte|Dani Martin|2019|popes|0
-3036157821|Burning Man|Dani Martin|2024|popes|0
-132625540|Dibujas|Dani Martin|2016|popes|0
-3713448052|Tal Como Eres|Dani Martin|2025|popes|0
-3713448042|Besos|Dani Martin|2025|popes|0
-483232622|Dieciocho|Dani Martin|2018|popes|0
-1531889432|Peter Pan|Dani Martin|2021|popes|0
-7453341|Mira la Vida|Dani Martin|2010|popes|0
-125968101|Como Yo Te Amé|David Bustamante|2016|popes|0
-891170572|Dímelo (I Need To Know)|David Bustamante y David Bisbal|2017|popes|0
-125968087|La Puerta|David Bustamante y Alejandro Fernández|2016|popes|2
-125968091|Corazón, Corazón|David Bustamante|2016|popes|0
-1115837|Con Otro Amor|David Bustamante|2005|popes|0
-1115836|Devuelveme La Vida|David Bustamante|2005|popes|2
-84841555|Feliz|David Bustamante|2014|popes|2
-7297159|Mi Consentida|David Bustamante|2007|popes|0
-7297156|Cobarde|David Bustamante|2007|popes|0
-84841563|Vuelvo A Equivocarme|David Bustamante|2014|popes|0
-1163471|Hoy Tengo Ganas De Ti|David Bustamante|2006|popes|0
-619604372|Desde Que Te Vi|David Bustamante y Ana Guerra|2018|popes|0
-84841565|Vivir|David Bustamante|2014|popes|0
-3716732032|Sé|David Bustamante|2025|popes|0
-979528|Absurda Cenicienta (Shortcut To Heaven)|Chenoa|2007|popes|2
+7725295|Te Miro A Ti|David Bisbal y Miley Cyrus|2010|popes,ot,es10|0
+4304786832|Adoro|David Bisbal|2026|popes,ot,es20|0
+4304786892|Qué Sabe Nadie|David Bisbal|2026|popes,ot,es20|0
+63460910|Me Derrumbo|David Bisbal|2004|popes,ot,es00|0
+4304786852|Frente A Frente|David Bisbal|2026|popes,ot,es20|0
+2144365017|Ajedrez|David Bisbal|2022|popes,ot,es20|0
+3080707501|Santa La Noche|David Bisbal|2024|popes,ot,es20|0
+137200556|Lo Tenga O No|David Bisbal|2016|popes,ot,es10|0
+3682527242|VILLA & ZIKO|Estopa|2025|popes,rumba,es20|1
+849839|Paseo|Estopa|2005|popes,rumba,es00|1
+861115|Vino Tinto|Estopa|2001|popes,rumba,es00|1
+9943121|Como Camarón|Estopa|1999|popes,rumba,es90|1
+9943114|Tu Calorro|Estopa|1999|popes,rumba,es90|1
+9943117|Tan Solo|Estopa|1999|popes,rumba,es90|1
+613651|Estrella Fugaz|Estopa|2004|popes,rumba,es00|2
+614811|Pastillas de Freno|Estopa|2004|popes,rumba,es00|2
+614805|Tanta Tinta Tonta|Estopa|2004|popes,rumba,es00|2
+613614|Tragicomedia|Estopa|2004|popes,rumba,es00|2
+9943115|Por la Raja de Tu Falda|Estopa|1999|popes,rumba,es90|2
+613609|Fuente de Energia|Estopa|2004|popes,rumba,es00|2
+9943123|Estopa|Estopa|1999|popes,rumba,es90|2
+1655179982|Camiseta de Rokanrol|Estopa y Fito y Fitipaldis|2021|popes,rumba,es20|2
+614800|Penas Con Rumba|Estopa|2004|popes,rumba,es00|2
+613616|Cuando Cae la Luna|Estopa|2004|popes,rumba,es00|2
+9943116|Me Falta el Aliento|Estopa|1999|popes,rumba,es90|2
+614801|Corazón Aerodinámico|Estopa|2004|popes,rumba,es00|2
+630319|Ya No Me Acuerdo|Estopa|2004|popes,rumba,es00|0
+4763439|El Run Run|Estopa y Rosario|2009|popes,rumba,es00|0
+9943125|Bossanova|Estopa|1999|popes,rumba,es90|0
+2677975212|El Día Que Tú Te Marches|Estopa|2023|popes,rumba,es20|0
+4350898332|Andar|Estopa|2026|popes,rumba,es20|0
+4350898302|Sentir diferente|Estopa|2026|popes,rumba,es20|0
+4350898352|Miriam|Estopa|2026|popes,rumba,es20|0
+4350898312|Me irrito|Estopa|2026|popes,rumba,es20|0
+849823|Monstruos|Estopa|2005|popes,rumba,es00|0
+1017127|Mi Primera Cana|Estopa|2001|popes,rumba,es00|0
+849814|Lunes|Estopa|2005|popes,rumba,es00|0
+2677975222|Ké Más Nos Da|Estopa|2023|popes,rumba,es20|0
+9943124|Cacho a Cacho|Estopa|1999|popes,rumba,es90|0
+682507312|Fuego|Estopa|2019|popes,rumba,es10|0
+4324440742|Bicho raro|Estopa|2026|popes,rumba,es20|0
+124991586|Pastillas para Dormir|Estopa|2015|popes,rumba,es10|0
+124991584|Cuando Amanece|Estopa|2007|popes,rumba,es00|0
+124991600|Demonios|Estopa|2001|popes,rumba,es00|0
+778626|Como pollo sin cabeza|Fito & Fitipaldis|2006|popes,es00|1
+778608|Por la boca vive el pez|Fito & Fitipaldis|2006|popes,es00|1
+3864863|Las nubes de tu pelo|Fito & Fitipaldis|2003|popes,es00|1
+778615|Me equivocaría otra vez|Fito & Fitipaldis|2006|popes,es00|1
+3864859|Corazón oxidado|Fito & Fitipaldis|2003|popes,es00|1
+3864854|La casa por el tejado|Fito & Fitipaldis|2003|popes,es00|1
+3864858|Soldadito marinero|Fito & Fitipaldis|2003|popes,es00|1
+3539198421|Como un ataúd|Fito & Fitipaldis|2025|popes,es20|2
+1483134042|Las palabras arden|Fito & Fitipaldis|2021|popes,es20|2
+3872199|Ni negro ni blanco|Fito & Fitipaldis y Robe|2001|popes,es00|2
+88210131|Lo que sobra de mí|Fito & Fitipaldis|2014|popes,es10|2
+1483134002|Cada vez cadáver|Fito & Fitipaldis|2021|popes,es20|2
+778668|Acabo de llegar|Fito & Fitipaldis|2006|popes,es00|2
+757198|Barra americana|Fito & Fitipaldis|1998|popes,es90|0
+408992562|Entre dos mares|Fito & Fitipaldis|2017|popes,es10|0
+778696|Abrazado a la tristeza|Fito & Fitipaldis|2006|popes,es00|2
+3872197|Cerca de las vías|Fito & Fitipaldis|2001|popes,es00|2
+4116675|Viene y va|Fito & Fitipaldis y Andrés Calamaro|2008|popes,es00|0
+757190|Trozos de cristal|Fito & Fitipaldis y Robe|1998|popes,es90|0
+7841652|Me acordé de ti|Fito & Fitipaldis|2009|popes,es00|0
+13558002|Catorce vidas son dos gatos|Fito & Fitipaldis|2009|popes,es00|0
+757203|Mirando al cielo|Fito & Fitipaldis|1998|popes,es90|0
+88210129|Entre la espada y la pared|Fito & Fitipaldis|2014|popes,es10|0
+757209|Quiero beber hasta perder el control|Fito & Fitipaldis|1998|popes,es90|0
+1463694922|Cielo hermético|Fito & Fitipaldis|2021|popes,es20|0
+757183|Rojitas las orejas|Fito & Fitipaldis|1998|popes,es90|0
+3539198321|Los cuervos se lo pasan bien|Fito & Fitipaldis|2025|popes,es20|0
+3872198|A la luna se le ve el ombligo|Fito & Fitipaldis|2001|popes,es00|0
+3864856|Feo|Fito & Fitipaldis|2003|popes,es00|0
+3864861|Nada que decir|Fito & Fitipaldis|2003|popes,es00|0
+778633|Sobra la luz|Fito & Fitipaldis|2006|popes,es00|0
+13557999|Antes de que cuente diez|Fito & Fitipaldis|2009|popes,es00|1
+3864855|Un buen castigo|Fito & Fitipaldis|2003|popes,es00|0
+3539198661|Mentira y verdad|Fito & Fitipaldis|2025|popes,es20|0
+1483134092|Transporte|Fito & Fitipaldis|2021|popes,es20|0
+88210139|El vencido|Fito & Fitipaldis|2014|popes,es10|0
+3036157791|Carpe Diem|Dani Martin|2024|popes,es20|1
+3036157761|El Último Día de Nuestras Vidas|Dani Martin|2024|popes,es20|1
+3036157771|Me Vuelves Puto Loco|Dani Martin|2024|popes,es20|1
+3036157781|Novedades Viernes|Dani Martin|2024|popes,es20|1
+70524672|Cero|Dani Martin|2013|popes,es10|1
+70524677|Caminar|Dani Martin|2013|popes,es10|1
+3713448422|La Suerte de Mi Vida|Dani Martin|2025|popes,es20|0
+3713448092|Puede Ser|Dani Martin|2025|popes,es20|0
+910302732|Portales|Dani Martin|2019|popes,es10|2
+4426346661|Puta Vida|Dani Martin|2026|popes,es20|2
+2659805962|Ester Expósito|Dani Martin|2024|popes,es20|2
+132625532|París|Dani Martin|2016|popes,es10|2
+4467812732|Papá|Dani Martin|2026|popes,es20|2
+1531889472|No, No Vuelve|Dani Martin|2021|popes,es20|0
+912162852|Los Huesos|Dani Martin y Juanes|2019|popes,es10|2
+70524673|Emocional|Dani Martin|2013|popes,es10|2
+7453342|Mi Lamento|Dani Martin|2010|popes,es10|2
+1531889372|Volverá|Dani Martin|2021|popes,es20|2
+3599169862|Veinticinco|Dani Martin|2025|popes,es20|0
+353555761|Que Se Mueran de Envidia|Dani Martin y Carla Morrison|2017|popes,es10|0
+910302802|Avioncito de Papel|Dani Martin y Camilo|2019|popes,es10|0
+3036157851|El Silencio|Dani Martin|2024|popes,es20|0
+7453340|16 Añitos|Dani Martin|2010|popes,es10|0
+70524676|Mi Teatro|Dani Martin|2013|popes,es10|0
+3036157811|Malasaña|Dani Martin|2024|popes,es20|0
+3036157831|Frank|Dani Martin|2024|popes,es20|0
+1531889382|Son Sueños|Dani Martin|2021|popes,es20|0
+132625528|Los Charcos|Dani Martin|2016|popes,es10|0
+910302752|Cómo Me Gustaría Contarte|Dani Martin|2019|popes,es10|0
+3036157821|Burning Man|Dani Martin|2024|popes,es20|0
+132625540|Dibujas|Dani Martin|2016|popes,es10|0
+3713448052|Tal Como Eres|Dani Martin|2025|popes,es20|0
+3713448042|Besos|Dani Martin|2025|popes,es20|0
+483232622|Dieciocho|Dani Martin|2018|popes,es10|0
+1531889432|Peter Pan|Dani Martin|2021|popes,es20|0
+7453341|Mira la Vida|Dani Martin|2010|popes,es10|0
+125968101|Como Yo Te Amé|David Bustamante|2016|popes,ot,es10|1
+891170572|Dímelo (I Need To Know)|David Bustamante y David Bisbal|2017|popes,ot,es10|1
+125968087|La Puerta|David Bustamante y Alejandro Fernández|2016|popes,ot,es10|1
+125968091|Corazón, Corazón|David Bustamante|2016|popes,ot,es10|1
+1115837|Con Otro Amor|David Bustamante|2005|popes,ot,es00|1
+1115836|Devuelveme La Vida|David Bustamante|2005|popes,ot,es00|1
+84841555|Feliz|David Bustamante|2014|popes,ot,es10|2
+7297159|Mi Consentida|David Bustamante|2007|popes,ot,es00|0
+7297156|Cobarde|David Bustamante|2007|popes,ot,es00|0
+84841563|Vuelvo A Equivocarme|David Bustamante|2014|popes,ot,es10|2
+1163471|Hoy Tengo Ganas De Ti|David Bustamante|2006|popes,ot,es00|2
+619604372|Desde Que Te Vi|David Bustamante y Ana Guerra|2018|popes,ot,es10|2
+84841565|Vivir|David Bustamante|2014|popes,ot,es10|2
+3716732032|Sé|David Bustamante|2025|popes,ot,es20|2
+979528|Absurda Cenicienta (Shortcut To Heaven)|Chenoa|2007|popes,ot,es00|1
 4362221301|Navidad si tú estás|Chenoa y EDER|2026|navidad|2
-1145755482|Volverte A Ver|Chenoa|2008|popes|2
-979526|Todo Irá Bien|Chenoa|2007|popes|2
-119838972|Soy Humana|Chenoa|2016|popes|0
-13239376|Soy lo Que Me Das|Chenoa|2003|popes|2
-1145755432|Cuando Tú Vas|Chenoa|2002|popes|2
-3074030621|La Línea del Tiempo|Chenoa|2024|popes|0
-4274677|Buenas Noticias|Chenoa|2009|popes|0
-1985610847|Escondidos|Chenoa y David Bisbal|2017|popes|0
-13239469|En Tu Cruz Me Clavaste|Chenoa|2003|popes|0
-619672442|A Mi Manera|Chenoa|2019|popes|0
-1985610797|La Bella Y La Bestia|Chenoa y David Bisbal|2002|popes|0
-121208948|Rutinas (Little Miss Hypocrite)|Chenoa|2005|popes|0
-891170472|Stop (You'd Better Stop)|Chenoa y Veronica|2017|popes|0
-36078111|Yo No Soy Esa|Rosa López|2012|popes|2
-110952726|Uno X Uno|Manuel Carrasco|2015|popes|2
-2526331931|Salitre|Manuel Carrasco y Camilo|2023|popes|2
-2337111935|Hasta Por La Mañana|Manuel Carrasco y Morat|2023|popes|2
-598225512|Qué Bonito Es Querer|Manuel Carrasco|2018|popes|2
+1145755482|Volverte A Ver|Chenoa|2008|popes,ot,es00|1
+979526|Todo Irá Bien|Chenoa|2007|popes,ot,es00|1
+119838972|Soy Humana|Chenoa|2016|popes,ot,es10|1
+13239376|Soy lo Que Me Das|Chenoa|2003|popes,ot,es00|1
+1145755432|Cuando Tú Vas|Chenoa|2002|popes,ot,es00|2
+3074030621|La Línea del Tiempo|Chenoa|2024|popes,ot,es20|0
+4274677|Buenas Noticias|Chenoa|2009|popes,ot,es00|2
+1985610847|Escondidos|Chenoa y David Bisbal|2017|popes,ot,es10|2
+13239469|En Tu Cruz Me Clavaste|Chenoa|2003|popes,ot,es00|2
+619672442|A Mi Manera|Chenoa|2019|popes,ot,es10|2
+1985610797|La Bella Y La Bestia|Chenoa y David Bisbal|2002|popes,ot,es00|2
+121208948|Rutinas (Little Miss Hypocrite)|Chenoa|2005|popes,ot,es00|2
+891170472|Stop (You'd Better Stop)|Chenoa y Veronica|2017|popes,ot,es10|0
+36078111|Yo No Soy Esa|Rosa López|2012|popes,ot,es10|2
+110952726|Uno X Uno|Manuel Carrasco|2015|popes,cantau,es10|1
+2526331931|Salitre|Manuel Carrasco y Camilo|2023|popes,cantau,es20|1
+2337111935|Hasta Por La Mañana|Manuel Carrasco y Morat|2023|popes,cantau,es20|1
+598225512|Qué Bonito Es Querer|Manuel Carrasco|2018|popes,cantau,es10|1
 1136553882|Llegó Navidad|Manuel Carrasco|2020|navidad|2
-4037193521|Cambiar|Manuel Carrasco y LA PUCCI|2026|popes|2
-4037193491|Gente Corriente|Manuel Carrasco y Juanes|2026|popes|2
-598225442|Déjame Ser|Manuel Carrasco|2018|popes|0
-4255224|Que Nadie|Manuel Carrasco y Malu|2009|popes|0
-3465317991|Museo Del Prado|Manuel Carrasco|2025|popes|0
-71561215|Y Ahora|Manuel Carrasco|2013|popes|0
-858221802|Dispara Lentamente|Manuel Carrasco y Mon Laferte|2020|popes|0
-62402427|Mujer De Las Mil Batallas|Manuel Carrasco|2012|popes|0
-6717892|Porque...|Manuel Carrasco|2008|popes|0
-1644456852|FUE|Manuel Carrasco|2022|popes|0
-110952720|Bailar El Viento|Manuel Carrasco|2015|popes|0
-570887|Princesas|Pereza|2005|popes|1
-13359542|Lady Madrid|Pereza|2009|popes,fiesta|1
-13359544|Amelie|Pereza|2009|popes|2
-13359541|Violento Amor|Pereza|2009|popes|0
-987886|Estrella Polar|Pereza y Juan Aguirre|2004|popes|2
-13359548|Champagne|Pereza|2009|popes|2
-571021|Todo|Pereza|2005|popes|1
-13359545|Pirata|Pereza|2009|popes|0
-570901|Lo Que Tengo Yo Adentro|Pereza|2005|popes|0
-570931|Que Alegria Mas Tonta|Pereza|2005|popes|0
-987833|Pienso en Aquella Tarde|Pereza|2002|popes|0
-570909|Como Lo Tienes Tu|Pereza|2005|popes|0
-570894|Animales|Pereza|2005|popes|0
-570917|Niña de Papa|Pereza|2005|popes|0
-987888|Por Mi Tripa|Pereza|2004|popes|0
-987882|Aproximación|Pereza|2004|popes|0
-3200265481|El Polvo de los Días Raros|Leiva|2024|popes,indiees|2
-3081523531|Bajo Presión|Leiva|2024|popes,indiees|2
-1509813502|Peligrosamente Dark|Leiva y Silvana Estrada|2020|popes,indiees|2
-16271441|Eme|Leiva|2011|popes,indiees|0
-73993610|Polvora|Leiva|2013|popes,indiees|2
-904553672|Mi Pequeño Chernóbil|Leiva|2020|popes,indiees|2
-2580583272|Sashimi|Leiva|2023|popes,indiees|2
-635663182|Como Si Fueras a Morir Mañana|Leiva|2018|popes,indiees|0
-3250905971|Cuarenta Mil|Leiva|2024|popes,indiees|0
-1509813412|Iceberg|Leiva y Fer Casillas|2021|popes,indiees|0
-635663172|En el Espacio|Leiva|2018|popes,indiees|0
-72545070|Terriblemente Cruel|Leiva|2013|popes,indiees|0
-2705686902|La Mordida del Gran Pitbull Cruz|Leiva y El David Aguilar|2024|popes,indiees|0
-1509813422|Flecha|Leiva y Elsa y Elmar|2021|popes,indiees|0
-635663202|Godzilla|Leiva, Bunbury y Ximena Sariñana|2018|popes,indiees|0
-2506211971|OK|Leiva y No te va Gustar|2023|popes,indiees|0
-438648322|Pan y mantequilla|Efecto Pasillo|2012|popes|2
-361265071|Carita de buena|Efecto Pasillo|2017|popes|2
-439713942|Cuando me siento bien|Efecto Pasillo|2015|popes|2
-1509257102|Universo|Efecto Pasillo|2021|popes|2
-3663102032|Buen Café|Efecto Pasillo|2025|popes|2
-2477799541|Escalera de colores|Efecto Pasillo y Rosana|2023|popes|2
-438648342|No importa que llueva|Efecto Pasillo|2012|popes|2
-1137275042|Libre|Efecto Pasillo y El Vega Life|2020|popes|0
-4073824721|No se está tan mal|Efecto Pasillo|2026|popes|0
-3066393|El Secreto de las Tortugas|Maldita Nerea|2007|popes|2
-10697627|En el Mundo Genial de las Cosas Que Dices|Maldita Nerea|2011|popes|2
-61329985|Hecho Con Tus Sueños 2012|Maldita Nerea|2012|popes|2
-547048382|A Quien Quiera Escuchar|Maldita Nerea y Ana Mena|2018|popes|0
-396129842|Bailarina|Maldita Nerea|2017|popes|2
-85921075|Perdona Si Te Llamo Amor|Maldita Nerea|2014|popes|2
-10697624|¿No Podiamos Ser Agua?|Maldita Nerea|2011|popes|2
-396129912|Calcetines|Maldita Nerea|2017|popes|0
-85921077|No Pide Tanto, Idiota|Maldita Nerea|2014|popes|0
-396129882|Me Pesan las Alas|Maldita Nerea|2017|popes|0
-62083250|La Respuesta No Es la Huida|Maldita Nerea|2012|popes|0
-850907712|Un Planeta Llamado Nosotros|Maldita Nerea|2019|popes|0
-3066354|Cosas Que Suenan A...|Maldita Nerea|2009|popes|0
-3066400|Piedra, Papel o Tijera|Maldita Nerea|2007|popes|0
-85921085|Lo Que Tu Prefieres|Maldita Nerea|2014|popes|0
-850907772|Extraordinario|Maldita Nerea|2019|popes|0
-2160157|Tenía Tanto Que Darte|Nena Daconte|2008|popes|2
-1144152|En Que Estrella Estara|Nena Daconte|2005|popes|2
-4481612402|Disparé|Nena Daconte y Leire Martinez|2026|popes|2
-1144147|Idiota|Nena Daconte|2005|popes|2
-2160163|El Aleph|Nena Daconte|2008|popes|2
-72848950|Algo Más Que una Canción|Nena Daconte, India Martinez y Vanesa Martín|2013|popes|2
-3092625|La flaca|Jarabe de Palo|1996|popes,rocklat,fiesta|1
-3501808|El lado oscuro|Jarabe de Palo|1996|popes,rocklat|2
-1273411612|Bonito|Jarabe de Palo|2003|popes,rocklat|1
-3092619|Depende|Jarabe de Palo|1998|popes,rocklat|1
-3092618|Agua|Jarabe de Palo|1998|popes,rocklat|2
-3092614|Dos días en la vida|Jarabe de Palo|2000|popes,rocklat|2
-3501806|Grita|Jarabe de Palo|1996|popes,rocklat|2
-970691062|Eso Que Tú Me Das|Jarabe de Palo|2020|popes,rocklat|0
-719186|Me gusta como eres|Jarabe de Palo|2007|popes,rocklat|0
-3092624|Pura sangre|Jarabe de Palo|1998|popes,rocklat|0
-75744845|¿a Dónde Vas?|Jarabe de Palo y Ximena Sariñana|2013|popes,rocklat|0
-3092615|Completo incompleto|Jarabe de Palo y Antonio Vega|2000|popes,rocklat|0
-3502253|El bosque de palo|Jarabe de Palo|1996|popes,rocklat|0
-3092617|Duerme conmigo|Jarabe de Palo|1998|popes,rocklat|0
-431545912|La chica de Ipanema|Jarabe de Palo|2005|popes,rocklat|0
-970691072|La Vida Es el Momento|Jarabe de Palo|2020|popes,rocklat|0
-17695067|Aunque no te pueda ver|Álex Ubago|2003|popes|2
-752254|Sin miedo a nada|Álex Ubago y Amaia Montero|2001|popes|1
-752228|A gritos de esperanza|Álex Ubago|2001|popes|2
-61702281|Estar contigo|Álex Ubago|2012|popes|2
-17695069|Dame tu aire|Álex Ubago|2003|popes|2
-5615177|¿Qué pides tú?|Álex Ubago|2001|popes|2
-64482975|Temblando|Álex Ubago|2002|popes|0
-752278|Dime si no es amor|Álex Ubago|2001|popes|0
-4628166|Me arrepiento|Álex Ubago|2008|popes|0
-141336223|Míranos|Álex Ubago|2017|popes|0
-64482972|Viajar contigo|Álex Ubago|2006|popes|0
-752235|¿Sabes?|Álex Ubago|2001|popes|0
-431078152|Entre tu boca y la mía|Álex Ubago y Paty Cantú|2017|popes|0
-17695070|Prefiero|Álex Ubago|2003|popes|0
-62380890|Ella vive en mí|Álex Ubago|2012|popes|0
+4037193521|Cambiar|Manuel Carrasco y LA PUCCI|2026|popes,cantau,es20|1
+4037193491|Gente Corriente|Manuel Carrasco y Juanes|2026|popes,cantau,es20|2
+598225442|Déjame Ser|Manuel Carrasco|2018|popes,cantau,es10|2
+4255224|Que Nadie|Manuel Carrasco y Malu|2009|popes,cantau,es00|2
+3465317991|Museo Del Prado|Manuel Carrasco|2025|popes,cantau,es20|0
+71561215|Y Ahora|Manuel Carrasco|2013|popes,cantau,es10|2
+858221802|Dispara Lentamente|Manuel Carrasco y Mon Laferte|2020|popes,cantau,es20|2
+62402427|Mujer De Las Mil Batallas|Manuel Carrasco|2012|popes,cantau,es10|2
+6717892|Porque...|Manuel Carrasco|2008|popes,cantau,es00|2
+1644456852|FUE|Manuel Carrasco|2022|popes,cantau,es20|2
+110952720|Bailar El Viento|Manuel Carrasco|2015|popes,cantau,es10|2
+1896459267|Coquito|Manuel Carrasco|2022|popes,cantau,es20|2
+1759167377|Hay Que Vivir El Momento|Manuel Carrasco|2022|popes,cantau,es20|2
+138600443|Desde Aquí Del Otro Lado|Manuel Carrasco|2016|popes,cantau,es10|0
+2853057822|La Reina Del Baile|Manuel Carrasco|2024|popes,cantau,es20|0
+71561216|No Dejes De Soñar|Manuel Carrasco|2013|popes,cantau,es10|0
+598225472|Me Gusta|Manuel Carrasco|2018|popes,cantau,es10|0
+110952730|Yo Quiero Vivir|Manuel Carrasco|2015|popes,cantau,es10|0
+2017552457|Eres|Manuel Carrasco|2022|popes,cantau,es20|0
+15913677|Otoño, Octubre|Manuel Carrasco|2011|popes,cantau,es10|0
+110952728|Pequeña Sonrisa Sonora|Manuel Carrasco|2015|popes,cantau,es10|0
+110952722|Ya No|Manuel Carrasco|2015|popes,cantau,es10|0
+1167562642|La Canción Más Hermosa del Mundo|Manuel Carrasco|2019|popes,cantau,es10|0
+598225432|Me Dijeron De Pequeño|Manuel Carrasco|2018|popes,cantau,es10|0
+2485914931|Si Me Ves|Manuel Carrasco y India Martinez|2014|popes,cantau,es10|0
+110952732|Amor Planetario|Manuel Carrasco|2015|popes,cantau,es10|0
+6717889|Antes De Ti|Manuel Carrasco|2008|popes,cantau,es00|0
+3953036791|Oh Si Pudiera|Manuel Carrasco|2026|popes,cantau,es20|0
+3465318061|Prohibida|Manuel Carrasco|2025|popes,cantau,es20|0
+4037193461|La Humanidad|Manuel Carrasco|2026|popes,cantau,es20|0
+110952724|Siendo Uno Mismo|Manuel Carrasco|2015|popes,cantau,es10|0
+570887|Princesas|Pereza|2005|popes,es00|1
+13359542|Lady Madrid|Pereza|2009|popes,fiesta,es00|1
+13359544|Amelie|Pereza|2009|popes,es00|1
+13359541|Violento Amor|Pereza|2009|popes,es00|1
+987886|Estrella Polar|Pereza y Juan Aguirre|2004|popes,es00|1
+13359548|Champagne|Pereza|2009|popes,es00|1
+571021|Todo|Pereza|2005|popes,es00|1
+13359545|Pirata|Pereza|2009|popes,es00|0
+570901|Lo Que Tengo Yo Adentro|Pereza|2005|popes,es00|0
+570931|Que Alegria Mas Tonta|Pereza|2005|popes,es00|2
+987833|Pienso en Aquella Tarde|Pereza|2002|popes,es00|2
+570909|Como Lo Tienes Tu|Pereza|2005|popes,es00|0
+570894|Animales|Pereza|2005|popes,es00|0
+570917|Niña de Papa|Pereza|2005|popes,es00|0
+987888|Por Mi Tripa|Pereza|2004|popes,es00|2
+987882|Aproximación|Pereza|2004|popes,es00|0
+3200265481|El Polvo de los Días Raros|Leiva|2024|popes,indiees,es20|1
+3081523531|Bajo Presión|Leiva|2024|popes,indiees,es20|1
+1509813502|Peligrosamente Dark|Leiva y Silvana Estrada|2020|popes,indiees,es20|1
+16271441|Eme|Leiva|2011|popes,indiees,es10|1
+73993610|Polvora|Leiva|2013|popes,indiees,es10|1
+904553672|Mi Pequeño Chernóbil|Leiva|2020|popes,indiees,es20|1
+2580583272|Sashimi|Leiva|2023|popes,indiees,es20|2
+635663182|Como Si Fueras a Morir Mañana|Leiva|2018|popes,indiees,es10|2
+3250905971|Cuarenta Mil|Leiva|2024|popes,indiees,es20|2
+1509813412|Iceberg|Leiva y Fer Casillas|2021|popes,indiees,es20|2
+635663172|En el Espacio|Leiva|2018|popes,indiees,es10|2
+72545070|Terriblemente Cruel|Leiva|2013|popes,indiees,es10|2
+2705686902|La Mordida del Gran Pitbull Cruz|Leiva y El David Aguilar|2024|popes,indiees,es20|0
+1509813422|Flecha|Leiva y Elsa y Elmar|2021|popes,indiees,es20|2
+635663202|Godzilla|Leiva, Bunbury y Ximena Sariñana|2018|popes,indiees,es10|2
+2506211971|OK|Leiva y No te va Gustar|2023|popes,indiees,es20|2
+635663132|No Te Preocupes por Mi|Leiva|2018|popes,indiees,es10|2
+1086619762|Nunca Debiste Cruzar el Mississippi|Leiva|2020|popes,indiees,es20|2
+1509813482|Diazepam|Leiva y Natalia Lafourcade|2020|popes,indiees,es20|0
+1290813442|Solaris|Leiva|2021|popes,indiees,es20|0
+16271451|Vis a Vis|Leiva|2011|popes,indiees,es10|0
+1089971132|Partido a Partido|Leiva y Joaquín Sabina|2020|popes,indiees,es20|0
+4352179442|Memoria|Leiva|2026|popes,indiees,es20|0
+130850074|La Lluvia en los Zapatos|Leiva|2016|popes,indiees,es10|0
+73993605|Hermosa Taquicardia|Leiva|2013|popes,indiees,es10|0
+3579611521|Hasta que me quede sin voz|Leiva|2025|popes,indiees,es20|0
+635663152|Lobos|Leiva|2018|popes,indiees,es10|0
+1509813472|Con El Pañuelo En los Ojos|Leiva y Gaby Moreno|2020|popes,indiees,es20|0
+3234306461|Caída Libre|Leiva y Robe|2024|popes,indiees,es20|0
+635663212|A Ti Te Ocurre Algo|Leiva|2018|popes,indiees,es10|0
+635663112|Expertos|Leiva|2018|popes,indiees,es10|0
+2231686477|Jaula de Oro|Leiva y Conociendo Rusia|2023|popes,indiees,es20|0
+635663192|Costa de Oaxaca|Leiva|2018|popes,indiees,es10|0
+3055716151|Gigante|Leiva|2024|popes,indiees,es20|0
+635663142|Maniobras Suicidas|Leiva|2018|popes,indiees,es10|0
+1509813462|Histéricos|Leiva y Ximena Sariñana|2021|popes,indiees,es20|0
+438648322|Pan y mantequilla|Efecto Pasillo|2012|popes,es10|1
+361265071|Carita de buena|Efecto Pasillo|2017|popes,es10|1
+439713942|Cuando me siento bien|Efecto Pasillo|2015|popes,es10|1
+1509257102|Universo|Efecto Pasillo|2021|popes,es20|1
+3663102032|Buen Café|Efecto Pasillo|2025|popes,es20|1
+2477799541|Escalera de colores|Efecto Pasillo y Rosana|2023|popes,es20|1
+438648342|No importa que llueva|Efecto Pasillo|2012|popes,es10|2
+1137275042|Libre|Efecto Pasillo y El Vega Life|2020|popes,es20|0
+4073824721|No se está tan mal|Efecto Pasillo|2026|popes,es20|0
+3066393|El Secreto de las Tortugas|Maldita Nerea|2007|popes,es00|1
+10697627|En el Mundo Genial de las Cosas Que Dices|Maldita Nerea|2011|popes,es10|1
+61329985|Hecho Con Tus Sueños 2012|Maldita Nerea|2012|popes,es10|1
+547048382|A Quien Quiera Escuchar|Maldita Nerea y Ana Mena|2018|popes,es10|1
+396129842|Bailarina|Maldita Nerea|2017|popes,es10|1
+85921075|Perdona Si Te Llamo Amor|Maldita Nerea|2014|popes,es10|1
+10697624|¿No Podiamos Ser Agua?|Maldita Nerea|2011|popes,es10|2
+396129912|Calcetines|Maldita Nerea|2017|popes,es10|0
+85921077|No Pide Tanto, Idiota|Maldita Nerea|2014|popes,es10|2
+396129882|Me Pesan las Alas|Maldita Nerea|2017|popes,es10|0
+62083250|La Respuesta No Es la Huida|Maldita Nerea|2012|popes,es10|2
+850907712|Un Planeta Llamado Nosotros|Maldita Nerea|2019|popes,es10|2
+3066354|Cosas Que Suenan A...|Maldita Nerea|2009|popes,es00|2
+3066400|Piedra, Papel o Tijera|Maldita Nerea|2007|popes,es00|0
+85921085|Lo Que Tu Prefieres|Maldita Nerea|2014|popes,es10|0
+850907772|Extraordinario|Maldita Nerea|2019|popes,es10|0
+396129852|Cuando Todas las Historias Se Acaban|Maldita Nerea y Leire Martinez|2017|popes,es10|2
+10697623|Facil|Maldita Nerea|2011|popes,es10|0
+3066351|Por el Miedo a Equivocarnos|Maldita Nerea|2009|popes,es00|0
+850907722|Dos Besos Después|Maldita Nerea|2019|popes,es10|0
+85921071|Mira Dentro|Maldita Nerea|2014|popes,es10|0
+2160157|Tenía Tanto Que Darte|Nena Daconte|2008|popes,es00|1
+1144152|En Que Estrella Estara|Nena Daconte|2005|popes,es00|1
+4481612402|Disparé|Nena Daconte y Leire Martinez|2026|popes,es20|1
+1144147|Idiota|Nena Daconte|2005|popes,es00|1
+2160163|El Aleph|Nena Daconte|2008|popes,es00|1
+72848950|Algo Más Que una Canción|Nena Daconte, India Martinez y Vanesa Martín|2013|popes,es10|1
+3092625|La flaca|Jarabe de Palo|1996|popes,rocklat,fiesta,es90|1
+3501808|El lado oscuro|Jarabe de Palo|1996|popes,rocklat,es90|1
+1273411612|Bonito|Jarabe de Palo|2003|popes,rocklat,es00|1
+3092619|Depende|Jarabe de Palo|1998|popes,rocklat,es90|1
+3092618|Agua|Jarabe de Palo|1998|popes,rocklat,es90|1
+3092614|Dos días en la vida|Jarabe de Palo|2000|popes,rocklat,es00|1
+3501806|Grita|Jarabe de Palo|1996|popes,rocklat,es90|2
+970691062|Eso Que Tú Me Das|Jarabe de Palo|2020|popes,rocklat,es20|2
+719186|Me gusta como eres|Jarabe de Palo|2007|popes,rocklat,es00|2
+3092624|Pura sangre|Jarabe de Palo|1998|popes,rocklat,es90|0
+75744845|¿a Dónde Vas?|Jarabe de Palo y Ximena Sariñana|2013|popes,rocklat,es10|0
+3092615|Completo incompleto|Jarabe de Palo y Antonio Vega|2000|popes,rocklat,es00|2
+3502253|El bosque de palo|Jarabe de Palo|1996|popes,rocklat,es90|2
+3092617|Duerme conmigo|Jarabe de Palo|1998|popes,rocklat,es90|2
+431545912|La chica de Ipanema|Jarabe de Palo|2005|popes,rocklat,es00|2
+970691072|La Vida Es el Momento|Jarabe de Palo|2020|popes,rocklat,es20|0
+13469211|La quiero a morir|Jarabe de Palo y Alejandro Sanz|2010|popes,rocklat,es10|2
+3502248|Quiero ser poeta|Jarabe de Palo|1996|popes,rocklat,es90|2
+970691052|Misteriosamente Hoy|Jarabe de Palo|2020|popes,rocklat,es20|0
+823821|Qué bueno, qué bueno|Jarabe de Palo y Jorge Drexler|2004|popes,rocklat,es00|0
+3092622|Tiempo|Jarabe de Palo|2000|popes,rocklat,es00|0
+719204|No te duermas|Jarabe de Palo|2007|popes,rocklat,es00|0
+3502331|Cara de azul|Jarabe de Palo|2000|popes,rocklat,es00|0
+140130889|Humo|Jarabe de Palo|2016|popes,rocklat,es10|0
+3502249|Vuela|Jarabe de Palo|1996|popes,rocklat,es90|0
+3092623|A lo loco|Jarabe de Palo y Celia Cruz|1998|popes,rocklat,es90|0
+3134696|Te miro y tiemblo|Jarabe de Palo y Ketama|1998|popes,rocklat,es90|0
+3502256|Dueño de mi silencio|Jarabe de Palo|1996|popes,rocklat,es90|0
+3134706|Adiós|Jarabe de Palo|1998|popes,rocklat,es90|0
+3502250|No suelo compararme|Jarabe de Palo|1996|popes,rocklat,es90|0
+3502255|Quítame la vida|Jarabe de Palo|1996|popes,rocklat,es90|0
+17695067|Aunque no te pueda ver|Álex Ubago|2003|popes,es00|1
+752254|Sin miedo a nada|Álex Ubago y Amaia Montero|2001|popes,es00|1
+752228|A gritos de esperanza|Álex Ubago|2001|popes,es00|1
+61702281|Estar contigo|Álex Ubago|2012|popes,es10|1
+17695069|Dame tu aire|Álex Ubago|2003|popes,es00|1
+5615177|¿Qué pides tú?|Álex Ubago|2001|popes,es00|1
+64482975|Temblando|Álex Ubago|2002|popes,es00|0
+752278|Dime si no es amor|Álex Ubago|2001|popes,es00|0
+4628166|Me arrepiento|Álex Ubago|2008|popes,es00|2
+141336223|Míranos|Álex Ubago|2017|popes,es10|2
+64482972|Viajar contigo|Álex Ubago|2006|popes,es00|2
+752235|¿Sabes?|Álex Ubago|2001|popes,es00|2
+431078152|Entre tu boca y la mía|Álex Ubago y Paty Cantú|2017|popes,es10|0
+17695070|Prefiero|Álex Ubago|2003|popes,es00|0
+62380890|Ella vive en mí|Álex Ubago|2012|popes,es10|0
 3630989512|Navidad Navidad|Álex Ubago|2025|navidad|0
-61964437|La cosa más bella|Sergio Dalma y Leire Martinez|0|popes,boleros|2
-1568454|No Despertaré|Sergio Dalma|0|popes,boleros|2
-1568424|Mi Historia Entre Tus Dedos|Sergio Dalma|0|popes,boleros|2
-781853602|Esa Chica Es Mía|Sergio Dalma|1991|popes,boleros|2
-1571803372|Solo Una Vez|Sergio Dalma|0|popes,boleros|2
-14573566|Yo no te pido la luna|Sergio Dalma|0|popes,boleros|2
+17695071|Cuanto antes|Álex Ubago|2003|popes,es00|2
+17695076|Por tantas cosas|Álex Ubago|2003|popes,es00|0
+752273|Vuelves a pensar|Álex Ubago|2001|popes,es00|0
+3017668811|Yo no te olvido|Álex Ubago|2024|popes,es20|0
+62380893|Destinados|Álex Ubago|2012|popes,es10|0
+2471211321|No volveré a pensar en ti|Álex Ubago|2020|popes,es20|0
+2680155392|Si es por los dos|Álex Ubago|2024|popes,es20|0
+17695072|Otro día más|Álex Ubago|2003|popes,es00|0
+2804991302|Siete mares|Álex Ubago|2024|popes,es20|0
+862584302|Si tú te vas|Álex Ubago y Mike Bahía|2020|popes,es20|0
+4628182|Mil horas|Álex Ubago|2008|popes,es00|0
+17695073|Allí estaré|Álex Ubago|2003|popes,es00|0
+752267|Por esta ciudad|Álex Ubago|2001|popes,es00|0
+4628191|Siempre en mi mente|Álex Ubago|2007|popes,es00|0
+721570552|Maldito miedo|Álex Ubago y Soge Culebra|2019|popes,es10|0
+4628189|Me cuesta tanto olvidarte|Álex Ubago|2008|popes,es00|0
+752247|Hay que ver|Álex Ubago|2001|popes,es00|0
+3246773731|Jaime Molina|Álex Ubago|2019|popes,es10|0
+61964437|La cosa más bella|Sergio Dalma y Leire Martinez|0|popes,boleros|1
+1568454|No Despertaré|Sergio Dalma|0|popes,boleros|1
+1568424|Mi Historia Entre Tus Dedos|Sergio Dalma|0|popes,boleros|1
+781853602|Esa Chica Es Mía|Sergio Dalma|1991|popes,boleros,es90|1
+1571803372|Solo Una Vez|Sergio Dalma|0|popes,boleros|1
+14573566|Yo no te pido la luna|Sergio Dalma|0|popes,boleros|1
 7653982|De Amor Ya No Se Muere|Sergio Dalma|0|popes,boleros|2
-67941578|Bailar Pegados|Sergio Dalma|1991|popes,boleros,fiesta|1
-7653978|Tú|Sergio Dalma|0|popes,boleros|0
-7653981|Soy Un Italiano|Sergio Dalma|0|popes,boleros|0
+67941578|Bailar Pegados|Sergio Dalma|1991|popes,boleros,fiesta,es90|1
+7653978|Tú|Sergio Dalma|0|popes,boleros|2
+7653981|Soy Un Italiano|Sergio Dalma|0|popes,boleros|2
 89645663|Solo para ti|Sergio Dalma y Pablo Alborán|0|popes,boleros|0
-7653976|Bella Sin Alma|Sergio Dalma|0|popes,boleros|0
-109538706|Eres|Sergio Dalma|0|popes,boleros|0
-3581825051|Parole, Parole|Sergio Dalma|0|popes,boleros|0
+7653976|Bella Sin Alma|Sergio Dalma|0|popes,boleros|2
+109538706|Eres|Sergio Dalma|0|popes,boleros|2
+3581825051|Parole, Parole|Sergio Dalma|0|popes,boleros|2
 109538702|Imaginando|Sergio Dalma|0|popes,boleros|0
-14497036|El mundo|Sergio Dalma|0|popes,boleros|0
-3960247461|El intento|Malú|2025|popes|0
-2169980|Desafío|Malú|2006|popes|0
-471042702|Ciudad De Papel|Malú|2018|popes|2
-71128694|Deshazte de Mi|Malú|2013|popes|2
-7282694|Blanco y Negro|Malú|2010|popes|2
-3821590071|Primer Amor|Malú|2026|popes|2
-7282692|Ahora Tu|Malú|2010|popes|2
-2323929|Devuelveme la Vida|Malú y Antonio Orozco|2001|popes|0
-62028950|Vuelvo a Verte|Malú y Pablo Alboran|2012|popes|0
-2180743|Toda|Malú|2001|popes|0
-2180742|Aprendiz|Malú|1998|popes|0
-70215623|A Prueba de Ti|Malú|2013|popes|0
-3023882001|Contigo|Malú y Prince Royce|2024|popes|0
-2169979|No Voy a Cambiar|Malú|2006|popes|0
-2545719592|Ángel Caído|Malú y Pablo López|2023|popes|0
-2205016|Diles|Malú|2005|popes|0
-1834172577|Mi Héroe|Antonio Orozco y Luis Fonsi|2022|popes|0
-16161040|Estoy Hecho De Pedacitos De Ti|Antonio Orozco y Alejandro Fernández|2011|popes|2
-361101311|Hoy Será|Antonio Orozco|2015|popes|2
-7857323|Que Me Queda|Antonio Orozco|2009|popes|0
-6960363|Devuélveme La Vida|Antonio Orozco|2001|popes|2
-7198859|Ya Lo Sabes|Antonio Orozco y Luis Fonsi|2010|popes|0
-7857324|Llévatelo|Antonio Orozco|2009|popes|0
-90214829|Temblando|Antonio Orozco|2013|popes|0
-2229832|Dime Por Que|Antonio Orozco|2006|popes|0
-518459732|Dicen|Antonio Orozco y KAROL G|2018|popes|0
-90214833|Llegará|Antonio Orozco|2013|popes|0
-1727964797|Entre Sobras Y Sobras Me Faltas|Antonio Orozco y Sebastián Yatra|2021|popes|0
-935213582|Hoy|Antonio Orozco|2020|popes|0
-4351108722|El Problema Fue La Solución|Antonio Orozco y Niña Pastori|2026|popes|0
-3105192251|Te Juro Que No Hay Un Segundo Que No Piense En Ti|Antonio Orozco|2024|popes|0
-3329667731|El Tiempo No Es Oro|Antonio Orozco|2024|popes|0
-3690108172|Enamorarme de ti|David deMaria|2025|popes|2
-740473|Barcos de papel|David deMaria|2004|popes|0
-5088061|Que yo no quiero problemas|David deMaria y Chenoa|2009|popes|2
-740485|El callejón del duende|David deMaria|2004|popes|0
-740467|Precisamente ahora|David deMaria|2004|popes|2
-79945380|Mejor por dentro|David deMaria|2014|popes|0
-687605|Samurai|David deMaria|2005|popes|0
-85142968|El perfume de la soledad|David deMaria|2007|popes|0
-629049|Tanto la Queria|Andy & Lucas|2003|popes,rumba|2
-630311|Son de Amores|Andy & Lucas|2003|popes,rumba|2
-629052|Hasta los Huesos|Andy & Lucas|2003|popes,rumba|0
-3260558461|Nuestros Últimos Acordes|Andy & Lucas|2024|popes,rumba|0
-629054|El Ritmo De Maria|Andy & Lucas|2003|popes,rumba|2
-3258624911|Y En Tu Ventana|Andy & Lucas y Paco Candela|2022|popes,rumba|2
-604536|Celos|Andy & Lucas|2004|popes,rumba|2
-3227851001|Me He Enamorado|Andy & Lucas, Nolasco y MAKI|2020|popes,rumba|0
-1813586937|Sin Ella|Andy & Lucas|2021|popes,rumba|0
-630315|Mirame A La Cara|Andy & Lucas|2003|popes,rumba|0
-3260276961|Como Me Duele|Andy & Lucas y Kakou Reyes|2024|popes,rumba|0
-629051|La Llama Del Amor|Andy & Lucas|2003|popes,rumba|0
-604560|Por Ella|Andy & Lucas|2004|popes,rumba|0
-3223922401|Para Que Bailes Conmigo|Andy & Lucas y Dr. Bellido|2018|popes,rumba|0
-3258974791|Carita Morena|Andy & Lucas y María Peláe|2023|popes,rumba|0
-3887933|La Lola|Café Quijano|0|popes,boleros|2
-61355106|Nunca supe|Café Quijano|0|popes,boleros|0
-694591|En mis besos|Café Quijano|0|popes,boleros|2
-694579|La taberna del Buda|Café Quijano|0|popes,boleros|2
-61355105|Éramos distintos|Café Quijano|0|popes,boleros|0
-61355110|Sé que vuelvo a volver|Café Quijano|0|popes,boleros|0
+14497036|El mundo|Sergio Dalma|0|popes,boleros|2
+7653979|El Jardín Prohibido|Sergio Dalma|0|popes,boleros|2
+917350|A Buena Hora|Sergio Dalma|0|popes,boleros|0
+61964432|Gloria|Sergio Dalma|0|popes,boleros|0
+3622347182|Felicità|Sergio Dalma|0|popes,boleros|0
+1495403082|Por Amor al Arte|Sergio Dalma|0|popes,boleros|0
+410379102|Pequeña y frágil|Sergio Dalma|0|popes,boleros|0
+89645687|Te amo|Sergio Dalma|0|popes,boleros|0
+7653983|Corazón Gitano|Sergio Dalma|0|popes,boleros|0
+13792806|Ancora Tu|Sergio Dalma|0|popes,boleros|0
+13792811|Que Chica (Che Donna)|Sergio Dalma|0|popes,boleros|0
+109538700|Tú y yo|Sergio Dalma|0|popes,boleros|0
+2530755|La Quiero A Morir|Sergio Dalma|0|popes,boleros|0
+3551925591|Entre Tú y Mil Mares|Sergio Dalma|0|popes,boleros|0
+781035262|Donna|Sergio Dalma y Andrés Dvicio|0|popes,boleros|0
+109538712|Se empieza nuevamente|Sergio Dalma|0|popes,boleros|0
+2712733|Si Tengo Que Morir|Sergio Dalma|0|popes,boleros|0
+410379082|Será porque te amo|Sergio Dalma|0|popes,boleros|0
+402825762|Este amor no se toca|Sergio Dalma|0|popes,boleros|0
+3960247461|El intento|Malú|2025|popes,es20|1
+2169980|Desafío|Malú|2006|popes,es00|1
+471042702|Ciudad De Papel|Malú|2018|popes,es10|1
+71128694|Deshazte de Mi|Malú|2013|popes,es10|1
+7282694|Blanco y Negro|Malú|2010|popes,es10|1
+3821590071|Primer Amor|Malú|2026|popes,es20|1
+7282692|Ahora Tu|Malú|2010|popes,es10|2
+2323929|Devuelveme la Vida|Malú y Antonio Orozco|2001|popes,es00|0
+62028950|Vuelvo a Verte|Malú y Pablo Alboran|2012|popes,es10|0
+2180743|Toda|Malú|2001|popes,es00|0
+2180742|Aprendiz|Malú|1998|popes,es90|0
+70215623|A Prueba de Ti|Malú|2013|popes,es10|2
+3023882001|Contigo|Malú y Prince Royce|2024|popes,es20|2
+2169979|No Voy a Cambiar|Malú|2006|popes,es00|2
+2545719592|Ángel Caído|Malú y Pablo López|2023|popes,es20|2
+2205016|Diles|Malú|2005|popes,es00|2
+71128689|Te Voy a Olvidar|Malú|2013|popes,es10|2
+7282695|Ni un Segundo|Malú|2010|popes,es10|0
+3558042171|Todo sabe a ti|Malú|2025|popes,es20|0
+2169976|Si Estoy Loca|Malú|2006|popes,es00|0
+2545654431|Enamorada|Malú y Niña Pastori|2023|popes,es20|0
+545336622|Desprevenida|Malú|2018|popes,es10|0
+545336562|Contradicción|Malú|2018|popes,es10|0
+3650277212|Sueños de Libertad|Malú|2025|popes,es20|0
+62028940|Amigo|Malú y Melendi|2012|popes,es10|0
+3960247501|Rota|Malú|2026|popes,es20|0
+545336592|Llueve Alegría|Malú y Alejandro Sanz|2018|popes,es10|0
+545336542|Invisible|Malú|2017|popes,es10|0
+1375357012|Secreto a Voces|Malú|2021|popes,es20|0
+3496959491|Coisinha do Pai / Vou Festejar|Malú|2025|popes,es20|0
+3791486312|Como Será o Amanhã|Malú|2026|popes,es20|0
+1834172577|Mi Héroe|Antonio Orozco y Luis Fonsi|2015|popes,es10|1
+16161040|Estoy Hecho De Pedacitos De Ti|Antonio Orozco y Alejandro Fernández|2011|popes,es10|1
+361101311|Hoy Será|Antonio Orozco|2015|popes,es10|1
+7857323|Que Me Queda|Antonio Orozco|2009|popes,es00|1
+6960363|Devuélveme La Vida|Antonio Orozco|2001|popes,es00|1
+7198859|Ya Lo Sabes|Antonio Orozco y Luis Fonsi|2010|popes,es10|1
+7857324|Llévatelo|Antonio Orozco|2009|popes,es00|0
+90214829|Temblando|Antonio Orozco|2013|popes,es10|0
+2229832|Dime Por Que|Antonio Orozco|2006|popes,es00|2
+518459732|Dicen|Antonio Orozco y KAROL G|2018|popes,es10|2
+90214833|Llegará|Antonio Orozco|2013|popes,es10|0
+1727964797|Entre Sobras Y Sobras Me Faltas|Antonio Orozco y Sebastián Yatra|2021|popes,es20|2
+935213582|Hoy|Antonio Orozco|2020|popes,es20|0
+4351108722|El Problema Fue La Solución|Antonio Orozco y Niña Pastori|2026|popes,es20|2
+3105192251|Te Juro Que No Hay Un Segundo Que No Piense En Ti|Antonio Orozco|2024|popes,es20|2
+3329667731|El Tiempo No Es Oro|Antonio Orozco|2024|popes,es20|0
+361101381|Tantas Dudas|Antonio Orozco y India Martinez|2017|popes,es10|0
+3897968301|Despierta|Antonio Orozco|2024|popes,es20|2
+1117980822|Giran Y Van|Antonio Orozco|2020|popes,es20|0
+3690108172|Enamorarme de ti|David deMaria|2025|popes,es20|2
+740473|Barcos de papel|David deMaria|2004|popes,es00|0
+5088061|Que yo no quiero problemas|David deMaria y Chenoa|2009|popes,es00|2
+740485|El callejón del duende|David deMaria|2004|popes,es00|0
+740467|Precisamente ahora|David deMaria|2004|popes,es00|2
+79945380|Mejor por dentro|David deMaria|2014|popes,es10|0
+687605|Samurai|David deMaria|2005|popes,es00|0
+85142968|El perfume de la soledad|David deMaria|2007|popes,es00|0
+629049|Tanto la Queria|Andy & Lucas|2003|popes,rumba,es00|1
+630311|Son de Amores|Andy & Lucas|2003|popes,rumba,es00|1
+629052|Hasta los Huesos|Andy & Lucas|2003|popes,rumba,es00|1
+3260558461|Nuestros Últimos Acordes|Andy & Lucas|2024|popes,rumba,es20|1
+629054|El Ritmo De Maria|Andy & Lucas|2003|popes,rumba,es00|1
+3258624911|Y En Tu Ventana|Andy & Lucas y Paco Candela|2003|popes,rumba,es00|1
+604536|Celos|Andy & Lucas|2004|popes,rumba,es00|2
+3227851001|Me He Enamorado|Andy & Lucas, Nolasco y MAKI|2020|popes,rumba,es20|0
+1813586937|Sin Ella|Andy & Lucas|2021|popes,rumba,es20|2
+630315|Mirame A La Cara|Andy & Lucas|2003|popes,rumba,es00|2
+3260276961|Como Me Duele|Andy & Lucas y Kakou Reyes|2024|popes,rumba,es20|0
+629051|La Llama Del Amor|Andy & Lucas|2003|popes,rumba,es00|2
+604560|Por Ella|Andy & Lucas|2004|popes,rumba,es00|0
+3223922401|Para Que Bailes Conmigo|Andy & Lucas y Dr. Bellido|2018|popes,rumba,es10|2
+3258974791|Carita Morena|Andy & Lucas y María Peláe|2023|popes,rumba,es20|0
+3887933|La Lola|Café Quijano|0|popes,boleros|1
+61355106|Nunca supe|Café Quijano|0|popes,boleros|1
+694591|En mis besos|Café Quijano|0|popes,boleros|1
+694579|La taberna del Buda|Café Quijano|0|popes,boleros|1
+61355105|Éramos distintos|Café Quijano|0|popes,boleros|1
+61355110|Sé que vuelvo a volver|Café Quijano|0|popes,boleros|1
 71823402|Robarle tiempo al tiempo|Café Quijano|0|popes,boleros|2
 991820282|Saber si estoy a tiempo|Café Quijano y María José|0|popes,boleros|0
 694568|Lucía la corista|Café Quijano|0|popes,boleros|0
-90355437|Me enamoras con todo|Café Quijano|0|popes,boleros|0
+90355437|Me enamoras con todo|Café Quijano|0|popes,boleros|2
 572564462|Jamás, jamás|Café Quijano|0|popes,boleros|0
 694575|En aquel hotel jamaicano|Café Quijano|0|popes,boleros|0
-694558|Nada de na|Café Quijano|0|popes,boleros|0
+694558|Nada de na|Café Quijano|0|popes,boleros|2
 71823406|Yo me acerco, tu te alejas|Café Quijano|0|popes,boleros|0
 112838484|Quiero que mi boca se desnude|Café Quijano|0|popes,boleros|0
 2131658517|No me reproches|Café Quijano y Andrés Calamaro|0|popes,boleros|0
-3138129|Lo echamos a suertes|Ella baila sola|1996|popes|2
-3138130|Cuando los sapos bailen flamenco|Ella baila sola|2001|popes|2
-3138126|Amores de barra|Ella baila sola|1996|popes|2
-3138134|Y quisiera|Ella baila sola|1998|popes|2
-3138136|Por ti|Ella baila sola|1997|popes|2
-3451899|Parece mentira|Ella baila sola|1998|popes|0
-3138133|Como repartimos los amigos|Ella baila sola|2000|popes|2
-3138131|Despídete|Ella baila sola|1998|popes|0
-3138127|Mujer florero|Ella baila sola|1996|popes|0
-3138128|Mejor sin ti|Ella baila sola|1996|popes|0
-3138132|Ella baila sola|Ella baila sola|2000|popes|0
-3138138|Suelo De Canicas|Ella baila sola|1998|popes|0
-3138137|Que se me va de las manos|Ella baila sola|1998|popes|0
-3138135|No lo vuelvas a hacer|Ella baila sola|1996|popes|0
-3376707|Me quedaré solo|Amistades Peligrosas|1998|popes|2
-3376535|Me haces tanto bien|Amistades Peligrosas|1993|popes|2
-3376674|Nada que perder|Amistades Peligrosas y Jesús N. Gómez|1997|popes|0
-3376708|El príncipe valiente|Amistades Peligrosas|1995|popes|0
-3376688|Satán te invade|Amistades Peligrosas y Alberto Comesaña|1993|popes|0
-3376709|Será|Amistades Peligrosas|1995|popes|0
-3376431|Solo pienso en ti|Amistades Peligrosas|1991|popes|0
-3320652|Historias de amor|OBK|1991|popes|0
-3320490|Falsa moral|OBK|2000|popes|2
-11258026|De qué me sirve llorar|OBK|2011|popes|0
-3320487|El cielo no entiende|OBK|2000|popes|2
-3909957|Si tú no estas|Rosana|2003|popes|2
-4628197|Pa ti no estoy|Rosana|2009|popes|2
-3909953|El talismán|Rosana|2003|popes|2
-3909954|A fuego lento|Rosana|2003|popes|2
-3909963|Nadie mas que yo|Rosana|2003|popes|2
-13557408|Contigo|Rosana|2009|popes|2
-6640513|Sin miedo|Rosana|2003|popes|2
-3859777|Carta urgente|Rosana|2005|popes|0
-4628199|Donde ya no te tengo|Rosana|2009|popes|0
-3909955|No se mañana|Rosana|2003|popes|0
-6640510|Lunas rotas|Rosana|2003|popes|0
-4628200|Siempre de frente|Rosana|2009|popes|0
-72278163|Tormenta de arena|Rosana|2013|popes|0
-4628204|Hoy|Rosana|2009|popes|0
-4628211|En la otra orilla|Rosana|2009|popes|0
-3859773|Aquel corazón|Rosana|2005|popes|0
-981513|Sola|Mónica Naranjo|1994|popes|2
-981519|Solo Se Vive una Vez|Mónica Naranjo|1994|popes|2
-981512|El Amor Coloca|Mónica Naranjo|1994|popes|2
-981514|Oyeme|Mónica Naranjo|1994|popes|2
-981894|Desátame|Mónica Naranjo|1997|popes|2
-4081082171|Por Un Like|Mónica Naranjo|2025|popes|2
-798437702|Megamix|Mónica Naranjo|1998|popes|0
-981896|Empiezo a Recordarte|Mónica Naranjo|1997|popes|0
-981515|Supernatural|Mónica Naranjo|1994|popes|0
-580596092|Vivir Asi es Morir de Amor|Mónica Naranjo|2018|popes|0
-662857342|Tú y Yo y el Loco Amor|Mónica Naranjo|2019|popes|0
-981909|Las Campanas del Amor|Mónica Naranjo|1997|popes|0
-981516|Dame Tu Calor|Mónica Naranjo|1994|popes|0
-981622|Sobreviviré|Mónica Naranjo|2000|popes|0
-981912|Tú y Yo Volvemos al Amor|Mónica Naranjo|1997|popes|0
-67696261|No Voy a Llorar|Mónica Naranjo|2001|popes|0
-2168938|Mujer Contra Mujer|Ana Torroja|2006|popes|0
-689610|Si tú no vuelves|Ana Torroja y Miguel Bosé|2000|popes|2
-81232574|Ya No Te Quiero|Ana Torroja|1999|popes|2
-689646|Hijo de la luna|Ana Torroja y Miguel Bosé|2000|popes|2
-689618|Duende|Ana Torroja y Miguel Bosé|2000|popes|2
-689659|Corazones|Ana Torroja y Miguel Bosé|2000|popes|2
-2168943|Cruz de Navajas|Ana Torroja|2006|popes|2
-689651|Amante bandido|Ana Torroja y Miguel Bosé|2000|popes|0
-2455887|A Contratiempo|Ana Torroja|1997|popes|0
-689605|Hacer por hacer|Ana Torroja y Miguel Bosé|2000|popes|0
-689582|Bambú|Ana Torroja y Miguel Bosé|2000|popes|0
-689586|Nena|Ana Torroja y Miguel Bosé|2000|popes|0
-689614|Siete de septiembre|Ana Torroja y Miguel Bosé|2000|popes|0
-689567|Un año más|Ana Torroja y Miguel Bosé|2000|popes|0
-2455894|Como Sueñan las Sirenas|Ana Torroja|1997|popes|0
-966426|Con Solo un Beso|Ana Torroja|2002|popes|0
-3407894|¿Qué tiene ella que no tenga yo?|Camela|2000|popes,rumba|1
-1928327|No Puedo Estar Sin Él|Camela|1999|popes,rumba|1
-1357116|Lágrimas de Amor|Camela|1994|popes,rumba|1
-628328472|Cuando zarpa el amor|Camela y Juan Magán|1994|popes,rumba,fiesta|1
-1509396212|Ella es|Camela|2021|popes,rumba|1
-1357408|Palabras De Papel|Camela|1996|popes,rumba|1
-16297389|Hablale de Mi|Camela|2007|popes,rumba|2
-1928352|Niña Enamorada|Camela|1999|popes,rumba|0
-3365345|El calor de mi cuerpo|Camela|2004|popes,rumba|0
-4395167901|Tu corazón lo regalaste|Camela|2026|popes,rumba|0
-4395167871|Contéstame|Camela|2026|popes,rumba|2
-4395167911|Creí en ti|Camela|2026|popes,rumba|0
-4395167851|Nunca te he olvidado|Camela|2026|popes,rumba|2
-4395167881|Cosas del amor|Camela|2026|popes,rumba|2
-4395167861|Tu Mirada|Camela|2026|popes,rumba|2
-4395167891|Haciendo amigos|Camela|2026|popes,rumba|0
-1357139|Llorarás|Camela|1994|popes,rumba|2
-647339952|Camela|Camela y Rubén Martín|2018|popes,rumba|0
-1847876|Sueños Inalcanzables|Camela|1995|popes,rumba|0
-1288451|Amor Imposible|Camela|1997|popes,rumba|0
-79392587|Yo Quiero Bailar|Sonia y Selena|2002|popes,fiesta|1
-79392591|Que Viva La Noche|Sonia y Selena|2002|popes|2
-79392589|Deja Que Mueva, Mueva, Mueva|Sonia y Selena|2001|popes|2
-3126512831|REINAS|Sonia y Selena|2024|popes|2
-79392603|Tequila|Sonia y Selena|2002|popes|0
-578032122|Aserejé|Las Ketchup|2018|popes,pop,fiesta|1
-503498802|Un De Vez En Cuando|Las Ketchup|2002|popes,pop|0
-503498792|Kusha Las Payas|Las Ketchup|2002|popes,pop|2
-3122562|Siempre me quedará|Bebe|2003|popes|2
-3122571|Razones|Bebe|2003|popes|2
-3122563|Malo|Bebe|2003|popes|1
-3122560|Ella|Bebe|2003|popes|1
-3122567|Como los olivos|Bebe|2003|popes|2
-132197932|Una canción|Bebe|2015|popes|0
-102663662|Respirar|Bebe|2015|popes|0
-4968455|Sinsentido|Bebe|2009|popes|0
-3122561|Con mis manos|Bebe|2003|popes|0
-4968466|Sin palabras|Bebe|2009|popes|0
-3122564|Ska de la tierra|Bebe|2003|popes|0
-132197920|Que llueva|Bebe|2015|popes|0
-528528311|Corazón|Bebe|2018|popes|0
-132197918|La cuenta|Bebe|2015|popes|0
-980341802|Es por ti|Bebe|2020|popes|0
-2431652595|Besos de Judas|Bebe y Carlos Jean|2023|popes|0
-2133484|Mirando al cielo|Huecco|2008|popes|2
-905084|Reina de los angelotes|Huecco|2008|popes|0
-2133480|Los tesoros imposibles|Huecco|2008|popes|2
-3461696131|FUEGO VALYRIO|Huecco y Rhapsody of Fire|2025|popes|2
-691671|Idiota|Huecco|2006|popes|2
-2807702412|RENDIDO|Huecco y Funambulista|2024|popes|0
-2133488|Je pense à tes yeux|Huecco|2008|popes|0
-2133482|Se acabaron las lágrimas|Huecco|2008|popes|0
-10373386|Dame vida|Huecco|2011|popes|0
-2133485|El burro de Mayabe|Huecco|2008|popes|0
-96730972|Coincidir|Macaco|2014|popes,reggae|0
-1940714757|A Tu Manera|Macaco, Pedro Capó y Alvaro Soler|2022|popes,reggae|2
-3355027|Moving|Macaco|2008|popes,reggae|2
-1914592017|Una Conexión|Macaco y Vicente Garcia|2022|popes,reggae|2
-671798982|Lo Quiero Todo|Macaco|2019|popes,reggae|2
-13447150|Brasil 3000|Macaco, B-Negâo y Nação Zumbi|2006|popes,reggae|0
-3355026|Tengo|Macaco|2008|popes,reggae|2
-3355028|Mensajes Del Agua|Macaco|2008|popes,reggae|0
-88936965|Me Olvide de Vivir|Macaco|2014|popes,reggae|0
-7369796|Con La Mano Levantá|Macaco y Estopa|2010|popes,reggae|0
-17199721|Love Is The Only Way|Macaco|2012|popes,reggae|0
-671799002|Quédate|Macaco y Sílvia Pérez Cruz|2019|popes,reggae|0
-1221318802|La Distancia|Macaco y Rozalén|2021|popes,reggae|0
-2989972741|La Memoria Del Corazón|Macaco|2024|popes,reggae|0
-1683403157|Quiéreme Bien|Macaco y Leiva|2022|popes,reggae|0
-1965070647|Un Recuerdo|Macaco y Valeria Castro|2022|popes,reggae|0
-2245621|Ahí Estás Tú|Chambao|2002|popes,rumba,reggae|2
-68935800|As de Corazones|Chambao|2003|popes,rumba,reggae|0
-68935771|Sueño y Muero|Chambao|2005|popes,rumba,reggae|0
-525445|Voces|Chambao|2007|popes,rumba,reggae|0
-2245625|Pokito a Poko|Chambao|2002|popes,rumba,reggae|2
-122437108|Imagina|Chambao|2016|popes,rumba,reggae|2
-2245617|Playas de Barbate|Chambao|2002|popes,rumba,reggae|2
-2735446801|Más Na|Chambao|2024|popes,rumba,reggae|0
-525441|Duende del Sur|Chambao|2007|popes,rumba,reggae|0
-2245629|Rosa Maria|Chambao|2002|popes,rumba,reggae|0
-2245623|Los Muchachos de Mi Barrio|Chambao|2002|popes,rumba,reggae|0
-2245620|Chambao|Chambao|2002|popes,rumba,reggae|0
-2448375695|Libre|Chambao|2023|popes,rumba,reggae|0
-2245618|Instinto Humano|Chambao|2002|popes,rumba,reggae|0
-2245622|Volando Voy|Chambao|2002|popes,rumba,reggae|0
-2245619|Pasta pa la Costa|Chambao|2002|popes,rumba,reggae|0
-1156806|Bombón|Merche|2005|popes|0
-3232829191|Mis Amigos|Merche|2022|popes|0
-1156807|Eras Tu|Merche|2005|popes|2
-3251051931|Tres Vidas|Merche|2020|popes|0
-3712394282|Labios de Rojo|Merche|2025|popes|2
-3251497931|El Viaje|Conchita|2020|popes|2
-3260219311|Por Las Veces|Conchita y Gonzalo Hermida|2024|popes|2
-3261614981|No Soy Yo, Eres Tú|Conchita|2022|popes|2
-3228252161|Nada Que Perder|Conchita|2006|popes|2
-3228252151|Puede Ser|Conchita|2006|popes|2
-3228252141|Tres Segundos|Conchita|2006|popes|0
-3231976821|Las Ocho y Diez|Conchita|2016|popes|2
-3231976801|Lo Hicimos|Conchita|2016|popes|0
-3259598901|Y A Ti Nadie Te Quiere|Conchita y Alvaro Soler|2023|popes|0
+112838474|Mexicana|Café Quijano y Lila Downs|0|popes,boleros|2
+572564502|Mi vida entera|Café Quijano|0|popes,boleros|0
+3908403|Loco de amor|Café Quijano|0|popes,boleros|0
+3190649301|De sapo a rana|Café Quijano|0|popes,boleros|0
+71823412|Y, sin embargo|Café Quijano|0|popes,boleros|0
+3190649371|Solo te puedo decir|Café Quijano|0|popes,boleros|0
+61355103|Cúlpame|Café Quijano|0|popes,boleros|0
+694564|Desde Brasil|Café Quijano|0|popes,boleros|0
+14955587|Dame esa boca|Café Quijano|0|popes,boleros|0
+61355109|Qué será de mí|Café Quijano|0|popes,boleros|0
+694586|Las llaves de Raquel|Café Quijano|0|popes,boleros|0
+694588|Qué poca cosa|Café Quijano|0|popes,boleros|0
+14955583|Qué grande es esto del amor|Café Quijano|0|popes,boleros|0
+572564492|Perdonarme|Café Quijano|0|popes,boleros|0
+90355433|Cuatro palabras, nada más|Café Quijano|0|popes,boleros|0
+3138129|Lo echamos a suertes|Ella baila sola|1996|popes,es90|1
+3138130|Cuando los sapos bailen flamenco|Ella baila sola|2001|popes,es00|1
+3138126|Amores de barra|Ella baila sola|1996|popes,es90|1
+3138134|Y quisiera|Ella baila sola|1998|popes,es90|1
+3138136|Por ti|Ella baila sola|1997|popes,es90|1
+3451899|Parece mentira|Ella baila sola|1998|popes,es90|1
+3138133|Como repartimos los amigos|Ella baila sola|2000|popes,es00|2
+3138131|Despídete|Ella baila sola|1998|popes,es90|2
+3138127|Mujer florero|Ella baila sola|1996|popes,es90|2
+3138128|Mejor sin ti|Ella baila sola|1996|popes,es90|2
+3138132|Ella baila sola|Ella baila sola|2000|popes,es00|0
+3138138|Suelo De Canicas|Ella baila sola|1998|popes,es90|0
+3138137|Que se me va de las manos|Ella baila sola|1998|popes,es90|0
+3138135|No lo vuelvas a hacer|Ella baila sola|1996|popes,es90|0
+3376707|Me quedaré solo|Amistades Peligrosas|1998|popes,es90|2
+3376535|Me haces tanto bien|Amistades Peligrosas|1993|popes,es90|2
+3376674|Nada que perder|Amistades Peligrosas y Jesús N. Gómez|1997|popes,es90|0
+3376708|El príncipe valiente|Amistades Peligrosas|1995|popes,es90|0
+3376688|Satán te invade|Amistades Peligrosas y Alberto Comesaña|1993|popes,es90|0
+3376709|Será|Amistades Peligrosas|1995|popes,es90|0
+3376431|Solo pienso en ti|Amistades Peligrosas|1991|popes,es90|0
+3320652|Historias de amor|OBK|1991|popes,es90|1
+3320490|Falsa moral|OBK|2000|popes,es00|1
+11258026|De qué me sirve llorar|OBK|1991|popes,es90|1
+3320487|El cielo no entiende|OBK|2000|popes,es00|1
+3909957|Si tú no estas|Rosana|1996|popes,cantau,es90|1
+4628197|Pa ti no estoy|Rosana|2009|popes,cantau,es00|1
+3909953|El talismán|Rosana|1996|popes,cantau,es90|1
+3909954|A fuego lento|Rosana|1996|popes,cantau,es90|1
+3909963|Nadie mas que yo|Rosana|2003|popes,cantau,es00|1
+13557408|Contigo|Rosana|2009|popes,cantau,es00|1
+6640513|Sin miedo|Rosana|2003|popes,cantau,es00|2
+3859777|Carta urgente|Rosana|2005|popes,cantau,es00|0
+4628199|Donde ya no te tengo|Rosana|2009|popes,cantau,es00|2
+3909955|No se mañana|Rosana|2003|popes,cantau,es00|2
+6640510|Lunas rotas|Rosana|2003|popes,cantau,es00|2
+4628200|Siempre de frente|Rosana|2009|popes,cantau,es00|0
+72278163|Tormenta de arena|Rosana|2013|popes,cantau,es10|0
+4628204|Hoy|Rosana|2009|popes,cantau,es00|2
+4628211|En la otra orilla|Rosana|2009|popes,cantau,es00|0
+3859773|Aquel corazón|Rosana|2005|popes,cantau,es00|2
+14501183|Mi trozo de cielo|Rosana|2011|popes,cantau,es10|0
+72081968|Magia|Rosana|2013|popes,cantau,es10|2
+6640514|Deray|Rosana|2003|popes,cantau,es00|0
+135373878|En la memoria de la piel|Rosana|2016|popes,cantau,es10|0
+430187002|No olvidarme de olvidar|Rosana y Carlos Rivera|2017|popes,cantau,es10|0
+4628210|Mil y una noche|Rosana|2009|popes,cantau,es00|0
+13557416|Si yo fuera tu amante|Rosana|2009|popes,cantau,es00|0
+1110833012|La vida es bonita|Rosana|2020|popes,cantau,es20|0
+976304322|Sin miedo 2020|Rosana, Adexe & Nau y Agoney|2020|popes,cantau,es20|0
+72278157|Yo no te dejo marchar|Rosana y Martina|2013|popes,cantau,es10|0
+3653824542|En Navidad 2025... Navidad en blanco|Rosana|2025|navidad|0
+3859779|Con el sol en la maleta|Rosana|2005|popes,cantau,es00|0
+6640506|Furia de color|Rosana|2003|popes,cantau,es00|0
+5435951|Llegaremos a tiempo|Rosana|2009|popes,cantau,es00|0
+3859776|Te debo este sueño|Rosana|2005|popes,cantau,es00|0
+135373870|Quién|Rosana|2016|popes,cantau,es10|0
+13557415|Sonríe|Rosana|2009|popes,cantau,es00|0
+6640515|Asi son las cosas|Rosana|2003|popes,cantau,es00|0
+4628207|Si pongo corazón|Rosana|2009|popes,cantau,es00|0
+6640512|Bebes de mi|Rosana|2003|popes,cantau,es00|0
+981513|Sola|Mónica Naranjo|1994|popes,ot,es90|1
+981519|Solo Se Vive una Vez|Mónica Naranjo|1994|popes,ot,es90|1
+981512|El Amor Coloca|Mónica Naranjo|1994|popes,ot,es90|1
+981514|Oyeme|Mónica Naranjo|1994|popes,ot,es90|1
+981894|Desátame|Mónica Naranjo|1997|popes,ot,es90|1
+4081082171|Por Un Like|Mónica Naranjo|2025|popes,ot,es20|1
+798437702|Megamix|Mónica Naranjo|1998|popes,ot,es90|0
+981896|Empiezo a Recordarte|Mónica Naranjo|1997|popes,ot,es90|2
+981515|Supernatural|Mónica Naranjo|1994|popes,ot,es90|2
+580596092|Vivir Asi es Morir de Amor|Mónica Naranjo|2018|popes,ot,es10|2
+662857342|Tú y Yo y el Loco Amor|Mónica Naranjo|2019|popes,ot,es10|0
+981909|Las Campanas del Amor|Mónica Naranjo|1997|popes,ot,es90|2
+981516|Dame Tu Calor|Mónica Naranjo|1994|popes,ot,es90|2
+981622|Sobreviviré|Mónica Naranjo|2000|popes,ot,es00|2
+981912|Tú y Yo Volvemos al Amor|Mónica Naranjo|1997|popes,ot,es90|2
+67696261|No Voy a Llorar|Mónica Naranjo|2001|popes,ot,es00|2
+981520|Hoy la Luna Sale para Mí|Mónica Naranjo|1994|popes,ot,es90|2
+1133113772|Llévate Ahora|Mónica Naranjo|2020|popes,ot,es20|0
+981517|Fuego de Pasión|Mónica Naranjo|1994|popes,ot,es90|0
+981904|Pantera en Libertad|Mónica Naranjo|1997|popes,ot,es90|0
+981518|Llorando Bajo la Lluvia|Mónica Naranjo|1994|popes,ot,es90|0
+4081084271|Amor y Lujo|Mónica Naranjo|2008|popes,ot,es00|0
+4075263491|Europa|Mónica Naranjo|2008|popes,ot,es00|0
+981625|Qué Imposible|Mónica Naranjo|2000|popes,ot,es00|0
+1020158092|¡Hoy No! (Never Trust a Stranger)|Mónica Naranjo|2020|popes,ot,es20|0
+4075263321|Diva|Mónica Naranjo|2023|popes,ot,es20|0
+1133113782|Amore|Mónica Naranjo y Nek|2020|popes,ot,es20|0
+981799|De Qué Me Sirve Ya|Mónica Naranjo|2001|popes,ot,es00|0
+981623|Perra Enamorada|Mónica Naranjo|2000|popes,ot,es00|0
+981624|Enamorada|Mónica Naranjo|2000|popes,ot,es00|0
+981900|Entender el Amor|Mónica Naranjo|1997|popes,ot,es90|0
+981521|Amor Es Solo Amar|Mónica Naranjo|1994|popes,ot,es90|0
+981898|Yo Vengo y Tú Te Vas|Mónica Naranjo|1997|popes,ot,es90|0
+4058159681|Jamás|Mónica Naranjo|2015|popes,ot,es10|0
+981797|Chicas Malas|Mónica Naranjo|2001|popes,ot,es00|0
+1020158122|Creep|Mónica Naranjo|2020|popes,ot,es20|0
+2168938|Mujer Contra Mujer|Ana Torroja|2006|popes,es00|0
+689610|Si tú no vuelves|Ana Torroja y Miguel Bosé|2000|popes,es00|2
+81232574|Ya No Te Quiero|Ana Torroja|1999|popes,es90|2
+689646|Hijo de la luna|Ana Torroja y Miguel Bosé|2000|popes,es00|2
+689618|Duende|Ana Torroja y Miguel Bosé|2000|popes,es00|2
+689659|Corazones|Ana Torroja y Miguel Bosé|2000|popes,es00|2
+2168943|Cruz de Navajas|Ana Torroja|2006|popes,es00|2
+689651|Amante bandido|Ana Torroja y Miguel Bosé|2000|popes,es00|0
+2455887|A Contratiempo|Ana Torroja|1997|popes,es90|0
+689605|Hacer por hacer|Ana Torroja y Miguel Bosé|2000|popes,es00|0
+689582|Bambú|Ana Torroja y Miguel Bosé|2000|popes,es00|0
+689586|Nena|Ana Torroja y Miguel Bosé|2000|popes,es00|0
+689614|Siete de septiembre|Ana Torroja y Miguel Bosé|2000|popes,es00|0
+689567|Un año más|Ana Torroja y Miguel Bosé|2000|popes,es00|0
+2455894|Como Sueñan las Sirenas|Ana Torroja|1997|popes,es90|0
+966426|Con Solo un Beso|Ana Torroja|2002|popes,es00|0
+3407894|¿Qué tiene ella que no tenga yo?|Camela|2000|popes,rumba,es00|1
+1928327|No Puedo Estar Sin Él|Camela|1999|popes,rumba,es90|1
+1357116|Lágrimas de Amor|Camela|1994|popes,rumba,es90|1
+628328472|Cuando zarpa el amor|Camela y Juan Magán|1994|popes,rumba,fiesta,es90|1
+1509396212|Ella es|Camela|2021|popes,rumba,es20|1
+1357408|Palabras De Papel|Camela|1996|popes,rumba,es90|1
+16297389|Hablale de Mi|Camela|2007|popes,rumba,es00|2
+1928352|Niña Enamorada|Camela|1999|popes,rumba,es90|0
+3365345|El calor de mi cuerpo|Camela|2004|popes,rumba,es00|0
+4395167901|Tu corazón lo regalaste|Camela|2026|popes,rumba,es20|0
+4395167871|Contéstame|Camela|2026|popes,rumba,es20|2
+4395167911|Creí en ti|Camela|2026|popes,rumba,es20|0
+4395167851|Nunca te he olvidado|Camela|2026|popes,rumba,es20|2
+4395167881|Cosas del amor|Camela|2026|popes,rumba,es20|2
+4395167861|Tu Mirada|Camela|2026|popes,rumba,es20|2
+4395167891|Haciendo amigos|Camela|2026|popes,rumba,es20|0
+1357139|Llorarás|Camela|1994|popes,rumba,es90|2
+647339952|Camela|Camela y Rubén Martín|2018|popes,rumba,es10|0
+1847876|Sueños Inalcanzables|Camela|1995|popes,rumba,es90|0
+1288451|Amor Imposible|Camela|1997|popes,rumba,es90|0
+79392587|Yo Quiero Bailar|Sonia y Selena|2002|popes,fiesta,es00|1
+79392591|Que Viva La Noche|Sonia y Selena|2002|popes,es00|2
+79392589|Deja Que Mueva, Mueva, Mueva|Sonia y Selena|2001|popes,es00|2
+3126512831|REINAS|Sonia y Selena|2024|popes,es20|2
+79392603|Tequila|Sonia y Selena|2002|popes,es00|0
+578032122|Aserejé|Las Ketchup|2002|popes,pop,fiesta,es00|1
+503498802|Un De Vez En Cuando|Las Ketchup|2002|popes,pop,es00|0
+503498792|Kusha Las Payas|Las Ketchup|2002|popes,pop,es00|2
+3122562|Siempre me quedará|Bebe|2003|popes,cantau,es00|2
+3122571|Razones|Bebe|2003|popes,cantau,es00|2
+3122563|Malo|Bebe|2003|popes,cantau,es00|1
+3122560|Ella|Bebe|2003|popes,cantau,es00|1
+3122567|Como los olivos|Bebe|2003|popes,cantau,es00|2
+132197932|Una canción|Bebe|2015|popes,cantau,es10|0
+102663662|Respirar|Bebe|2015|popes,cantau,es10|0
+4968455|Sinsentido|Bebe|2009|popes,cantau,es00|0
+3122561|Con mis manos|Bebe|2003|popes,cantau,es00|0
+4968466|Sin palabras|Bebe|2009|popes,cantau,es00|0
+3122564|Ska de la tierra|Bebe|2003|popes,cantau,es00|0
+132197920|Que llueva|Bebe|2015|popes,cantau,es10|0
+528528311|Corazón|Bebe|2018|popes,cantau,es10|0
+132197918|La cuenta|Bebe|2015|popes,cantau,es10|0
+980341802|Es por ti|Bebe|2020|popes,cantau,es20|0
+2431652595|Besos de Judas|Bebe y Carlos Jean|2023|popes,cantau,es20|0
+2133484|Mirando al cielo|Huecco|2008|popes,es00|1
+905084|Reina de los angelotes|Huecco|2008|popes,es00|1
+2133480|Los tesoros imposibles|Huecco|2008|popes,es00|1
+3461696131|FUEGO VALYRIO|Huecco y Rhapsody of Fire|2025|popes,es20|1
+691671|Idiota|Huecco|2006|popes,es00|1
+2807702412|RENDIDO|Huecco y Funambulista|2024|popes,es20|1
+2133488|Je pense à tes yeux|Huecco|2008|popes,es00|0
+2133482|Se acabaron las lágrimas|Huecco|2008|popes,es00|2
+10373386|Dame vida|Huecco|2011|popes,es10|2
+2133485|El burro de Mayabe|Huecco|2008|popes,es00|0
+96730972|Coincidir|Macaco|2014|popes,reggae,es10|1
+1940714757|A Tu Manera|Macaco, Pedro Capó y Alvaro Soler|2022|popes,reggae,es20|1
+3355027|Moving|Macaco|2008|popes,reggae,es00|1
+1914592017|Una Conexión|Macaco y Vicente Garcia|2022|popes,reggae,es20|1
+671798982|Lo Quiero Todo|Macaco|2019|popes,reggae,es10|1
+13447150|Brasil 3000|Macaco, B-Negâo y Nação Zumbi|2006|popes,reggae,es00|1
+3355026|Tengo|Macaco|2008|popes,reggae,es00|2
+3355028|Mensajes Del Agua|Macaco|2008|popes,reggae,es00|2
+88936965|Me Olvide de Vivir|Macaco|2014|popes,reggae,es10|0
+7369796|Con La Mano Levantá|Macaco y Estopa|2010|popes,reggae,es10|2
+17199721|Love Is The Only Way|Macaco|2012|popes,reggae,es10|0
+671799002|Quédate|Macaco y Sílvia Pérez Cruz|2019|popes,reggae,es10|2
+1221318802|La Distancia|Macaco y Rozalén|2021|popes,reggae,es20|2
+2989972741|La Memoria Del Corazón|Macaco|2024|popes,reggae,es20|0
+1683403157|Quiéreme Bien|Macaco y Leiva|2022|popes,reggae,es20|0
+1965070647|Un Recuerdo|Macaco y Valeria Castro|2022|popes,reggae,es20|2
+17199738|La República De La Tramuntana|Macaco|2012|popes,reggae,es10|0
+671798942|Blue|Macaco, Jorge Drexler y Joan Manuel Serrat|2019|popes,reggae,es10|2
+3354249|Mama Tierra|Macaco|2006|popes,reggae,es00|0
+671798992|Ovejas Negras|Macaco, Nach y Niño de Elche|2019|popes,reggae,es10|0
+1799923717|El Cuerpo No Miente|Macaco y fuel fandango|2022|popes,reggae,es20|0
+671798962|Lenguas de Signos|Macaco y Monsieur Perine|2019|popes,reggae,es10|0
+17199718|Una Sola Voz|Macaco|2011|popes,reggae,es10|0
+1723674067|La Guerra de los Besos|Macaco, Ana Mena y BEJO|2022|popes,reggae,es20|0
+1965070617|Me Lía|Macaco y Estopa|2022|popes,reggae,es20|0
+3607370012|Atreverse a Vivir|Macaco|2025|popes,reggae,es20|0
+13447146|Todos|Macaco y Marcelo D2|2010|popes,reggae,es10|0
+2709971682|Que Se Ponga de Moda el Amor|Macaco|2024|popes,reggae,es20|0
+3355025|Puerto Presente|Macaco|2008|popes,reggae,es00|0
+124186354|Semillas|Macaco|2016|popes,reggae,es10|0
+1350233262|Eu Quero Tudo|Macaco y Natiruts|2021|popes,reggae,es20|0
+627730942|Bailo la Pena|Macaco|2019|popes,reggae,es10|0
+3243531461|Toc Toc|Macaco|2017|popes,reggae,es10|0
+3355035|Seguiremos|Macaco|2008|popes,reggae,es00|0
+3354252|Somos Luz|Macaco y Lamari De Chambao|2006|popes,reggae,es00|0
+61557479|Na De Ti|Macaco|2001|popes,reggae,es00|0
+2245621|Ahí Estás Tú|Chambao|2002|popes,rumba,reggae,es00|1
+68935800|As de Corazones|Chambao|2003|popes,rumba,reggae,es00|1
+68935771|Sueño y Muero|Chambao|2005|popes,rumba,reggae,es00|1
+525445|Voces|Chambao|2007|popes,rumba,reggae,es00|1
+2245625|Pokito a Poko|Chambao|2002|popes,rumba,reggae,es00|1
+122437108|Imagina|Chambao|2016|popes,rumba,reggae,es10|1
+2245617|Playas de Barbate|Chambao|2002|popes,rumba,reggae,es00|2
+2735446801|Más Na|Chambao|2024|popes,rumba,reggae,es20|2
+525441|Duende del Sur|Chambao|2007|popes,rumba,reggae,es00|2
+2245629|Rosa Maria|Chambao|2002|popes,rumba,reggae,es00|2
+2245623|Los Muchachos de Mi Barrio|Chambao|2002|popes,rumba,reggae,es00|2
+2245620|Chambao|Chambao|2002|popes,rumba,reggae,es00|2
+2448375695|Libre|Chambao|2023|popes,rumba,reggae,es20|0
+2245618|Instinto Humano|Chambao|2002|popes,rumba,reggae,es00|2
+2245622|Volando Voy|Chambao|2002|popes,rumba,reggae,es00|0
+2245619|Pasta pa la Costa|Chambao|2002|popes,rumba,reggae,es00|0
+3227001911|Fresca|Chambao|2025|popes,rumba,reggae,es20|0
+119871436|Camino Libre|Chambao|2016|popes,rumba,reggae,es10|0
+70331175|Papeles Mojados|Chambao y Lila Downs|2013|popes,rumba,reggae,es10|0
+69149154|Camino Interior|Chambao|2001|popes,rumba,reggae,es00|0
+122437106|Dentro de Mi Pecho|Chambao|2016|popes,rumba,reggae,es10|0
+69149153|Ulere|Chambao|2001|popes,rumba,reggae,es00|0
+2245624|Mi Primo Juan|Chambao|2002|popes,rumba,reggae,es00|0
+13238586|Yo Soy Quien|Chambao y Camila|2006|popes,rumba,reggae,es00|0
+525446|Despierta|Chambao|2007|popes,rumba,reggae,es00|0
+69149156|Como la Luz|Chambao|2001|popes,rumba,reggae,es00|0
+3811476032|Desconocido|Chambao y Pablo Alboran|2026|popes,rumba,reggae,es20|0
+69149159|Dibujo en el Aire|Chambao|2001|popes,rumba,reggae,es00|0
+69149161|Como Lo Siento|Chambao|2001|popes,rumba,reggae,es00|0
+2448375675|Te Lo Dije|Chambao|2023|popes,rumba,reggae,es20|0
+69184922|La Verdad Mentira|Chambao|2012|popes,rumba,reggae,es10|0
+1156806|Bombón|Merche|2005|popes,es00|1
+3232829191|Mis Amigos|Merche|2022|popes,es20|1
+1156807|Eras Tu|Merche|2005|popes,es00|1
+3251051931|Tres Vidas|Merche|2020|popes,es20|1
+3712394282|Labios de Rojo|Merche|2025|popes,es20|1
+3251497931|El Viaje|Conchita|2020|popes,cantau,es20|2
+3260219311|Por Las Veces|Conchita y Gonzalo Hermida|2024|popes,cantau,es20|2
+3261614981|No Soy Yo, Eres Tú|Conchita|2022|popes,cantau,es20|2
+3228252161|Nada Que Perder|Conchita|2006|popes,cantau,es00|2
+3228252151|Puede Ser|Conchita|2006|popes,cantau,es00|2
+3228252141|Tres Segundos|Conchita|2006|popes,cantau,es00|0
+3231976821|Las Ocho y Diez|Conchita|2016|popes,cantau,es10|2
+3231976801|Lo Hicimos|Conchita|2016|popes,cantau,es10|0
+3259598901|Y A Ti Nadie Te Quiere|Conchita y Alvaro Soler|2023|popes,cantau,es20|0
 4114809|Colgando en tus manos|Carlos Baute y Marta Sánchez|2008|popes|1
 126848295|Amor y dolor|Carlos Baute y Alexis & Fido|2016|popes|2
 7325810|Quién te quiere como yo|Carlos Baute|2010|popes|2
@@ -1821,105 +2062,105 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 686580|Devorándote|Carlos Baute|2005|popes|0
 71059295|Intenta respetar|Carlos Baute|2013|popes|0
 108629900|Perdimos el control|Carlos Baute|2015|popes|0
-6626748|La mala costumbre|Pastora Soler|2009|popes|2
-3265001881|Dámelo Ya 3.0|Pastora Soler|2024|popes|2
-687647|¿Por qué? Llorar (Pra que chorar)|Pastora Soler|2005|popes|0
-17345977|Yo no te pido la luna|Pastora Soler|2011|popes|0
-70209927|Te despertaré|Pastora Soler|2013|popes|2
-1572188602|Que hablen de mí|Pastora Soler|2021|popes|2
-70209933|Cambiando|Pastora Soler|2013|popes|0
-90823091|Dámelo ya|Pastora Soler|1999|popes|0
-4448172301|No Me Acostumbré|Pastora Soler|2026|popes|0
-3374128031|No Quiero Flores|Pastora Soler|2025|popes|0
-401806922|No te atrevas a olvidarme|Pastora Soler|2017|popes|0
-3843047461|Mi Salvavidas|Pastora Soler|2026|popes|0
-745207992|Aunque me cueste la vida|Pastora Soler|2019|popes|0
-775765792|Amigas|Pastora Soler|2019|popes|0
-447599242|Qué Bonito|Soraya|2017|popes|2
-914551642|Lo Bueno|Soraya y Bombai|2020|popes|2
-1158554|Don´t Go|Soraya|2006|popes|2
-1158553|Call Me|Soraya|2006|popes|0
-1158562|Tarzan Boy|Soraya|2006|popes|0
-1216201712|Self Control|Soraya|2006|popes|2
-1216201692|Mi Mundo Sin Ti|Soraya|2005|popes|2
-1158556|Because The Night|Soraya|2006|popes|0
-2488697921|Curame Este Amor|Soraya y Fran Dieli|2005|popes|0
-548449472|Yo Brindo|Soraya|2018|popes|0
+6626748|La mala costumbre|Pastora Soler|2009|popes,es00|2
+3265001881|Dámelo Ya 3.0|Pastora Soler|2024|popes,es20|2
+687647|¿Por qué? Llorar (Pra que chorar)|Pastora Soler|2005|popes,es00|0
+17345977|Yo no te pido la luna|Pastora Soler|2011|popes,es10|0
+70209927|Te despertaré|Pastora Soler|2013|popes,es10|2
+1572188602|Que hablen de mí|Pastora Soler|2021|popes,es20|2
+70209933|Cambiando|Pastora Soler|2013|popes,es10|0
+90823091|Dámelo ya|Pastora Soler|1999|popes,es90|0
+4448172301|No Me Acostumbré|Pastora Soler|2026|popes,es20|0
+3374128031|No Quiero Flores|Pastora Soler|2025|popes,es20|0
+401806922|No te atrevas a olvidarme|Pastora Soler|2017|popes,es10|0
+3843047461|Mi Salvavidas|Pastora Soler|2026|popes,es20|0
+745207992|Aunque me cueste la vida|Pastora Soler|2019|popes,es10|0
+775765792|Amigas|Pastora Soler|2019|popes,es10|0
+447599242|Qué Bonito|Soraya|2017|popes,ot,es10|2
+914551642|Lo Bueno|Soraya y Bombai|2020|popes,ot,es20|2
+1158554|Don´t Go|Soraya|2006|popes,ot,es00|2
+1158553|Call Me|Soraya|2006|popes,ot,es00|0
+1158562|Tarzan Boy|Soraya|2006|popes,ot,es00|0
+1216201712|Self Control|Soraya|2006|popes,ot,es00|2
+1216201692|Mi Mundo Sin Ti|Soraya|2005|popes,ot,es00|2
+1158556|Because The Night|Soraya|2006|popes,ot,es00|0
+2488697921|Curame Este Amor|Soraya y Fran Dieli|2005|popes,ot,es00|0
+548449472|Yo Brindo|Soraya|2018|popes,ot,es10|0
 4275892802|Santa Claus llegó a la ciudad|edurne|2025|navidad|2
-4275892852|Pórtate bien|edurne|2025|popes|0
+4275892852|Pórtate bien|edurne|2025|popes,ot,es20|0
 3262962411|Dime Navidad|edurne|2023|navidad|2
 3674881392|Blanca Navidad|edurne y Pastora Soler|2025|navidad|2
 3254970851|Siempre Es Navidad Junto a Ti|edurne|2020|navidad|2
 4275892892|Santa Claus is coming to town|edurne|2025|navidad|0
-3265017171|Mírame|edurne|2024|popes|2
-3261258301|Te Quedaste Solo|edurne y NIA|2022|popes|0
-3258884461|Fresas & Champán|edurne|2023|popes|0
-3229796081|Como Tú|edurne y Efecto Pasillo|2020|popes|0
-4275892872|5 pa las 12|edurne|2025|popes|0
-3246115601|Demasiado Tarde|edurne y Carlos Baute|2019|popes|0
-3356594841|Todo me recuerda a ti|edurne y MAYO|2025|popes|0
-82422934|Recuérdame|La Quinta Estacion y Marc Anthony|2009|popes|2
-2932852|Que Te Quería|La Quinta Estacion|2008|popes|2
-2932854|Mis Labios por Tus Piernas|La Quinta Estacion|2009|popes|2
-2932860|Te Supieron A Poco|La Quinta Estacion|2009|popes|2
-2932856|Sin Frenos|La Quinta Estacion|2009|popes|2
-2932861|Quiereme Mucho|La Quinta Estacion|2009|popes|0
-2932862|Engáñame|La Quinta Estacion|2009|popes|0
-2932858|Esta Noche No|La Quinta Estacion|2009|popes|0
-2932863|Sin Salida|La Quinta Estacion|2009|popes|0
-13211657|Es Cierto|La Quinta Estacion|2009|popes|0
-776268|Ojos de cielo|El Sueño de Morfeo|2005|popes|2
-776300|Nunca volverá|El Sueño de Morfeo|2005|popes|2
-776344|Tomate la vida|El Sueño de Morfeo|2005|popes|2
-776293|Esta soy yo|El Sueño de Morfeo|2005|popes|2
-776315|Puede|El Sueño de Morfeo|2005|popes|0
-5088957|Si no estás|El Sueño de Morfeo|2009|popes|0
-3903735|Para toda la vida|El Sueño de Morfeo|2007|popes|0
-776329|Amor de sal|El Sueño de Morfeo|2005|popes|0
-66851717|Contigo hasta el final|El Sueño de Morfeo|2013|popes|0
-16332234|Un día más|El Sueño de Morfeo|2012|popes|0
-4088503|Física o química|Despistaos|2008|popes|2
-3772445182|Nunca la primera|Despistaos y Veintiuno|2025|popes|0
-635335952|Mi accidente preferido|Despistaos, Juancho Sidecars y Sidecars|2019|popes|2
-4088720|Estoy aquí|Despistaos|2006|popes|2
-3891037|Resucito|Despistaos|2003|popes|0
-3863801|Cada dos minutos|Despistaos, Kutxi Romero y Rulo y la contrabanda|2007|popes|2
-3865034|Una rosa es una rosa|Despistaos|2005|popes|2
-857183212|Lo contrario de ninguno|Despistaos|2018|popes|0
-3891042|Sopórtales|Despistaos|2003|popes|0
-6786529|Gracias|Despistaos|2010|popes|0
-3863800|Estrella|Despistaos|2007|popes|0
-1000398652|Nada que perder|Pignoise|2006|popes|2
-3263071811|Te entiendo|Pignoise y Andrés Calamaro|2023|popes|2
-5816365|Todo Me Da Igual|Pignoise|2010|popes|2
-433127322|Estoy enfermo|Pignoise y Melendi|2009|popes|2
-4117598491|Por verte|Pignoise|2006|popes|2
-4117598511|Ando perdido|Pignoise|2006|popes|2
-4117598541|Me quedo en el infierno|Pignoise|2006|popes|2
-4117598531|Que mas me da|Pignoise|2006|popes|0
-3263073001|Cama Vacía|Pignoise y La La Love You|2023|popes|0
-4117598451|Perder el tiempo|Pignoise|2006|popes|0
-4117598461|Mentiras|Pignoise|2006|popes|0
-4117598881|Sin ti|Pignoise|2007|popes|0
-5816364|Quiero|Pignoise|2010|popes|0
-4117598521|Si me dejas|Pignoise|2006|popes|0
-4117598901|Qué es lo que estamos haciendo|Pignoise|2007|popes|0
-1581413522|Gente Luminosa|El Arrebato|2021|popes,rumba|2
-3448199|Búscate un hombre que te quiera|El Arrebato|2004|popes,rumba|2
-3448203|Un amor tan grande|El Arrebato|2003|popes,rumba|0
-755325822|Si La Hubieras Visto|El Arrebato y El Barrio|2019|popes,rumba|2
-3448201|Mi colega de siempre|El Arrebato|2004|popes,rumba|2
-3448991|Tu amor|El Arrebato|2004|popes,rumba|0
-99451156|Me Tienes Que Olvidar|El Arrebato|2010|popes,rumba|0
-2526274061|Nuestro Amor|El Arrebato|2023|popes,rumba|0
-704691142|En El Último Minuto|El Arrebato|2019|popes,rumba|0
-3448721|Una noche con arte|El Arrebato|2003|popes,rumba|0
-99451136|Quiero Que Escuches|El Arrebato|2010|popes,rumba|0
-3449054|Mirando pa ti|El Arrebato|2008|popes,rumba|0
-99451134|La Roly|El Arrebato|2010|popes,rumba|0
-99451146|Amor Mio|El Arrebato|2010|popes,rumba|0
-355700471|Que Me Quieras Tú|El Arrebato|2017|popes,rumba|0
-8060619|Durmiendo en tu ombligo|El Arrebato y Vanesa Martín|2010|popes,rumba|0
+3265017171|Mírame|edurne|2024|popes,ot,es20|2
+3261258301|Te Quedaste Solo|edurne y NIA|2022|popes,ot,es20|0
+3258884461|Fresas & Champán|edurne|2023|popes,ot,es20|0
+3229796081|Como Tú|edurne y Efecto Pasillo|2020|popes,ot,es20|0
+4275892872|5 pa las 12|edurne|2025|popes,ot,es20|0
+3246115601|Demasiado Tarde|edurne y Carlos Baute|2019|popes,ot,es10|0
+3356594841|Todo me recuerda a ti|edurne y MAYO|2025|popes,ot,es20|0
+82422934|Recuérdame|La Quinta Estacion y Marc Anthony|2009|popes,es00|1
+2932852|Que Te Quería|La Quinta Estacion|2008|popes,es00|1
+2932854|Mis Labios por Tus Piernas|La Quinta Estacion|2009|popes,es00|1
+2932860|Te Supieron A Poco|La Quinta Estacion|2009|popes,es00|1
+2932856|Sin Frenos|La Quinta Estacion|2009|popes,es00|1
+2932861|Quiereme Mucho|La Quinta Estacion|2009|popes,es00|1
+2932862|Engáñame|La Quinta Estacion|2009|popes,es00|0
+2932858|Esta Noche No|La Quinta Estacion|2009|popes,es00|0
+2932863|Sin Salida|La Quinta Estacion|2009|popes,es00|0
+13211657|Es Cierto|La Quinta Estacion|2009|popes,es00|0
+776268|Ojos de cielo|El Sueño de Morfeo|2005|popes,es00|1
+776300|Nunca volverá|El Sueño de Morfeo|2005|popes,es00|1
+776344|Tomate la vida|El Sueño de Morfeo|2005|popes,es00|1
+776293|Esta soy yo|El Sueño de Morfeo|2005|popes,es00|1
+776315|Puede|El Sueño de Morfeo|2005|popes,es00|1
+5088957|Si no estás|El Sueño de Morfeo|2009|popes,es00|1
+3903735|Para toda la vida|El Sueño de Morfeo|2007|popes,es00|0
+776329|Amor de sal|El Sueño de Morfeo|2005|popes,es00|2
+66851717|Contigo hasta el final|El Sueño de Morfeo|2013|popes,es10|2
+16332234|Un día más|El Sueño de Morfeo|2012|popes,es10|0
+4088503|Física o química|Despistaos|2008|popes,es00|1
+3772445182|Nunca la primera|Despistaos y Veintiuno|2025|popes,es20|1
+635335952|Mi accidente preferido|Despistaos, Juancho Sidecars y Sidecars|2019|popes,es10|1
+4088720|Estoy aquí|Despistaos|2006|popes,es00|1
+3891037|Resucito|Despistaos|2003|popes,es00|1
+3863801|Cada dos minutos|Despistaos, Kutxi Romero y Rulo y la contrabanda|2007|popes,es00|1
+3865034|Una rosa es una rosa|Despistaos|2005|popes,es00|2
+857183212|Lo contrario de ninguno|Despistaos|2018|popes,es10|0
+3891042|Sopórtales|Despistaos|2003|popes,es00|0
+6786529|Gracias|Despistaos|2010|popes,es10|2
+3863800|Estrella|Despistaos|2007|popes,es00|2
+1000398652|Nada que perder|Pignoise|2006|popes,es00|1
+3263071811|Te entiendo|Pignoise y Andrés Calamaro|2007|popes,es00|1
+5816365|Todo Me Da Igual|Pignoise|2010|popes,es10|1
+433127322|Estoy enfermo|Pignoise y Melendi|2009|popes,es00|1
+4117598491|Por verte|Pignoise|2006|popes,es00|1
+4117598511|Ando perdido|Pignoise|2006|popes,es00|1
+4117598541|Me quedo en el infierno|Pignoise|2006|popes,es00|2
+4117598531|Que mas me da|Pignoise|2006|popes,es00|2
+3263073001|Cama Vacía|Pignoise y La La Love You|2023|popes,es20|2
+4117598451|Perder el tiempo|Pignoise|2006|popes,es00|2
+4117598461|Mentiras|Pignoise|2006|popes,es00|2
+4117598881|Sin ti|Pignoise|2007|popes,es00|2
+5816364|Quiero|Pignoise|2010|popes,es10|2
+4117598521|Si me dejas|Pignoise|2006|popes,es00|0
+4117598901|Qué es lo que estamos haciendo|Pignoise|2007|popes,es00|0
+1581413522|Gente Luminosa|El Arrebato|2021|popes,rumba,es20|2
+3448199|Búscate un hombre que te quiera|El Arrebato|2004|popes,rumba,es00|2
+3448203|Un amor tan grande|El Arrebato|2003|popes,rumba,es00|0
+755325822|Si La Hubieras Visto|El Arrebato y El Barrio|2019|popes,rumba,es10|2
+3448201|Mi colega de siempre|El Arrebato|2004|popes,rumba,es00|2
+3448991|Tu amor|El Arrebato|2004|popes,rumba,es00|0
+99451156|Me Tienes Que Olvidar|El Arrebato|2010|popes,rumba,es10|0
+2526274061|Nuestro Amor|El Arrebato|2023|popes,rumba,es20|0
+704691142|En El Último Minuto|El Arrebato|2019|popes,rumba,es10|0
+3448721|Una noche con arte|El Arrebato|2003|popes,rumba,es00|0
+99451136|Quiero Que Escuches|El Arrebato|2010|popes,rumba,es10|0
+3449054|Mirando pa ti|El Arrebato|2008|popes,rumba,es00|0
+99451134|La Roly|El Arrebato|2010|popes,rumba,es10|0
+99451146|Amor Mio|El Arrebato|2010|popes,rumba,es10|0
+355700471|Que Me Quieras Tú|El Arrebato|2017|popes,rumba,es10|0
+8060619|Durmiendo en tu ombligo|El Arrebato y Vanesa Martín|2010|popes,rumba,es10|0
 709512|Laura no està|Nek|1997|popes,italia|1
 3893484|Tu nombre|Nek|1997|popes,italia|1
 6470354|Quedate|Nek|1998|popes,italia|1
@@ -2064,124 +2305,142 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 15388045|Musica Es|Eros Ramazzotti|1988|popes,italia|0
 1045029|Quasi amore|Eros Ramazzotti|1996|popes,italia|0
 815401|Manuel Raquel|Tam Tam Go|1983|popes|2
-3257092|Atrapados en la red|Tam Tam Go|1999|popes|2
-3861444|El movil de Lúcifer|Tam Tam Go|2006|popes|0
-143276600|Sin documentos|Los Rodríguez|1993|popes,rocklat|2
-1761696127|Mi Enfermedad|Los Rodríguez|1994|popes,rocklat|0
-816371|Aquí no podemos hacerlo|Los Rodríguez|1995|popes,rocklat|2
-143276598|Dulce condena|Los Rodríguez|2014|popes,rocklat|2
-816375|Para no olvidar|Los Rodríguez|1993|popes,rocklat|2
-14650407|Copa rota|Los Rodríguez|1992|popes,rocklat|2
-816399|Diez años después|Los Rodríguez|1993|popes,rocklat|2
-816359|Milonga del marinero y el capitán|Los Rodríguez|1993|popes,rocklat|0
-143276606|Salud, dinero y amor|Los Rodríguez|2014|popes,rocklat|0
-828861122|Princesa|Los Rodríguez|2019|popes,rocklat|0
-723123642|En el último trago|Los Rodríguez|1996|popes,rocklat|0
-816405|Algunos hombres buenos|Los Rodríguez|1995|popes,rocklat|0
-816373|Todavía una canción de amor|Los Rodríguez|1995|popes,rocklat|0
-143276608|Mi rock perdido|Los Rodríguez|2014|popes,rocklat|0
-143276610|Me estás atrapando otra vez|Los Rodríguez|2014|popes,rocklat|0
-723123512|A los ojos|Los Rodríguez|1992|popes,rocklat|0
-3085538|Flaca|Andrés Calamaro|1994|popes,rocklat|1
-3085536|Loco|Andrés Calamaro|1994|popes,rocklat|2
-800643|La parte de adelante|Andrés Calamaro|1994|popes,rocklat|2
-786624|Crímenes perfectos|Andrés Calamaro|1997|popes,rocklat|2
-800670|Cuando te conocí|Andrés Calamaro|1994|popes,rocklat|2
-800631|Te quiero igual|Andrés Calamaro|1994|popes,rocklat|2
-7230610|Tres Marías|Andrés Calamaro|2010|popes,rocklat|2
-800658|Los aviones|Andrés Calamaro|1999|popes,rocklat|0
-1378841492|Tantas Veces|Andrés Calamaro y Mon Laferte|2020|popes,rocklat|0
-1279838842|Para No Olvidar|Andrés Calamaro, Manolo García y Vicente Amigo|2020|popes,rocklat|0
-3859927|Nostalgias|Andrés Calamaro|2006|popes,rocklat|0
-3085535|Paloma|Andrés Calamaro|1999|popes,rocklat|0
-3909781|Comedor piquetero|Andrés Calamaro|2007|popes,rocklat|0
-13262511|Cartas Sin Marcar|Andrés Calamaro|1994|popes,rocklat|0
-3085544|Mi gin tonic|Andrés Calamaro|2007|popes,rocklat|0
-3085534|Los chicos|Andrés Calamaro|2007|popes,rocklat|0
-689108|Muñeca rota|Ariel Rot|2005|popes|2
-748581|Geishas en Madrid|Ariel Rot|1999|popes|2
-3904211|Sin saber qué decir|Ariel Rot y Amaral|2007|popes|2
-689099|Adiós carnaval|Ariel Rot|2005|popes|2
-781790|Baile de ilusiones|Ariel Rot|1997|popes|2
-748556|Felicidad|Ariel Rot|1999|popes|2
-6969613|Problemas|Ariel Rot|2010|popes|2
-4366701521|Dulce condena|Ariel Rot y Dani Martin|2026|popes|0
-66922827|La huesuda|Ariel Rot|2013|popes|0
-912480142|Rock de Europa|Ariel Rot, Loquillo y Leiva|2013|popes|0
-577678182|Sua amiga eu vou pegar|Mc Lan y MC WM|2017|popes|1
-460599522|Cheio de piranha querendo me dar (Participação especial de MC W1 e MC Nando DK)|Mc Lan, Mc Nando Dk y MC W1|2018|popes|2
-3360661551|Rabetão|Mc Lan|2017|popes|2
-143987552|Ei Psiu To Ti Observando Tum Tum Balançando|Mc Lan y MC WM|2017|popes|0
-3265539681|Piririm|Mc Lan, MC Kadu y DJ Glenner|2025|popes|2
-2227173627|Francesinha|Mc Lan|2023|popes|2
-4426987851|Montagem Do Feiticeiro|Mc Lan, MC Fioti y TXURK|2026|popes|0
-3360707031|Cyclonado|Mc Lan|2017|popes|0
-3360661761|Xanaína / Boga na Linguiça / Vem Cá Xaninha|Mc Lan|2017|popes|0
-727865002|Malokera|Mc Lan, Skrillex y TroyBoi|2019|popes|0
-2630566182|PHONK SE A 17 NÃO MOIAR TU VAI MAMAR ATÉ DE MANHÃ|Mc Lan, Noguera Dj y Dj Sumo Beats|2022|popes|0
-4456403402|Deixa Eu Passar Que Eu To Bolado|Mc Lan, DJ ABDO y GRS Records|2026|popes|0
-1799402247|Open The Tcheka|Mc Lan|2019|popes|0
-501379142|Arebunda|Mc Lan y Mc Barone|2018|popes|0
-3482736091|Julieta|Mc Lan|2017|popes|0
-1799402747|5 Minutos de Merda|Mc Lan y Djonga|2019|popes|0
-782442582|DOSIS|Dvicio, Reik y ChocQuibTown|2019|popes|2
-106934372|Quizás|Dvicio|2015|popes|2
-1682844727|TE QUIERO A MORIR|Dvicio|2022|popes|2
-1264405782|Sobrenatural|Dvicio y FARIANA|2019|popes|0
-142335521|Casi Humanos|Dvicio|2017|popes|2
-899684872|Epiphany|Dvicio|2020|popes|0
-83740140|Justo Ahora|Dvicio|2014|popes|0
-633854432|Valeria|Dvicio|2019|popes|0
-105977282|Nada|Dvicio y Leslie Grace|2015|popes|0
-1682844647|ARTE|Dvicio|2022|popes|0
-899684922|Capítulos|Dvicio|2020|popes|0
-965587682|La Distancia|Dvicio y Matisse|2020|popes|0
-487293392|Qué Tienes Tú|Dvicio, Jesús de Reik y Mau y Ricky|2018|popes|0
-340324261|No Te Vas|Dvicio|2017|popes|0
-84668601|17 Años|Dvicio|2013|popes|0
-340324281|Inevitable|Dvicio|2017|popes|0
-73140721|¿Cuándo te volveré a ver?|Auryn|2013|popes|2
-86057907|Saturday I'm in Love|Auryn|2014|popes|2
-113222178|Who's Loving You?|Auryn y Anastacia|2015|popes|2
-775580352|Tacones|Gemeliers, Yera y Skinny Happy|2019|popes|2
-533420962|Duele|Gemeliers y Ventino|2017|popes|2
-585759342|Yo No Contaba Contigo|Gemeliers y Silvestre Dangond|2018|popes|2
-132198596|Soy Yo|Gemeliers|2016|popes|0
-499716182|Lento|Gemeliers, Joey Montana y Sharlene|2018|popes|2
-3221372041|No Hay Nadie Como Tú|Gemeliers|2015|popes|2
-1533124272|Un Millón|Gemeliers|2021|popes|2
-372868531|Loco Enamorado|Abraham Mateo, Farruko y Christian Daniel|2017|popes,urbano|1
-1745767007|Quiero Decirte|Abraham Mateo y Ana Mena|2022|popes,urbano|2
-862897742|No Encuentro Palabras|Abraham Mateo y Manuel Turizo|2020|popes,urbano|2
-1960226957|Me Encantaría|Abraham Mateo y Belinda|2022|popes,urbano|0
-2427101395|XQ Sigues Pasando :(|Abraham Mateo y Sebastián Yatra|2023|popes,urbano|2
-2710747582|Bailarina|Abraham Mateo y Danny Ocean|2024|popes,urbano|2
-436543902|Háblame Bajito|Abraham Mateo, 50 Cent y Austin Mahone|2017|popes,urbano|2
-4169846412|Así|Abraham Mateo, Maria Becerra y Big One|2026|popes,urbano|0
+3257092|Atrapados en la red|Tam Tam Go|1999|popes,es90|2
+3861444|El movil de Lúcifer|Tam Tam Go|2006|popes,es00|0
+143276600|Sin documentos|Los Rodríguez|1993|popes,rocklat,es90|1
+1761696127|Mi Enfermedad|Los Rodríguez|1991|popes,rocklat,es90|1
+816371|Aquí no podemos hacerlo|Los Rodríguez|1995|popes,rocklat,es90|1
+143276598|Dulce condena|Los Rodríguez|1993|popes,rocklat,es90|1
+816375|Para no olvidar|Los Rodríguez|1993|popes,rocklat,es90|1
+14650407|Copa rota|Los Rodríguez|1992|popes,rocklat,es90|1
+816399|Diez años después|Los Rodríguez|1993|popes,rocklat,es90|2
+816359|Milonga del marinero y el capitán|Los Rodríguez|1993|popes,rocklat,es90|2
+143276606|Salud, dinero y amor|Los Rodríguez|2014|popes,rocklat,es10|2
+828861122|Princesa|Los Rodríguez|2019|popes,rocklat,es10|2
+723123642|En el último trago|Los Rodríguez|1996|popes,rocklat,es90|0
+816405|Algunos hombres buenos|Los Rodríguez|1995|popes,rocklat,es90|0
+816373|Todavía una canción de amor|Los Rodríguez|1995|popes,rocklat,es90|2
+143276608|Mi rock perdido|Los Rodríguez|2014|popes,rocklat,es10|0
+143276610|Me estás atrapando otra vez|Los Rodríguez|2014|popes,rocklat,es10|2
+723123512|A los ojos|Los Rodríguez|1992|popes,rocklat,es90|2
+628305442|That's Life|Los Rodríguez|2002|popes,rocklat,es00|0
+143276616|Especies que desaparecen|Los Rodríguez|2014|popes,rocklat,es10|0
+767892|Pequeño salto mortal|Los Rodríguez|1993|popes,rocklat,es90|0
+816382|En un hotel de mil estrellas|Los Rodríguez|1995|popes,rocklat,es90|0
+723123522|Engánchate conmigo|Los Rodríguez|1992|popes,rocklat,es90|0
+816388|La puerta de al lado|Los Rodríguez|1995|popes,rocklat,es90|0
+816376|El tiempo lo dirá|Los Rodríguez|1995|popes,rocklat,es90|0
+3085538|Flaca|Andrés Calamaro|1997|popes,rocklat,es90|1
+3085536|Loco|Andrés Calamaro|1994|popes,rocklat,es90|2
+800643|La parte de adelante|Andrés Calamaro|1994|popes,rocklat,es90|2
+786624|Crímenes perfectos|Andrés Calamaro|1997|popes,rocklat,es90|2
+800670|Cuando te conocí|Andrés Calamaro|1994|popes,rocklat,es90|2
+800631|Te quiero igual|Andrés Calamaro|1994|popes,rocklat,es90|2
+7230610|Tres Marías|Andrés Calamaro|2010|popes,rocklat,es10|2
+800658|Los aviones|Andrés Calamaro|1999|popes,rocklat,es90|0
+1378841492|Tantas Veces|Andrés Calamaro y Mon Laferte|2020|popes,rocklat,es20|0
+1279838842|Para No Olvidar|Andrés Calamaro, Manolo García y Vicente Amigo|2020|popes,rocklat,es20|0
+3859927|Nostalgias|Andrés Calamaro|2006|popes,rocklat,es00|0
+3085535|Paloma|Andrés Calamaro|1999|popes,rocklat,es90|0
+3909781|Comedor piquetero|Andrés Calamaro|2007|popes,rocklat,es00|0
+13262511|Cartas Sin Marcar|Andrés Calamaro|1994|popes,rocklat,es90|0
+3085544|Mi gin tonic|Andrés Calamaro|2007|popes,rocklat,es00|0
+3085534|Los chicos|Andrés Calamaro|2007|popes,rocklat,es00|0
+689108|Muñeca rota|Ariel Rot|2005|popes,es00|2
+748581|Geishas en Madrid|Ariel Rot|1999|popes,es90|2
+3904211|Sin saber qué decir|Ariel Rot y Amaral|2007|popes,es00|2
+689099|Adiós carnaval|Ariel Rot|2005|popes,es00|2
+781790|Baile de ilusiones|Ariel Rot|1997|popes,es90|2
+748556|Felicidad|Ariel Rot|1999|popes,es90|2
+6969613|Problemas|Ariel Rot|2010|popes,es10|2
+4366701521|Dulce condena|Ariel Rot y Dani Martin|2026|popes,es20|0
+66922827|La huesuda|Ariel Rot|2013|popes,es10|0
+912480142|Rock de Europa|Ariel Rot, Loquillo y Leiva|2013|popes,es10|0
+3926293|Miedo|M Clan|2004|popes,es00|2
+748820|Llamando a la tierra|M Clan|1999|popes,es90|2
+3926287|Sopa fría|M Clan|2004|popes,es00|2
+9489428|Para no ver el final|M Clan|2010|popes,es10|0
+748829|Quedate a dormir|M Clan|1999|popes,es90|2
+133102092|Caminos secundarios|M Clan|2016|popes,es10|0
+3893105|Los periódicos de mañana|M Clan|2000|popes,es00|2
+782442582|DOSIS|Dvicio, Reik y ChocQuibTown|2019|popes,es10|2
+106934372|Quizás|Dvicio|2015|popes,es10|2
+1682844727|TE QUIERO A MORIR|Dvicio|2022|popes,es20|2
+1264405782|Sobrenatural|Dvicio y FARIANA|2019|popes,es10|0
+142335521|Casi Humanos|Dvicio|2017|popes,es10|2
+899684872|Epiphany|Dvicio|2020|popes,es20|0
+83740140|Justo Ahora|Dvicio|2014|popes,es10|0
+633854432|Valeria|Dvicio|2019|popes,es10|0
+105977282|Nada|Dvicio y Leslie Grace|2015|popes,es10|0
+1682844647|ARTE|Dvicio|2022|popes,es20|0
+899684922|Capítulos|Dvicio|2020|popes,es20|0
+965587682|La Distancia|Dvicio y Matisse|2020|popes,es20|0
+487293392|Qué Tienes Tú|Dvicio, Jesús de Reik y Mau y Ricky|2018|popes,es10|0
+340324261|No Te Vas|Dvicio|2017|popes,es10|0
+84668601|17 Años|Dvicio|2013|popes,es10|0
+340324281|Inevitable|Dvicio|2017|popes,es10|0
+73140721|¿Cuándo te volveré a ver?|Auryn|2013|popes,es10|2
+86057907|Saturday I'm in Love|Auryn|2014|popes,es10|2
+113222178|Who's Loving You?|Auryn y Anastacia|2015|popes,es10|2
+775580352|Tacones|Gemeliers, Yera y Skinny Happy|2019|popes,es10|2
+533420962|Duele|Gemeliers y Ventino|2017|popes,es10|2
+585759342|Yo No Contaba Contigo|Gemeliers y Silvestre Dangond|2018|popes,es10|2
+132198596|Soy Yo|Gemeliers|2016|popes,es10|0
+499716182|Lento|Gemeliers, Joey Montana y Sharlene|2018|popes,es10|2
+3221372041|No Hay Nadie Como Tú|Gemeliers|2015|popes,es10|2
+1533124272|Un Millón|Gemeliers|2021|popes,es20|2
+372868531|Loco Enamorado|Abraham Mateo, Farruko y Christian Daniel|2017|popes,urbano,urbes,es10|1
+1745767007|Quiero Decirte|Abraham Mateo y Ana Mena|2022|popes,urbano,urbes,es20|2
+862897742|No Encuentro Palabras|Abraham Mateo y Manuel Turizo|2020|popes,urbano,urbes,es20|2
+1960226957|Me Encantaría|Abraham Mateo y Belinda|2022|popes,urbano,urbes,es20|0
+2427101395|XQ Sigues Pasando :(|Abraham Mateo y Sebastián Yatra|2023|popes,urbano,urbes,es20|2
+2710747582|Bailarina|Abraham Mateo y Danny Ocean|2024|popes,urbano,urbes,es20|2
+436543902|Háblame Bajito|Abraham Mateo, 50 Cent y Austin Mahone|2017|popes,urbano,urbes,es10|2
+4169846412|Así|Abraham Mateo, Maria Becerra y Big One|2026|popes,urbano,urbes,es20|0
 2545691271|Toxic Christmas|Abraham Mateo|2023|navidad|0
-763555962|¿Qué Ha Pasao'?|Abraham Mateo y Sofia Reyes|2019|popes,urbano|0
-469370892|Se Acabó el Amor|Abraham Mateo, Yandel y Jennifer Lopez|2018|popes,urbano|0
-3424452751|BAI-LALA|Abraham Mateo|2025|popes,urbano|0
-3897408701|Qué tal te va sin mí?|Abraham Mateo|2026|popes,urbano|0
-706765642|Me Vuelvo Loco|Abraham Mateo y CNCO|2019|popes,urbano|0
-2967265351|El Doble|Abraham Mateo y DANNA|2024|popes,urbano|0
-922921102|Esta Cuarentena|Abraham Mateo|2020|popes,urbano|0
-675340022|La Cintura|Alvaro Soler|2018|popes|1
-1096588662|El Mismo Sol|Alvaro Soler|2015|popes|1
-1096588642|Libre|Alvaro Soler y Paty Cantú|2016|popes|2
-1372139602|Si Te Vas|Alvaro Soler|2021|popes|2
-1721704657|Solo Para Ti|Alvaro Soler y Topic|2022|popes|2
-675340002|La Libertad|Alvaro Soler|2019|popes|2
-1614069892|A Contracorriente|Alvaro Soler y David Bisbal|2021|popes|2
-675340052|Ella|Alvaro Soler|2018|popes|0
-1421585702|Déjala Que Baile|Alvaro Soler|2021|popes|0
-2248150407|Muero|Alvaro Soler|2023|popes|0
-675340032|Histérico|Alvaro Soler|2018|popes|0
-675340012|Loca|Alvaro Soler|2018|popes|0
-1096588702|Volar|Alvaro Soler|2015|popes|0
-3507209541|Lo Que Pasó, Pasó|Alvaro Soler y Marta Santos|2025|popes|0
-2420720555|Oxígeno|Alvaro Soler|2023|popes|0
-3566479041|Distancia|Alvaro Soler|2025|popes|0
+763555962|¿Qué Ha Pasao'?|Abraham Mateo y Sofia Reyes|2019|popes,urbano,urbes,es10|0
+469370892|Se Acabó el Amor|Abraham Mateo, Yandel y Jennifer Lopez|2018|popes,urbano,urbes,es10|0
+3424452751|BAI-LALA|Abraham Mateo|2025|popes,urbano,urbes,es20|0
+3897408701|Qué tal te va sin mí?|Abraham Mateo|2026|popes,urbano,urbes,es20|0
+706765642|Me Vuelvo Loco|Abraham Mateo y CNCO|2019|popes,urbano,urbes,es10|0
+2967265351|El Doble|Abraham Mateo y DANNA|2024|popes,urbano,urbes,es20|0
+922921102|Esta Cuarentena|Abraham Mateo|2020|popes,urbano,urbes,es20|0
+675340022|La Cintura|Alvaro Soler|2018|popes,es10|1
+1096588662|El Mismo Sol|Alvaro Soler|2015|popes,es10|1
+1096588642|Libre|Alvaro Soler y Paty Cantú|2016|popes,es10|1
+1372139602|Si Te Vas|Alvaro Soler|2021|popes,es20|1
+1721704657|Solo Para Ti|Alvaro Soler y Topic|2022|popes,es20|1
+675340002|La Libertad|Alvaro Soler|2019|popes,es10|1
+1614069892|A Contracorriente|Alvaro Soler y David Bisbal|2021|popes,es20|2
+675340052|Ella|Alvaro Soler|2018|popes,es10|2
+1421585702|Déjala Que Baile|Alvaro Soler|2021|popes,es20|0
+2248150407|Muero|Alvaro Soler|2023|popes,es20|0
+675340032|Histérico|Alvaro Soler|2018|popes,es10|2
+675340012|Loca|Alvaro Soler|2018|popes,es10|2
+1096588702|Volar|Alvaro Soler|2015|popes,es10|2
+3507209541|Lo Que Pasó, Pasó|Alvaro Soler y Marta Santos|2025|popes,es20|2
+2420720555|Oxígeno|Alvaro Soler|2023|popes,es20|0
+3566479041|Distancia|Alvaro Soler|2025|popes,es20|0
+1415361182|Mañana|Alvaro Soler y Cali Y El Dandee|2021|popes,es20|2
+3223178801|Con Calma|Alvaro Soler|2025|popes,es20|0
+675340112|No Te Vayas|Alvaro Soler|2018|popes,es10|0
+1096588682|Agosto|Alvaro Soler|2015|popes,es10|0
+1096588742|La Vida Seguirá|Alvaro Soler|2015|popes,es10|0
+1873249997|Animal|Alvaro Soler|2016|popes,es10|0
+1096588722|Esperándote|Alvaro Soler|2015|popes,es10|0
+1873249877|Candela|Alvaro Soler y Nico Santos|2022|popes,es20|0
+2374512625|Para Vivirla|Alvaro Soler|2023|popes,es20|0
+1421585682|Tipo Normal|Alvaro Soler|2021|popes,es20|0
+1421585792|Alma De Luz|Alvaro Soler|2021|popes,es20|0
+675340062|Puebla|Alvaro Soler|2018|popes,es10|0
+675340132|Taro|Alvaro Soler|2019|popes,es10|0
+3060035911|Dicen|Alvaro Soler|2024|popes,es20|0
+1096588792|El Camino|Alvaro Soler|2015|popes,es10|0
+3566479061|Te Imaginaba|Alvaro Soler|2024|popes,es20|0
+1096588752|Si No Te Tengo A Ti|Alvaro Soler|2015|popes,es10|0
+675340042|Te Quiero Lento|Alvaro Soler|2018|popes,es10|0
+1096588672|Tengo Un Sentimiento|Alvaro Soler|2015|popes,es10|0
+675340102|Bonita|Alvaro Soler|2018|popes,es10|0
 571841732|No Se Va|Morat|2018|popes|1
 4304812422|Me Mata|Morat|2026|popes|1
 508364862|Cuando Nadie Ve|Morat|2018|popes|2
@@ -2198,150 +2457,211 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 675287692|Mi Suerte|Morat|2019|popes|0
 373969041|Amor Con Hielo|Morat|2017|popes|0
 1264927032|No Hay Más Que Hablar|Morat|2021|popes|0
-543724582|Ojalá|Beret|2006|popes|1
-543641042|Lo siento|Beret|2006|popes|2
-783549962|Sueño|Beret y Pablo Alborán|2019|popes|2
-543724572|Diez mil porqués|Beret|2000|popes|2
-1332476252|Porfa no te vayas|Beret y Morat|2021|popes|2
-757204372|Me vas a ver|Beret|2019|popes|2
-1235172332|Te estás olvidando de mí|Beret|2021|popes|2
-1973852217|Mirando a la luna|Beret y Reik|2022|popes|0
-543724592|Corazón de piedra|Beret|2006|popes|0
-783549942|Desde cero|Beret y Melendi|2019|popes|0
-568844612|Te echo de menos|Beret|2018|popes|0
-4442065271|Dime|Beret|2026|popes|0
-669657922|Me llama|Beret|2019|popes|0
-1861271767|Diablo|Beret y Estopa|2021|popes|0
-783549902|Prisma|Beret|2019|popes|0
-2999057321|Hola, qué tal?|Beret|2024|popes|0
-615980742|Viento a Favor|Funambulista|2018|popes|2
-615980752|La Vida de Antes|Funambulista|2018|popes|2
-3247103881|Bendita Mi Suerte|Funambulista|2014|popes|0
-141339929|Sólo Luz|Funambulista y Pablo Alborán|2016|popes|2
-141339911|Quiero Que Vuelvas|Funambulista y Antonio Orozco|2016|popes|2
-3711097882|SOBRAN GILIPO**AS|Funambulista|2025|popes|2
-3247101951|Hecho Con Tus Sueños 2014|Funambulista|2014|popes|2
-3280855851|Amor, Amor, Amor|Funambulista|2025|popes|0
-615980722|Éramos Reyes|Funambulista|2018|popes|0
-141339921|Ya Verás|Funambulista y Andrés Suárez|2014|popes|0
-3265342531|Que nadie me llore|Funambulista y La La Love You|2024|popes|0
-3260896481|Superpoderes|Funambulista|2022|popes|0
-3257401251|Me Gusta la Vida|Funambulista|2021|popes|0
-3813327452|La última canción|Funambulista y Dani Fernández|2026|popes|0
-3264962991|Una de Dylan|Funambulista|2024|popes|0
-3226057391|Las Cosas Que No Pude Responder|Marwán|2011|popes|2
-394015152|Cómo Hacer Que Vuelvas|Marwán|2017|popes|2
-3247014901|Puede Ser Que la Conozcas|Marwán y Jorge Drexler|2014|popes|0
-394015172|La Vida Cuesta|Marwán|2017|popes|2
-571148812|Conviene Saber|Marwán y Rozalén|2018|popes|2
-3226057451|Te Podría Decir|Marwán|2011|popes|0
-3247014891|Animales|Marwán|2014|popes|2
-394015192|Ya Te Estoy Imaginando|Marwán|2017|popes|0
-65101546|80 Veces|Rozalén|2013|popes|2
-371897891|Girasoles|Rozalén|2017|popes|2
-2570197892|Tiempo de Paz|Rozalén|2023|popes|2
-1106246032|El Día Que Yo Me Muera|Rozalén|2020|popes|0
-4426346621|Canción de Guerra|Rozalén|2026|popes|2
-2459258205|Inevitable|Rozalén|2023|popes|2
-3617300102|Todos somos Gaza|Rozalén, Marwán y AMBKOR|2025|popes|2
-65101548|Comiendote a Besos|Rozalén|2013|popes|0
-520929462|A Quién Le Importa|Rozalén|2018|popes|0
-1000874572|Que No, Que No|Rozalén y La Sonora Santanera|2020|popes|0
-399041702|La Puerta Violeta|Rozalén|2017|popes,fiesta|1
-2699173142|Tres Días en Cartagena|Rozalén y Carlos Vives|2024|popes|0
-1922597357|Te Quiero Porque Te Quiero (Fandangos)|Rozalén y Rodrigo Cuevas|2022|popes|0
-415161872|Vivir|Rozalén y Estopa|2017|popes|0
-2739004151|En una Noche Cualquiera|Rozalén|2024|popes|0
-3230641811|La Llorona|Rozalén|2025|popes|0
-4359186282|Déjame a mí|Vanesa Martín|2009|popes|0
-4359186292|Trampas|Vanesa Martín|2009|popes|0
-4359186272|Aún no te has ido|Vanesa Martín|2006|popes|0
-4359186302|Si pasa o no|Vanesa Martín|2011|popes|0
-1749308887|Si pudiera|Vanesa Martín y Jesse & Joy|2022|popes|2
-136332674|Complicidad|Vanesa Martín y Manuel Medrano|2016|popes|2
-4359186452|Despedida y cierre|Vanesa Martín y Manuel Carrasco|2021|popes|0
-3255054411|60s|Vanesa Martín|2025|popes|0
-4359186462|... y vuelo|Vanesa Martín|2020|popes|0
-3189211311|Objetos Perdidos|Vanesa Martín|2024|popes|0
-3573492721|Maldita Mudanza|Vanesa Martín y Camilo|2025|popes|0
-4359186442|De tus ojos|Vanesa Martín|2018|popes|0
-4359186332|Sin saber por qué|Vanesa Martín|2014|popes|0
-4359186362|9 días|Vanesa Martín|2015|popes|0
-4359186312|No te pude retener|Vanesa Martín y Malu|2011|popes|0
-1988770237|Cuando no estabas|Vanesa Martín|2022|popes|0
-105718678|Tu Enemigo|Pablo López y Juanes|2015|popes|2
-136340430|Hijos Del Verbo Amar|Pablo López|2016|popes|2
-2477237691|Abril Sin Anestesia|Pablo López|2023|popes|2
-4279292662|Levanta|Pablo López|2026|popes|2
-4279292732|Casi Siempre|Pablo López y Lola Indigo|2026|popes|2
-3654929032|El Niño Del Espacio|Pablo López|2025|popes|2
-4279292712|Si Te Pasa Algo|Pablo López|2026|popes|2
-4279292692|Como Soy|Pablo López|2026|popes|0
-435818772|El Patio|Pablo López|2017|popes|0
-76272401|La Mejor Noche De Mi Vida|Pablo López|2013|popes|0
-4279292782|Sapiens|Pablo López|2026|popes|0
-435818742|El Camino|Pablo López|2017|popes|0
-4279292752|Hibakusha|Pablo López|2026|popes|0
-796675132|Mama No|Pablo López|2019|popes|0
-4279292742|Me Voy A Escapar|Pablo López|2026|popes|0
-435818762|El Gato|Pablo López|2017|popes|0
-1277025962|No Me Basta|India Martinez y Dvicio|2021|popes|2
-2874282122|BORRACHITA PERDÍA|India Martinez|2024|popes|0
-1081277042|Convénceme|India Martinez y Marc Anthony|2020|popes|2
-3320741541|KARMA|India Martinez y Edén Muñoz|2025|popes|0
-87677247|Mi Mejor Regalo Eres Tu|India Martinez y Maldita Nerea|2014|popes|2
-2619124782|LAS BURBUJAS DEL JACUZZI|India Martinez, Greeicy y Lele Pons|2024|popes|2
-13783681|Vencer al Amor|India Martinez|2011|popes|2
+543724582|Ojalá|Beret|2018|popes,es10|1
+543641042|Lo siento|Beret|2006|popes,es00|2
+783549962|Sueño|Beret y Pablo Alborán|2019|popes,es10|2
+543724572|Diez mil porqués|Beret|2000|popes,es00|2
+1332476252|Porfa no te vayas|Beret y Morat|2021|popes,es20|2
+757204372|Me vas a ver|Beret|2019|popes,es10|2
+1235172332|Te estás olvidando de mí|Beret|2021|popes,es20|2
+1973852217|Mirando a la luna|Beret y Reik|2022|popes,es20|0
+543724592|Corazón de piedra|Beret|2006|popes,es00|0
+783549942|Desde cero|Beret y Melendi|2019|popes,es10|0
+568844612|Te echo de menos|Beret|2018|popes,es10|0
+4442065271|Dime|Beret|2026|popes,es20|0
+669657922|Me llama|Beret|2019|popes,es10|0
+1861271767|Diablo|Beret y Estopa|2021|popes,es20|0
+783549902|Prisma|Beret|2019|popes,es10|0
+2999057321|Hola, qué tal?|Beret|2024|popes,es20|0
+615980742|Viento a Favor|Funambulista|2018|popes,cantau,es10|2
+615980752|La Vida de Antes|Funambulista|2018|popes,cantau,es10|2
+3247103881|Bendita Mi Suerte|Funambulista|2014|popes,cantau,es10|0
+141339929|Sólo Luz|Funambulista y Pablo Alborán|2016|popes,cantau,es10|2
+141339911|Quiero Que Vuelvas|Funambulista y Antonio Orozco|2016|popes,cantau,es10|2
+3711097882|SOBRAN GILIPO**AS|Funambulista|2025|popes,cantau,es20|2
+3247101951|Hecho Con Tus Sueños 2014|Funambulista|2014|popes,cantau,es10|2
+3280855851|Amor, Amor, Amor|Funambulista|2025|popes,cantau,es20|0
+615980722|Éramos Reyes|Funambulista|2018|popes,cantau,es10|0
+141339921|Ya Verás|Funambulista y Andrés Suárez|2014|popes,cantau,es10|0
+3265342531|Que nadie me llore|Funambulista y La La Love You|2024|popes,cantau,es20|0
+3260896481|Superpoderes|Funambulista|2022|popes,cantau,es20|0
+3257401251|Me Gusta la Vida|Funambulista|2021|popes,cantau,es20|0
+3813327452|La última canción|Funambulista y Dani Fernández|2026|popes,cantau,es20|0
+3264962991|Una de Dylan|Funambulista|2024|popes,cantau,es20|0
+3226057391|Las Cosas Que No Pude Responder|Marwán|2011|popes,cantau,es10|2
+394015152|Cómo Hacer Que Vuelvas|Marwán|2017|popes,cantau,es10|2
+3247014901|Puede Ser Que la Conozcas|Marwán y Jorge Drexler|2014|popes,cantau,es10|0
+394015172|La Vida Cuesta|Marwán|2017|popes,cantau,es10|2
+571148812|Conviene Saber|Marwán y Rozalén|2018|popes,cantau,es10|2
+3226057451|Te Podría Decir|Marwán|2011|popes,cantau,es10|0
+3247014891|Animales|Marwán|2014|popes,cantau,es10|2
+394015192|Ya Te Estoy Imaginando|Marwán|2017|popes,cantau,es10|0
+65101546|80 Veces|Rozalén|2013|popes,cantau,es10|1
+371897891|Girasoles|Rozalén|2017|popes,cantau,es10|1
+2570197892|Tiempo de Paz|Rozalén|2023|popes,cantau,es20|1
+1106246032|El Día Que Yo Me Muera|Rozalén|2020|popes,cantau,es20|1
+4426346621|Canción de Guerra|Rozalén|2026|popes,cantau,es20|1
+2459258205|Inevitable|Rozalén|2023|popes,cantau,es20|1
+3617300102|Todos somos Gaza|Rozalén, Marwán y AMBKOR|2025|popes,cantau,es20|2
+65101548|Comiendote a Besos|Rozalén|2013|popes,cantau,es10|2
+520929462|A Quién Le Importa|Rozalén|2018|popes,cantau,es10|0
+1000874572|Que No, Que No|Rozalén y La Sonora Santanera|2020|popes,cantau,es20|2
+399041702|La Puerta Violeta|Rozalén|2017|popes,fiesta,cantau,es10|1
+2699173142|Tres Días en Cartagena|Rozalén y Carlos Vives|2024|popes,cantau,es20|2
+1922597357|Te Quiero Porque Te Quiero (Fandangos)|Rozalén y Rodrigo Cuevas|2022|popes,cantau,es20|2
+415161872|Vivir|Rozalén y Estopa|2017|popes,cantau,es10|2
+2739004151|En una Noche Cualquiera|Rozalén|2024|popes,cantau,es20|0
+3230641811|La Llorona|Rozalén|2025|popes,cantau,es20|0
+2739004161|Llévame|Rozalén|2024|popes,cantau,es20|0
+2739004131|Lo Tengo Claro|Rozalén|2023|popes,cantau,es20|0
+106709896|Vuelves|Rozalén|2015|popes,cantau,es10|0
+4356865272|Canto de los que Quedan|Rozalén|2026|popes,cantau,es20|0
+133215138|Me Arrepiento|Rozalén, Las Migas y El Kanka|2016|popes,cantau,es10|0
+399041772|El Hijo De La Abuela|Rozalén|2017|popes,cantau,es10|0
+1106246022|Y Busqué|Rozalén|2020|popes,cantau,es20|0
+924652242|Aves Enjauladas|Rozalén|2020|popes,cantau,es20|0
+3125949131|Loba|Rozalén, Ainoa Buitrago y Alba Morena|2024|popes,cantau,es20|0
+399041732|Justo|Rozalén|2017|popes,cantau,es10|0
+1949437287|Amor del Bo|Rozalén y Sílvia Pérez Cruz|2022|popes,cantau,es20|0
+4359186282|Déjame a mí|Vanesa Martín|2009|popes,cantau,es00|1
+4359186292|Trampas|Vanesa Martín|2009|popes,cantau,es00|1
+4359186272|Aún no te has ido|Vanesa Martín|2006|popes,cantau,es00|1
+4359186302|Si pasa o no|Vanesa Martín|2011|popes,cantau,es10|1
+1749308887|Si pudiera|Vanesa Martín y Jesse & Joy|2022|popes,cantau,es20|1
+136332674|Complicidad|Vanesa Martín y Manuel Medrano|2016|popes,cantau,es10|1
+4359186452|Despedida y cierre|Vanesa Martín y Manuel Carrasco|2021|popes,cantau,es20|0
+3255054411|60s|Vanesa Martín|2025|popes,cantau,es20|0
+4359186462|... y vuelo|Vanesa Martín|2020|popes,cantau,es20|0
+3189211311|Objetos Perdidos|Vanesa Martín|2024|popes,cantau,es20|2
+3573492721|Maldita Mudanza|Vanesa Martín y Camilo|2025|popes,cantau,es20|2
+4359186442|De tus ojos|Vanesa Martín|2018|popes,cantau,es10|0
+4359186332|Sin saber por qué|Vanesa Martín|2014|popes,cantau,es10|0
+4359186362|9 días|Vanesa Martín|2015|popes,cantau,es10|0
+4359186312|No te pude retener|Vanesa Martín y Malu|2011|popes,cantau,es10|0
+1988770237|Cuando no estabas|Vanesa Martín|2022|popes,cantau,es20|0
+4359186322|Arráncame|Vanesa Martín|2011|popes,cantau,es10|2
+916840042|Un canto a la vida|Vanesa Martín|2020|popes,cantau,es20|0
+3369346301|Intimidad|Vanesa Martín|2025|popes,cantau,es20|0
+585877182|Desobedecerme|Vanesa Martín y Kany García|2018|popes,cantau,es10|0
+4359186342|Polvo de mariposas|Vanesa Martín|2014|popes,cantau,es10|0
+4359186412|Inventas|Vanesa Martín|2018|popes,cantau,es10|0
+4038620071|Quiero Enamorarme|Vanesa Martín|2026|popes,cantau,es20|0
+83488504|Casi te rozo|Vanesa Martín|2014|popes,cantau,es10|0
+4359186402|Hábito de ti|Vanesa Martín|2017|popes,cantau,es10|0
+4359186392|Te has perdido quién soy|Vanesa Martín|2016|popes,cantau,es10|0
+4359186352|Frenar enero|Vanesa Martín|2014|popes,cantau,es10|0
+2684639952|4 Paredes|Vanesa Martín y Yami Safdie|2024|popes,cantau,es20|0
+347527501|Hablarán de ti y de mí|Vanesa Martín|2017|popes,cantau,es10|0
+4359186382|Ya|Vanesa Martín|2016|popes,cantau,es10|0
+2340945595|He sido|Vanesa Martín|2023|popes,cantau,es20|0
+3369346381|Cómo Te Digo|Vanesa Martín|2025|popes,cantau,es20|0
+781812822|Caída libre|Vanesa Martín|2019|popes,cantau,es10|0
+105718678|Tu Enemigo|Pablo López y Juanes|2015|popes,cantau,ot,es10|1
+136340430|Hijos Del Verbo Amar|Pablo López|2016|popes,cantau,ot,es10|1
+2477237691|Abril Sin Anestesia|Pablo López|2023|popes,cantau,ot,es20|1
+4279292662|Levanta|Pablo López|2026|popes,cantau,ot,es20|1
+4279292732|Casi Siempre|Pablo López y Lola Indigo|2026|popes,cantau,ot,es20|1
+3654929032|El Niño Del Espacio|Pablo López|2025|popes,cantau,ot,es20|1
+4279292712|Si Te Pasa Algo|Pablo López|2026|popes,cantau,ot,es20|2
+4279292692|Como Soy|Pablo López|2026|popes,cantau,ot,es20|2
+435818772|El Patio|Pablo López|2017|popes,cantau,ot,es10|2
+76272401|La Mejor Noche De Mi Vida|Pablo López|2013|popes,cantau,ot,es10|0
+4279292782|Sapiens|Pablo López|2026|popes,cantau,ot,es20|2
+435818742|El Camino|Pablo López|2017|popes,cantau,ot,es10|0
+4279292752|Hibakusha|Pablo López|2026|popes,cantau,ot,es20|2
+796675132|Mama No|Pablo López|2019|popes,cantau,ot,es10|2
+4279292742|Me Voy A Escapar|Pablo López|2026|popes,cantau,ot,es20|2
+435818762|El Gato|Pablo López|2017|popes,cantau,ot,es10|2
+136340426|El Mundo|Pablo López|2015|popes,cantau,ot,es10|2
+1173529672|La niña de la linterna|Pablo López|2020|popes,cantau,ot,es20|2
+136340428|Lo Saben Mis Zapatos|Pablo López|2015|popes,cantau,ot,es10|0
+1161932342|Escucha la vida|Pablo López|2020|popes,cantau,ot,es20|0
+76272392|Te Espero Aquí|Pablo López y Georgina|2014|popes,cantau,ot,es10|0
+3995770061|Esdrújula|Pablo López|2026|popes,cantau,ot,es20|0
+4279292702|El Calendario De Las Cruces|Pablo López|2026|popes,cantau,ot,es20|0
+136340448|Dos Palabras|Pablo López y Paula Fernandes|2016|popes,cantau,ot,es10|0
+435818782|La Dobleuve|Pablo López|2017|popes,cantau,ot,es10|0
+2046807547|Quasi|Pablo López|2022|popes,cantau,ot,es20|0
+2576667212|Mira Cómo Bailan|Pablo López|2023|popes,cantau,ot,es20|0
+942148612|Mariposa|Pablo López|2020|popes,cantau,ot,es20|0
+2237962437|El Abrazo Más Grande De Todos Los Tiempos|Pablo López|2023|popes,cantau,ot,es20|0
+1277025962|No Me Basta|India Martinez y Dvicio|2021|popes,es20|2
+2874282122|BORRACHITA PERDÍA|India Martinez|2024|popes,es20|0
+1081277042|Convénceme|India Martinez y Marc Anthony|2020|popes,es20|2
+3320741541|KARMA|India Martinez y Edén Muñoz|2025|popes,es20|0
+87677247|Mi Mejor Regalo Eres Tu|India Martinez y Maldita Nerea|2014|popes,es10|2
+2619124782|LAS BURBUJAS DEL JACUZZI|India Martinez, Greeicy y Lele Pons|2024|popes,es20|2
+13783681|Vencer al Amor|India Martinez|2011|popes,es10|2
 73047101|La Estrella de la Navidad|India Martinez y Salvador Beltran|2013|navidad|0
-61307325|Me Cuesta Tanto Olvidarte|India Martinez|2012|popes|0
-419871372|Un Ramito de Violetas|India Martinez|2017|popes|0
-1880644327|SI ELLA SUPIERA|India Martinez y Melendi|2022|popes|0
-134522752|Todo No Es Casualidad|India Martinez|2016|popes|0
-2009232207|5 SENTÍOS|India Martinez y Andy Rivera|2022|popes|0
-61307329|Canta Corazón|India Martinez|2012|popes|0
-61307328|Si Tu No Estas|India Martinez|2012|popes|0
-87677221|Corazon Hambriento|India Martinez y Abel Pintos|2014|popes|0
-1800342727|Blue Rihanna|Taburete|2017|popes|2
-1734336957|Penúltimo beso|Taburete y Miguel Campello|2021|popes|2
-3654378162|Tan desconectados|Taburete|2025|popes|2
-3654378122|Primer intento|Taburete|2025|popes|2
-1801795197|Calçots & Mangos|Taburete y Jósean Log|2020|popes|2
-1800338387|Mariposas|Taburete|2015|popes|2
-1800338417|Amos del Piano Bar|Taburete|2015|popes|2
-3654378172|Doce monos|Taburete|2025|popes|0
-3681604822|Cae la ciudad|Taburete y Andrés Obregón|2025|popes|0
-1800339617|Sirenas|Taburete|2016|popes|0
-1801549087|Abierto en Vena|Taburete|2020|popes|0
-1800344367|Madame Ayahuasca|Taburete|2018|popes|0
-1800339607|Dr. Charas|Taburete|2016|popes|0
-1800338437|Caminito a Motel|Taburete|2015|popes|0
-1800338357|Mexico D.F.|Taburete|2015|popes|0
-4423187621|Quiero|Taburete|2026|popes|0
-3328198|Vivimos siempre juntos|Nacho Cano y Mercedes Ferrer|1996|popes|2
-3328201|La Trampa Del Corazon|Nacho Cano|1996|popes|0
-2120004|Cóncavo Y Convexo|Tamara|2004|popes|2
-2119995|La Distancia|Tamara|2004|popes|2
-1086567|Gracias|Tamara|1999|popes|0
-810546822|Herida De Amor|Tamara|2001|popes|2
-2119998|Lady Laura|Tamara|2004|popes|2
-1113268|La Ley De Amarte|Tamara|2007|popes|0
-1113275|Soñar Contigo|Tamara|2007|popes|2
-1086566|En Tu Pelo|Tamara|1999|popes|0
-860773782|Abrázame|Tamara|2002|popes|0
-1086565|Si Nos Dejan|Tamara|1999|popes|0
-810546832|El Gato Que Está Triste Y Azul|Tamara|2004|popes|0
-2120003|Qué Será De Ti|Tamara|2004|popes|0
-860773762|Vida Mía|Tamara|2002|popes|0
-2120000|Detalles|Tamara|2004|popes|0
-1086559|Si Dios Me Quita La Vida|Tamara|1999|popes|0
-2119997|Abrázame Así|Tamara|2004|popes|0
-3240817431|Sin Argumentos|Hugo Salazar|2017|popes|2
-3248978991|Quiéreme|Nuria Fergó|2002|popes|2
-1122786|Volver A Comenzar|Nuria Fergó|2007|popes|2
-499297062|La vida son solo dos días|Nuria Fergó|2018|popes|0
-2680092972|Alegría, Alegría|Manu Tenorio|2020|popes|2
-1383326372|Contigo Aprendí|Manu Tenorio|2017|popes|2
-891170632|Noches De Bohemia|Manu Tenorio y Nuria Fergó|2017|popes|2
+61307325|Me Cuesta Tanto Olvidarte|India Martinez|2012|popes,es10|0
+419871372|Un Ramito de Violetas|India Martinez|2017|popes,es10|0
+1880644327|SI ELLA SUPIERA|India Martinez y Melendi|2022|popes,es20|0
+134522752|Todo No Es Casualidad|India Martinez|2016|popes,es10|0
+2009232207|5 SENTÍOS|India Martinez y Andy Rivera|2022|popes,es20|0
+61307329|Canta Corazón|India Martinez|2012|popes,es10|0
+61307328|Si Tu No Estas|India Martinez|2012|popes,es10|0
+87677221|Corazon Hambriento|India Martinez y Abel Pintos|2014|popes,es10|0
+1800342727|Blue Rihanna|Taburete|2017|popes,es10|1
+1734336957|Penúltimo beso|Taburete y Miguel Campello|2021|popes,es20|1
+3654378162|Tan desconectados|Taburete|2025|popes,es20|1
+3654378122|Primer intento|Taburete|2025|popes,es20|1
+1801795197|Calçots & Mangos|Taburete y Jósean Log|2020|popes,es20|1
+1800338387|Mariposas|Taburete|2015|popes,es10|1
+1800338417|Amos del Piano Bar|Taburete|2015|popes,es10|2
+3654378172|Doce monos|Taburete|2025|popes,es20|2
+3681604822|Cae la ciudad|Taburete y Andrés Obregón|2025|popes,es20|2
+1800339617|Sirenas|Taburete|2016|popes,es10|2
+1801549087|Abierto en Vena|Taburete|2020|popes,es20|2
+1800344367|Madame Ayahuasca|Taburete|2018|popes,es10|2
+1800339607|Dr. Charas|Taburete|2016|popes,es10|0
+1800338437|Caminito a Motel|Taburete|2015|popes,es10|2
+1800338357|Mexico D.F.|Taburete|2015|popes,es10|2
+4423187621|Quiero|Taburete|2026|popes,es20|2
+3654378182|De menos|Taburete|2025|popes,es20|2
+3550544341|Vino y cemento|Taburete|2025|popes,es20|2
+3654378142|Cuando los hombres lloran|Taburete|2025|popes,es20|0
+1801795207|Salto al Vacío|Taburete y Café Quijano|2020|popes,es20|0
+1800344387|Belerofon|Taburete|2018|popes,es10|0
+3654378132|Oaxaca|Taburete|2025|popes,es20|0
+3654378212|110|Taburete|2025|popes,es20|0
+1800339687|El Fin|Taburete|2016|popes,es10|0
+3654378112|Nada más|Taburete|2025|popes,es20|0
+1994288667|Roto y Elegante|Taburete|2022|popes,es20|0
+1800342637|El Viaje|Taburete|2015|popes,es10|0
+3654378232|Canción de amor|Taburete|2025|popes,es20|0
+2788909842|Me quedo conmigo|Taburete y Marlon|2024|popes,es20|0
+1800338377|Ella|Taburete|2015|popes,es10|0
+1800344427|Entre Tus Piernas|Taburete|2018|popes,es10|0
+1800338427|Walter Palmeras|Taburete|2015|popes,es10|0
+3837814481|Torrente Presidente|Taburete y Torrente|2026|popes,es20|0
+1800339657|Kaiserlautern|Taburete|2016|popes,es10|0
+1800339637|Hijos del Soul|Taburete|2016|popes,es10|0
+2482730591|Voy A Salir A Por Ti|Taburete y Íñigo Merino|2023|popes,es20|0
+3328198|Vivimos siempre juntos|Nacho Cano y Mercedes Ferrer|1996|popes,es90|2
+3328201|La Trampa Del Corazon|Nacho Cano|1996|popes,es90|0
+2120004|Cóncavo Y Convexo|Tamara|2004|popes,es00|2
+2119995|La Distancia|Tamara|2004|popes,es00|2
+1086567|Gracias|Tamara|1999|popes,es90|0
+810546822|Herida De Amor|Tamara|2001|popes,es00|2
+2119998|Lady Laura|Tamara|2004|popes,es00|2
+1113268|La Ley De Amarte|Tamara|2007|popes,es00|0
+1113275|Soñar Contigo|Tamara|2007|popes,es00|2
+1086566|En Tu Pelo|Tamara|1999|popes,es90|0
+860773782|Abrázame|Tamara|2002|popes,es00|0
+1086565|Si Nos Dejan|Tamara|1999|popes,es90|0
+810546832|El Gato Que Está Triste Y Azul|Tamara|2004|popes,es00|0
+2120003|Qué Será De Ti|Tamara|2004|popes,es00|0
+860773762|Vida Mía|Tamara|2002|popes,es00|0
+2120000|Detalles|Tamara|2004|popes,es00|0
+1086559|Si Dios Me Quita La Vida|Tamara|1999|popes,es90|0
+2119997|Abrázame Así|Tamara|2004|popes,es00|0
+3240817431|Sin Argumentos|Hugo Salazar|2017|popes,ot,es10|2
+3248978991|Quiéreme|Nuria Fergó|2002|popes,ot,es00|2
+1122786|Volver A Comenzar|Nuria Fergó|2007|popes,ot,es00|2
+499297062|La vida son solo dos días|Nuria Fergó|2018|popes,ot,es10|0
+2680092972|Alegría, Alegría|Manu Tenorio|2020|popes,ot,es20|2
+1383326372|Contigo Aprendí|Manu Tenorio|2017|popes,ot,es10|2
+891170632|Noches De Bohemia|Manu Tenorio y Nuria Fergó|2017|popes,ot,es10|2
 3586101111|Dónde están corazón|Coti y Valentino Merlo|2024|popes|2
 2237991|Nada Fue Un Error|Coti y Andrés Calamaro|2002|popes|2
 2237990|Antes Que Ver El Sol|Coti|2002|popes|2
@@ -2353,146 +2673,146 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 95966174|Días|Coti|2014|popes|0
 4000902321|Luz de Día|Coti, Angela y La K'onga|2026|popes|0
 2229136|Otra Vez|Coti|2004|popes|0
-4356989522|Bocados en el alma|Diego Martin|2026|popes|2
-3230742891|Brindemos|Diego Martin|2020|popes|0
-3230742881|Te Extraño|Diego Martin|2019|popes|2
-3230742901|Lo Que Vino Después|Diego Martin|2020|popes|2
-3260008261|Déjame Verte|Diego Martin y Dama|2023|popes|2
-3230742871|Adios Mon Amour|Diego Martin|2019|popes|0
-3230742931|Tuvo Su Tiempo|Diego Martin y Leire Martinez|2021|popes|2
-344980281|Mencanta|Antonio Carmona y Juan Carmona Jr.|2017|popes|0
-2846319672|El Punto Sobre La I|Antonio Carmona y Vicente Amigo|2024|popes|0
-11747671|El Camino De Los Sueños|Antonio Carmona y Nelly Furtado|2011|popes|0
-15494415|Para Que Tu No Llores|Antonio Carmona y Alejandro Sanz|2006|popes|0
-344980361|Gitana Tú|Antonio Carmona|2017|popes|0
-11747675|Las Cuarenta|Antonio Carmona y Concha Buika|2011|popes|0
-344980271|Dale Luz|Antonio Carmona|2017|popes|0
-919484|Flor De Lis|Ketama|1995|popes,rumba|2
-922504|Ke No|Ketama|1999|popes,rumba|0
-443900312|Jarabi|Ketama, Toumani Diabaté y Danny Thompson|2018|popes,rumba|2
-620290562|Vente Pa' Madrid|Ketama y Jorge Drexler|2018|popes,rumba|0
-919476|No Estamos Lokos|Ketama|1995|popes,rumba|2
-81772688|Labios De Koral|Ketama|1997|popes,rumba|0
-922494|Miénteme|Ketama|1999|popes,rumba|2
-919478|Se Dejaba Llevar Por Ti|Ketama y Antonio Vega Talles|1995|popes,rumba|0
-78162245|A Toumani|Ketama, Toumani Diabaté y Danny Thompson|2009|popes,rumba|0
-78162247|Africa|Ketama, Toumani Diabaté y Danny Thompson|2002|popes,rumba|0
-78162243|Mani Mani Kuru|Ketama, Toumani Diabaté y Danny Thompson|2010|popes,rumba|0
-919477|Verdadero|Ketama|1995|popes,rumba|0
-78162249|Ne Ne Koitaa|Ketama, Toumani Diabaté y Danny Thompson|2010|popes,rumba|0
-100767712|Kalikeño|Ketama|2015|popes,rumba|0
-78162248|A Mi Tía Marina|Ketama, Toumani Diabaté y Danny Thompson|2010|popes,rumba|0
-78162244|Caramelo|Ketama, Toumani Diabaté y Danny Thompson|2000|popes,rumba|0
-3229119|Noches de bohemia|Navajita Platea|1998|popes|2
-342684081|Frío sin ti|Navajita Platea y Buika|2017|popes|2
-5151249|Desde mi azotea|Navajita Platea|1998|popes|0
-2455218|Sólo Se Vive una Vez|Azúcar Moreno|1997|popes,rumba|2
-2455221|Ven Devórame Otra Vez|Azúcar Moreno|1997|popes,rumba|2
-15252041|Tú Quieres Más (Porque Te Amo)|Azúcar Moreno|1991|popes,rumba|0
-3689485602|Postureo|Azúcar Moreno|2021|popes,rumba|2
-3389256|Devórame otra vez|Azúcar Moreno|2006|popes,rumba,fiesta|1
+4356989522|Bocados en el alma|Diego Martin|2026|popes,es20|2
+3230742891|Brindemos|Diego Martin|2020|popes,es20|0
+3230742881|Te Extraño|Diego Martin|2019|popes,es10|2
+3230742901|Lo Que Vino Después|Diego Martin|2020|popes,es20|2
+3260008261|Déjame Verte|Diego Martin y Dama|2023|popes,es20|2
+3230742871|Adios Mon Amour|Diego Martin|2019|popes,es10|0
+3230742931|Tuvo Su Tiempo|Diego Martin y Leire Martinez|2021|popes,es20|2
+344980281|Mencanta|Antonio Carmona y Juan Carmona Jr.|2017|popes,es10|0
+2846319672|El Punto Sobre La I|Antonio Carmona y Vicente Amigo|2024|popes,es20|0
+11747671|El Camino De Los Sueños|Antonio Carmona y Nelly Furtado|2011|popes,es10|0
+15494415|Para Que Tu No Llores|Antonio Carmona y Alejandro Sanz|2006|popes,es00|0
+344980361|Gitana Tú|Antonio Carmona|2017|popes,es10|0
+11747675|Las Cuarenta|Antonio Carmona y Concha Buika|2011|popes,es10|0
+344980271|Dale Luz|Antonio Carmona|2017|popes,es10|0
+919484|Flor De Lis|Ketama|1995|popes,rumba,es90|2
+922504|Ke No|Ketama|1999|popes,rumba,es90|0
+443900312|Jarabi|Ketama, Toumani Diabaté y Danny Thompson|2018|popes,rumba,es10|2
+620290562|Vente Pa' Madrid|Ketama y Jorge Drexler|2018|popes,rumba,es10|0
+919476|No Estamos Lokos|Ketama|1995|popes,rumba,es90|2
+81772688|Labios De Koral|Ketama|1997|popes,rumba,es90|0
+922494|Miénteme|Ketama|1999|popes,rumba,es90|2
+919478|Se Dejaba Llevar Por Ti|Ketama y Antonio Vega Talles|1995|popes,rumba,es90|0
+78162245|A Toumani|Ketama, Toumani Diabaté y Danny Thompson|2009|popes,rumba,es00|0
+78162247|Africa|Ketama, Toumani Diabaté y Danny Thompson|2002|popes,rumba,es00|0
+78162243|Mani Mani Kuru|Ketama, Toumani Diabaté y Danny Thompson|2010|popes,rumba,es10|0
+919477|Verdadero|Ketama|1995|popes,rumba,es90|0
+78162249|Ne Ne Koitaa|Ketama, Toumani Diabaté y Danny Thompson|2010|popes,rumba,es10|0
+100767712|Kalikeño|Ketama|2015|popes,rumba,es10|0
+78162248|A Mi Tía Marina|Ketama, Toumani Diabaté y Danny Thompson|2010|popes,rumba,es10|0
+78162244|Caramelo|Ketama, Toumani Diabaté y Danny Thompson|2000|popes,rumba,es00|0
+3229119|Noches de bohemia|Navajita Platea|1998|popes,es90|2
+342684081|Frío sin ti|Navajita Platea y Buika|2017|popes,es10|2
+5151249|Desde mi azotea|Navajita Platea|1998|popes,es90|0
+2455218|Sólo Se Vive una Vez|Azúcar Moreno|1997|popes,rumba,es90|2
+2455221|Ven Devórame Otra Vez|Azúcar Moreno|1997|popes,rumba,es90|2
+15252041|Tú Quieres Más (Porque Te Amo)|Azúcar Moreno|1991|popes,rumba,es90|0
+3689485602|Postureo|Azúcar Moreno|2021|popes,rumba,es20|2
+3389256|Devórame otra vez|Azúcar Moreno|1990|popes,rumba,fiesta,es90|1
 3190748|Tin, tin Catalina|Azúcar Moreno|1984|popes,rumba|0
-2311355|Él|Azúcar Moreno|2003|popes,rumba|2
-2455212|Bandido|Azúcar Moreno|1990|popes,rumba|0
-2455224|El Amor|Azúcar Moreno|1994|popes,rumba|0
-15252062|Bésame Mucho|Azúcar Moreno|1991|popes,rumba|0
-13263941|Hazme El Amor|Azúcar Moreno|1992|popes,rumba|0
-2454405|Olé|Azúcar Moreno|1998|popes,rumba|0
-78910128|No Será Fácil|Azúcar Moreno|1994|popes,rumba|0
-2465529|Bolillón|No Me Pises Que Llevo Chanclas|1996|popes|2
-2465566|Cabezón|No Me Pises Que Llevo Chanclas|1994|popes|0
-2465563|Canario|No Me Pises Que Llevo Chanclas|1994|popes|2
-2465553|Un Borrico Z'Jogao|No Me Pises Que Llevo Chanclas|1996|popes|0
-144393140|Ojalá no te hubiera conocido nunca|No Me Pises Que Llevo Chanclas y Muchachito Bombo Infierno|2017|popes|2
-2465538|Washuguarugüi|No Me Pises Que Llevo Chanclas|1996|popes|0
-2465543|Manue Sanche Sanche|No Me Pises Que Llevo Chanclas|1996|popes|0
-2465533|Contrabando De Sandias Y De Naranjas Piodrias|No Me Pises Que Llevo Chanclas|1996|popes|0
-3884462|Qué güeno que estoy|Mojinos Escozíos|2001|popes|2
-433127332|Al carajo|Mojinos Escozíos, Ariel Rot y Melendi|2011|popes|2
-3890839|Mi barrí de servesa|Mojinos Escozíos|2005|popes|2
-13750055|Mi jefe|Mojinos Escozíos y Mägo de Oz|2011|popes|2
-3884468|No tienes huevos|Mojinos Escozíos|2001|popes|2
-3886782|Ya no me veo la pisha|Mojinos Escozíos|2007|popes|2
-3892237|Las niñas de La Saye|Mojinos Escozíos|2004|popes|2
-355839871|20 años Escozíos|Mojinos Escozíos|2017|popes|0
+2311355|Él|Azúcar Moreno|2003|popes,rumba,es00|2
+2455212|Bandido|Azúcar Moreno|1990|popes,rumba,es90|0
+2455224|El Amor|Azúcar Moreno|1994|popes,rumba,es90|0
+15252062|Bésame Mucho|Azúcar Moreno|1991|popes,rumba,es90|0
+13263941|Hazme El Amor|Azúcar Moreno|1992|popes,rumba,es90|0
+2454405|Olé|Azúcar Moreno|1998|popes,rumba,es90|0
+78910128|No Será Fácil|Azúcar Moreno|1994|popes,rumba,es90|0
+2465529|Bolillón|No Me Pises Que Llevo Chanclas|1996|popes,es90|2
+2465566|Cabezón|No Me Pises Que Llevo Chanclas|1994|popes,es90|0
+2465563|Canario|No Me Pises Que Llevo Chanclas|1994|popes,es90|2
+2465553|Un Borrico Z'Jogao|No Me Pises Que Llevo Chanclas|1996|popes,es90|0
+144393140|Ojalá no te hubiera conocido nunca|No Me Pises Que Llevo Chanclas y Muchachito Bombo Infierno|2017|popes,es10|2
+2465538|Washuguarugüi|No Me Pises Que Llevo Chanclas|1996|popes,es90|0
+2465543|Manue Sanche Sanche|No Me Pises Que Llevo Chanclas|1996|popes,es90|0
+2465533|Contrabando De Sandias Y De Naranjas Piodrias|No Me Pises Que Llevo Chanclas|1996|popes,es90|0
+3884462|Qué güeno que estoy|Mojinos Escozíos|2001|popes,es00|2
+433127332|Al carajo|Mojinos Escozíos, Ariel Rot y Melendi|2011|popes,es10|2
+3890839|Mi barrí de servesa|Mojinos Escozíos|2005|popes,es00|2
+13750055|Mi jefe|Mojinos Escozíos y Mägo de Oz|2011|popes,es10|2
+3884468|No tienes huevos|Mojinos Escozíos|2001|popes,es00|2
+3886782|Ya no me veo la pisha|Mojinos Escozíos|2007|popes,es00|2
+3892237|Las niñas de La Saye|Mojinos Escozíos|2004|popes,es00|2
+355839871|20 años Escozíos|Mojinos Escozíos|2017|popes,es10|0
 492214992|Opa Yo Viaze Un Corra|El Koala|1948|popes,fiesta|1
 492215012|Tengo Un Berraco|El Koala|1948|popes|0
 492215062|Trampero|El Koala|1948|popes|2
-3297621211|La Bomba|King África|2000|popes,bailes,fiesta|1
-761741662|Salta|King África|2000|popes,bailes,fiesta|1
-10011454|Salta 2000|King África|2010|popes,bailes|0
-3430321011|E-o-E|King África|2005|popes,bailes|0
-761741652|Mamá Yo Quiero|King África|2000|popes,bailes|0
-3297621221|King Africa Megamix|King África|2000|popes,bailes|0
-1761006447|Me Pongo Colorada|Papa Levante|2000|popes|0
-2527982|Para Que Me Quisieras|Papa Levante|2000|popes|0
-2527978|Ya Habiby|Papa Levante|2000|popes|0
-2527979|Se Me Va La Cabeza|Papa Levante|2000|popes|0
-3529424|Eres un enfermo|Las Supremas De Móstoles|2005|popes|2
-743753|Voy en un coche|Cristina y Los Subterráneos y Christina Rosenvinge|1992|popes|2
-743725|Tú por mí|Cristina y Los Subterráneos y Christina Rosenvinge|1992|popes|2
-743779|Alguien que cuide de mí|Cristina y Los Subterráneos y Christina Rosenvinge|1992|popes|2
-743732|1.000 pedazos|Cristina y Los Subterráneos y Christina Rosenvinge|1992|popes|2
-772571|Pálido|Cristina y Los Subterráneos y Christina Rosenvinge|1994|popes|2
-743737|Pulgas en el corazón|Cristina y Los Subterráneos y Christina Rosenvinge|1992|popes|2
-743749|Yo no soy tu ángel|Cristina y Los Subterráneos y Christina Rosenvinge|1992|popes|0
-743759|Ni una maldita florecita|Cristina y Los Subterráneos y Christina Rosenvinge|1992|popes|0
-743742|Señorita|Cristina y Los Subterráneos y Christina Rosenvinge|1992|popes|0
-743768|Tengo una pistola|Cristina y Los Subterráneos y Christina Rosenvinge|1992|popes|0
-743775|Las suelas de mis botas|Cristina y Los Subterráneos y Christina Rosenvinge|1992|popes|0
-2570388922|Pajarita|Christina Rosenvinge|2023|popes|0
-985730672|La Muy Puta|Christina Rosenvinge|2015|popes|0
-743788|1000 pedazos|Christina Rosenvinge|1998|popes|0
-102895048|Mis Muñecas|Nosoträsh|1997|popes|2
+3297621211|La Bomba|King África|2000|popes,bailes,fiesta,es00|1
+761741662|Salta|King África|2000|popes,bailes,fiesta,es00|1
+10011454|Salta 2000|King África|2010|popes,bailes,es10|0
+3430321011|E-o-E|King África|2005|popes,bailes,es00|0
+761741652|Mamá Yo Quiero|King África|2000|popes,bailes,es00|0
+3297621221|King Africa Megamix|King África|2000|popes,bailes,es00|0
+1761006447|Me Pongo Colorada|Papa Levante|2000|popes,es00|0
+2527982|Para Que Me Quisieras|Papa Levante|2000|popes,es00|0
+2527978|Ya Habiby|Papa Levante|2000|popes,es00|0
+2527979|Se Me Va La Cabeza|Papa Levante|2000|popes,es00|0
+3529424|Eres un enfermo|Las Supremas De Móstoles|2005|popes,es00|2
+743753|Voy en un coche|Cristina y Los Subterráneos y Christina Rosenvinge|1992|popes,es90|2
+743725|Tú por mí|Cristina y Los Subterráneos y Christina Rosenvinge|1992|popes,es90|2
+743779|Alguien que cuide de mí|Cristina y Los Subterráneos y Christina Rosenvinge|1992|popes,es90|2
+743732|1.000 pedazos|Cristina y Los Subterráneos y Christina Rosenvinge|1992|popes,es90|2
+772571|Pálido|Cristina y Los Subterráneos y Christina Rosenvinge|1994|popes,es90|2
+743737|Pulgas en el corazón|Cristina y Los Subterráneos y Christina Rosenvinge|1992|popes,es90|2
+743749|Yo no soy tu ángel|Cristina y Los Subterráneos y Christina Rosenvinge|1992|popes,es90|0
+743759|Ni una maldita florecita|Cristina y Los Subterráneos y Christina Rosenvinge|1992|popes,es90|0
+743742|Señorita|Cristina y Los Subterráneos y Christina Rosenvinge|1992|popes,es90|0
+743768|Tengo una pistola|Cristina y Los Subterráneos y Christina Rosenvinge|1992|popes,es90|0
+743775|Las suelas de mis botas|Cristina y Los Subterráneos y Christina Rosenvinge|1992|popes,es90|0
+2570388922|Pajarita|Christina Rosenvinge|2023|popes,cantau,es20|0
+985730672|La Muy Puta|Christina Rosenvinge|2015|popes,cantau,es10|0
+743788|1000 pedazos|Christina Rosenvinge|1998|popes,cantau,es90|0
+102895048|Mis Muñecas|Nosoträsh|1997|popes,es90|2
 3334509|Hoy tengo ganas de ti|Miguel Gallardo|1975|popes|2
 3334510|Otro Ocupa Mi Lugar|Miguel Gallardo|1976|popes|2
-13289131|Muchachita|Miguel Gallardo|1998|popes|2
-72228221|Tu Amante o Tu Enemigo|Miguel Gallardo|1993|popes|2
+13289131|Muchachita|Miguel Gallardo|1998|popes,es90|2
+72228221|Tu Amante o Tu Enemigo|Miguel Gallardo|1993|popes,es90|2
 72228229|... Y Apago La Luz|Miguel Gallardo|1980|popes|2
-13289132|Corazón (Pearlydumm)|Miguel Gallardo|2001|popes|2
+13289132|Corazón (Pearlydumm)|Miguel Gallardo|2001|popes,es00|2
 3334515|Luna de otoño|Miguel Gallardo|1979|popes|2
 13289137|Corazón Viajero|Miguel Gallardo|1985|popes|0
-3443901421|Yo Fui El Segundo En Tu Vida|Miguel Gallardo|2025|popes|0
-3334527|Saldré a buscar el amor|Miguel Gallardo|2005|popes|0
-72228232|Amor Sin Amor|Miguel Gallardo|1993|popes|0
-72228231|Te Acordarás de Mí|Miguel Gallardo|1993|popes|0
-106766612|Mientras Te Amo|Miguel Gallardo|1993|popes|0
+3443901421|Yo Fui El Segundo En Tu Vida|Miguel Gallardo|2025|popes,es20|0
+3334527|Saldré a buscar el amor|Miguel Gallardo|2005|popes,es00|0
+72228232|Amor Sin Amor|Miguel Gallardo|1993|popes,es90|0
+72228231|Te Acordarás de Mí|Miguel Gallardo|1993|popes,es90|0
+106766612|Mientras Te Amo|Miguel Gallardo|1993|popes,es90|0
 3334512|Gorrion|Miguel Gallardo|1978|popes|0
 72228222|Dos Hombres y un Destino|Miguel Gallardo|1987|popes|0
 129678132|Amor Mio Se Perder|Miguel Gallardo|1979|popes|0
-3263471521|Con Los Dos En La Cabeza|Pedro Guerra y Cruzzi|2024|popes|2
-1004385|Bahia|Pedro Guerra|1998|popes|0
-1004389|Otra Forma de Sentir|Pedro Guerra|1998|popes|0
-5381161|Toda una Vida|Pedro Guerra|2009|popes|2
-1006458|La Lluvia Nunca Vuelve Hacia Arriba (Obra Inspirada en "La Lluvia Nunca Vuelve Hacia Arriba)|Pedro Guerra|1998|popes|2
-1004387|Daniela|Pedro Guerra|1998|popes|0
-3266155781|Siempre Queda El Amor|Pedro Guerra y Juan Luis Guerra 4.40|2024|popes|2
-1004391|Quiere|Pedro Guerra|1998|popes|0
-4219288|Alma Mia|Pedro Guerra|2009|popes|0
-1004404|Cerca del Amor|Pedro Guerra|1998|popes|0
-3261174451|Cuando Tú No Estás|Pedro Guerra y Silvio Rodríguez|2022|popes|0
-1004397|Raiz|Pedro Guerra|1998|popes|0
-1004402|Contra El Poder|Pedro Guerra|1998|popes|0
-2468163|Dibujos Animados|Pedro Guerra|1994|popes|0
-4219297|El Dia Que Me Quieras|Pedro Guerra|2009|popes|0
-3263079011|Lo Que Soy|Pedro Guerra y Pedro Pastor|2023|popes|0
-85921281|Mi Problema|Ismael Serrano|2014|popes|2
-85921289|Ahora Que Te Encuentro|Ismael Serrano|2014|popes|2
-2270959|Ahora|Ismael Serrano|2002|popes|2
-1180072|Si Se Callase El Ruido|Ismael Serrano|2007|popes|2
-920681|Papá Cuéntame Otra Vez|Ismael Serrano|1997|popes|2
-2270963|Qué Andarás Haciendo|Ismael Serrano|2002|popes|2
-125968617|Los Invisibles|Ismael Serrano y El Hijo de la Cumbia|2016|popes|2
-1180074|Amores Imposibles|Ismael Serrano|2007|popes|0
-920682|Vértigo|Ismael Serrano|1997|popes|0
-2270955|Eres|Ismael Serrano|2002|popes|0
-920700|Atrapados En Azul|Ismael Serrano|1997|popes|0
-3665672242|Inevitable|Ismael Serrano|2025|popes|0
-85921259|Candombe para Olvidar|Ismael Serrano|2014|popes|0
-2445624135|Esto No Es Una Canción De Desamor|Ismael Serrano|2023|popes|0
-920702|Ana|Ismael Serrano|1997|popes|0
-3502369|Sunset Boulevard|Javier Alvarez|1996|popes|2
-85051506|These Boots Are Made for Walking|Javier Alvarez|2001|popes|2
+3263471521|Con Los Dos En La Cabeza|Pedro Guerra y Cruzzi|2024|popes,cantau,es20|2
+1004385|Bahia|Pedro Guerra|1998|popes,cantau,es90|0
+1004389|Otra Forma de Sentir|Pedro Guerra|1998|popes,cantau,es90|0
+5381161|Toda una Vida|Pedro Guerra|2009|popes,cantau,es00|2
+1006458|La Lluvia Nunca Vuelve Hacia Arriba (Obra Inspirada en "La Lluvia Nunca Vuelve Hacia Arriba)|Pedro Guerra|1998|popes,cantau,es90|2
+1004387|Daniela|Pedro Guerra|1998|popes,cantau,es90|0
+3266155781|Siempre Queda El Amor|Pedro Guerra y Juan Luis Guerra 4.40|2024|popes,cantau,es20|2
+1004391|Quiere|Pedro Guerra|1998|popes,cantau,es90|0
+4219288|Alma Mia|Pedro Guerra|2009|popes,cantau,es00|0
+1004404|Cerca del Amor|Pedro Guerra|1998|popes,cantau,es90|0
+3261174451|Cuando Tú No Estás|Pedro Guerra y Silvio Rodríguez|2022|popes,cantau,es20|0
+1004397|Raiz|Pedro Guerra|1998|popes,cantau,es90|0
+1004402|Contra El Poder|Pedro Guerra|1998|popes,cantau,es90|0
+2468163|Dibujos Animados|Pedro Guerra|1994|popes,cantau,es90|0
+4219297|El Dia Que Me Quieras|Pedro Guerra|2009|popes,cantau,es00|0
+3263079011|Lo Que Soy|Pedro Guerra y Pedro Pastor|2023|popes,cantau,es20|0
+85921281|Mi Problema|Ismael Serrano|2014|popes,cantau,es10|2
+85921289|Ahora Que Te Encuentro|Ismael Serrano|2014|popes,cantau,es10|2
+2270959|Ahora|Ismael Serrano|2002|popes,cantau,es00|2
+1180072|Si Se Callase El Ruido|Ismael Serrano|2007|popes,cantau,es00|2
+920681|Papá Cuéntame Otra Vez|Ismael Serrano|1997|popes,cantau,es90|2
+2270963|Qué Andarás Haciendo|Ismael Serrano|2002|popes,cantau,es00|2
+125968617|Los Invisibles|Ismael Serrano y El Hijo de la Cumbia|2016|popes,cantau,es10|2
+1180074|Amores Imposibles|Ismael Serrano|2007|popes,cantau,es00|0
+920682|Vértigo|Ismael Serrano|1997|popes,cantau,es90|0
+2270955|Eres|Ismael Serrano|2002|popes,cantau,es00|0
+920700|Atrapados En Azul|Ismael Serrano|1997|popes,cantau,es90|0
+3665672242|Inevitable|Ismael Serrano|2025|popes,cantau,es20|0
+85921259|Candombe para Olvidar|Ismael Serrano|2014|popes,cantau,es10|0
+2445624135|Esto No Es Una Canción De Desamor|Ismael Serrano|2023|popes,cantau,es20|0
+920702|Ana|Ismael Serrano|1997|popes,cantau,es90|0
+3502369|Sunset Boulevard|Javier Alvarez|1996|popes,cantau,es90|2
+85051506|These Boots Are Made for Walking|Javier Alvarez|2001|popes,cantau,es00|2
 2280832027|Bailando Bachata|Chayanne|2022|popes,latino|1
 13208800|Y Tú Te Vas|Chayanne|2002|popes,latino|1
 13257547|Un Siglo Sin Ti|Chayanne|2003|popes,latino|1
@@ -2529,211 +2849,707 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 70593997|La Playa (La Plage)|Chayanne|1998|popes,latino|0
 82582920|Te Echo de Menos|Chayanne|2005|popes,latino|0
 353484011|Qué Me Has Hecho|Chayanne y Wisin|2017|popes,latino|0
-689408942|Reconquistarte|Marcos Llunas|1999|popes|2
-693419552|Eres Mi Debilidad|Marcos Llunas|2019|popes|2
-689408972|Hay Algo En Ti|Marcos Llunas|1999|popes|2
-3695332662|Por Amor|Marcos Llunas|2002|popes|2
-693419612|Sentir|Marcos Llunas|2019|popes|2
-1762808977|Rodolfo El Reno|Marcos Llunas|2002|popes|2
-693419502|Vida|Marcos Llunas|2019|popes|2
-689421402|Guapa|Marcos Llunas|1999|popes|0
-689408992|Para Olvidar|Marcos Llunas|1999|popes|0
-693419582|Esa Maldita Obsesión|Marcos Llunas|2019|popes|0
-689408982|Vale La Pena|Marcos Llunas|2019|popes|0
-3544277461|Amanecí en Tus Brazos|Jose Manuel Soto|1997|popes|0
-3581802|El garrotín|Hevia|1998|popes|2
-3581801|Busindre Reel|Hevia|1998|popes|2
-3487831|El saltón|Hevia|2000|popes|0
-3487834|Baños de Budapest|Hevia|2000|popes|2
-3487820|Si la nieve|Hevia|1998|popes|2
-3106060|Tirador|Hevia|2003|popes|0
-3487823|El ramu|Hevia|1998|popes|2
-3487833|Mermuradora|Hevia|2000|popes|0
-3487835|El sitiu|Hevia|2000|popes|0
-3487836|Rubiercos|Hevia|2000|popes|0
-3487839|Marcha del dos de mayo|Hevia|2000|popes|0
-3487829|Tanzila|Hevia|2000|popes|0
-3487830|Fandangu los llobos|Hevia|2000|popes|0
-3487837|Son del busgosu|Hevia|2000|popes|0
-3487840|Alalá|Hevia|2000|popes|0
-3581815|Taramundi 130|Hevia|2003|popes|0
-3901072|La lista de la compra|La Cabra Mecánica y María Jiménez|2001|popes|2
-3901071|Felicidad|La Cabra Mecánica|2001|popes|2
-3891212|No me llames iluso|La Cabra Mecánica|2003|popes|2
-3901074|La maceta|La Cabra Mecánica|2001|popes|2
-3901073|Sha la la|La Cabra Mecánica|2001|popes|2
-782597|Cantos de sirena|Inma Serrano|1996|popes|2
-683403|El roce de tu cuerpo|Platero y tú|2002|popes,rockes|1
-3891157|Si miro a las nubes|Platero y tú y Robe|1992|popes,rockes|1
-17135310|Entre dos mares|Platero y tú|1992|popes,rockes|1
-17135308|Cigarrito|Platero y tú|1992|popes,rockes|1
-705824|Si tú te vas|Platero y tú|1991|popes,rockes|1
-727681|Tras la barra|Platero y tú|1992|popes,rockes|1
-3891163|Al cantar|Platero y tú|1992|popes,rockes|2
-683398|Esa chica tan cara|Platero y tú|2002|popes,rockes|0
-3891161|Alucinante|Platero y tú|1992|popes,rockes|2
-705804|Voy a acabar borracho|Platero y tú|1991|popes,rockes|0
-3890549|Hay poco rock'n'roll|Platero y tú|1992|popes,rockes|2
-3890550|Por fin|Platero y tú|1992|popes,rockes|0
-727676|Mari Madalenas|Platero y tú|1992|popes,rockes|0
-707777|La vereda de la puerta de atrás|Extremoduro|2002|rockes|1
-7701582|Extremaydura|Extremoduro|1994|rockes|1
-4115338|Segundo movimiento: lo de fuera|Extremoduro|2008|rockes|1
-4115339|Tercer movimiento: lo de dentro|Extremoduro|2008|rockes|1
-7701507|Salir|Extremoduro|1998|rockes|1
-72410284|Locura transitoria|Extremoduro|2013|rockes|1
-7701520|So payaso|Extremoduro|1996|rockes|2
-11746766|Si te vas...|Extremoduro|2011|rockes|2
-4115340|Cuarto movimiento: la realidad|Extremoduro|2008|rockes|2
-7701513|Autorretrato|Extremoduro|1998|rockes|2
-7701510|Golfa|Extremoduro|1998|rockes|2
-7701528|La carrera|Extremoduro|1996|rockes|0
-7701548|De acero|Extremoduro|1992|rockes|0
-7701527|Correcaminos ¡Estate al loro!|Extremoduro|1996|rockes|0
-4115342|Coda flamenca (Otra realidad)|Extremoduro|2008|rockes|2
-11746764|Mi espíritu imperecedero|Extremoduro|2011|rockes|2
-707807|Cerca del suelo|Extremoduro|2002|rockes|2
-7701553|Deltoya|Extremoduro|1992|rockes|2
-707819|Buitre no come alpiste|Extremoduro|2002|rockes|0
-4115336|Dulce introducción al caos|Extremoduro|2008|rockes|0
-707788|Stand By|Extremoduro|2002|rockes|0
-4115337|Primer movimiento: el sueño|Extremoduro|2008|rockes|0
-707772|A fuego|Extremoduro|2002|rockes|0
-7701556|Ama, ama, ama y ensancha el alma|Extremoduro|1992|rockes|0
-7701519|Sucede|Extremoduro|1996|rockes|0
-7701588|Jesucristo García|Extremoduro|1994|rockes|0
-72410291|Pequeño rocanrol endémico|Extremoduro|2013|rockes|0
-11746763|Desarraigo|Extremoduro|2011|rockes|0
-707782|Hoy te la meto hasta las orejas|Extremoduro|2002|rockes|0
-7701518|Prometeo|Extremoduro|1996|rockes|0
-72410292|El camino de las utopías|Extremoduro|2013|rockes|0
-7701525|Ábreme el pecho y registra|Extremoduro|1996|rockes|0
-11746765|Otra inútil canción para la paz|Extremoduro|2011|rockes|0
-7701521|El día de la bestia|Extremoduro y Albert Plá|1995|rockes|0
-707815|Puta|Extremoduro|2002|rockes|0
-707800|Luce la oscuridad|Extremoduro|2002|rockes|0
-62376582|Fiesta Pagana|Mägo de Oz|2004|rockes|1
-5954492|Molinos De Viento|Mägo de Oz|2003|rockes|1
-5955069|La danza del fuego|Mägo de Oz|2004|rockes|1
-5955070|Haste Que El Cuerpo Aguante|Mägo de Oz|2004|rockes|1
-3893846|Hoy toca ser feliz|Mägo de Oz|2005|rockes|1
-5954482|La Rosa De Los Vientos|Mägo de Oz|2003|rockes|1
-5955068|La Cruz de Santiago|Mägo de Oz|2004|rockes|2
-3893833|La voz dormida|Mägo de Oz|2005|rockes|2
-5954480|La Costa Del Silencio|Mägo de Oz|2003|rockes|2
-5954498|El Templo Del Adiós|Mägo de Oz|2003|rockes|2
-686813562|La cantiga de las brujas|Mägo de Oz|2018|rockes|2
-3893839|Desde mi cielo|Mägo de Oz|2005|rockes|2
-5955259|Pensando En Ti|Mägo de Oz|2006|rockes|2
-72280807|Fiesta pagana 2.0|Mägo de Oz|2013|rockes|2
-62030266|Hechizos, pócimas y brujería|Mägo de Oz|2012|rockes|2
-5955071|El Senor de los Gramillos|Mägo de Oz|2004|rockes|2
-3594250392|Ríos de lágrimas|Mägo de Oz|2025|rockes|2
-5954499|Réquiem|Mägo de Oz|2003|rockes|2
-3893838|La posada de los muertos|Mägo de Oz|2005|rockes|0
-5955067|Satania|Mägo de Oz|2004|rockes|0
-5954486|Si Te Vas|Mägo de Oz|2003|rockes|0
-5955073|Maite Zaitut|Mägo de Oz|2004|rockes|0
-62376588|La Santa Compana|Mägo de Oz|2004|rockes|0
-1473940092|Nunca te fallaré|Mägo de Oz|2021|rockes|0
-5954479|Alma|Mägo de Oz|2003|rockes|0
-62376590|Astaroth|Mägo de Oz|2004|rockes|0
-5954485|El Atrapasuenos|Mägo de Oz|2003|rockes|0
-5955074|Duerme|Mägo de Oz|2004|rockes|0
-5954477|Gaia|Mägo de Oz|2003|rockes|0
-88151503|Ilussia|Mägo de Oz|2014|rockes|0
-3893845|Aquelarre|Mägo de Oz|2005|rockes|0
-62376586|Tres Tristes Tigres|Mägo de Oz|2004|rockes|0
-5868824|Dies irae|Mägo de Oz|2010|rockes|0
-5954293|El Cantar de la Luna Oscura|Mägo de Oz|2003|rockes|0
-62376584|Los Renglones Torcidos de Dios|Mägo de Oz|2004|rockes|0
-62376583|El Que Quiera Entender Que Entienda|Mägo de Oz|2004|rockes|0
-3113252|Maldito duende|Héroes del Silencio|1990|rockes|1
-3113250|Entre dos tierras|Héroes del Silencio|1990|rockes|1
-3113266|Héroe de leyenda|Héroes del Silencio|1998|rockes|1
-3113259|La chispa adecuada (Bendecida 3)|Héroes del Silencio|1990|rockes|1
-3486129|Hechizo|Héroes del Silencio|1990|rockes|1
-3113255|Apuesta por el rock 'n' roll|Héroes del Silencio|1998|rockes|1
-3113261|Avalancha|Héroes del Silencio|1996|rockes|2
-3113254|La sirena varada|Héroes del Silencio|1994|rockes|2
-3113271|Oración|Héroes del Silencio|1990|rockes|2
-3486126|Malas intenciones|Héroes del Silencio|1990|rockes|2
-3486134|El cuadro II|Héroes del Silencio|1990|rockes|2
-3488339|Opio|Héroes del Silencio|1995|rockes|2
-3113257|La herida|Héroes del Silencio|1993|rockes|2
-3113251|Mar adentro|Héroes del Silencio|1996|rockes|2
-3488331|Deshacer el mundo|Héroes del Silencio|1995|rockes|2
-3488335|Parasiempre|Héroes del Silencio|1995|rockes|2
+689408942|Reconquistarte|Marcos Llunas|1999|popes,es90|2
+693419552|Eres Mi Debilidad|Marcos Llunas|2019|popes,es10|2
+689408972|Hay Algo En Ti|Marcos Llunas|1999|popes,es90|2
+3695332662|Por Amor|Marcos Llunas|2002|popes,es00|2
+693419612|Sentir|Marcos Llunas|2019|popes,es10|2
+1762808977|Rodolfo El Reno|Marcos Llunas|2002|popes,es00|2
+693419502|Vida|Marcos Llunas|2019|popes,es10|2
+689421402|Guapa|Marcos Llunas|1999|popes,es90|0
+689408992|Para Olvidar|Marcos Llunas|1999|popes,es90|0
+693419582|Esa Maldita Obsesión|Marcos Llunas|2019|popes,es10|0
+689408982|Vale La Pena|Marcos Llunas|2019|popes,es10|0
+3544277461|Amanecí en Tus Brazos|Jose Manuel Soto|1997|popes,es90|0
+3581802|El garrotín|Hevia|1998|popes,es90|2
+3581801|Busindre Reel|Hevia|1998|popes,es90|2
+3487831|El saltón|Hevia|2000|popes,es00|0
+3487834|Baños de Budapest|Hevia|2000|popes,es00|2
+3487820|Si la nieve|Hevia|1998|popes,es90|2
+3106060|Tirador|Hevia|2003|popes,es00|0
+3487823|El ramu|Hevia|1998|popes,es90|2
+3487833|Mermuradora|Hevia|2000|popes,es00|0
+3487835|El sitiu|Hevia|2000|popes,es00|0
+3487836|Rubiercos|Hevia|2000|popes,es00|0
+3487839|Marcha del dos de mayo|Hevia|2000|popes,es00|0
+3487829|Tanzila|Hevia|2000|popes,es00|0
+3487830|Fandangu los llobos|Hevia|2000|popes,es00|0
+3487837|Son del busgosu|Hevia|2000|popes,es00|0
+3487840|Alalá|Hevia|2000|popes,es00|0
+3581815|Taramundi 130|Hevia|2003|popes,es00|0
+3901072|La lista de la compra|La Cabra Mecánica y María Jiménez|2001|popes,es00|2
+3901071|Felicidad|La Cabra Mecánica|2001|popes,es00|2
+3891212|No me llames iluso|La Cabra Mecánica|2003|popes,es00|2
+3901074|La maceta|La Cabra Mecánica|2001|popes,es00|2
+3901073|Sha la la|La Cabra Mecánica|2001|popes,es00|2
+782597|Cantos de sirena|Inma Serrano|1996|popes,cantau,es90|2
+683403|El roce de tu cuerpo|Platero y tú|1992|popes,rockes,es90|1
+3891157|Si miro a las nubes|Platero y tú y Robe|1992|popes,rockes,es90|1
+17135310|Entre dos mares|Platero y tú|1992|popes,rockes,es90|1
+17135308|Cigarrito|Platero y tú|1992|popes,rockes,es90|1
+705824|Si tú te vas|Platero y tú|1991|popes,rockes,es90|1
+727681|Tras la barra|Platero y tú|1992|popes,rockes,es90|1
+3891163|Al cantar|Platero y tú|1992|popes,rockes,es90|2
+683398|Esa chica tan cara|Platero y tú|2002|popes,rockes,es00|0
+3891161|Alucinante|Platero y tú|1992|popes,rockes,es90|2
+705804|Voy a acabar borracho|Platero y tú|1991|popes,rockes,es90|0
+3890549|Hay poco rock'n'roll|Platero y tú|1992|popes,rockes,es90|2
+3890550|Por fin|Platero y tú|1992|popes,rockes,es90|0
+727676|Mari Madalenas|Platero y tú|1992|popes,rockes,es90|0
+988453|Pajaros de Barro|Manolo García|1998|popes,cantau,es90|1
+988449|Prefiero el Trapecio|Manolo García|1998|popes,cantau,es90|1
+988247|Para Que No Se Duerman Mis Sentidos|Manolo García|2004|popes,cantau,es00|1
+988468|La Sombra de una Palmera|Manolo García|1998|popes,cantau,es90|1
+988457|A Quien Tanto He Querido|Manolo García|1998|popes,cantau,es90|1
+988455|Sobre el Oscuro Abismo en Que Te Meces|Manolo García|1998|popes,cantau,es90|1
+988450|Carbón y Ramas Secas|Manolo García|1998|popes,cantau,es90|2
+988452|Del Bosque de Tu Alegria|Manolo García|1998|popes,cantau,es90|2
+988458|Como Quien Da un Refresco|Manolo García|1998|popes,cantau,es90|2
+988438|Nunca el Tiempo Es Perdido|Manolo García|2001|popes,cantau,es00|2
+988460|Zapatero|Manolo García|1998|popes,cantau,es90|2
+988463|La Llanura|Manolo García|1998|popes,cantau,es90|0
+988461|A San Fernando un Ratito a Pie y Otro Caminando|Manolo García|1998|popes,cantau,es90|2
+3531739091|No estás solo, tienes tu voz|Manolo García|2025|popes,cantau,es20|0
+988466|Viernes|Manolo García|1998|popes,cantau,es90|0
+3599175672|Mujer sola, hombre solo|Manolo García|2025|popes,cantau,es20|0
+988444|Prendi la Flor|Manolo García|2001|popes,cantau,es00|2
+988426|Rosa de Alejandría|Manolo García|2001|popes,cantau,es00|2
+3599175642|Pequeña e ingenua reflexión|Manolo García|2025|popes,cantau,es20|0
+7956521|Niña Candela|Manolo García|2004|popes,cantau,es00|0
+1669784842|Laberinto de Sueños (En las Geometrías del Rayo)|Manolo García|2022|popes,cantau,es20|0
+15264106|Qué Te Pasa|Manolo Tena|1992|popes,es90|1
+881681292|Sangre Española|Manolo Tena|1992|popes,es90|1
+407433412|Odio|Revólver|2017|popes,es10|1
+777648|Si es tan solo amor|Revólver|1992|popes,es90|1
+3894179|El dorado|Revólver|1997|popes,es90|1
+141254705|Faro de Lisboa|Revólver y Bunbury|2006|popes,es00|1
+777551|Ese viejo rock'n'roll|Revólver|2003|popes,es00|1
+3601661|Eldorado|Revólver|1995|popes,es90|1
+3894178|Mi rendición|Revólver|1997|popes,es90|0
+799292|Dos por dos|Revólver|1993|popes,es90|0
+3601663|No va más|Revólver|1995|popes,es90|2
+13357811|Quiero Ser|Amaia Montero|2008|popes,es00|1
+14393779|Hasta Siempre Compañero|Amaia Montero|2011|popes,es10|1
+7721680|Chiquitita|Amaia Montero|2010|popes,es10|1
+14393775|Donde Estabas|Amaia Montero|2011|popes,es10|1
+109168642|Los Abrazos Rotos|Amaia Montero y Alex Ubago|2015|popes,es10|1
+84158949|Darte Mi Vida|Amaia Montero|2014|popes,es10|1
+3051209271|Tormenta Perfecta|Amaia Montero|2014|popes,es10|2
+78436003|Palabras|Amaia Montero|2014|popes,es10|2
+499822912|Nacidos para Creer|Amaia Montero|2017|popes,es10|2
+13357816|Ni Puedo Ni Quiero|Amaia Montero|2008|popes,es00|2
+14393773|Cuestion De Suerte|Amaia Montero|2011|popes,es10|0
+14393776|Tu Mirada|Amaia Montero|2011|popes,es10|2
+13357813|4 "|Amaia Montero|2008|popes,es00|2
+13357814|407|Amaia Montero|2008|popes,es00|0
+13357820|Te Voy A Decir Una Cosa|Amaia Montero|2008|popes,es00|2
+84158953|Todo Corazon|Amaia Montero|2014|popes,es10|0
+84158959|Im-Possible|Amaia Montero|2014|popes,es10|2
+14393783|A Tu Lado|Amaia Montero|2011|popes,es10|2
+13357812|Mirando Al Mar|Amaia Montero|2008|popes,es00|0
+13357818|Circulos|Amaia Montero|2008|popes,es00|0
+14393780|Perdoname|Amaia Montero|2011|popes,es10|0
+13784730|Caminando|Amaia Montero|2011|popes,es10|0
+13357815|Tulipan|Amaia Montero|2008|popes,es00|0
+84158961|Yo a Ti Tambien|Amaia Montero|2014|popes,es10|0
+134029830|100 Metros|Amaia Montero|2016|popes,es10|0
+3226528601|Once Again|UPA Dance|2002|popes,es00|1
+3279609611|Te Extraño|UPA Dance|2002|popes,es00|1
+3279609621|Que Bueno Que Viniste|UPA Dance|2002|popes,es00|1
+3279609601|Luz, Camara, Acción|UPA Dance|2002|popes,es00|1
+3226524411|Morenita|UPA Dance|2002|popes,es00|1
+3226528621|Me Siento Bien|UPA Dance|2002|popes,es00|1
+3279609591|Contigo (My Baby)|UPA Dance|2002|popes,es00|2
+3226528631|Baila Morena|UPA Dance|2002|popes,es00|2
+3226528731|Tub Thumping|UPA Dance|2002|popes,es00|2
+881002042|Mi Religión|Nil Moliner|2019|popes,es10|1
+3320948821|NEXO 04. Tu cuerpo en braille|Nil Moliner|2025|popes,es20|1
+635284492|Soldadito de Hierro|Nil Moliner|2019|popes,es10|1
+3760698382|NEXO 01. Me acuerdo de ti|Nil Moliner|2025|popes,es20|1
+640599962|Sin Tu Piel|Nil Moliner|2017|popes,es10|1
+2684970082|MEZCALITO|Nil Moliner|2023|popes,es20|1
+2684969982|DOS PRIMAVERAS|Nil Moliner|2023|popes,es20|2
+3791568162|NEXO 08. Ha pasado algo|Nil Moliner|2025|popes,es20|0
+3089950691|VUELA ALTO|Nil Moliner y Daniela Spalla|2024|popes,es20|0
+1265676262|Libertad|Nil Moliner|2021|popes,es20|2
+4052593171|NEXO 11. Salta|Nil Moliner|2026|popes,es20|0
+1686275047|MENEITO|Nil Moliner y Yera|2022|popes,es20|2
+1513149032|Me Quedo|Nil Moliner y Ana Mena|2021|popes,es20|0
+1407303752|Solo|Nil Moliner|2021|popes,es20|0
+2484088761|GOOD DAY|Nil Moliner y Camidoh|2023|popes,es20|2
+3791568192|NEXO 10.Bona nit|Nil Moliner|2025|popes,es20|0
+2383990765|LUCES DE CIUDAD|Nil Moliner, Alvaro De Luna y Dani Fernández|2023|popes,es20|2
+2041598167|NADA QUE DECIR|Nil Moliner y Marlena|2022|popes,es20|2
+3791568092|NEXO 02. Nuestro jardín|Nil Moliner|2025|popes,es20|0
+2484117731|SÚBEME EL VOLUMEN|Nil Moliner y Pitizion|2023|popes,es20|0
+624605902|El Despertar|Nil Moliner|2019|popes,es10|0
+881002032|Bailando|Nil Moliner|2019|popes,es10|0
+2484117741|MI BANDERA|Nil Moliner|2023|popes,es20|0
+881002122|Mis Cicatrices|Nil Moliner|2019|popes,es10|0
+1798197437|LA PLAYA|Nil Moliner|2022|popes,es20|0
+3855544251|dime dónde estás|Alvaro De Luna|2026|popes,es20|1
+4002738311|hasta el amanecer|Alvaro De Luna|2026|popes,es20|1
+3216956011|en tu costado|Alvaro De Luna|2025|popes,es20|1
+1731732297|Juramento eterno de sal|Alvaro De Luna y Philippine|2022|popes,es20|1
+1636702942|Levantaremos al sol|Alvaro De Luna|2021|popes,es20|1
+2445441685|Hoy Festejo|Alvaro De Luna y TIMØ|2023|popes,es20|1
+2450328105|La Boca|Alvaro De Luna|2023|popes,es20|0
+4109403621|llego tarde|Alvaro De Luna|2026|popes,es20|0
+2173054027|Todo Contigo|Alvaro De Luna|2023|popes,es20|2
+1559916822|Mañana|Alvaro De Luna y Lola Indigo|2021|popes,es20|2
+2659786262|Desconocidos|Alvaro De Luna y Asan|2024|popes,es20|0
+2885442012|Nuestra Canción|Alvaro De Luna|2024|popes,es20|2
+2358126005|Rockstar|Alvaro De Luna|2023|popes,es20|0
+1235059752|Quiero|Alvaro De Luna|2021|popes,es20|0
+2608254822|Suerte ;)|Alvaro De Luna|2024|popes,es20|0
+2218062787|La Jugada|Alvaro De Luna|2023|popes,es20|0
+1970223947|Tu Nombre|Alvaro De Luna|2022|popes,es20|2
+4256385841|lo siento|Alvaro De Luna|2026|popes,es20|0
+4372773771|flores pa tu pelo|Alvaro De Luna|2026|popes,es20|0
+2201123807|Si No Estás|Íñigo Quintero|2022|popes,es20|1
+3100157281|El Tiempo Que Paso Contigo|Íñigo Quintero y Besmaya|2024|popes,es20|1
+3186407581|Extranjero|Íñigo Quintero|2025|popes,es20|1
+3273143221|Despedida|Íñigo Quintero|2025|popes,es20|1
+3583963561|⁠El Sitio de Siempre|Íñigo Quintero|2025|popes,es20|1
+3539286521|Siempre Lo Mismo|Íñigo Quintero|2025|popes,es20|1
+3583963521|⁠Todo el Tiempo del Mundo|Íñigo Quintero|2025|popes,es20|0
+2715577522|Nada Cambia|Íñigo Quintero|2024|popes,es20|2
+2296523715|Sin Tiempo Para Bailar|Íñigo Quintero y Javi Chapela|2023|popes,es20|2
+3381767911|Bajo Control|Íñigo Quintero|2025|popes,es20|0
+2715577552|Lo Que Queda de Mí|Íñigo Quintero|2023|popes,es20|0
+2715577512|Desconocido|Íñigo Quintero|2024|popes,es20|2
+3583963471|El Pacto|Íñigo Quintero|2025|popes,es20|0
+2248576457|Será por ti|Íñigo Quintero y Hey Kid|2023|popes,es20|2
+3583963491|⁠Estrella Fugaz|Íñigo Quintero|2025|popes,es20|0
+2715577542|El Equilibrio|Íñigo Quintero|2024|popes,es20|2
+2201124957|Sobredosis|Íñigo Quintero|2023|popes,es20|2
+3583963461|Amor|Íñigo Quintero|2025|popes,es20|0
+13345682|Cuando Me Vaya|Melocos y Natalia Jiménez|2007|popes,es00|1
+5816479|Cuando Brille el Sol|Melocos y Manuel España|2010|popes,es10|1
+55177381|Pensando en Vos|Melocos|2012|popes,es10|1
+2862384|Somos|Melocos|2009|popes,es00|1
+2239757117|Clavaito|Chanel y Abraham Mateo|2023|popes,es20|1
+2584580172|Ahora Que No Te Tengo|Chanel y FMK|2023|popes,es20|1
+3801318612|SloMo|Chanel|2022|popes,es20|1
+2542100001|Un Año Más|Chanel|2023|popes,es20|1
+4104715831|UNOxUNO|Chanel|2026|popes,es20|1
+2512193301|Loka|Chanel y Maikel Delacalle|2023|popes,es20|1
+3379783141|Una bala|Chanel|2025|popes,es20|0
+3811817182|Es tan fácil|Chanel|2026|popes,es20|2
+1974165257|TOKE|Chanel|2022|popes,es20|0
+2374133305|Ping Pong|Chanel y Ptazeta|2023|popes,es20|2
+3392329431|Zakaza|Chanel|2025|popes,es20|0
+3333471261|Antillas|Chanel|2025|popes,es20|0
+348983491|Estaciones|Antonio Vega|2001|popes,cantau,es00|1
+918846|El Sitio De Mi Recreo|Antonio Vega|1994|popes,cantau,es90|1
+3544398|San Antonio|Antonio Vega|2002|popes,cantau,es00|1
+121123312|Se Dejaba Llevar Por Ti|Antonio Vega|1991|popes,cantau,es90|1
+348983561|A trabajos forzados|Antonio Vega|2001|popes,cantau,es00|1
+74781365|Me quedo contigo|Antonio Vega|2004|popes,cantau,es00|1
+3299950041|I Can't Stop Raving|Paco Pil y Brisa Play|2025|popes,es20|2
+64917119|American Pie|Just Luis|2006|popes,es00|2
+1008828|Me Duele La Cara De Ser Tan Guapo|Los Inhumanos|2001|popes,es00|2
+1008819|Una Pareja Feliz|Los Inhumanos|2001|popes,es00|2
+1008817|Que Difícil Es Hacer El Amor En Un Simca 1000|Los Inhumanos|2001|popes,es00|2
+1008820|Manué|Los Inhumanos|2001|popes,es00|2
+3174990601|Te Casaste, la Cagaste|Los Inhumanos|2010|popes,es10|0
+85952151|Ellos las prefieren gordas|Orquesta mondragon|1987|popes|2
+3878483|Dame una alegria|Fran Perea|2003|popes,es00|0
+2218537097|Uno Más Uno Son 7|Fran Perea y Despistaos|2023|popes,es20|2
+3237988861|Soledad en mí|La Musicalité, Dylan Ferro y Diego Martin|2010|popes,es10|2
+3226015471|I Suggest|Marlango|2005|popes,es00|2
+3249568731|Madness|Marlango|2004|popes,es00|2
+17568656|Dame La Razón|Marlango|2012|popes,es10|2
+3224076051|El Veneno|Marlango|2018|popes,es10|2
+17568661|Lo Que Sueñas Vuela|Marlango|2012|popes,es10|2
+17568659|Si Yo Fuera Otra|Marlango|2012|popes,es10|2
+3226015631|Semilla Negra|Marlango|2005|popes,es00|2
+3293189531|No Me Conoces|Blas Cantó|2025|popes,es20|2
+465930422|Él no soy yo|Blas Cantó|2018|popes,es10|2
+4121491541|PARA QUÉ|Blas Cantó|2026|popes,es20|2
+1234599402|Voy a quedarme|Blas Cantó|2021|popes,es20|2
+3790219552|NUESTRA CANCIÓN|Blas Cantó|2026|popes,es20|2
+599043262|Será Navidad|Blas Cantó|2018|navidad|2
+1934993007|Marte|Blas Cantó|2022|popes,es20|0
+1735877207|El bueno acaba mal|Blas Cantó|2022|popes,es20|0
+1438540632|Americana|Blas Cantó y Echosmith|2021|popes,es20|0
+2276445087|Animal distinto|Blas Cantó|2023|popes,es20|0
+862409532|Universo|Blas Cantó|2020|popes,es20|0
+4396776691|MEJOR QUE YO|Blas Cantó|2026|popes,es20|0
+3026980291|Rumba catalana|Alfred Garcia|2024|popes,ot,es20|2
+3345095011|Estrella|Alfred Garcia y Alvaro Soler|2025|popes,ot,es20|0
+2923614961|Els teus ulls|Alfred Garcia|2023|popes,ot,es20|2
+602402272|De La Tierra Hasta Marte|Alfred Garcia|2018|popes,ot,es10|2
+602402302|Wonder|Alfred Garcia y Pavvla|2018|popes,ot,es10|0
+2068431957|Desde Que Tú Estás|Alfred Garcia|2022|popes,ot,es20|0
+602402282|Que Nos Sigan Las Luces|Alfred Garcia|2018|popes,ot,es10|2
+602402402|Por Si Te Hace Falta|Alfred Garcia|2018|popes,ot,es10|0
+1438852502|Toro De Cristal|Alfred Garcia|2020|popes,ot,es20|0
+3618103642|Aralar|Amaia|2025|popes,ot,es20|2
+427775822|City Of Stars|Amaia y Alfred García|2017|popes,ot,es10|0
+3200784721|C’est La Vie|Amaia|2024|popes,ot,es20|2
+3886175121|Las simples cosas|Amaia|2025|popes,ot,es20|2
+2237974737|Fiebre|Amaia|2022|popes,ot,es20|0
+3200784691|Auxiliar|Amaia|2024|popes,ot,es20|2
+3200784671|Nanai|Amaia|2024|popes,ot,es20|2
+3946386781|Volando Voy|Amaia|2026|popes,ot,es20|0
+3200784741|Despedida|Amaia|2024|popes,ot,es20|0
+3200784681|M.A.P.S.|Amaia|2024|popes,ot,es20|0
+1742396437|La Canción Que No Quiero Cantarte|Amaia y Aitana|2022|popes,ot,es20|0
+1603167782|Yamaguchi|Amaia|2021|popes,ot,es20|0
+755325752|Un Día Perdido|Amaia|2019|popes,ot,es10|0
+3200784661|Tocotó|Amaia|2024|popes,ot,es20|0
+3200784761|Ya Está|Amaia|2024|popes,ot,es20|0
+3200784701|Magia En Benidorm|Amaia|2024|popes,ot,es20|0
+642279132|La Venda|Miki Núñez|2019|popes,ot,es10|2
+3698478732|L'últim petó i el primer|Miki Núñez|2025|popes,ot,es20|0
+4321808792|Raquel Sans|Miki Núñez y The Tyets|2026|popes,ot,es20|2
+750077382|Escriurem|Miki Núñez|2019|popes,ot,es10|2
+4448016361|El temps amb tu|Miki Núñez y Laura Escanes|2026|popes,ot,es20|2
+700698372|Celébrate|Miki Núñez|2019|popes,ot,es10|2
+750077282|Eterno Verano|Miki Núñez, Adrià Salas y Arnau Griso|2019|popes,ot,es10|2
+1896459287|Dime Que No Duele|Miki Núñez|2022|popes,ot,es20|0
+3037891871|Serem més forts|Miki Núñez|2024|popes,ot,es20|0
+1140787652|Mil Planes|Miki Núñez|2020|popes,ot,es20|0
+1140787662|No M'ho Esperava|Miki Núñez|2020|popes,ot,es20|0
+750077322|Coral Del Arrecife|Miki Núñez y Sofia Ellar|2019|popes,ot,es10|0
+750077312|Per Tu|Miki Núñez|2019|popes,ot,es10|0
+1637330652|10 Minutos|Miki Núñez|2021|popes,ot,es20|0
+1140787622|Sin Noticias De Gurb|Miki Núñez|2020|popes,ot,es20|0
+2068431967|Quiero Arder|Agoney|2022|popes,ot,es20|2
+3866073741|Algún Día|Agoney|2026|popes,ot,es20|2
+1817451477|Cachito|Agoney|2022|popes,ot,es20|2
+2358125275|Intacto|Agoney|2023|popes,ot,es20|2
+1476646442|¿Quién Pide Al Cielo Por Ti?|Agoney|2021|popes,ot,es20|2
+546221682|Quizás|Agoney|2018|popes,ot,es10|2
+607135112|El Mundo Entero|Agoney, Ana Guerra y Raoul|2018|popes,ot,es10|2
+1097192782|2007|Cepeda y David Otero|2020|popes,ot,es20|0
+1883287007|Pastillas Rosas|Cepeda|2022|popes,ot,es20|2
+1952537107|Cibeles|Cepeda|2022|popes,ot,es20|0
+2820752172|Tus Lunares (Nené)|Cepeda|2024|popes,ot,es20|0
+898786372|Gentleman|Cepeda|2020|popes,ot,es20|2
+422862882|No Puedo Vivir Sin Ti|Cepeda y Aitana Ocaña|2017|popes,ot,es10|2
+1097192742|Con Los Pies En El Suelo|Cepeda|2020|popes,ot,es20|2
+682032252|Mi Reino|Cepeda|2019|popes,ot,es10|0
+3978667661|El día verde|Cepeda|2026|popes,ot,es20|0
+3978667611|Oxitocina|Cepeda|2025|popes,ot,es20|0
+3978667731|Colores|Cepeda|2026|popes,ot,es20|0
+693353402|Por Ti Estaré|Cepeda|2018|popes,ot,es10|0
+693353532|Más Que Nada|Cepeda y India Martinez|2019|popes,ot,es10|0
+1026600022|Si Tú Existieras|Cepeda|2020|popes,ot,es20|0
+1435692622|La Fortuna|Cepeda|2021|popes,ot,es20|0
+1802032867|Nené|Cepeda|2022|popes,ot,es20|0
+3606407722|SINGAPUR|Natalia Lacunza|2025|popes,ot,es20|2
+855927682|olvídate de mí|Natalia Lacunza|2020|popes,ot,es20|2
+693353342|nana triste|Natalia Lacunza y Guitarricadelafuente|2019|popes,ot,es10|2
+3654950012|SABES QUÉ???|Natalia Lacunza|2025|popes,ot,es20|0
+1574795862|Todo Lamento|Natalia Lacunza|2021|popes,ot,es20|0
+694075522|Olivia|Natalia Lacunza|2019|popes,ot,es10|2
+1516195792|Cuestión De Suerte|Natalia Lacunza|2021|popes,ot,es20|0
+3348831201|Un Castigo|Natalia Lacunza y Jesse Baez|2025|popes,ot,es20|0
+694075502|otras alas|Natalia Lacunza y Marem Ladson|2019|popes,ot,es10|0
+1689836527|Muchas Cosas|Natalia Lacunza|2022|popes,ot,es20|0
+898786672|a otro lado|Natalia Lacunza|2020|popes,ot,es20|0
+694075482|tarántula|Natalia Lacunza|2019|popes,ot,es10|0
+2929492081|SIMELLAMA|Natalia Lacunza|2024|popes,ot,es20|0
+3573492481|Otro Culito|Natalia Lacunza|2025|popes,ot,es20|0
+694075492|gata negra|Natalia Lacunza|2019|popes,ot,es10|0
+3444162521|Apego Feroz|Natalia Lacunza|2025|popes,ot,es20|0
+3690180032|(I Can't Help) Falling In Love With You|Bely Basarte|2001|popes,ot,es00|2
+3680096902|Matemática de la Carne|Bely Basarte|2014|popes,ot,es10|2
+3552482921|Love in Portofino|Bely Basarte|2021|popes,ot,es20|0
+3690180022|No Hay Manera|Bely Basarte|2001|popes,ot,es00|2
+3682189312|Here|Bely Basarte|2016|popes,ot,es10|2
+474632962|Malditas Ganas|Bely Basarte y Rayden|2018|popes,ot,es10|0
+474632952|No Te Quiero Ver Llorar|Bely Basarte|2017|popes,ot,es10|0
+903698512|Roma|Bely Basarte|2020|popes,ot,es20|0
+3682189332|Hymn For The Weekend|Bely Basarte|2016|popes,ot,es10|0
+446733662|Mariposas|Bely Basarte|2017|popes,ot,es10|0
+3233713141|ANTAGONISTA|Belén Aguilera|2022|popes,ot,es20|2
+4360355041|Claro de luna|Belén Aguilera|2026|popes,ot,es20|2
+3262356371|LICÁNTROPO|Belén Aguilera|2023|popes,ot,es20|2
+4001012011|mis amigos|Belén Aguilera|2026|popes,ot,es20|2
+3232886191|VÉRTIGO|Belén Aguilera|2021|popes,ot,es20|2
+3523837661|Dramático|Belén Aguilera|2025|popes,ot,es20|2
+4247253831|lucero|Belén Aguilera|2026|popes,ot,es20|2
+3352745071|Laberinto|Belén Aguilera|2025|popes,ot,es20|0
+3523837711|Soledad|Belén Aguilera|2025|popes,ot,es20|0
+3523837651|Ático|Belén Aguilera|2025|popes,ot,es20|0
+3447700731|Dama en apuros|Belén Aguilera|2025|popes,ot,es20|0
+3232886131|LA TIRITA|Belén Aguilera y Lola Indigo|2020|popes,ot,es20|0
+3261694561|COPILOTO|Belén Aguilera y KICKBOMBO|2022|popes,ot,es20|0
+3523837741|Bruja|Belén Aguilera|2025|popes,ot,es20|0
+3262356361|GALGO|Belén Aguilera|2023|popes,ot,es20|0
+3523837721|Mutantes|Belén Aguilera|2025|popes,ot,es20|0
+2747810631|Bolso Valentino|Maria Escarmiento|2024|popes,ot,es20|2
+914497612|Castigo|Maria Escarmiento|2020|popes,ot,es20|2
+2303250355|v4mos a la fiest4 (se puede prender…!!!)|Maria Escarmiento, Fran Laoren y Vau Boy|2023|popes,ot,es20|0
+1005389172|Baladón|Maria Escarmiento y Pedro LaDroga|2020|popes,ot,es20|2
+2645782032|Te pedí que me olvidaras|Maria Escarmiento|2024|popes,ot,es20|0
+3803814152|A la mierda el namasté freestyle|Maria Escarmiento|2026|popes,ot,es20|2
+2023703297|ME MIRABAS|Maria Escarmiento y detunedfreq|2022|popes,ot,es20|2
+4168298652|Gitana|Marlena|2021|popes,es20|2
+4168299072|Último Baile|Marlena|2023|popes,es20|2
+4394645371|Un Secreto y Una Postal|Marlena|2026|popes,es20|2
+4097636181|Nadie Se Muere De Amor|Marlena|2026|popes,es20|2
+4168311782|amor de verano|Marlena|2023|popes,es20|2
+4168299162|estaré millor demà|Marlena y The Tyets|2024|popes,es20|2
+4168299082|no te deseo lo peor :)|Marlena y Paula Mattheus|2024|popes,es20|2
+4168298582|se sube la falda|Marlena|2025|popes,es20|0
+4168298972|te vas a inventar|Marlena|2024|popes,es20|0
+4168298642|Me Sabe Mal|Marlena|2021|popes,es20|0
+4168298942|Allá Donde Voy|Marlena|2024|popes,es20|0
+4168298672|Muñequita de Cristal|Marlena|2021|popes,es20|0
+4168299092|RED FLAGS|Marlena|2023|popes,es20|0
+4168298712|bailamorena|Marlena|2022|popes,es20|0
+4168299152|cómo t va? (me da =)|Marlena|2024|popes,es20|0
+3226196951|El Fin del Mundo|La La Love You y Axolotes Mexicanos|2019|popes,es10|2
+3250195691|Himno (para los que están jodidos)|La La Love You y Allison|2023|popes,es20|2
+3250196091|El Principio de algo|La La Love You y Samurai|2023|popes,es20|2
+3250207311|Los ojos, chica, no mienten|La La Love You y Soleá Morente|2023|popes,es20|0
+3988307811|A ver quién se duerme ahora|La La Love You|2026|popes,es20|0
+3250207301|La Canción del Verano|La La Love You|2021|popes,es20|0
+3988307861|La mitad de la mitad|La La Love You|2025|popes,es20|2
+3226190871|Tenía Tanto Que Darte|La La Love You y Nena Daconte|2021|popes,es20|0
+3988307881|Vampiresa|La La Love You|2026|popes,es20|0
+3240355431|Más Colao Que el Colacao|La La Love You|2013|popes,es10|0
+3240355491|Laponia|La La Love You|2013|popes,es10|0
+985283922|Chocolatito|Pol Granch|2020|popes,es20|0
+1957057967|Amor Escupido|Pol Granch|2022|popes,es20|0
+3989816421|idílico|Pol Granch|2026|popes,es20|2
+1822970747|solo x ti|Pol Granch|2022|popes,es20|2
+1693663177|No Te Bastó, Mi Corazón|Pol Granch|2022|popes,es20|0
+3852467731|pecos|Pol Granch|2026|popes,es20|0
+4345802752|escalofríos|Pol Granch|2026|popes,es20|2
+1494643572|De Colegio|Pol Granch|2021|popes,es20|0
+1389526092|Lüky Charm|Pol Granch|2021|popes,es20|0
+2775336851|Titiritar|Pol Granch|2024|popes,es20|0
+861764502|En Llamas|Pol Granch y Natalia Lacunza|2020|popes,es20|0
+3028916811|Tarantino|Pol Granch y GALE|2024|popes,es20|0
+1245143032|No Pegamos|Pol Granch|2021|popes,es20|0
+2450612595|cuando salto me duele|Pol Granch|2023|popes,es20|0
+985283962|Rojo Puro Infierno|Pol Granch|2020|popes,es20|0
+1857477727|Platicamos|Pol Granch y Leon Leiden|2022|popes,es20|0
+3240288621|Una Foto en Blanco y Negro|David Otero y Taburete|2020|popes,es20|2
+493295982|Baile|David Otero y Rozalén|2018|popes,es10|2
+3255573121|Manuscrito en Invierno|David Otero y Carlos Sadness|2020|popes,es20|0
+140850445|Una Vez Más|David Otero|2016|popes,es10|0
+3253484171|La Noche Suena|David Otero y Dani Fernández|2020|popes,es20|2
+3263243621|Estrellas y Fantasmas|David Otero|2024|popes,es20|2
+4296097822|Ya No Me Acuerdo De Ti|Antoñito Molina|2026|popes,es20|2
+3883325781|Imparable|Antoñito Molina|2026|popes,es20|2
+3261775401|Ya no me muero por nadie|Antoñito Molina|2020|popes,es20|2
+3265064701|Por Si Mañana|Antoñito Molina|2023|popes,es20|2
+3265064681|La Aventura|Antoñito Molina|2023|popes,es20|2
+3528569201|Dejemos Huellas Bonitas|Antoñito Molina|2025|popes,es20|2
+3261704311|Hubo un tiempo|Antoñito Molina|2023|popes,es20|2
+4395368111|¿Qué Es La Felicidad?|Antoñito Molina|2026|popes,es20|0
+3261775571|Me estoy volviendo loco|Antoñito Molina|2021|popes,es20|0
+3261775341|Te comes por dentro|Antoñito Molina|2022|popes,es20|0
+3261774421|Y te voy a querer|Antoñito Molina|2021|popes,es20|0
+3265064671|Me Prometo|Antoñito Molina|2024|popes,es20|0
+4255811771|Superviviente|Antoñito Molina|2026|popes,es20|0
+3265064771|Mi Escondite|Antoñito Molina|2024|popes,es20|0
+3265064711|Trampolin|Antoñito Molina|2024|popes,es20|0
+3262037371|Suéltate el pelo|Antoñito Molina|2023|popes,es20|0
+358222631|Ahí Va la Niña|Andrés Suárez|2017|popes,cantau,es10|2
+99700718|No Saben de Ti|Andrés Suárez|2015|popes,cantau,es10|2
+993159412|Si la veis|Andrés Suárez|2020|popes,cantau,es20|0
+18111810|Benijo|Andrés Suárez|2011|popes,cantau,es10|0
+879853492|No diré|Andrés Suárez|2020|popes,cantau,es20|0
+541485342|Tal Vez Te Acuerdes de Mí|Andrés Suárez y Nina|2018|popes,cantau,es10|0
+65629031|Vuelve|Andrés Suárez|2013|popes,cantau,es10|2
+358222591|Desamiga|Andrés Suárez y Rozalén|2017|popes,cantau,es10|0
+65629022|320 Días (Hace Un Año)|Andrés Suárez|2013|popes,cantau,es10|0
+993159402|Todavía puedo oírte|Andrés Suárez|2020|popes,cantau,es20|0
+2107695707|POR NO DECIR TU NOMBRE|Andrés Suárez|2022|popes,cantau,es20|0
+1959222687|SERÁ|Andrés Suárez|2022|popes,cantau,es20|0
+64788935|Números Cardinales|Andrés Suárez|2013|popes,cantau,es10|0
+18111812|Perdón Por Los Bailes|Andrés Suárez|2011|popes,cantau,es10|0
+65629028|Más De Un 36|Andrés Suárez|2013|popes,cantau,es10|0
+2133219657|VALIENTES|Andrés Suárez|2022|popes,cantau,es20|0
+3379013701|Rock´n´rolles de Chiquillos|Sofia Ellar|2017|popes,es10|2
+3379013641|Amor de Anticuario|Sofia Ellar|2017|popes,es10|2
+3378986351|Hoy Que Somos Locos|Sofia Ellar|2018|popes,es10|2
+2279466147|COCO Y MALIBÚ|Sofia Ellar|2023|popes,es20|2
+3378587711|Media Tinta|Sofia Ellar|2019|popes,es10|0
+3379013631|Segundas Partes Entre Suicidas|Sofia Ellar|2017|popes,es10|2
+3378986361|Nota en Do|Sofia Ellar|2018|popes,es10|0
+3378856051|Ahora Dime|Sofia Ellar|2019|popes,es10|0
+3379006221|Verano Con Lima|Sofia Ellar|2017|popes,es10|0
+3379013651|G&T´s|Sofia Ellar|2017|popes,es10|0
+3379013621|El Rayo Verde|Sofia Ellar|2017|popes,es10|0
+3378632241|Y 23|Sofia Ellar|2022|popes,es20|0
+1985437967|Quien siempre busqué|Sofia Ellar|2022|popes,es20|0
+3378872191|Bañarnos en Vaqueros|Sofia Ellar|2019|popes,es10|0
+3378631171|Puro Cuento|Sofia Ellar y Emanero|2023|popes,es20|0
+3378619601|Si Es Roma Amor|Sofia Ellar|2020|popes,es20|0
+3263699521|Dime Solo Si Has Pensao|Depol|2024|popes,es20|2
+3261507551|Qué Bonita|Depol|2022|popes,es20|2
+3261478661|Últimamente|Depol|2022|popes,es20|0
+3261131981|Quién Diría|Depol|2022|popes,es20|2
+3262120561|Ibiza|Depol|2023|popes,es20|2
+3408046081|Viernes|Depol|2025|popes,es20|2
+3491584051|Última Bala|Depol|2025|popes,es20|2
+3265941891|Te Confieso|Depol|2024|popes,es20|0
+1515560332|Matar la Pena|Besmaya y Malmö 040|2021|popes,es20|2
+2670400952|Tu Buen Chaval|Besmaya|2024|popes,es20|2
+2641444012|Instante|Besmaya y Sidonie|2024|popes,es20|2
+2448498835|El Cable|Besmaya y NSQK|2023|popes,es20|2
+1965063787|Frágiles|Besmaya|2022|popes,es20|2
+1357820062|Honey|Besmaya|2021|popes,es20|0
+3255054591|Villano|Juanjo Bona|2024|popes,ot,es20|2
+2618886782|La Nave Del Olvido|Juanjo Bona|2024|popes,ot,es20|2
+2637818042|La Cigarra|Juanjo Bona y Naiara|2024|popes,ot,es20|0
+3177804011|Golondrinas|Juanjo Bona|2024|popes,ot,es20|2
+3255054581|Moncayo|Juanjo Bona|2024|popes,ot,es20|2
+2887134452|Mis Tías|Juanjo Bona|2024|popes,ot,es20|2
+4380354661|Pobre de mí|Juanjo Bona|2026|popes,ot,es20|2
+2647421652|Take On Me|Juanjo Bona|2024|popes,ot,es20|0
+3562581221|Así Soy Ahora|Juanjo Bona|2025|popes,ot,es20|0
+4411196801|fantasma|Chiara Oliver|2026|popes,ot,es20|2
+4411196711|no fue real|Chiara Oliver|2026|popes,ot,es20|2
+4411196811|mala fama|Chiara Oliver|2026|popes,ot,es20|2
+4411196701|parte de mí|Chiara Oliver|2026|popes,ot,es20|2
+4411196691|margaritas|Chiara Oliver|2026|popes,ot,es20|2
+4411196721|lo siento x ser yo|Chiara Oliver|2026|popes,ot,es20|2
+4411196681|puzzle|Chiara Oliver|2025|popes,ot,es20|2
+4411196821|no volverás|Chiara Oliver|2026|popes,ot,es20|0
+4411196791|2+2=5|Chiara Oliver|2026|popes,ot,es20|0
+4411196741|es mejor así|Chiara Oliver|2026|popes,ot,es20|0
+4411196761|calle luna|Chiara Oliver|2026|popes,ot,es20|0
+4411196751|me & my girls|Chiara Oliver|2026|popes,ot,es20|0
+4411196731|una más|Chiara Oliver|2026|popes,ot,es20|0
+4411196781|si te tuviera aquí|Chiara Oliver|2026|popes,ot,es20|0
+2610681112|Mía|Chiara Oliver|2024|popes,ot,es20|0
+4411196771|un minuto +|Chiara Oliver|2026|popes,ot,es20|0
+4231747582|Me Presento|Paula Mattheus|2024|popes,es20|2
+3725418012|Acompasados|Paula Mattheus|2025|popes,es20|2
+3571066071|En Plural|Paula Mattheus|2025|popes,es20|2
+4231747502|Me Pasaste Tú|Paula Mattheus|2023|popes,es20|0
+4231766092|Ya No Me Joden La Fiesta|Paula Mattheus|2024|popes,es20|2
+1284093652|Alguien Diferente|Paula Mattheus|2020|popes,es20|2
+4231747572|El Río|Paula Mattheus|2024|popes,es20|2
+4231757672|Te Lo Dije de Verdad|Paula Mattheus|2021|popes,es20|0
+4231757982|Valientes de Sofá|Paula Mattheus|2021|popes,es20|0
+4231747382|Vale La Pena|Paula Mattheus|2023|popes,es20|0
+3652159062|Oxidado|Paula Mattheus|2025|popes,es20|0
+1284093242|Donde Me Lleven Mis Alas|Paula Mattheus|2020|popes,es20|0
+4231757932|Viaje Sin Vuelta|Paula Mattheus y Pol 3.14|2021|popes,es20|0
+4231758452|De Vez En Mes|Paula Mattheus y Covi Quintana|2024|popes,es20|0
+3299303601|Mi Nombre|Leire Martinez|2025|popes,es20|2
+3713517442|No se me da bien odiarte|Leire Martinez y Edurne|2025|popes,es20|2
+3429290631|Tres Deseos|Leire Martinez|2025|popes,es20|2
+3713517472|El ruido|Leire Martinez y Miranda!|2025|popes,es20|2
+3713517522|Mírame|Leire Martinez y Andrés Suárez|2025|popes,es20|2
+3556845081|Tonto por ti|Leire Martinez y Abraham Mateo|2025|popes,es20|2
+3713517482|Aquella niña|Leire Martinez|2025|popes,es20|2
+3713517542|Aquí estaré|Leire Martinez|2025|popes,es20|0
+3713517462|¿Será diferente?|Leire Martinez|2025|popes,es20|0
+3713517502|Su maldición|Leire Martinez|2025|popes,es20|0
+2570901852|ZORRA|Nebulossa|2023|popes,fiesta,es20|1
+3857516201|Ya No Soy La Misma|Nebulossa|2025|popes,es20|0
+2972825051|COTILLEO|Nebulossa|2024|popes,es20|2
+3857516171|Dos Lokas|Nebulossa|2026|popes,es20|0
+3216921251|Venenosa|Nebulossa y Mónica Naranjo|2025|popes,es20|2
+4299192492|La Geisha|Nebulossa|2026|popes,es20|0
+3857516251|Me Ha Dado Porno|Nebulossa|2023|popes,es20|0
+3400741731|1984|Nebulossa|2021|popes,es20|0
+4116031181|EAEA|Blanca Paloma|2022|popes,es20|2
+1619655472|Secreto De Agua (Eurovision)|Blanca Paloma|2021|popes,es20|2
+3987204151|Tarara loca|Blanca Paloma y Rocío Márquez|2026|popes,es20|0
+797369292|Mi lugar|Sinsinati y Alvaro De Luna|2019|popes,es10|2
+676591832|Indios y Vaqueros|Sinsinati y Alvaro De Luna|2018|popes,es10|2
+558225582|Volar|Sinsinati y Alvaro De Luna|2018|popes,es10|0
+707383082|Cuando Éramos Dos|Sinsinati y Alvaro De Luna|2018|popes,es10|2
+420126962|Isla Mujeres|Javier Ruibal|2003|popes,cantau,es00|2
+420127102|La Flor De Estambul|Javier Ruibal|2003|popes,cantau,es00|2
+3259647041|La mala reputación|Paco Ibáñez|1979|popes,cantau|2
+71906171|Andaluces de Jaen|Paco Ibáñez|2013|popes,cantau,es10|2
+2812817752|Una Paloma Blanca|Paco Ibáñez|1979|popes,cantau|2
+3259647021|Saturno|Paco Ibáñez|1979|popes,cantau|2
+85430846|Tus Ojos Me Recuerdan|Paco Ibáñez|2014|popes,cantau,es10|2
+3259647031|Canción para un maño|Paco Ibáñez|1979|popes,cantau|2
+86200183|Me Queda la Palabra|Paco Ibáñez|2014|popes,cantau,es10|2
+3259647051|Juan "Lanas"|Paco Ibáñez|1979|popes,cantau|0
+3259647061|Tengo cita con usted|Paco Ibáñez|1979|popes,cantau|0
+3259647071|Por una muñeca me hice chiquitín|Paco Ibáñez|1979|popes,cantau|0
+2812817812|Aristóteles lo Dijo|Paco Ibáñez|1979|popes,cantau|0
+1938536447|Prohibida|Raul|2001|popes,es00|2
+1938537427|Sueño Su Boca|Raul|2000|popes,fiesta,es00|1
+2319300515|Love, Love|Melody, Naldo Benny y CANETARIA|2023|popes,es20|1
+517320102|To Bem To Zen|Melody, Bella Angel y Melody & Bella Angel|2018|popes,es10|0
+2565754802|Princesinha|Melody, ViVi y CANETARIA|2023|popes,es20|2
+2645228312|Virou Love|Melody y Mari Fernandez|2024|popes,es20|2
+3897465161|Dois Apaixonados|Melody, Zé Vianna e Gabriel y DJ Lucas Beat|2026|popes,es20|2
+2976342821|Ao Contrário|Melody, Israel & Rodolffo y Charles New|2024|popes,es20|2
+1518464152|Assalto Perigoso|Melody|2021|popes,es20|2
+2008691207|Sentada Violenta|Melody y MC Danny|2022|popes,es20|0
+2478304741|Atual Idiota|Melody y Paula Guilherme|2023|popes,es20|0
+2854760532|Tô Nem Aí pra Tu (I Love You) - Forró Viral|Melody|2024|popes,es20|0
+2895336251|Essência do Mato|Melody y Charles New|2024|popes,es20|0
+2508089541|Cara de Anjo (Meiga e Abusada)|Melody, Jall y Machadez|2023|popes,es20|0
+2416063385|Barbie de Chapéu|Melody y Paula Guilherme|2023|popes,es20|0
+1145574822|Os Quatro Movimentos|Melody, MC Henny y Bella Angel|2020|popes,es20|0
+3782961542|SOLINHO QUE VICIA|Melody, Psirico y CANETARIA|2025|popes,es20|0
+707777|La vereda de la puerta de atrás|Extremoduro|2002|rockes,es00|1
+7701582|Extremaydura|Extremoduro|1994|rockes,es90|1
+4115338|Segundo movimiento: lo de fuera|Extremoduro|2008|rockes,es00|1
+4115339|Tercer movimiento: lo de dentro|Extremoduro|2008|rockes,es00|1
+7701507|Salir|Extremoduro|1998|rockes,es90|1
+72410284|Locura transitoria|Extremoduro|2013|rockes,es10|1
+7701520|So payaso|Extremoduro|1996|rockes,es90|2
+11746766|Si te vas...|Extremoduro|2011|rockes,es10|2
+4115340|Cuarto movimiento: la realidad|Extremoduro|2008|rockes,es00|2
+7701513|Autorretrato|Extremoduro|1998|rockes,es90|2
+7701510|Golfa|Extremoduro|1998|rockes,es90|2
+7701528|La carrera|Extremoduro|1996|rockes,es90|0
+7701548|De acero|Extremoduro|1992|rockes,es90|0
+7701527|Correcaminos ¡Estate al loro!|Extremoduro|1996|rockes,es90|0
+4115342|Coda flamenca (Otra realidad)|Extremoduro|2008|rockes,es00|2
+11746764|Mi espíritu imperecedero|Extremoduro|2011|rockes,es10|2
+707807|Cerca del suelo|Extremoduro|2002|rockes,es00|2
+7701553|Deltoya|Extremoduro|1992|rockes,es90|2
+707819|Buitre no come alpiste|Extremoduro|2002|rockes,es00|0
+4115336|Dulce introducción al caos|Extremoduro|2008|rockes,es00|0
+707788|Stand By|Extremoduro|2002|rockes,es00|0
+4115337|Primer movimiento: el sueño|Extremoduro|2008|rockes,es00|0
+707772|A fuego|Extremoduro|2002|rockes,es00|0
+7701556|Ama, ama, ama y ensancha el alma|Extremoduro|1992|rockes,es90|0
+7701519|Sucede|Extremoduro|1996|rockes,es90|0
+7701588|Jesucristo García|Extremoduro|1994|rockes,es90|0
+72410291|Pequeño rocanrol endémico|Extremoduro|2013|rockes,es10|0
+11746763|Desarraigo|Extremoduro|2011|rockes,es10|0
+707782|Hoy te la meto hasta las orejas|Extremoduro|2002|rockes,es00|0
+7701518|Prometeo|Extremoduro|1996|rockes,es90|0
+72410292|El camino de las utopías|Extremoduro|2013|rockes,es10|0
+7701525|Ábreme el pecho y registra|Extremoduro|1996|rockes,es90|0
+11746765|Otra inútil canción para la paz|Extremoduro|2011|rockes,es10|0
+7701521|El día de la bestia|Extremoduro y Albert Plá|1995|rockes,es90|0
+707815|Puta|Extremoduro|2002|rockes,es00|0
+707800|Luce la oscuridad|Extremoduro|2002|rockes,es00|0
+62376582|Fiesta Pagana|Mägo de Oz|2000|rockes,es00|1
+5954492|Molinos De Viento|Mägo de Oz|1998|rockes,es90|1
+5955069|La danza del fuego|Mägo de Oz|2004|rockes,es00|1
+5955070|Haste Que El Cuerpo Aguante|Mägo de Oz|2004|rockes,es00|1
+3893846|Hoy toca ser feliz|Mägo de Oz|2005|rockes,es00|1
+5954482|La Rosa De Los Vientos|Mägo de Oz|2003|rockes,es00|1
+5955068|La Cruz de Santiago|Mägo de Oz|2004|rockes,es00|2
+3893833|La voz dormida|Mägo de Oz|2005|rockes,es00|2
+5954480|La Costa Del Silencio|Mägo de Oz|2003|rockes,es00|2
+5954498|El Templo Del Adiós|Mägo de Oz|2003|rockes,es00|2
+686813562|La cantiga de las brujas|Mägo de Oz|2018|rockes,es10|2
+3893839|Desde mi cielo|Mägo de Oz|2005|rockes,es00|2
+5955259|Pensando En Ti|Mägo de Oz|2006|rockes,es00|2
+72280807|Fiesta pagana 2.0|Mägo de Oz|2000|rockes,es00|2
+62030266|Hechizos, pócimas y brujería|Mägo de Oz|2012|rockes,es10|2
+5955071|El Senor de los Gramillos|Mägo de Oz|2004|rockes,es00|2
+3594250392|Ríos de lágrimas|Mägo de Oz|2025|rockes,es20|2
+5954499|Réquiem|Mägo de Oz|2003|rockes,es00|2
+3893838|La posada de los muertos|Mägo de Oz|2005|rockes,es00|0
+5955067|Satania|Mägo de Oz|2004|rockes,es00|0
+5954486|Si Te Vas|Mägo de Oz|2003|rockes,es00|0
+5955073|Maite Zaitut|Mägo de Oz|2004|rockes,es00|0
+62376588|La Santa Compana|Mägo de Oz|2004|rockes,es00|0
+1473940092|Nunca te fallaré|Mägo de Oz|2021|rockes,es20|0
+5954479|Alma|Mägo de Oz|2003|rockes,es00|0
+62376590|Astaroth|Mägo de Oz|2004|rockes,es00|0
+5954485|El Atrapasuenos|Mägo de Oz|2003|rockes,es00|0
+5955074|Duerme|Mägo de Oz|2004|rockes,es00|0
+5954477|Gaia|Mägo de Oz|2003|rockes,es00|0
+88151503|Ilussia|Mägo de Oz|2014|rockes,es10|0
+3893845|Aquelarre|Mägo de Oz|2005|rockes,es00|0
+62376586|Tres Tristes Tigres|Mägo de Oz|2004|rockes,es00|0
+5868824|Dies irae|Mägo de Oz|2010|rockes,es10|0
+5954293|El Cantar de la Luna Oscura|Mägo de Oz|2003|rockes,es00|0
+62376584|Los Renglones Torcidos de Dios|Mägo de Oz|2004|rockes,es00|0
+62376583|El Que Quiera Entender Que Entienda|Mägo de Oz|2004|rockes,es00|0
+3113252|Maldito duende|Héroes del Silencio|1990|rockes,es90|1
+3113250|Entre dos tierras|Héroes del Silencio|1990|rockes,es90|1
+3113266|Héroe de leyenda|Héroes del Silencio|1987|rockes|1
+3113259|La chispa adecuada (Bendecida 3)|Héroes del Silencio|1990|rockes,es90|1
+3486129|Hechizo|Héroes del Silencio|1990|rockes,es90|1
+3113255|Apuesta por el rock 'n' roll|Héroes del Silencio|1998|rockes,es90|1
+3113261|Avalancha|Héroes del Silencio|1996|rockes,es90|2
+3113254|La sirena varada|Héroes del Silencio|1994|rockes,es90|2
+3113271|Oración|Héroes del Silencio|1990|rockes,es90|2
+3486126|Malas intenciones|Héroes del Silencio|1990|rockes,es90|2
+3486134|El cuadro II|Héroes del Silencio|1990|rockes,es90|2
+3488339|Opio|Héroes del Silencio|1995|rockes,es90|2
+3113257|La herida|Héroes del Silencio|1993|rockes,es90|2
+3113251|Mar adentro|Héroes del Silencio|1996|rockes,es90|2
+3488331|Deshacer el mundo|Héroes del Silencio|1995|rockes,es90|2
+3488335|Parasiempre|Héroes del Silencio|1995|rockes,es90|2
 3113258|Flor venenosa|Héroes del Silencio|1988|rockes|2
-3486131|Despertar|Héroes del Silencio|1990|rockes|2
-3486125|La carta|Héroes del Silencio|1990|rockes|0
-3486128|Senda|Héroes del Silencio|1990|rockes|0
-3486133|Con nombre de guerra|Héroes del Silencio|1991|rockes|0
-3488332|Iberia sumergida|Héroes del Silencio|1995|rockes|0
-3113272|No más lágrimas|Héroes del Silencio|1998|rockes|0
-3488334|En brazos de la fiebre|Héroes del Silencio|1995|rockes|0
+3486131|Despertar|Héroes del Silencio|1990|rockes,es90|2
+3486125|La carta|Héroes del Silencio|1990|rockes,es90|0
+3486128|Senda|Héroes del Silencio|1990|rockes,es90|0
+3486133|Con nombre de guerra|Héroes del Silencio|1991|rockes,es90|0
+3488332|Iberia sumergida|Héroes del Silencio|1995|rockes,es90|0
+3113272|No más lágrimas|Héroes del Silencio|1998|rockes,es90|0
+3488334|En brazos de la fiebre|Héroes del Silencio|1995|rockes,es90|0
 3487560|El estanque|Héroes del Silencio|1988|rockes|0
-3486560|Babel|Héroes del Silencio|1998|rockes|0
-3486301|Bendecida|Héroes del Silencio|1993|rockes|0
+3486560|Babel|Héroes del Silencio|1998|rockes,es90|0
+3486301|Bendecida|Héroes del Silencio|1993|rockes,es90|0
 3487563|...16|Héroes del Silencio|1988|rockes|0
-3486561|...Y para siempre|Héroes del Silencio|1998|rockes|0
-3486288|Tesoro|Héroes del Silencio|1993|rockes|0
-3488340|La espuma de Venus|Héroes del Silencio|1995|rockes|0
-61775031|La apariencia no es sincera|Héroes del Silencio|1993|rockes|0
-3488337|Días de borrasca (Víspera de resplandores)|Héroes del Silencio|1995|rockes|0
-3488330|¡Rueda, fortuna!|Héroes del Silencio|1995|rockes|0
-3113270|Flor de loto|Héroes del Silencio|1994|rockes|0
-3488338|Morir todavía|Héroes del Silencio|1994|rockes|0
-3406001|...Y al final|Bunbury|2002|rockes|1
-586026162|Frente a frente|Bunbury|2018|rockes|1
-586026292|Aunque no sea conmigo|Bunbury|2018|rockes|1
-3405996|Lady Blue|Bunbury|2002|rockes|1
-3405997|Sí|Bunbury|2002|rockes|1
-586026182|De todo el mundo|Bunbury|2018|rockes|1
-415101352|Parecemos tontos|Bunbury|2017|rockes|2
-3406040|Puta desagradecida|Bunbury|2006|rockes|2
-3405993|Alicia|Bunbury|1997|rockes|2
-98009278|Sin documentos|Bunbury y Andrés Calamaro|2015|rockes|2
-3405995|Infinito|Bunbury|1999|rockes|2
-3405999|El jinete|Bunbury|1999|rockes|2
-3405988|El extranjero|Bunbury|1999|rockes|2
-453077852|Ódiame|Bunbury|2011|rockes|2
-3406000|Sácame de aquí|Bunbury|2002|rockes|2
-415101402|La constante|Bunbury|2017|rockes|2
-453077882|El solitario (Diario de un borracho)|Bunbury y David Hidalgo|2011|rockes|2
-6854138|Contar contigo|Bunbury|2002|rockes|2
-98009284|Copa rota|Bunbury y Andrés Calamaro|2015|rockes|0
-3406329|Una canción triste|Bunbury|2004|rockes|0
-3454162|El porqué de tus silencios|Bunbury|2008|rockes|0
-3405987|El club de los imposibles|Bunbury|2002|rockes|0
-3406039|Días extraños|Bunbury y Nacho Vegas|2006|rockes|0
-3454158|Porque las cosas cambian|Bunbury|2008|rockes|0
-3406318|Que tengas suertecita|Bunbury|2004|rockes|0
-1494729692|El Triste|Bunbury|2021|rockes|0
-80697108|Lo que más te gustó de mí|Bunbury|2009|rockes|0
-6854140|Enganchado a ti|Bunbury|2002|rockes|0
-80697102|El boxeador|Bunbury|2009|rockes|0
-3406326|No me llames cariño|Bunbury|2004|rockes|0
-3813497752|La próxima vez no habrá próxima vez|Bunbury|2026|rockes|0
-71623559|Salvavidas|Bunbury|2013|rockes|0
-2756716161|De vuelta a casa|Bunbury y Arde Bogotá|2024|rockes|0
-98009286|Te solté la rienda|Bunbury y Andrés Calamaro|2015|rockes|0
-98009280|Maldito duende|Bunbury y Andrés Calamaro|2015|rockes|0
-80697110|Los habitantes|Bunbury|2009|rockes|0
-67976213|En Blanco Y Negro|Barricada|1995|rockes|0
-14645217|Sean bienvenidos|Barricada|2003|rockes|2
-2270638|No Hay Tregua|Barricada|1997|rockes|2
-13557049|Por la libertad|Barricada|2009|rockes|0
-3367798521|Oveja Negra|Barricada|1995|rockes|0
-1971891|En La Silla Electrica|Barricada|2006|rockes|2
-1971922|Esta Es Una Noche De Rock&Roll|Barricada|2006|rockes|0
-711205|Víctima|Barricada|2000|rockes|0
+3486561|...Y para siempre|Héroes del Silencio|1998|rockes,es90|0
+3486288|Tesoro|Héroes del Silencio|1993|rockes,es90|0
+3488340|La espuma de Venus|Héroes del Silencio|1995|rockes,es90|0
+61775031|La apariencia no es sincera|Héroes del Silencio|1993|rockes,es90|0
+3488337|Días de borrasca (Víspera de resplandores)|Héroes del Silencio|1995|rockes,es90|0
+3488330|¡Rueda, fortuna!|Héroes del Silencio|1995|rockes,es90|0
+3113270|Flor de loto|Héroes del Silencio|1994|rockes,es90|0
+3488338|Morir todavía|Héroes del Silencio|1994|rockes,es90|0
+3406001|...Y al final|Bunbury|2002|rockes,es00|1
+586026162|Frente a frente|Bunbury|2018|rockes,es10|1
+586026292|Aunque no sea conmigo|Bunbury|2018|rockes,es10|1
+3405996|Lady Blue|Bunbury|2002|rockes,es00|1
+3405997|Sí|Bunbury|2002|rockes,es00|1
+586026182|De todo el mundo|Bunbury|2018|rockes,es10|1
+415101352|Parecemos tontos|Bunbury|2017|rockes,es10|2
+3406040|Puta desagradecida|Bunbury|2006|rockes,es00|2
+3405993|Alicia|Bunbury|1997|rockes,es90|2
+98009278|Sin documentos|Bunbury y Andrés Calamaro|2015|rockes,es10|2
+3405995|Infinito|Bunbury|1999|rockes,es90|2
+3405999|El jinete|Bunbury|1999|rockes,es90|2
+3405988|El extranjero|Bunbury|1999|rockes,es90|2
+453077852|Ódiame|Bunbury|2011|rockes,es10|2
+3406000|Sácame de aquí|Bunbury|2002|rockes,es00|2
+415101402|La constante|Bunbury|2017|rockes,es10|2
+453077882|El solitario (Diario de un borracho)|Bunbury y David Hidalgo|2011|rockes,es10|2
+6854138|Contar contigo|Bunbury|2002|rockes,es00|2
+98009284|Copa rota|Bunbury y Andrés Calamaro|2015|rockes,es10|0
+3406329|Una canción triste|Bunbury|2004|rockes,es00|0
+3454162|El porqué de tus silencios|Bunbury|2008|rockes,es00|0
+3405987|El club de los imposibles|Bunbury|2002|rockes,es00|0
+3406039|Días extraños|Bunbury y Nacho Vegas|2006|rockes,es00|0
+3454158|Porque las cosas cambian|Bunbury|2008|rockes,es00|0
+3406318|Que tengas suertecita|Bunbury|2004|rockes,es00|0
+1494729692|El Triste|Bunbury|2021|rockes,es20|0
+80697108|Lo que más te gustó de mí|Bunbury|2009|rockes,es00|0
+6854140|Enganchado a ti|Bunbury|2002|rockes,es00|0
+80697102|El boxeador|Bunbury|2009|rockes,es00|0
+3406326|No me llames cariño|Bunbury|2004|rockes,es00|0
+3813497752|La próxima vez no habrá próxima vez|Bunbury|2026|rockes,es20|0
+71623559|Salvavidas|Bunbury|2013|rockes,es10|0
+2756716161|De vuelta a casa|Bunbury y Arde Bogotá|2024|rockes,es20|0
+98009286|Te solté la rienda|Bunbury y Andrés Calamaro|2015|rockes,es10|0
+98009280|Maldito duende|Bunbury y Andrés Calamaro|2015|rockes,es10|0
+80697110|Los habitantes|Bunbury|2009|rockes,es00|0
+67976213|En Blanco Y Negro|Barricada|1995|rockes,es90|0
+14645217|Sean bienvenidos|Barricada|2003|rockes,es00|2
+2270638|No Hay Tregua|Barricada|1997|rockes,es90|2
+13557049|Por la libertad|Barricada|2009|rockes,es00|0
+3367798521|Oveja Negra|Barricada|1995|rockes,es90|0
+1971891|En La Silla Electrica|Barricada|2006|rockes,es00|2
+1971922|Esta Es Una Noche De Rock&Roll|Barricada|2006|rockes,es00|0
+711205|Víctima|Barricada|2000|rockes,es00|0
 3870034|Flojos de pantalón|Rosendo|1988|rockes|2
 1005172|Agradecido|Rosendo|1985|rockes|2
-3880678|Masculino singular|Rosendo|2002|rockes|2
+3880678|Masculino singular|Rosendo|2002|rockes,es00|2
 3870029|Manifiesta deprimente|Rosendo|1988|rockes|2
 516453932|Loco por Incordiar|Rosendo|1985|rockes|2
-723281|Borrachuzos|Rosendo|1991|rockes|0
+723281|Borrachuzos|Rosendo|1991|rockes,es90|0
 90666767|Pan de Higo|Rosendo|1985|rockes|2
 3870028|Bajo cuerda|Rosendo|1988|rockes|0
 2455876|¡Que Desilusión!|Leño|1982|rockes|0
@@ -2754,22 +3570,22 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 83858340|El Malo|Barón Rojo|1983|rockes|0
 524884572|Baron Rojo|Barón Rojo|1980|rockes|0
 524884562|Larga Vida al Rock & Roll|Barón Rojo|1980|rockes|0
-81278296|Con Botas Sucias|Barón Rojo|1999|rockes|0
+81278296|Con Botas Sucias|Barón Rojo|1999|rockes,es90|0
 524884612|Resistiré|Barón Rojo|1981|rockes|0
 83858332|Tierra de Vándalos|Barón Rojo|1983|rockes|0
 996334|Tierra de Nadie|Barón Rojo|1987|rockes|0
 996331|Mil Años Luz|Barón Rojo|1988|rockes|0
 672504332|Paraíso Terrenal|Barón Rojo|1989|rockes|0
-87433331|Castigo Infernal|Obus|2008|rockes|0
+87433331|Castigo Infernal|Obus|2008|rockes,es00|0
 1021301|Vamos Muy Bien|Obus|1984|rockes|2
 80108786|Va a Estallar el Obus|Obus|1981|rockes|2
 80108796|Pesadilla Nuclear|Obus|1981|rockes|0
-3279553771|Que Te Jodan|Obus|1992|rockes|0
+3279553771|Que Te Jodan|Obus|1992|rockes,es90|0
 1021306|El Que Más|Obus|1984|rockes|2
 3905159|Al otro lado del silencio|Ángeles del Infierno|1985|rockes|2
-6634617|Si tú no estás aquí|Ángeles del Infierno|2009|rockes|2
-725521|Pensando en ti|Ángeles del Infierno|2004|rockes|2
-6635298|El principio del fin|Ángeles del Infierno|1993|rockes|2
+6634617|Si tú no estás aquí|Ángeles del Infierno|2009|rockes,es00|2
+725521|Pensando en ti|Ángeles del Infierno|2004|rockes,es00|2
+6635298|El principio del fin|Ángeles del Infierno|1993|rockes,es90|2
 3905163|Sombras en la oscuridad|Ángeles del Infierno|1984|rockes|0
 3905160|Lo tomas o lo dejas|Ángeles del Infierno|1984|rockes|2
 6634616|666|Ángeles del Infierno|1988|rockes|2
@@ -2779,1108 +3595,1207 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 3885601|Fuera de la ley|Ángeles del Infierno|1985|rockes|0
 3905170|Jugando al amor|Ángeles del Infierno|1987|rockes|0
 3905157|Maldito sea tu nombre|Ángeles del Infierno|1984|rockes|0
-6634620|Nada que perder|Ángeles del Infierno|2009|rockes|0
+6634620|Nada que perder|Ángeles del Infierno|2009|rockes,es00|0
 3905158|Prisionero|Ángeles del Infierno|1985|rockes|0
-6634618|Hoy por ti, mañana por mí|Ángeles del Infierno|2009|rockes|0
-2812172962|Los Hijos de la Calle|Reincidentes y Albertucho|2020|rockes|2
-2960008311|Dos Colegas|Reincidentes, Robe y Extremoduro|1994|rockes|0
-2950160021|Jartos D'aguantar|Reincidentes|1993|rockes|0
-68718268|El Sur|Reincidentes|1994|rockes|2
-1005612|¡Ay! Dolores|Reincidentes|2000|rockes|2
-67047517|La Historia Se Repite|Reincidentes|1992|rockes|2
-2564787192|No Paramos de Mover las Manos|Reincidentes y El Canijo de Jerez|2024|rockes|2
-6198215|La Republicana|Reincidentes|2006|rockes|0
-1023585|Vicio|Reincidentes|1998|rockes|0
-6199796|Himno Al Bar|Reincidentes|2002|rockes|0
-1061550|Un Dia Mas|Reincidentes|1997|rockes|0
-1021960|Jartos Daguanta|Reincidentes|1998|rockes|0
-532189052|Salve|La Polla Records|2006|rockes|2
-532196402|Chica Yeye|La Polla Records|2006|rockes|2
-532194722|Hipocritas|La Polla Records|2006|rockes|2
-532607672|Ellos Dicen Mierda|La Polla Records|2006|rockes|2
-532189142|Y Ahora Que|La Polla Records|2006|rockes|2
-507798422|La solución final|La Polla Records|1996|rockes|2
-532194562|No Somos Nada|La Polla Records|2006|rockes|2
-507798392|Tan Sometido|La Polla Records|1996|rockes|0
-507798472|Gol en el campo|La Polla Records|1996|rockes|0
-532189132|Txus|La Polla Records|2006|rockes|0
-532190422|Ivan|La Polla Records|2006|rockes|0
-532189012|Nuestra Alegre Juventud|La Polla Records|2006|rockes|0
-532189162|El Alcalde|La Polla Records|2006|rockes|0
-532193932|Canarios Y Jilgeros|La Polla Records|2006|rockes|0
-536898482|Chisourray|La Polla Records|2003|rockes|0
-532194002|El Avestruz|La Polla Records|2006|rockes|0
-1049923|El Vals del Obrero|Ska-P|1996|rockes,reggae|1
-1049319|Cannabis|Ska-P|1996|rockes,reggae|2
-2246233|Crimen Sollicitationis|Ska-P|2008|rockes,reggae|2
-14384720|El Hombre Resaka Baila Ska|Ska-P|2011|rockes,reggae|2
-972729|Niño Soldado|Ska-P|2002|rockes,reggae|2
-972124|Intifada|Ska-P|2002|rockes,reggae|2
-14384721|Abolición|Ska-P|2011|rockes,reggae|0
-1049305|El Gato Lopez|Ska-P|1996|rockes,reggae|0
-2451916|Mestizaje|Ska-P|2000|rockes,reggae|0
-2299732345|El Ático|Ska-P|2023|rockes,reggae|0
-1049309|Ñapa es|Ska-P|1996|rockes,reggae|0
-2451903|Planeta Eskoria|Ska-P|2000|rockes,reggae|0
-1049928|Romero el Madero|Ska-P|1996|rockes,reggae|0
-922961932|Canto a la Rebelión|Ska-P|2013|rockes,reggae|0
-2451904|Vergüenza|Ska-P|2000|rockes,reggae|0
-2451911|A la Mierda|Ska-P|2000|rockes,reggae|0
-778736|La luna me sabe a poco|Marea|2002|rockes|2
-3885135|Corazon de mimbre|Marea|2000|rockes|2
-3865100|Como los trileros|Marea|2004|rockes|2
-3865093|La rueca|Marea|2004|rockes|2
-778802|Pan duro|Marea y Fito y Fitipaldis|2002|rockes|2
-3725712452|No Quiero Ser un Poeta|Marea|1999|rockes|2
-3865098|El hijo de la Inés|Marea|2004|rockes|2
-778744|A la mierda primavera|Marea|2002|rockes|0
-3878291|Me corten la lengua|Marea|2007|rockes|0
-3865099|Dos alpargatas|Marea|2004|rockes|0
-778755|En tu agujero|Marea y Robe|2002|rockes|0
-3885136|El perro verde|Marea|2000|rockes|0
-3240837011|Barniz|Marea|2000|rockes|0
-3865103|Que se joda el viento|Marea|2004|rockes|0
-662370082|Muchas lanzas|Marea|2019|rockes|0
-3865097|Latido jondo|Marea|2004|rockes|0
-3926425|Baja por diversión|La Fuga y El Drogas|2005|rockes|2
-361266311|Heroína|La Fuga|2017|rockes|0
-749847|Por verte sonreír|La Fuga|2003|rockes|2
-14645122|En vela|La Fuga|2003|rockes|2
-3926422|Buscando en la basura|La Fuga|2005|rockes|2
-14645125|Sueños de papel|La Fuga y Fito y Fitipaldis|2003|rockes|0
-750026|P' aquí, p' allá|La Fuga|2003|rockes|2
-3507451391|A Ratos|La Fuga|2025|rockes|0
-3262358821|Cada vez duele menos|La Fuga|2023|rockes|0
-3402329501|Este Blues|La Fuga|2025|rockes|0
-14645126|Trampas al sol|La Fuga|2003|rockes|0
-749974|Hasta nunca|La Fuga|2003|rockes|0
-3917096|No solo respirar|La Fuga|2008|rockes|0
-2271260|Palabras Para Julia|Los Suaves|2000|rockes|2
+6634618|Hoy por ti, mañana por mí|Ángeles del Infierno|2009|rockes,es00|0
+2812172962|Los Hijos de la Calle|Reincidentes y Albertucho|2020|rockes,es20|2
+2960008311|Dos Colegas|Reincidentes, Robe y Extremoduro|1994|rockes,es90|0
+2950160021|Jartos D'aguantar|Reincidentes|1993|rockes,es90|0
+68718268|El Sur|Reincidentes|1994|rockes,es90|2
+1005612|¡Ay! Dolores|Reincidentes|2000|rockes,es00|2
+67047517|La Historia Se Repite|Reincidentes|1992|rockes,es90|2
+2564787192|No Paramos de Mover las Manos|Reincidentes y El Canijo de Jerez|2024|rockes,es20|2
+6198215|La Republicana|Reincidentes|2006|rockes,es00|0
+1023585|Vicio|Reincidentes|1998|rockes,es90|0
+6199796|Himno Al Bar|Reincidentes|2002|rockes,es00|0
+1061550|Un Dia Mas|Reincidentes|1997|rockes,es90|0
+1021960|Jartos Daguanta|Reincidentes|1998|rockes,es90|0
+532189052|Salve|La Polla Records|2006|rockes,es00|2
+532196402|Chica Yeye|La Polla Records|2006|rockes,es00|2
+532194722|Hipocritas|La Polla Records|2006|rockes,es00|2
+532607672|Ellos Dicen Mierda|La Polla Records|2006|rockes,es00|2
+532189142|Y Ahora Que|La Polla Records|2006|rockes,es00|2
+507798422|La solución final|La Polla Records|1996|rockes,es90|2
+532194562|No Somos Nada|La Polla Records|2006|rockes,es00|2
+507798392|Tan Sometido|La Polla Records|1996|rockes,es90|0
+507798472|Gol en el campo|La Polla Records|1996|rockes,es90|0
+532189132|Txus|La Polla Records|2006|rockes,es00|0
+532190422|Ivan|La Polla Records|2006|rockes,es00|0
+532189012|Nuestra Alegre Juventud|La Polla Records|2006|rockes,es00|0
+532189162|El Alcalde|La Polla Records|2006|rockes,es00|0
+532193932|Canarios Y Jilgeros|La Polla Records|2006|rockes,es00|0
+536898482|Chisourray|La Polla Records|2003|rockes,es00|0
+532194002|El Avestruz|La Polla Records|2006|rockes,es00|0
+1049923|El Vals del Obrero|Ska-P|1996|rockes,reggae,es90|1
+1049319|Cannabis|Ska-P|1996|rockes,reggae,es90|1
+2246233|Crimen Sollicitationis|Ska-P|2008|rockes,reggae,es00|1
+14384720|El Hombre Resaka Baila Ska|Ska-P|1998|rockes,reggae,es90|1
+972729|Niño Soldado|Ska-P|2002|rockes,reggae,es00|1
+972124|Intifada|Ska-P|2002|rockes,reggae,es00|1
+14384721|Abolición|Ska-P|2011|rockes,reggae,es10|0
+1049305|El Gato Lopez|Ska-P|1996|rockes,reggae,es90|2
+2451916|Mestizaje|Ska-P|2000|rockes,reggae,es00|2
+2299732345|El Ático|Ska-P|2023|rockes,reggae,es20|2
+1049309|Ñapa es|Ska-P|1996|rockes,reggae,es90|2
+2451903|Planeta Eskoria|Ska-P|2000|rockes,reggae,es00|2
+1049928|Romero el Madero|Ska-P|1996|rockes,reggae,es90|2
+922961932|Canto a la Rebelión|Ska-P|2013|rockes,reggae,es10|0
+2451904|Vergüenza|Ska-P|2000|rockes,reggae,es00|2
+2451911|A la Mierda|Ska-P|2000|rockes,reggae,es00|2
+972572|Villancico|Ska-P|1998|navidad|2
+1020960312|Ska-Pa|Ska-P|2013|rockes,reggae,es10|2
+2246232|El Libertador|Ska-P|2008|rockes,reggae,es00|0
+2246231|Ni Fu Ni Fa|Ska-P|2008|rockes,reggae,es00|0
+1047881982|Jaque al Rey|Ska-P|2018|rockes,reggae,es10|0
+1667623762|Las Flores|Ska-P|2022|rockes,reggae,es20|0
+2451909|Eres Un@ Mas|Ska-P|2000|rockes,reggae,es00|0
+2451907|Naval Xixon|Ska-P|2000|rockes,reggae,es00|0
+13199046|Welcome to Hell|Ska-P|2002|rockes,reggae,es00|0
+1047881872|A Chitón|Ska-P|2018|rockes,reggae,es10|0
+971146|España Va Bien|Ska-P|1998|rockes,reggae,es90|0
+14384728|Como Un Rayo|Ska-P|2011|rockes,reggae,es10|0
+972728|Estampida|Ska-P|2002|rockes,reggae,es00|0
+2302853745|Estimado John|Ska-P|2022|rockes,reggae,es20|0
+2246242|Qué Puedo Decir|Ska-P|2008|rockes,reggae,es00|0
+2312901|Casposos|Ska-P|2003|rockes,reggae,es00|0
+1049328|Sexo y Religión|Ska-P|1996|rockes,reggae,es90|0
+1049933|No Te Pares|Ska-P|1996|rockes,reggae,es90|0
+971152|Juan Sin Tierra|Ska-P|1998|rockes,reggae,es90|0
+1020960302|Se Acabó|Ska-P|2013|rockes,reggae,es10|0
+778736|La luna me sabe a poco|Marea|2002|rockes,es00|2
+3885135|Corazon de mimbre|Marea|2000|rockes,es00|2
+3865100|Como los trileros|Marea|2004|rockes,es00|2
+3865093|La rueca|Marea|2004|rockes,es00|2
+778802|Pan duro|Marea y Fito y Fitipaldis|2002|rockes,es00|2
+3725712452|No Quiero Ser un Poeta|Marea|1999|rockes,es90|2
+3865098|El hijo de la Inés|Marea|2004|rockes,es00|2
+778744|A la mierda primavera|Marea|2002|rockes,es00|0
+3878291|Me corten la lengua|Marea|2007|rockes,es00|0
+3865099|Dos alpargatas|Marea|2004|rockes,es00|0
+778755|En tu agujero|Marea y Robe|2002|rockes,es00|0
+3885136|El perro verde|Marea|2000|rockes,es00|0
+3240837011|Barniz|Marea|2000|rockes,es00|0
+3865103|Que se joda el viento|Marea|2004|rockes,es00|0
+662370082|Muchas lanzas|Marea|2019|rockes,es10|0
+3865097|Latido jondo|Marea|2004|rockes,es00|0
+3926425|Baja por diversión|La Fuga y El Drogas|2005|rockes,es00|2
+361266311|Heroína|La Fuga|2017|rockes,es10|0
+749847|Por verte sonreír|La Fuga|2003|rockes,es00|2
+14645122|En vela|La Fuga|2003|rockes,es00|2
+3926422|Buscando en la basura|La Fuga|2005|rockes,es00|2
+14645125|Sueños de papel|La Fuga y Fito y Fitipaldis|2003|rockes,es00|0
+750026|P' aquí, p' allá|La Fuga|2003|rockes,es00|2
+3507451391|A Ratos|La Fuga|2025|rockes,es20|0
+3262358821|Cada vez duele menos|La Fuga|2023|rockes,es20|0
+3402329501|Este Blues|La Fuga|2025|rockes,es20|0
+14645126|Trampas al sol|La Fuga|2003|rockes,es00|0
+749974|Hasta nunca|La Fuga|2003|rockes,es00|0
+3917096|No solo respirar|La Fuga|2008|rockes,es00|0
+2271260|Palabras Para Julia|Los Suaves|2000|rockes,es00|2
 688209542|Dolores se llamaba Lola|Los Suaves|1988|rockes|2
-3339300351|Ahora Que Me Dejas|Los Suaves|1994|rockes|0
+3339300351|Ahora Que Me Dejas|Los Suaves|1994|rockes,es90|0
 688209532|¿Sabes? ¡Phil Lynott, murió!|Los Suaves|1988|rockes|0
 688209672|Buen suceso|Los Suaves|1988|rockes|0
 688209742|Camino de una dirección|Los Suaves|1988|rockes|2
 688209702|Río y no sé por que|Los Suaves|1988|rockes|0
-5149061|Cuando Los Sueños Se Van|Los Suaves|2009|rockes|0
-688208862|Peligrosa María|Los Suaves|1995|rockes|0
-688209342|Viajando al fin de la noche|Los Suaves|1991|rockes|0
-688209352|Pardao|Los Suaves|1991|rockes|0
-3339300321|Dulce Castigo|Los Suaves|1994|rockes|0
-3339300331|Si Pudiera|Los Suaves|1994|rockes|0
+5149061|Cuando Los Sueños Se Van|Los Suaves|2009|rockes,es00|0
+688208862|Peligrosa María|Los Suaves|1995|rockes,es90|0
+688209342|Viajando al fin de la noche|Los Suaves|1991|rockes,es90|0
+688209352|Pardao|Los Suaves|1991|rockes,es90|0
+3339300321|Dulce Castigo|Los Suaves|1994|rockes,es90|0
+3339300331|Si Pudiera|Los Suaves|1994|rockes,es90|0
 688209562|Solo pienso en dormir|Los Suaves|1988|rockes|0
-688208932|Llegaste hasta mí|Los Suaves|1995|rockes|0
-918921|No Me Mires|Los Suaves|1994|rockes|0
-144204638|Jarama|Boikot|2017|rockes|2
-602933732|Lloraré|Boikot|2018|rockes|2
-6200287|Ni Un Golpe Más|Boikot|2004|rockes|0
-58476831|Gasolina, Vidrio y Mecha|Boikot|2012|rockes|0
-44648451|Sin Tiempo para Respirar|Boikot|2012|rockes|2
-4000427261|El Pueblo|Boikot|2025|rockes|2
-887483372|Alma Guerrera, Ni una Menos|Boikot, Rozalén y Pupil·les|2020|rockes|2
-6198691|Kualqiier Dia|Boikot|2004|rockes|0
-6200284|Despaldas Al Mundo|Boikot|2004|rockes|0
-44648471|Lágrimas de Rabia|Boikot|2012|rockes|0
-4005414561|La Otra Mitad|Boikot y Kaos Urbano|2025|rockes|0
-489822382|Hablarán las Calles|Boikot, Ciudad Jara y Zoo|2018|rockes|0
-6200286|La Vieja Excuela|Boikot|2004|rockes|0
-6200293|Inés|Boikot|2004|rockes|0
-3279505031|Quien Es Tu Dios|Boikot|1992|rockes|0
-6198696|Baja El Suelo|Boikot|2004|rockes|0
-10560370|Si nos dejais|Porretas y Rosendo|2011|rockes|2
-2029904007|Si Lo Sé Me Meo|Porretas|2022|rockes|2
-61503728|Marihuana|Porretas|1997|rockes|2
-61503718|Pongamos Que Hablo de Madrid|Porretas|1999|rockes|2
-728443|Septiembre|Los Enemigos|1990|rockes|2
-700730|La cuenta atrás|Los Enemigos|1991|rockes|2
-4080104811|Canciones chulas|Los Enemigos|2026|rockes|2
+688208932|Llegaste hasta mí|Los Suaves|1995|rockes,es90|0
+918921|No Me Mires|Los Suaves|1994|rockes,es90|0
+144204638|Jarama|Boikot|2017|rockes,es10|2
+602933732|Lloraré|Boikot|2018|rockes,es10|2
+6200287|Ni Un Golpe Más|Boikot|2004|rockes,es00|0
+58476831|Gasolina, Vidrio y Mecha|Boikot|2012|rockes,es10|0
+44648451|Sin Tiempo para Respirar|Boikot|2012|rockes,es10|2
+4000427261|El Pueblo|Boikot|2025|rockes,es20|2
+887483372|Alma Guerrera, Ni una Menos|Boikot, Rozalén y Pupil·les|2020|rockes,es20|2
+6198691|Kualqiier Dia|Boikot|2004|rockes,es00|0
+6200284|Despaldas Al Mundo|Boikot|2004|rockes,es00|0
+44648471|Lágrimas de Rabia|Boikot|2012|rockes,es10|0
+4005414561|La Otra Mitad|Boikot y Kaos Urbano|2025|rockes,es20|0
+489822382|Hablarán las Calles|Boikot, Ciudad Jara y Zoo|2018|rockes,es10|0
+6200286|La Vieja Excuela|Boikot|2004|rockes,es00|0
+6200293|Inés|Boikot|2004|rockes,es00|0
+3279505031|Quien Es Tu Dios|Boikot|1992|rockes,es90|0
+6198696|Baja El Suelo|Boikot|2004|rockes,es00|0
+10560370|Si nos dejais|Porretas y Rosendo|2011|rockes,es10|2
+2029904007|Si Lo Sé Me Meo|Porretas|2022|rockes,es20|2
+61503728|Marihuana|Porretas|1997|rockes,es90|2
+61503718|Pongamos Que Hablo de Madrid|Porretas|1999|rockes,es90|2
+728443|Septiembre|Los Enemigos|1990|rockes,es90|2
+700730|La cuenta atrás|Los Enemigos|1991|rockes,es90|2
+4080104811|Canciones chulas|Los Enemigos|2026|rockes,es20|2
 32906871|Tengo una casa|Los Enemigos|1986|rockes|2
-3225646371|Devil Came to Me|Dover|1997|rockes|2
-3225646381|Loli Jackson|Dover|1997|rockes|2
-3225646391|Serenade|Dover|1997|rockes|2
-3444015|Far|Dover|1999|rockes|2
-3444007|Four Graves|Dover|1999|rockes|2
-3225646431|Rain of the Times|Dover|1997|rockes|2
-3225646411|La Monja Mellada|Dover|1997|rockes|2
-3444006|DJ|Dover|1999|rockes|0
-3627805692|Love Is A Bitch|Dover|2000|rockes|0
-3444008|Cherry Lee|Dover|1999|rockes|0
-3225646401|Winter Song|Dover|1997|rockes|0
-3444014|Sea Witch|Dover|1999|rockes|0
-959107822|Der Mückenschwarm|Hamlet|2009|rockes|2
-3149031061|Muérdesela|Hamlet|1998|rockes|2
-6203578|Versus|Hamlet|2004|rockes|0
-6203576|No Lo Entiendo|Hamlet|2004|rockes|2
-6203574|Queda Mucho Por Hacer|Hamlet|2004|rockes|2
-572746722|No Sé Decir Adiós|Hamlet|2018|rockes|2
-3148743781|Antes y Después|Hamlet|2001|rockes|0
-6203573|Limítate|Hamlet|2004|rockes|0
-6203577|El Disfraz|Hamlet|2004|rockes|0
-6201097|Imagine|Hamlet|2005|rockes|0
-3149031001|Tortura-Visión|Hamlet|1998|rockes|0
-959107762|My Head Is A Jungle|Hamlet|2014|rockes|0
-3149060161|Qué Voy a Hacer|Hamlet|1994|rockes|0
-2416490845|Diez Años|Sôber|2023|rockes|0
-3237321771|Loco|Sôber|1999|rockes|2
-914232|Cientos De Preguntas|Sôber|2003|rockes|2
-74603337|Blancanieve|Sôber|2013|rockes|2
-3266776241|Tic Tac|Sôber|2011|rockes|2
-3266776221|La Araña|Sôber|2011|rockes|2
-7624288|Entre Dos Tierras|Sôber|2010|rockes|0
-3266776281|Náufrago|Sôber|2011|rockes|0
-914245|La Nube|Sôber|2003|rockes|0
-3260005911|Hijos del miedo|Sôber|2023|rockes|0
-2416490925|Paradysso|Sôber|2023|rockes|0
-3266776251|Fantasma|Sôber|2011|rockes|0
-74603339|Letargo|Sôber|2013|rockes|0
-134521130|Irreal|Sôber|2016|rockes|0
-86795043|No Sufrire Jamas por Ti|Saratoga|2009|rockes|2
-86797847|Maldito Corazón|Saratoga|2004|rockes|2
-86798645|Contigo Sin Ti|Saratoga|2005|rockes|2
-86797867|Buscando el Perdón|Saratoga|2004|rockes|0
-86798299|Ocura Luz|Saratoga|2002|rockes|2
-1021063342|Mi Venganza|Saratoga|2016|rockes|2
-86798279|Tras las Rejas|Saratoga|2002|rockes|2
-86798321|Doblas las Campanas|Saratoga|2002|rockes|0
-86797697|Lejos de Ti|Saratoga|1997|rockes|0
-86798751|Lágrimas de Dolor|Saratoga|2003|rockes|0
-86798289|Las Puertas del Cielo|Saratoga|2002|rockes|0
-86798285|A Morir|Saratoga|2002|rockes|0
-86797857|Si Amaneciera|Saratoga|2004|rockes|0
-3851212501|Alma De Cristal|Saratoga|2025|rockes|0
-3851212471|Inteligencia Artificial (IA)|Saratoga|2025|rockes|0
-570961522|Acuérdate de Mí|Saratoga|2018|rockes|0
-114867290|La Vida en un Beso|WarCry|2008|rockes|2
-114843696|Perdido|WarCry|2005|rockes|2
-114889898|Cobarde|WarCry|2011|rockes|2
-114491128|El Guardián de Troya|WarCry|2004|rockes|2
-449199642|Quiero Oírte|WarCry|2013|rockes|2
-114889912|Ardo por Dentro|WarCry|2011|rockes|2
-449199682|Huelo el Miedo|WarCry|2013|rockes|2
-433620652|No Te Abandonaré|WarCry|2017|rockes|0
-114724084|El Más Triste Adiós|WarCry|2006|rockes|0
-114843690|Nuevo Mundo|WarCry|2005|rockes|0
-114843704|Contra el Viento|WarCry|2005|rockes|0
-114724082|Un Poco de Fé|WarCry|2006|rockes|0
-114867296|Devorando el Corazón|WarCry|2008|rockes|0
-110121340|Capitán Lawrence|WarCry|2002|rockes|0
-4364240501|La Llama|WarCry|2026|rockes|0
-4364240441|El Hombre en el Espejo|WarCry|2026|rockes|0
-6195776|El Caballo De Troya|Tierra Santa|2003|rockes|2
-6195764|La Cancion Del Pirata I|Tierra Santa|2003|rockes|2
-64283082|Mi Nombre Será Leyenda|Tierra Santa|2013|rockes|2
-6201548|Mejor Morir En Pie|Tierra Santa|2006|rockes|2
-26136351|El Bastón del Diablo|Tierra Santa|2012|rockes|2
-26136401|Drácula|Tierra Santa|2012|rockes|2
-6195763|Sodoma Y Gomorra|Tierra Santa|2003|rockes|2
-6199726|Nerón|Tierra Santa|2009|rockes|0
-75248766|El Amor de Mi Vida|Tierra Santa|2014|rockes|0
-6195769|La Torre Del Babel|Tierra Santa|2003|rockes|0
-64283091|El Último|Tierra Santa|2013|rockes|0
-6197477|Sangre De Reyes|Tierra Santa|2004|rockes|0
-6197480|Juana De Arco|Tierra Santa|2004|rockes|0
-75248759|La Canción del Pirata|Tierra Santa|2014|rockes|0
-26136371|Legendario|Tierra Santa|2012|rockes|0
-6197472|Alas De Fuego|Tierra Santa|2004|rockes|0
-86795581|Necesito Respirar|Medina Azahara|2006|rockes,rumba|2
-86794555|Buscando Empezar|Medina Azahara|2003|rockes,rumba|0
-86794749|A Toda Esa Gente|Medina Azahara|2007|rockes,rumba|2
-86795481|Al Diablo Con el Cielo|Medina Azahara|2005|rockes,rumba|2
-347225481|Palabras de Libertad|Medina Azahara|2017|rockes,rumba|0
-86796245|Solo y Sin Ti|Medina Azahara|1995|rockes,rumba|2
-86796253|Solamente Mia|Medina Azahara|1999|rockes,rumba|0
+3225646371|Devil Came to Me|Dover|1997|rockes,es90|1
+3225646381|Loli Jackson|Dover|1997|rockes,es90|1
+3225646391|Serenade|Dover|1997|rockes,es90|1
+3444015|Far|Dover|1999|rockes,es90|1
+3444007|Four Graves|Dover|1999|rockes,es90|1
+3225646431|Rain of the Times|Dover|1997|rockes,es90|1
+3225646411|La Monja Mellada|Dover|1997|rockes,es90|2
+3444006|DJ|Dover|1999|rockes,es90|2
+3627805692|Love Is A Bitch|Dover|2000|rockes,es00|2
+3444008|Cherry Lee|Dover|1999|rockes,es90|2
+3225646401|Winter Song|Dover|1997|rockes,es90|2
+3444014|Sea Witch|Dover|1999|rockes,es90|2
+959107822|Der Mückenschwarm|Hamlet|2009|rockes,es00|2
+3149031061|Muérdesela|Hamlet|1998|rockes,es90|2
+6203578|Versus|Hamlet|2004|rockes,es00|0
+6203576|No Lo Entiendo|Hamlet|2004|rockes,es00|2
+6203574|Queda Mucho Por Hacer|Hamlet|2004|rockes,es00|2
+572746722|No Sé Decir Adiós|Hamlet|2018|rockes,es10|2
+3148743781|Antes y Después|Hamlet|2001|rockes,es00|0
+6203573|Limítate|Hamlet|2004|rockes,es00|0
+6203577|El Disfraz|Hamlet|2004|rockes,es00|0
+6201097|Imagine|Hamlet|2005|rockes,es00|0
+3149031001|Tortura-Visión|Hamlet|1998|rockes,es90|0
+959107762|My Head Is A Jungle|Hamlet|2014|rockes,es10|0
+3149060161|Qué Voy a Hacer|Hamlet|1994|rockes,es90|0
+2416490845|Diez Años|Sôber|2023|rockes,es20|0
+3237321771|Loco|Sôber|1999|rockes,es90|2
+914232|Cientos De Preguntas|Sôber|2003|rockes,es00|2
+74603337|Blancanieve|Sôber|2013|rockes,es10|2
+3266776241|Tic Tac|Sôber|2011|rockes,es10|2
+3266776221|La Araña|Sôber|2011|rockes,es10|2
+7624288|Entre Dos Tierras|Sôber|2010|rockes,es10|0
+3266776281|Náufrago|Sôber|2011|rockes,es10|0
+914245|La Nube|Sôber|2003|rockes,es00|0
+3260005911|Hijos del miedo|Sôber|2023|rockes,es20|0
+2416490925|Paradysso|Sôber|2023|rockes,es20|0
+3266776251|Fantasma|Sôber|2011|rockes,es10|0
+74603339|Letargo|Sôber|2013|rockes,es10|0
+134521130|Irreal|Sôber|2016|rockes,es10|0
+86795043|No Sufrire Jamas por Ti|Saratoga|2009|rockes,es00|2
+86797847|Maldito Corazón|Saratoga|2004|rockes,es00|2
+86798645|Contigo Sin Ti|Saratoga|2005|rockes,es00|2
+86797867|Buscando el Perdón|Saratoga|2004|rockes,es00|0
+86798299|Ocura Luz|Saratoga|2002|rockes,es00|2
+1021063342|Mi Venganza|Saratoga|2016|rockes,es10|2
+86798279|Tras las Rejas|Saratoga|2002|rockes,es00|2
+86798321|Doblas las Campanas|Saratoga|2002|rockes,es00|0
+86797697|Lejos de Ti|Saratoga|1997|rockes,es90|0
+86798751|Lágrimas de Dolor|Saratoga|2003|rockes,es00|0
+86798289|Las Puertas del Cielo|Saratoga|2002|rockes,es00|0
+86798285|A Morir|Saratoga|2002|rockes,es00|0
+86797857|Si Amaneciera|Saratoga|2004|rockes,es00|0
+3851212501|Alma De Cristal|Saratoga|2025|rockes,es20|0
+3851212471|Inteligencia Artificial (IA)|Saratoga|2025|rockes,es20|0
+570961522|Acuérdate de Mí|Saratoga|2018|rockes,es10|0
+114867290|La Vida en un Beso|WarCry|2008|rockes,es00|2
+114843696|Perdido|WarCry|2005|rockes,es00|2
+114889898|Cobarde|WarCry|2011|rockes,es10|2
+114491128|El Guardián de Troya|WarCry|2004|rockes,es00|2
+449199642|Quiero Oírte|WarCry|2013|rockes,es10|2
+114889912|Ardo por Dentro|WarCry|2011|rockes,es10|2
+449199682|Huelo el Miedo|WarCry|2013|rockes,es10|2
+433620652|No Te Abandonaré|WarCry|2017|rockes,es10|0
+114724084|El Más Triste Adiós|WarCry|2006|rockes,es00|0
+114843690|Nuevo Mundo|WarCry|2005|rockes,es00|0
+114843704|Contra el Viento|WarCry|2005|rockes,es00|0
+114724082|Un Poco de Fé|WarCry|2006|rockes,es00|0
+114867296|Devorando el Corazón|WarCry|2008|rockes,es00|0
+110121340|Capitán Lawrence|WarCry|2002|rockes,es00|0
+4364240501|La Llama|WarCry|2026|rockes,es20|0
+4364240441|El Hombre en el Espejo|WarCry|2026|rockes,es20|0
+6195776|El Caballo De Troya|Tierra Santa|2003|rockes,es00|2
+6195764|La Cancion Del Pirata I|Tierra Santa|2003|rockes,es00|2
+64283082|Mi Nombre Será Leyenda|Tierra Santa|2013|rockes,es10|2
+6201548|Mejor Morir En Pie|Tierra Santa|2006|rockes,es00|2
+26136351|El Bastón del Diablo|Tierra Santa|2012|rockes,es10|2
+26136401|Drácula|Tierra Santa|2012|rockes,es10|2
+6195763|Sodoma Y Gomorra|Tierra Santa|2003|rockes,es00|2
+6199726|Nerón|Tierra Santa|2009|rockes,es00|0
+75248766|El Amor de Mi Vida|Tierra Santa|2014|rockes,es10|0
+6195769|La Torre Del Babel|Tierra Santa|2003|rockes,es00|0
+64283091|El Último|Tierra Santa|2013|rockes,es10|0
+6197477|Sangre De Reyes|Tierra Santa|2004|rockes,es00|0
+6197480|Juana De Arco|Tierra Santa|2004|rockes,es00|0
+75248759|La Canción del Pirata|Tierra Santa|2014|rockes,es10|0
+26136371|Legendario|Tierra Santa|2012|rockes,es10|0
+6197472|Alas De Fuego|Tierra Santa|2004|rockes,es00|0
+86795581|Necesito Respirar|Medina Azahara|2006|rockes,rumba,es00|2
+86794555|Buscando Empezar|Medina Azahara|2003|rockes,rumba,es00|0
+86794749|A Toda Esa Gente|Medina Azahara|2007|rockes,rumba,es00|2
+86795481|Al Diablo Con el Cielo|Medina Azahara|2005|rockes,rumba,es00|2
+347225481|Palabras de Libertad|Medina Azahara|2017|rockes,rumba,es10|0
+86796245|Solo y Sin Ti|Medina Azahara|1995|rockes,rumba,es90|2
+86796253|Solamente Mia|Medina Azahara|1999|rockes,rumba,es90|0
 135543166|La Guitarra|Medina Azahara|1989|rockes,rumba|0
-2556187272|Todo El Mundo En Pie|Medina Azahara|2023|rockes,rumba|0
-86794573|Vientos de Cambio|Medina Azahara|2003|rockes,rumba|0
-86794409|Siempre Estarás en Mi|Medina Azahara|2000|rockes,rumba|0
-86789961|Favorita de un Sultan|Medina Azahara|1995|rockes,rumba|0
-86789627|Todo Tiene Su Fin|Medina Azahara|1997|rockes,rumba|0
+2556187272|Todo El Mundo En Pie|Medina Azahara|2023|rockes,rumba,es20|0
+86794573|Vientos de Cambio|Medina Azahara|2003|rockes,rumba,es00|0
+86794409|Siempre Estarás en Mi|Medina Azahara|2000|rockes,rumba,es00|0
+86789961|Favorita de un Sultan|Medina Azahara|1995|rockes,rumba,es90|0
+86789627|Todo Tiene Su Fin|Medina Azahara|1997|rockes,rumba,es90|0
 86797883|El Tamborilero|Medina Azahara|1995|navidad|0
-3322589791|Amor Imposible|Triana y Mario Lora|2025|rockes|2
-4088759|Tu frialdad|Triana|1991|rockes|2
-71434611|Una noche de amor desesperada|Triana|1991|rockes|2
+3322589791|Amor Imposible|Triana y Mario Lora|2025|rockes,es20|2
+4088759|Tu frialdad|Triana|1991|rockes,es90|2
+71434611|Una noche de amor desesperada|Triana|1991|rockes,es90|2
 98368300|Sé de un lugar|Triana|1988|rockes|2
 98368298|Recuerdos de una noche|Triana|1988|rockes|0
 98368302|Diálogo|Triana|1988|rockes|0
-98368294|Abre la puerta|Triana|1991|rockes|2
+98368294|Abre la puerta|Triana|1991|rockes,es90|2
 98368296|Luminosa mañana|Triana|1988|rockes|0
 98368306|Todo es de color|Triana|1988|rockes|0
-3322589731|Fuego dragón|Triana|2025|rockes|0
+3322589731|Fuego dragón|Triana|2025|rockes,es20|0
 14645004|Sr. Troncoso|Triana|1988|rockes|0
 14645001|Recuerdos de Triana|Triana|1988|rockes|0
 98368304|En el lago|Triana|1988|rockes|0
-88640531|Días de Escuela|Asfalto|2001|rockes|2
-3537460|A la luz del Lorenzo|Los Delinqüentes|2001|rockes|2
-3537462|Duende garrapata|Los Delinqüentes|2001|rockes|0
-3114507|La primavera trompetera|Los Delinqüentes|2004|rockes|2
-3537468|Bache (La canción del verano)|Los Delinqüentes|2001|rockes|0
-1273248832|El aire de la calle|Los Delinqüentes|2011|rockes|2
-3537627|Después|Los Delinqüentes, Bebe y Gualberto|2004|rockes|2
-3114506|Nube de pegatina|Los Delinqüentes|2001|rockes|2
-3537469|La calle de los morenos|Los Delinqüentes|2001|rockes|0
-2672547062|Cicatrizando|Los Delinqüentes|2009|rockes|0
-3537641|Oh mare|Los Delinqüentes|2004|rockes|0
-3537472|La caja de mi mollera|Los Delinqüentes|2001|rockes|0
-3537464|Tabanquero|Los Delinqüentes|2001|rockes|0
-3537466|Mis condiciones pajareras|Los Delinqüentes|2001|rockes|0
-3537461|Uno más|Los Delinqüentes|2001|rockes|0
-3537459|Esos bichos que nacen de los claveles|Los Delinqüentes|2001|rockes|0
-3537471|El día de los bomberos|Los Delinqüentes|2001|rockes|0
-3320763|Rulando|O'funk'illo|2005|rockes|0
-3320567|Planeta aseituna|O'funk'illo|2003|rockes|2
-3320476|Nos vamos pal 'keli|O'funk'illo|2000|rockes|2
-3245950121|Tengo Que Madurar|O'funk'illo|2019|rockes|2
-3320429|Mary Jane|O'funk'illo|2005|rockes|2
-3320562|Fiesta-Siesta|O'funk'illo|2003|rockes|2
-819434|Poco pan|Def Con Dos|1995|rockes|2
-2274679057|El día de la bestia|Def Con Dos|1995|rockes|0
-3893087|Los días pasan mal|Def Con Dos|2004|rockes|2
-3870970|Ciudadano terrorista|Def Con Dos|1993|rockes|0
-1242670892|Libre ©|Berri Txarrak|2003|rockes|2
-1242670882|Irailak 10|Berri Txarrak|2003|rockes|2
-1622358012|Bueltatzen|Berri Txarrak|2005|rockes|2
-1622358032|Isiltzen banaiz|Berri Txarrak|2005|rockes|2
-1242670872|Denak Ez Du Balio|Berri Txarrak y Tim McIlrath (Rise Against)|2003|rockes|2
-1242670902|Gezur Bat Mila Aldiz|Berri Txarrak|2003|rockes|2
-1622357982|Jaio.Musika.Hil|Berri Txarrak|2005|rockes|2
-1622358002|Iraultza txikien asanblada|Berri Txarrak y Aritz (Deabruak Teilatuetan)|2005|rockes|0
-931202112|Mundua Begiratzeko Leihoak|Berri Txarrak|2001|rockes|0
-1622358042|Breyten|Berri Txarrak|2005|rockes|0
-1622357962|Oreka|Berri Txarrak|2005|rockes|0
-1622357992|Onak eta txarrak|Berri Txarrak|2005|rockes|0
-1242670852|Kanta Goibelak|Berri Txarrak|2003|rockes|0
-1622357952|Berba eta irudia|Berri Txarrak|2005|rockes|0
-1622357972|Iparra galdu: hegora joan|Berri Txarrak|2005|rockes|0
-1622358052|Gelaneuria|Berri Txarrak|2005|rockes|0
+88640531|Días de Escuela|Asfalto|2001|rockes,es00|2
+3537460|A la luz del Lorenzo|Los Delinqüentes|2001|rockes,es00|2
+3537462|Duende garrapata|Los Delinqüentes|2001|rockes,es00|0
+3114507|La primavera trompetera|Los Delinqüentes|2004|rockes,es00|2
+3537468|Bache (La canción del verano)|Los Delinqüentes|2001|rockes,es00|0
+1273248832|El aire de la calle|Los Delinqüentes|2011|rockes,es10|2
+3537627|Después|Los Delinqüentes, Bebe y Gualberto|2004|rockes,es00|2
+3114506|Nube de pegatina|Los Delinqüentes|2001|rockes,es00|2
+3537469|La calle de los morenos|Los Delinqüentes|2001|rockes,es00|0
+2672547062|Cicatrizando|Los Delinqüentes|2009|rockes,es00|0
+3537641|Oh mare|Los Delinqüentes|2004|rockes,es00|0
+3537472|La caja de mi mollera|Los Delinqüentes|2001|rockes,es00|0
+3537464|Tabanquero|Los Delinqüentes|2001|rockes,es00|0
+3537466|Mis condiciones pajareras|Los Delinqüentes|2001|rockes,es00|0
+3537461|Uno más|Los Delinqüentes|2001|rockes,es00|0
+3537459|Esos bichos que nacen de los claveles|Los Delinqüentes|2001|rockes,es00|0
+3537471|El día de los bomberos|Los Delinqüentes|2001|rockes,es00|0
+3320763|Rulando|O'funk'illo|2005|rockes,es00|0
+3320567|Planeta aseituna|O'funk'illo|2003|rockes,es00|2
+3320476|Nos vamos pal 'keli|O'funk'illo|2000|rockes,es00|2
+3245950121|Tengo Que Madurar|O'funk'illo|2019|rockes,es10|2
+3320429|Mary Jane|O'funk'illo|2005|rockes,es00|2
+3320562|Fiesta-Siesta|O'funk'illo|2003|rockes,es00|2
+819434|Poco pan|Def Con Dos|1995|rockes,rapes,es90|2
+2274679057|El día de la bestia|Def Con Dos|1995|rockes,rapes,es90|0
+3893087|Los días pasan mal|Def Con Dos|2004|rockes,rapes,es00|2
+3870970|Ciudadano terrorista|Def Con Dos|1993|rockes,rapes,es90|0
+1242670892|Libre ©|Berri Txarrak|2003|rockes,es00|2
+1242670882|Irailak 10|Berri Txarrak|2003|rockes,es00|2
+1622358012|Bueltatzen|Berri Txarrak|2005|rockes,es00|2
+1622358032|Isiltzen banaiz|Berri Txarrak|2005|rockes,es00|2
+1242670872|Denak Ez Du Balio|Berri Txarrak y Tim McIlrath (Rise Against)|2003|rockes,es00|2
+1242670902|Gezur Bat Mila Aldiz|Berri Txarrak|2003|rockes,es00|2
+1622357982|Jaio.Musika.Hil|Berri Txarrak|2005|rockes,es00|2
+1622358002|Iraultza txikien asanblada|Berri Txarrak y Aritz (Deabruak Teilatuetan)|2005|rockes,es00|0
+931202112|Mundua Begiratzeko Leihoak|Berri Txarrak|2001|rockes,es00|0
+1622358042|Breyten|Berri Txarrak|2005|rockes,es00|0
+1622357962|Oreka|Berri Txarrak|2005|rockes,es00|0
+1622357992|Onak eta txarrak|Berri Txarrak|2005|rockes,es00|0
+1242670852|Kanta Goibelak|Berri Txarrak|2003|rockes,es00|0
+1622357952|Berba eta irudia|Berri Txarrak|2005|rockes,es00|0
+1622357972|Iparra galdu: hegora joan|Berri Txarrak|2005|rockes,es00|0
+1622358052|Gelaneuria|Berri Txarrak|2005|rockes,es00|0
 4466152|Mierda De Ciudad|Kortatu|1985|rockes|2
 3722505|Sarri, Sarri|Kortatu|1983|rockes|2
 4466142|Nicaragua Sandinista|Kortatu|1985|rockes|2
-13167713|La Linea Del Frente|Kortatu|1992|rockes|2
+13167713|La Linea Del Frente|Kortatu|1992|rockes,es90|2
 4440975|El Estado De Las Cosas|Kortatu|1986|rockes|0
-13155973|Etxerat!|Kortatu|1998|rockes|0
-13167708|After-Boltxebike|Kortatu|1992|rockes|2
+13155973|Etxerat!|Kortatu|1998|rockes,es90|0
+13167708|After-Boltxebike|Kortatu|1992|rockes,es90|2
 4466146|Sospechosos|Kortatu|1985|rockes|0
 3722501|Don Vito y la Revuelta en el Frenopático|Kortatu|1983|rockes|0
-13167728|Hay Algo Aquí Que Va Mal|Kortatu|1992|rockes|0
+13167728|Hay Algo Aquí Que Va Mal|Kortatu|1992|rockes,es90|0
 4466144|Tolosa, Inauteriak|Kortatu|1985|rockes|0
 4466141|La Cultura|Kortatu|1985|rockes|0
 3722504|Zu Atrapatu Arte|Kortatu|1983|rockes|0
-13167715|Makurtu Gabe|Kortatu|1992|rockes|0
-13156322|Ez Dut Ezer Esan Nahi|Negu Gorriak|1996|rockes|2
-13167621|Lehenbiziko Bala|Negu Gorriak|1994|rockes|0
-13167546|Ume Hilak|Negu Gorriak|1995|rockes|2
-13156325|Sexu Makina|Negu Gorriak|1996|rockes|2
-13167628|Hipokrisiari Stop!|Negu Gorriak|1994|rockes|0
-13156330|Sindikatua|Negu Gorriak|1996|rockes|2
-13167676|Kolore Bizia|Negu Gorriak|1993|rockes|2
-13167542|Hiri Gerrilaren Dantza|Negu Gorriak|1995|rockes|0
-13156295|Bide Baten Bila|Negu Gorriak|1996|rockes|0
-13156280|Zu Atrapatu Arte|Negu Gorriak|1996|rockes|0
-13155661|Aizu|Negu Gorriak|2001|rockes|0
-7627978|Arbasoen Mendekua|Su Ta Gar|1992|rockes|2
-6924249|Begira|Su Ta Gar|1991|rockes|2
-2032180567|Nafarroa 1617|Su Ta Gar|2022|rockes|2
-6924250|Sistematik Ihes|Su Ta Gar|1991|rockes|2
+13167715|Makurtu Gabe|Kortatu|1992|rockes,es90|0
+13156322|Ez Dut Ezer Esan Nahi|Negu Gorriak|1996|rockes,es90|2
+13167621|Lehenbiziko Bala|Negu Gorriak|1994|rockes,es90|0
+13167546|Ume Hilak|Negu Gorriak|1995|rockes,es90|2
+13156325|Sexu Makina|Negu Gorriak|1996|rockes,es90|2
+13167628|Hipokrisiari Stop!|Negu Gorriak|1994|rockes,es90|0
+13156330|Sindikatua|Negu Gorriak|1996|rockes,es90|2
+13167676|Kolore Bizia|Negu Gorriak|1993|rockes,es90|2
+13167542|Hiri Gerrilaren Dantza|Negu Gorriak|1995|rockes,es90|0
+13156295|Bide Baten Bila|Negu Gorriak|1996|rockes,es90|0
+13156280|Zu Atrapatu Arte|Negu Gorriak|1996|rockes,es90|0
+13155661|Aizu|Negu Gorriak|2001|rockes,es00|0
+7627978|Arbasoen Mendekua|Su Ta Gar|1992|rockes,es90|2
+6924249|Begira|Su Ta Gar|1991|rockes,es90|2
+2032180567|Nafarroa 1617|Su Ta Gar|2022|rockes,es20|2
+6924250|Sistematik Ihes|Su Ta Gar|1991|rockes,es90|2
 692269|Historia triste|Eskorbuto|1986|rockes|2
-8239503|Rock y Violencia|Eskorbuto|2009|rockes|2
-68719304|Kalaña|Eskorbuto|2013|rockes|0
-8239507|Felices Días de Tu Vida|Eskorbuto|2009|rockes|2
+8239503|Rock y Violencia|Eskorbuto|2009|rockes,es00|2
+68719304|Kalaña|Eskorbuto|2013|rockes,es10|0
+8239507|Felices Días de Tu Vida|Eskorbuto|2009|rockes,es00|2
 2104644947|Anti Todo|Eskorbuto|1986|rockes|2
 692290|Los demenciales chicos acelerados|Eskorbuto|1987|rockes|0
-11592197|Cosas De La Vida|Eskorbuto|2009|rockes|2
+11592197|Cosas De La Vida|Eskorbuto|2009|rockes,es00|2
 2104644967|Cuidado|Eskorbuto|1986|rockes|0
 10261643|A la mierda el pais vasco|Eskorbuto|1984|rockes|0
 2010136397|Mucha Policía, Poca Diversión|Eskorbuto|1984|rockes|0
-11592203|No Quiero Cambiar|Eskorbuto|2009|rockes|0
+11592203|No Quiero Cambiar|Eskorbuto|2009|rockes,es00|0
 2010136427|Busco en la Basura|Eskorbuto|1984|rockes|0
-11592201|En La Luna|Eskorbuto|2009|rockes|0
-11592202|Nueva Esperanza|Eskorbuto|2009|rockes|0
-11592194|Adios Reina Mia|Eskorbuto|2009|rockes|0
+11592201|En La Luna|Eskorbuto|2009|rockes,es00|0
+11592202|Nueva Esperanza|Eskorbuto|2009|rockes,es00|0
+11592194|Adios Reina Mia|Eskorbuto|2009|rockes,es00|0
 2010155977|Ya No Quedan Más Cojones, Eskorbuto a las Elecciones|Eskorbuto|1986|rockes|0
-120686626|Cómo Convertirse en Nada|Gatillazo|2016|rockes|2
-1964646|Vendido|Gatillazo|2007|rockes|0
-65478076|Otra Canción para la Policía|Gatillazo|2013|rockes|2
-65478070|Hemos Venido a Divertirnos|Gatillazo|2013|rockes|2
-1713308|Fosa Común|Gatillazo|2004|rockes|2
-65478073|Un Minuto en Libertad|Gatillazo|2013|rockes|2
-10163630|Guerra Social|Gatillazo|2011|rockes|0
-65403823|Esclavos del Siglo XXI|Gatillazo|2013|rockes|0
-65478080|E por Si Muove|Gatillazo|2013|rockes|0
-2641377|Come libertad|Gatillazo|2008|rockes|0
-1964611|Pijos powres|Gatillazo|2007|rockes|0
-220042201|El Poder del Metal|Gatillazo|2016|rockes|0
-2465007555|Al Trote|Poncho K|2017|rockes|2
-5691035|Una Historia Con Las Manos|Poncho K|2010|rockes|2
-5691037|Pistolas|Poncho K|2010|rockes|2
-5691038|Laureles|Poncho K|2010|rockes|2
-5691033|Amor A Cuentagotas|Poncho K|2010|rockes|2
-5691036|Manolito Caramierda|Poncho K|2010|rockes|2
-70024373|Arrebatos de Primavera|Poncho K|2013|rockes|2
-5691041|¿El Tren De La Rendicion?|Poncho K|2010|rockes|0
-5691040|Punki Gitano|Poncho K|2010|rockes|0
-5691039|El Ultimo Sol|Poncho K|2010|rockes|0
-4419834311|Soy Como Dios|Poncho K, Kutxi Romero y Marea|2026|rockes|0
-5691042|Estrepito|Poncho K|2010|rockes|0
-3263013971|Nada que perder|Robe|2023|rockes|0
-3240262861|Guerrero|Robe|2015|rockes|2
-3234733081|Puntos suspensivos|Robe|2023|rockes|2
-3240262871|Contra Todos|Robe|2015|rockes|2
-3234733061|El poder del arte|Robe|2023|rockes|2
-3234659271|Tercer movimiento: Un instante de luz|Robe|2021|rockes|2
-3234659241|Interludio|Robe|2021|rockes|2
-3234733021|El hombre pájaro|Robe|2023|rockes|0
-3234733051|A la orilla del río|Robe|2023|rockes|0
-3234677011|Destrozares|Robe|2016|rockes|0
-3234659261|Segundo movimiento: Mierda de filosofía|Robe|2021|rockes|0
-3234676961|Por Encima del Bien y del Mal|Robe|2016|rockes|0
-3240262801|Un Suspiro Acompasado|Robe|2015|rockes|0
-3234733101|Adiós, cielo azul, llegó la tormenta|Robe|2023|rockes|0
-3240262841|Por Ser un Pervertido|Robe|2015|rockes|0
-3240262831|De Manera Urgente|Robe|2015|rockes|0
-3263473291|A la sombra de la sierra|La Raíz|2013|rockes|2
-3263448791|La hoguera de los continentes|La Raíz|2016|rockes|2
-3263448691|Entre poetas y presos|La Raíz|2016|rockes|2
-3263448701|Rueda la corona|La Raíz|2016|rockes|2
-3263448731|Nos volveremos a ver|La Raíz|2016|rockes|2
-3263449071|El Tren Huracán|La Raíz|2012|rockes|2
-3263465821|El Lado De Los Rebeldes|La Raíz|2011|rockes|0
-3263473351|Suya mi guerra|La Raíz|2013|rockes|0
-3263473341|Borracha y callejera|La Raíz|2013|rockes|0
-3263473371|Solo quiero de ti|La Raíz|2013|rockes|0
-3263465851|Noches en Babylon|La Raíz|2011|rockes|0
-3263473281|Nuestra Nación|La Raíz|2013|rockes|0
-3263473271|Jilgueros|La Raíz|2013|rockes|0
-3263448741|Muérdeles|La Raíz|2016|rockes|0
-3234556431|Una Lluna a L'Aigua|Txarango|2017|rockes,indiees|2
-3234556521|Que Tot Et Vagi Bé|Txarango|2017|rockes,indiees|2
-3234556451|Som Foc|Txarango y The Cat Empire|2017|rockes,indiees|2
-3250734221|Compta amb Mi|Txarango|2014|rockes,indiees|2
-3261179351|Aguacero|Txarango|2020|rockes,indiees|0
-3250734251|Som un Riu|Txarango|2014|rockes,indiees|2
-3250714231|La Dansa del Vestit|Txarango|2012|rockes,indiees|2
-3250714191|Per Art de Màgia|Txarango|2012|rockes,indiees|0
-1712822|Preso 2023|Kaotiko|2006|rockes|2
-1972411|Siempre Igual|Kaotiko|2006|rockes|0
-1229588|Oh Caroline!!|Kaotiko|2008|rockes|0
-1712773|Rico Deprimido|Kaotiko|2006|rockes|2
-1972361|Otra Noche|Kaotiko|2006|rockes|2
-1712815|Paranoia|Kaotiko|2006|rockes|2
-3137418991|Un mal sueño|Kaotiko|2024|rockes|2
-1712790|La Culpa De Todo Lo Tienes Tu|Kaotiko|2006|rockes|0
-3881377|El carro de la vida|Sinkope|2007|rockes|2
-2349895115|En Tarros de Miel|Sinkope|2003|rockes|2
-2349830715|Humo de Contrabando|Sinkope|2004|rockes|0
-2349830725|Al Socuello de Tus Pechos de Seda|Sinkope|2004|rockes|0
-3881376|Encanutao|Sinkope|2007|rockes|0
-2349830745|A Merced de las Olas|Sinkope|2004|rockes|2
-3881380|Romance de la luna gitana y el sol poeta|Sinkope|2007|rockes|2
-3881382|Le voy a cobrar a tus labios tus miradas|Sinkope|2007|rockes|0
-3269669|Dame aire|Skizoo|2006|rockes|2
-141254767|No Todo Esta Perdido|Skizoo y Bunbury|2013|rockes|2
-3914188331|Renuncia al Sol|Skizoo|2005|rockes|2
-3914188341|Arriésgate|Skizoo|2005|rockes|2
-3269671|Algún día|Skizoo|2006|rockes|2
-2693490142|Insensible|Savia|2005|rockes|2
-1166480|Derrotado|Savia|2006|rockes|2
-86788733|Hijo de la Luna|Stravaganzza|2006|rockes|2
-86788241|Deja de Llorar|Stravaganzza|2007|rockes|2
-86793949|Miedo|Stravaganzza|2005|rockes|0
-86788245|Máscara de Seducción|Stravaganzza|2007|rockes|0
-86793955|Arrepentimiento|Stravaganzza|2005|rockes|0
-86793967|Odio|Stravaganzza|2005|rockes|0
-484463172|Un Millón de Sueños|Stravaganzza|2018|rockes|0
-409714222|Lucero|Avalanch|2004|rockes|2
-56663741|Torquemada|Avalanch|1999|rockes|2
-56429751|Antojo de un Dios|Avalanch|2001|rockes|2
-56429711|Levántate y Anda|Avalanch|2001|rockes|2
-3225796671|Alborada|Avalanch|2010|rockes|0
-56429691|Xana|Avalanch|2001|rockes|2
-56429741|Delirios de Grandeza|Avalanch|2001|rockes|2
-56429661|Hacia la Luz|Avalanch|2001|rockes|0
-56663831|Aqui Estaré|Avalanch|1999|rockes|0
-56663771|Vientos del Sur|Avalanch|1999|rockes|0
-56429681|El Ángel Caído|Avalanch|2001|rockes|0
-3260813541|Ángel de la Muerte|Avalanch|2007|rockes|0
-4408200301|Alianza|Avalanch|2026|rockes|0
-56663791|Cid|Avalanch|1999|rockes|0
-56429731|Corazón Negro|Avalanch|2001|rockes|0
-56429671|Tierra de Nadie|Avalanch|2001|rockes|0
-2477126071|Por Ti|Segismundo Toxicómano, La Polla Records y Evaristo Páramos|2002|rockes|2
-1942710617|Último Asalto|Segismundo Toxicómano|2009|rockes|2
-1942710577|Hoy Como Ayer|Segismundo Toxicómano|2009|rockes|2
-1942810557|Las Drogas|Segismundo Toxicómano|2001|rockes|2
-2477126091|Mi Vida|Segismundo Toxicómano|2002|rockes|2
-1790443347|Loco|Segismundo Toxicómano|2019|rockes|2
-86989235|Motxalo!|Soziedad Alkohólika|1996|rockes|2
-87086931|Cuando Nada, Vale Nada|Soziedad Alkohólika|2009|rockes|2
-87041345|Explota Zerdo!|Soziedad Alkohólika|1997|rockes|0
-4230941832|Piedra Contra Tijera|Soziedad Alkohólika|2003|rockes|2
-106066176|Desde Que Ya No Eres Mía|Los Zigarros|2013|rockes|0
-106066172|Hablar, Hablar, Hablar...|Los Zigarros|2013|rockes|2
-122437188|Resaca|Los Zigarros|2016|rockes|2
-1689562007|No Hemos Aprendido Nada|Viva Suecia|2022|rockes,indiees|2
-3233079941|Dolor y Gloria|Viva Suecia|2025|rockes,indiees|2
-3250122891|Fóllame|Viva Suecia|2019|rockes,indiees|0
-1824407757|El Rey Desnudo|Viva Suecia|2022|rockes,indiees|0
-1933501387|El Bien|Viva Suecia|2022|rockes,indiees|2
-1882833027|Lo Siento|Viva Suecia y Dani Fernández|2022|rockes,indiees|2
-1939440227|Hablar De Nada|Viva Suecia|2022|rockes,indiees|2
-3226116301|A Dónde Ir|Viva Suecia|2016|rockes,indiees|0
-1939440217|Justo Cuando El Mundo Apriete|Viva Suecia y Leiva|2022|rockes,indiees|0
-1939440257|El Mal|Viva Suecia|2022|rockes,indiees|0
-4426346631|Algo Que Sirva Como Luz|Viva Suecia|2026|rockes,indiees|0
-3584422061|Mala Prensa|Viva Suecia|2025|rockes,indiees|0
-2747714781|La Orilla|Viva Suecia|2024|rockes,indiees|0
-3584422071|Sangre|Viva Suecia y Siloé|2025|rockes,indiees|0
-3250122871|El Milagro|Viva Suecia|2019|rockes,indiees|0
-3584422161|Deja Encendida Una Luz|Viva Suecia|2025|rockes,indiees|0
-409973862|Deséame Suerte|Vetusta Morla|2010|indiees|1
-409973882|Palmeras en La Mancha|Vetusta Morla|2010|indiees|1
-409973922|Te lo Digo a Ti|Vetusta Morla|2010|indiees|1
-409973872|El Discurso del Rey|Vetusta Morla|2010|indiees|1
-409973952|Mismo Sitio, Distinto Lugar|Vetusta Morla|2010|indiees|1
-409973932|Punto Sin Retorno|Vetusta Morla|2010|indiees|1
-409973942|La Vieja Escuela|Vetusta Morla|2010|indiees|2
-409973912|Guerra Civil|Vetusta Morla|2010|indiees|2
-409973902|23 de Junio|Vetusta Morla|2010|indiees|2
-409973892|Consejo de Sabios|Vetusta Morla|2010|indiees|2
-345809011|Los Días Raros|Vetusta Morla|2010|indiees|2
-345806681|Copenhague|Vetusta Morla|2008|indiees|2
-345806671|Un Día en el Mundo|Vetusta Morla|2008|indiees|2
-345806651|Autocrítica|Vetusta Morla|2008|indiees|2
-345806691|Valiente|Vetusta Morla|2008|indiees|2
-4376634771|Mi colección de duelos|Vetusta Morla|2010|indiees|2
-4273410912|Si vuelves|Vetusta Morla|2010|indiees|2
-350881911|Golpe Maestro|Vetusta Morla|2010|indiees|2
-345806641|La Deriva|Vetusta Morla|2010|indiees|0
-345809071|Maldita Dulzura|Vetusta Morla|2010|indiees|0
-345807121|Los Buenos|Vetusta Morla|2010|indiees|0
-345806751|Saharabbey Road|Vetusta Morla|2008|indiees|0
-345806701|La Marea|Vetusta Morla|2008|indiees|0
-2797623262|Figurantes|Vetusta Morla|2010|indiees|0
-350881951|¡Alto!|Vetusta Morla|2010|indiees|0
-2687761602|Puentes|Vetusta Morla|2010|indiees|0
-350881971|Pirómanos|Vetusta Morla|2010|indiees|0
-345806761|Al Respirar|Vetusta Morla|2008|indiees|0
-345809021|Lo Que Te Hace Grande|Vetusta Morla|2010|indiees|0
-2797623282|Parece Mentira|Vetusta Morla|2010|indiees|0
-2797623292|1, 2, 3, Big Bang|Vetusta Morla|2010|indiees|0
-1479515272|Puñalada Trapera|Vetusta Morla|2010|indiees|0
-345806971|Puntos Suspensivos|Vetusta Morla|2010|indiees|0
-350882001|Tour de Francia|Vetusta Morla|2010|indiees|0
-350881931|Fuego|Vetusta Morla|2010|indiees|0
-350881991|Cuarteles de Invierno|Vetusta Morla|2010|indiees|0
-29786291|Belice|Love Of Lesbian|2012|indiees|1
-2444547835|Lucha De Gigantes|Love Of Lesbian y Zahara|2010|indiees|1
-29786361|El hambre invisible|Love Of Lesbian|2012|indiees|1
-4385569201|Viento de Cara|Love Of Lesbian|2026|indiees|1
-1297968312|Sesenta memorias perdidas|Love Of Lesbian|2020|indiees|1
-1287587602|Los irrompibles|Love Of Lesbian|2020|indiees|1
-119540932|Cuando no me ves|Love Of Lesbian|2015|indiees|2
-119540952|El poeta Halley|Love Of Lesbian|2015|indiees|2
-3013974481|Una conversación pendiente|Love Of Lesbian|2024|indiees|2
-119540948|El yin y el yen|Love Of Lesbian|2015|indiees|0
-3081120|Club de fans de John Boy|Love Of Lesbian|2009|indiees|2
-4278417562|Ojalá|Love Of Lesbian y Judit Neddermann|2026|indiees|2
-119540946|Contraespionaje|Love Of Lesbian|2015|indiees|2
-585624262|El astronauta que vio a Elvis|Love Of Lesbian|2018|indiees|2
-3013974401|Canción de emergencias|Love Of Lesbian|2024|indiees|2
-116368606|Bajo el volcán|Love Of Lesbian|2015|indiees|2
-1297968332|Cosmos (Antisistema Solar)|Love Of Lesbian|2020|indiees|2
-67781657|Fantastic Shine|Love Of Lesbian|2013|indiees|2
-29786421|Los toros en la Wii|Love Of Lesbian|2012|indiees|0
-119540928|Planeador|Love Of Lesbian|2015|indiees|0
-119540934|Los males pasajeros|Love Of Lesbian|2015|indiees|0
-3081119|Allí donde solíamos gritar|Love Of Lesbian|2009|indiees|0
-2842272732|La hermandad|Love Of Lesbian|2024|indiees|0
-1297968302|Crisálida|Love Of Lesbian|2020|indiees|0
-2968518861|Los Colores de una Sombra|Love Of Lesbian|2007|indiees|0
-2968525051|Limusinas|Love Of Lesbian|2005|indiees|0
-4278417542|Dulce nana dulce|Love Of Lesbian|2026|indiees|0
-3013974451|Contradicción|Love Of Lesbian y Rigoberta Bandini|2024|indiees|0
-2968518831|Universos Infinitos|Love Of Lesbian|2007|indiees|0
-1246391602|El sur|Love Of Lesbian y Bunbury|2020|indiees|0
-2968525011|Música de Ascensores|Love Of Lesbian|2005|indiees|0
-3081121|Las malas lenguas|Love Of Lesbian|2009|indiees|0
-2968518871|Un Día en el Parque|Love Of Lesbian|2007|indiees|0
-1297968392|El mundo|Love Of Lesbian|2020|indiees|0
-3013974471|Tesis|Love Of Lesbian y Zahara|2024|indiees|0
-3081127|1999|Love Of Lesbian|2009|indiees|0
-3247180241|Copacabana|IZAL|2015|indiees|1
-3246985841|La Mujer de Verde|IZAL|2012|indiees|1
-3247180281|Pequeña Gran Revolución|IZAL|2015|indiees|1
-3246993151|Despedida|IZAL|2013|indiees|1
-3251759651|La Buena Sombra|IZAL|2020|indiees|1
-3260725271|El Temblor|IZAL|2018|indiees|1
-3257399761|Meiuqèr|IZAL|2021|indiees|0
-3247180341|Arte Moderno|IZAL|2015|indiees|2
-3246985831|Qué Bien|IZAL|2012|indiees|2
-3260725201|El Pozo|IZAL|2018|indiees|2
-3247180261|Los Seres Que Me Llenan|IZAL|2015|indiees|2
-3247180251|El Baile|IZAL|2015|indiees|2
-3258079261|Hogar|IZAL|2021|indiees|0
-3260725231|Pausa|IZAL|2018|indiees|2
-3260725261|La Increíble Historia del Hombre Que Podía Volar Pero No Sabía Cómo|IZAL|2018|indiees|2
-3246993181|Pánico Práctico|IZAL|2013|indiees|2
-3260725291|Variables|IZAL|2018|indiees|0
-3246978641|Eco|IZAL|2010|indiees|2
-3246985791|Magia y Efectos Especiales|IZAL|2012|indiees|0
-3260725221|Bill Murray|IZAL|2018|indiees|0
-3247180311|La Piedra Invisible|IZAL|2015|indiees|0
-3246978601|Desorden|IZAL|2010|indiees|0
-3247180331|Hacia el Norte|IZAL|2015|indiees|0
-3260725191|Autoterapia|IZAL|2018|indiees|0
-3246993271|Epílogo III: Resurrección y Venganza|IZAL|2013|indiees|0
-3258079191|Fotografías|IZAL|2021|indiees|0
-5277652|LN Granada|Supersubmarina|2009|indiees|1
-2986232|Supersubmarina|Supersubmarina|2008|indiees|1
-84572715|Algo Que Sirva Como Luz|Supersubmarina|2014|indiees|1
-84572713|Viento de Cara|Supersubmarina|2014|indiees|1
-84572719|Arena y Sal|Supersubmarina|2014|indiees|1
-79319173|Hasta Que Sangren|Supersubmarina|2014|indiees|1
-2986233|Ana|Supersubmarina|2009|indiees|0
-28582011|Cometas|Supersubmarina|2012|indiees|0
-5336545|Chas! Y Aparezco A Tu Lado|Supersubmarina|2009|indiees|2
-2671425|Elastica Galactica|Supersubmarina|2008|indiees|0
-28582001|Tecnicolor|Supersubmarina|2012|indiees|2
-28581951|En Mis Venas|Supersubmarina|2012|indiees|2
-5336541|Niebla|Supersubmarina|2009|indiees|2
-28581931|Santacruz|Supersubmarina|2012|indiees|2
-28581921|Cancion De Guerra|Supersubmarina|2012|indiees|2
-28581991|De las Dudas Infinitas|Supersubmarina|2012|indiees|2
-93178880|Para Dormir Cuando No Estes|Supersubmarina|2014|indiees|2
-2170496|Reunion En La Cumbre|Los Planetas|2007|indiees|1
-3272149861|Qué puedo hacer|Los Planetas y Depresión Sonora|2025|indiees|1
-2453652|Un Buen Dia|Los Planetas|2000|indiees|1
-13230992|Segundo Premio|Los Planetas|1998|indiees|1
-142772728|Islamabad|Los Planetas|2017|indiees|1
-13230993|Desaparecer|Los Planetas|1998|indiees|1
-1063040|David y Claudia|Los Planetas|1996|indiees|0
+120686626|Cómo Convertirse en Nada|Gatillazo|2016|rockes,es10|2
+1964646|Vendido|Gatillazo|2007|rockes,es00|0
+65478076|Otra Canción para la Policía|Gatillazo|2013|rockes,es10|2
+65478070|Hemos Venido a Divertirnos|Gatillazo|2013|rockes,es10|2
+1713308|Fosa Común|Gatillazo|2004|rockes,es00|2
+65478073|Un Minuto en Libertad|Gatillazo|2013|rockes,es10|2
+10163630|Guerra Social|Gatillazo|2011|rockes,es10|0
+65403823|Esclavos del Siglo XXI|Gatillazo|2013|rockes,es10|0
+65478080|E por Si Muove|Gatillazo|2013|rockes,es10|0
+2641377|Come libertad|Gatillazo|2008|rockes,es00|0
+1964611|Pijos powres|Gatillazo|2007|rockes,es00|0
+220042201|El Poder del Metal|Gatillazo|2016|rockes,es10|0
+2465007555|Al Trote|Poncho K|2017|rockes,es10|2
+5691035|Una Historia Con Las Manos|Poncho K|2010|rockes,es10|2
+5691037|Pistolas|Poncho K|2010|rockes,es10|2
+5691038|Laureles|Poncho K|2010|rockes,es10|2
+5691033|Amor A Cuentagotas|Poncho K|2010|rockes,es10|2
+5691036|Manolito Caramierda|Poncho K|2010|rockes,es10|2
+70024373|Arrebatos de Primavera|Poncho K|2013|rockes,es10|2
+5691041|¿El Tren De La Rendicion?|Poncho K|2010|rockes,es10|0
+5691040|Punki Gitano|Poncho K|2010|rockes,es10|0
+5691039|El Ultimo Sol|Poncho K|2010|rockes,es10|0
+4419834311|Soy Como Dios|Poncho K, Kutxi Romero y Marea|2026|rockes,es20|0
+5691042|Estrepito|Poncho K|2010|rockes,es10|0
+3263013971|Nada que perder|Robe|2023|rockes,es20|0
+3240262861|Guerrero|Robe|2015|rockes,es10|2
+3234733081|Puntos suspensivos|Robe|2023|rockes,es20|2
+3240262871|Contra Todos|Robe|2015|rockes,es10|2
+3234733061|El poder del arte|Robe|2023|rockes,es20|2
+3234659271|Tercer movimiento: Un instante de luz|Robe|2021|rockes,es20|2
+3234659241|Interludio|Robe|2021|rockes,es20|2
+3234733021|El hombre pájaro|Robe|2023|rockes,es20|0
+3234733051|A la orilla del río|Robe|2023|rockes,es20|0
+3234677011|Destrozares|Robe|2016|rockes,es10|0
+3234659261|Segundo movimiento: Mierda de filosofía|Robe|2021|rockes,es20|0
+3234676961|Por Encima del Bien y del Mal|Robe|2016|rockes,es10|0
+3240262801|Un Suspiro Acompasado|Robe|2015|rockes,es10|0
+3234733101|Adiós, cielo azul, llegó la tormenta|Robe|2023|rockes,es20|0
+3240262841|Por Ser un Pervertido|Robe|2015|rockes,es10|0
+3240262831|De Manera Urgente|Robe|2015|rockes,es10|0
+3263473291|A la sombra de la sierra|La Raíz|2013|rockes,es10|2
+3263448791|La hoguera de los continentes|La Raíz|2016|rockes,es10|2
+3263448691|Entre poetas y presos|La Raíz|2016|rockes,es10|2
+3263448701|Rueda la corona|La Raíz|2016|rockes,es10|2
+3263448731|Nos volveremos a ver|La Raíz|2016|rockes,es10|2
+3263449071|El Tren Huracán|La Raíz|2012|rockes,es10|2
+3263465821|El Lado De Los Rebeldes|La Raíz|2011|rockes,es10|0
+3263473351|Suya mi guerra|La Raíz|2013|rockes,es10|0
+3263473341|Borracha y callejera|La Raíz|2013|rockes,es10|0
+3263473371|Solo quiero de ti|La Raíz|2013|rockes,es10|0
+3263465851|Noches en Babylon|La Raíz|2011|rockes,es10|0
+3263473281|Nuestra Nación|La Raíz|2013|rockes,es10|0
+3263473271|Jilgueros|La Raíz|2013|rockes,es10|0
+3263448741|Muérdeles|La Raíz|2016|rockes,es10|0
+3234556431|Una Lluna a L'Aigua|Txarango|2017|catala|1
+3234556521|Que Tot Et Vagi Bé|Txarango|2017|catala|1
+3234556451|Som Foc|Txarango y The Cat Empire|2017|catala|2
+3250734221|Compta amb Mi|Txarango|2014|catala|2
+3261179351|Aguacero|Txarango|2020|catala|0
+3250734251|Som un Riu|Txarango|2014|catala|2
+3250714231|La Dansa del Vestit|Txarango|2012|catala|2
+3250714191|Per Art de Màgia|Txarango|2012|catala|0
+1712822|Preso 2023|Kaotiko|2006|rockes,es00|2
+1972411|Siempre Igual|Kaotiko|2006|rockes,es00|0
+1229588|Oh Caroline!!|Kaotiko|2008|rockes,es00|0
+1712773|Rico Deprimido|Kaotiko|2006|rockes,es00|2
+1972361|Otra Noche|Kaotiko|2006|rockes,es00|2
+1712815|Paranoia|Kaotiko|2006|rockes,es00|2
+3137418991|Un mal sueño|Kaotiko|2024|rockes,es20|2
+1712790|La Culpa De Todo Lo Tienes Tu|Kaotiko|2006|rockes,es00|0
+3881377|El carro de la vida|Sinkope|2007|rockes,es00|2
+2349895115|En Tarros de Miel|Sinkope|2003|rockes,es00|2
+2349830715|Humo de Contrabando|Sinkope|2004|rockes,es00|0
+2349830725|Al Socuello de Tus Pechos de Seda|Sinkope|2004|rockes,es00|0
+3881376|Encanutao|Sinkope|2007|rockes,es00|0
+2349830745|A Merced de las Olas|Sinkope|2004|rockes,es00|2
+3881380|Romance de la luna gitana y el sol poeta|Sinkope|2007|rockes,es00|2
+3881382|Le voy a cobrar a tus labios tus miradas|Sinkope|2007|rockes,es00|0
+3269669|Dame aire|Skizoo|2006|rockes,es00|2
+141254767|No Todo Esta Perdido|Skizoo y Bunbury|2013|rockes,es10|2
+3914188331|Renuncia al Sol|Skizoo|2005|rockes,es00|2
+3914188341|Arriésgate|Skizoo|2005|rockes,es00|2
+3269671|Algún día|Skizoo|2006|rockes,es00|2
+2693490142|Insensible|Savia|2005|rockes,es00|2
+1166480|Derrotado|Savia|2006|rockes,es00|2
+86788733|Hijo de la Luna|Stravaganzza|2006|rockes,es00|2
+86788241|Deja de Llorar|Stravaganzza|2007|rockes,es00|2
+86793949|Miedo|Stravaganzza|2005|rockes,es00|0
+86788245|Máscara de Seducción|Stravaganzza|2007|rockes,es00|0
+86793955|Arrepentimiento|Stravaganzza|2005|rockes,es00|0
+86793967|Odio|Stravaganzza|2005|rockes,es00|0
+484463172|Un Millón de Sueños|Stravaganzza|2018|rockes,es10|0
+409714222|Lucero|Avalanch|2004|rockes,es00|2
+56663741|Torquemada|Avalanch|1999|rockes,es90|2
+56429751|Antojo de un Dios|Avalanch|2001|rockes,es00|2
+56429711|Levántate y Anda|Avalanch|2001|rockes,es00|2
+3225796671|Alborada|Avalanch|2010|rockes,es10|0
+56429691|Xana|Avalanch|2001|rockes,es00|2
+56429741|Delirios de Grandeza|Avalanch|2001|rockes,es00|2
+56429661|Hacia la Luz|Avalanch|2001|rockes,es00|0
+56663831|Aqui Estaré|Avalanch|1999|rockes,es90|0
+56663771|Vientos del Sur|Avalanch|1999|rockes,es90|0
+56429681|El Ángel Caído|Avalanch|2001|rockes,es00|0
+3260813541|Ángel de la Muerte|Avalanch|2007|rockes,es00|0
+4408200301|Alianza|Avalanch|2026|rockes,es20|0
+56663791|Cid|Avalanch|1999|rockes,es90|0
+56429731|Corazón Negro|Avalanch|2001|rockes,es00|0
+56429671|Tierra de Nadie|Avalanch|2001|rockes,es00|0
+2477126071|Por Ti|Segismundo Toxicómano, La Polla Records y Evaristo Páramos|2002|rockes,es00|2
+1942710617|Último Asalto|Segismundo Toxicómano|2009|rockes,es00|2
+1942710577|Hoy Como Ayer|Segismundo Toxicómano|2009|rockes,es00|2
+1942810557|Las Drogas|Segismundo Toxicómano|2001|rockes,es00|2
+2477126091|Mi Vida|Segismundo Toxicómano|2002|rockes,es00|2
+1790443347|Loco|Segismundo Toxicómano|2019|rockes,es10|2
+86989235|Motxalo!|Soziedad Alkohólika|1996|rockes,es90|2
+87086931|Cuando Nada, Vale Nada|Soziedad Alkohólika|2009|rockes,es00|2
+87041345|Explota Zerdo!|Soziedad Alkohólika|1997|rockes,es90|0
+4230941832|Piedra Contra Tijera|Soziedad Alkohólika|2003|rockes,es00|2
+106066176|Desde Que Ya No Eres Mía|Los Zigarros|2013|rockes,es10|0
+106066172|Hablar, Hablar, Hablar...|Los Zigarros|2013|rockes,es10|2
+122437188|Resaca|Los Zigarros|2016|rockes,es10|2
+1689562007|No Hemos Aprendido Nada|Viva Suecia|2022|rockes,indiees,es20|2
+3233079941|Dolor y Gloria|Viva Suecia|2025|rockes,indiees,es20|2
+3250122891|Fóllame|Viva Suecia|2019|rockes,indiees,es10|0
+1824407757|El Rey Desnudo|Viva Suecia|2022|rockes,indiees,es20|0
+1933501387|El Bien|Viva Suecia|2022|rockes,indiees,es20|2
+1882833027|Lo Siento|Viva Suecia y Dani Fernández|2022|rockes,indiees,es20|2
+1939440227|Hablar De Nada|Viva Suecia|2022|rockes,indiees,es20|2
+3226116301|A Dónde Ir|Viva Suecia|2016|rockes,indiees,es10|0
+1939440217|Justo Cuando El Mundo Apriete|Viva Suecia y Leiva|2022|rockes,indiees,es20|0
+1939440257|El Mal|Viva Suecia|2022|rockes,indiees,es20|0
+4426346631|Algo Que Sirva Como Luz|Viva Suecia|2026|rockes,indiees,es20|0
+3584422061|Mala Prensa|Viva Suecia|2025|rockes,indiees,es20|0
+2747714781|La Orilla|Viva Suecia|2024|rockes,indiees,es20|0
+3584422071|Sangre|Viva Suecia y Siloé|2025|rockes,indiees,es20|0
+3250122871|El Milagro|Viva Suecia|2019|rockes,indiees,es10|0
+3584422161|Deja Encendida Una Luz|Viva Suecia|2025|rockes,indiees,es20|0
+1058846|Azul|Tahures Zurdos|1996|rockes,es90|2
+2450732|La Noche Es (Because The Night)|Tahures Zurdos|2000|rockes,es00|2
+71186592|Fiesta|Tahures Zurdos|1995|rockes,es90|2
+5317211|Tocaré|Tahures Zurdos|1991|rockes,es90|2
+117847558|Go-Go Girl|Los Flechazos|1992|rockes,es90|2
+3239923361|En Tu Calle|Los Flechazos|1996|rockes,es90|2
+117847542|Viviendo en la era pop|Los Flechazos|1988|rockes|2
+117847554|Lo conseguí|Los Flechazos|1991|rockes,es90|2
+117847548|La chica de Mel|Los Flechazos|1989|rockes|2
+117847556|Luces rojas|Los Flechazos|1991|rockes,es90|2
+117847560|A toda velocidad|Los Flechazos|1992|rockes,es90|2
+117847546|La reina del muelle|Los Flechazos|1989|rockes|0
+117847550|Quiero regresar|Los Flechazos|1989|rockes|0
+117847540|Callejear|Los Flechazos|1988|rockes|0
+117847538|Un bidón de gasolina|Los Flechazos|1987|rockes|0
+3761710922|Madrid Nos Pertenece|Biznaga|2021|rockes,es20|2
+3079807801|Maldita Mi Estampa|Biznaga|2014|rockes,es10|0
+3079807791|Cul de Sac|Biznaga|2014|rockes,es10|0
+3079807821|Ciudad de la Imagen|Biznaga|2014|rockes,es10|0
+3079807811|Caja Negra|Biznaga|2014|rockes,es10|0
+3761729292|Todas Las Pandemias De Mañana|Biznaga|2021|rockes,es20|2
+3761729232|Domingo Especialmente Triste|Biznaga y Triángulo de Amor Bizarro|2021|rockes,es20|2
+3761729312|Una Historia De Fantasmas|Biznaga|2021|rockes,es20|0
+3079807831|Los Duelistas|Biznaga|2014|rockes,es10|0
+3761729272|Contra Mi Generación|Biznaga|2021|rockes,es20|0
+3260823481|Una Ciudad Cualquiera|Biznaga|2016|rockes,es10|0
+3671056442|El Entusiasmo|Biznaga|2024|rockes,es20|0
+3079807781|Las Brigadas Enfadadas|Biznaga|2014|rockes,es10|0
+3248247701|Train|Undrop|1998|rockes,es90|2
+409973862|Deséame Suerte|Vetusta Morla|2010|indiees,es10|1
+409973882|Palmeras en La Mancha|Vetusta Morla|2010|indiees,es10|1
+409973922|Te lo Digo a Ti|Vetusta Morla|2010|indiees,es10|1
+409973872|El Discurso del Rey|Vetusta Morla|2010|indiees,es10|1
+409973952|Mismo Sitio, Distinto Lugar|Vetusta Morla|2010|indiees,es10|1
+409973932|Punto Sin Retorno|Vetusta Morla|2010|indiees,es10|1
+409973942|La Vieja Escuela|Vetusta Morla|2010|indiees,es10|2
+409973912|Guerra Civil|Vetusta Morla|2010|indiees,es10|2
+409973902|23 de Junio|Vetusta Morla|2010|indiees,es10|2
+409973892|Consejo de Sabios|Vetusta Morla|2010|indiees,es10|2
+345809011|Los Días Raros|Vetusta Morla|2010|indiees,es10|2
+345806681|Copenhague|Vetusta Morla|2008|indiees,es00|2
+345806671|Un Día en el Mundo|Vetusta Morla|2008|indiees,es00|2
+345806651|Autocrítica|Vetusta Morla|2008|indiees,es00|2
+345806691|Valiente|Vetusta Morla|2008|indiees,es00|2
+4376634771|Mi colección de duelos|Vetusta Morla|2010|indiees,es10|2
+4273410912|Si vuelves|Vetusta Morla|2010|indiees,es10|2
+350881911|Golpe Maestro|Vetusta Morla|2010|indiees,es10|2
+345806641|La Deriva|Vetusta Morla|2010|indiees,es10|0
+345809071|Maldita Dulzura|Vetusta Morla|2010|indiees,es10|0
+345807121|Los Buenos|Vetusta Morla|2010|indiees,es10|0
+345806751|Saharabbey Road|Vetusta Morla|2008|indiees,es00|0
+345806701|La Marea|Vetusta Morla|2008|indiees,es00|0
+2797623262|Figurantes|Vetusta Morla|2010|indiees,es10|0
+350881951|¡Alto!|Vetusta Morla|2010|indiees,es10|0
+2687761602|Puentes|Vetusta Morla|2010|indiees,es10|0
+350881971|Pirómanos|Vetusta Morla|2010|indiees,es10|0
+345806761|Al Respirar|Vetusta Morla|2008|indiees,es00|0
+345809021|Lo Que Te Hace Grande|Vetusta Morla|2010|indiees,es10|0
+2797623282|Parece Mentira|Vetusta Morla|2010|indiees,es10|0
+2797623292|1, 2, 3, Big Bang|Vetusta Morla|2010|indiees,es10|0
+1479515272|Puñalada Trapera|Vetusta Morla|2010|indiees,es10|0
+345806971|Puntos Suspensivos|Vetusta Morla|2010|indiees,es10|0
+350882001|Tour de Francia|Vetusta Morla|2010|indiees,es10|0
+350881931|Fuego|Vetusta Morla|2010|indiees,es10|0
+350881991|Cuarteles de Invierno|Vetusta Morla|2010|indiees,es10|0
+29786291|Belice|Love Of Lesbian|2012|indiees,es10|1
+2444547835|Lucha De Gigantes|Love Of Lesbian y Zahara|2010|indiees,es10|1
+29786361|El hambre invisible|Love Of Lesbian|2012|indiees,es10|1
+4385569201|Viento de Cara|Love Of Lesbian|2026|indiees,es20|1
+1297968312|Sesenta memorias perdidas|Love Of Lesbian|2020|indiees,es20|1
+1287587602|Los irrompibles|Love Of Lesbian|2020|indiees,es20|1
+119540932|Cuando no me ves|Love Of Lesbian|2015|indiees,es10|2
+119540952|El poeta Halley|Love Of Lesbian|2015|indiees,es10|2
+3013974481|Una conversación pendiente|Love Of Lesbian|2024|indiees,es20|2
+119540948|El yin y el yen|Love Of Lesbian|2015|indiees,es10|0
+3081120|Club de fans de John Boy|Love Of Lesbian|2009|indiees,es00|2
+4278417562|Ojalá|Love Of Lesbian y Judit Neddermann|2026|indiees,es20|2
+119540946|Contraespionaje|Love Of Lesbian|2015|indiees,es10|2
+585624262|El astronauta que vio a Elvis|Love Of Lesbian|2018|indiees,es10|2
+3013974401|Canción de emergencias|Love Of Lesbian|2024|indiees,es20|2
+116368606|Bajo el volcán|Love Of Lesbian|2015|indiees,es10|2
+1297968332|Cosmos (Antisistema Solar)|Love Of Lesbian|2020|indiees,es20|2
+67781657|Fantastic Shine|Love Of Lesbian|2013|indiees,es10|2
+29786421|Los toros en la Wii|Love Of Lesbian|2012|indiees,es10|0
+119540928|Planeador|Love Of Lesbian|2015|indiees,es10|0
+119540934|Los males pasajeros|Love Of Lesbian|2015|indiees,es10|0
+3081119|Allí donde solíamos gritar|Love Of Lesbian|2009|indiees,es00|0
+2842272732|La hermandad|Love Of Lesbian|2024|indiees,es20|0
+1297968302|Crisálida|Love Of Lesbian|2020|indiees,es20|0
+2968518861|Los Colores de una Sombra|Love Of Lesbian|2007|indiees,es00|0
+2968525051|Limusinas|Love Of Lesbian|2005|indiees,es00|0
+4278417542|Dulce nana dulce|Love Of Lesbian|2026|indiees,es20|0
+3013974451|Contradicción|Love Of Lesbian y Rigoberta Bandini|2024|indiees,es20|0
+2968518831|Universos Infinitos|Love Of Lesbian|2007|indiees,es00|0
+1246391602|El sur|Love Of Lesbian y Bunbury|2020|indiees,es20|0
+2968525011|Música de Ascensores|Love Of Lesbian|2005|indiees,es00|0
+3081121|Las malas lenguas|Love Of Lesbian|2009|indiees,es00|0
+2968518871|Un Día en el Parque|Love Of Lesbian|2007|indiees,es00|0
+1297968392|El mundo|Love Of Lesbian|2020|indiees,es20|0
+3013974471|Tesis|Love Of Lesbian y Zahara|2024|indiees,es20|0
+3081127|1999|Love Of Lesbian|2009|indiees,es00|0
+3247180241|Copacabana|IZAL|2015|indiees,es10|1
+3246985841|La Mujer de Verde|IZAL|2012|indiees,es10|1
+3247180281|Pequeña Gran Revolución|IZAL|2015|indiees,es10|1
+3246993151|Despedida|IZAL|2013|indiees,es10|1
+3251759651|La Buena Sombra|IZAL|2020|indiees,es20|1
+3260725271|El Temblor|IZAL|2018|indiees,es10|1
+3257399761|Meiuqèr|IZAL|2021|indiees,es20|0
+3247180341|Arte Moderno|IZAL|2015|indiees,es10|2
+3246985831|Qué Bien|IZAL|2012|indiees,es10|2
+3260725201|El Pozo|IZAL|2018|indiees,es10|2
+3247180261|Los Seres Que Me Llenan|IZAL|2015|indiees,es10|2
+3247180251|El Baile|IZAL|2015|indiees,es10|2
+3258079261|Hogar|IZAL|2021|indiees,es20|0
+3260725231|Pausa|IZAL|2018|indiees,es10|2
+3260725261|La Increíble Historia del Hombre Que Podía Volar Pero No Sabía Cómo|IZAL|2018|indiees,es10|2
+3246993181|Pánico Práctico|IZAL|2013|indiees,es10|2
+3260725291|Variables|IZAL|2018|indiees,es10|0
+3246978641|Eco|IZAL|2010|indiees,es10|2
+3246985791|Magia y Efectos Especiales|IZAL|2012|indiees,es10|0
+3260725221|Bill Murray|IZAL|2018|indiees,es10|0
+3247180311|La Piedra Invisible|IZAL|2015|indiees,es10|0
+3246978601|Desorden|IZAL|2010|indiees,es10|0
+3247180331|Hacia el Norte|IZAL|2015|indiees,es10|0
+3260725191|Autoterapia|IZAL|2018|indiees,es10|0
+3246993271|Epílogo III: Resurrección y Venganza|IZAL|2013|indiees,es10|0
+3258079191|Fotografías|IZAL|2021|indiees,es20|0
+5277652|LN Granada|Supersubmarina|2009|indiees,es00|1
+2986232|Supersubmarina|Supersubmarina|2008|indiees,es00|1
+84572715|Algo Que Sirva Como Luz|Supersubmarina|2014|indiees,es10|1
+84572713|Viento de Cara|Supersubmarina|2014|indiees,es10|1
+84572719|Arena y Sal|Supersubmarina|2014|indiees,es10|1
+79319173|Hasta Que Sangren|Supersubmarina|2014|indiees,es10|1
+2986233|Ana|Supersubmarina|2009|indiees,es00|0
+28582011|Cometas|Supersubmarina|2012|indiees,es10|0
+5336545|Chas! Y Aparezco A Tu Lado|Supersubmarina|2009|indiees,es00|2
+2671425|Elastica Galactica|Supersubmarina|2008|indiees,es00|0
+28582001|Tecnicolor|Supersubmarina|2012|indiees,es10|2
+28581951|En Mis Venas|Supersubmarina|2012|indiees,es10|2
+5336541|Niebla|Supersubmarina|2009|indiees,es00|2
+28581931|Santacruz|Supersubmarina|2012|indiees,es10|2
+28581921|Cancion De Guerra|Supersubmarina|2012|indiees,es10|2
+28581991|De las Dudas Infinitas|Supersubmarina|2012|indiees,es10|2
+93178880|Para Dormir Cuando No Estes|Supersubmarina|2014|indiees,es10|2
+2170496|Reunion En La Cumbre|Los Planetas|2007|indiees,es00|1
+3272149861|Qué puedo hacer|Los Planetas y Depresión Sonora|1994|indiees,es90|1
+2453652|Un Buen Dia|Los Planetas|2000|indiees,es00|1
+13230992|Segundo Premio|Los Planetas|1998|indiees,es90|1
+142772728|Islamabad|Los Planetas|2017|indiees,es10|1
+13230993|Desaparecer|Los Planetas|1998|indiees,es90|1
+1063040|David y Claudia|Los Planetas|1996|indiees,es90|0
 2280133|El Espiritu De La Navidad|Los Planetas|2002|navidad|2
-13231001|La Copa De Europa|Los Planetas|1998|indiees|0
-13230998|Cumpleaños Total|Los Planetas|1998|indiees|2
-13230995|Un Mundo De Gente Incompleta|Los Planetas|1998|indiees|0
-13231021|La Playa|Los Planetas|1998|indiees|2
-13231000|Linea 1|Los Planetas|1998|indiees|0
-13230994|Parte De Lo Que Me Debes|Los Planetas|1998|indiees|0
-3272149991|Estos últimos días|Los Planetas y El Mató A Un Policía Motorizado|2025|indiees|2
-13230999|Toxicosmos|Los Planetas|1998|indiees|0
-4388850931|Dile a tus padres|Los Planetas|2026|indiees|2
-1022322|Nuevas Sensaciones|Los Planetas|1994|indiees|0
-2280131|Pesadilla En El Parque De Atracciones|Los Planetas|2002|indiees|0
-2453647|Vas a Verme por la Tele|Los Planetas|2000|indiees|0
-2453648|Flotando Sobre Loscos II|Los Planetas|2000|indiees|0
-5428672|No Se Como Te atreves|Los Planetas|2010|indiees|0
-2453646|Anuncio para Coches|Los Planetas|2000|indiees|0
-1022333|De Viaje|Los Planetas|1994|indiees|0
-2170504|Alegrias Del Incendio|Los Planetas|2007|indiees|0
-67350758|Ciencia Ficcion|Los Planetas|1998|indiees|0
-4426346641|LN Granada|Lori Meyers|2026|indiees|2
-1432115982|Hacerte Volar|Lori Meyers|2021|indiees|2
-7905648|Tokio Ya No Nos Quiere|Lori Meyers|2006|indiees|0
-980927|Alta Fidelidad|Lori Meyers|2008|indiees|2
-4051330491|MALAFOLLÁ|Lori Meyers|2026|indiees|2
-65105305|El Tiempo Pasará|Lori Meyers|2012|indiees|2
-65105308|Emborracharme|Lori Meyers|2012|indiees|2
-65105310|Una Señal|Lori Meyers|2012|indiees|0
-142340735|Siempre Brilla El Sol|Lori Meyers|2016|indiees|0
-1562574722|Primaveras|Lori Meyers|2021|indiees|0
-980935|Luces De Neón|Lori Meyers|2008|indiees|0
-4337185292|TUS AMIGOS|Lori Meyers|2026|indiees|0
-4337185382|VIEJO AMANECER|Lori Meyers|2026|indiees|0
-1520007932|No Hay Excusa|Lori Meyers|2021|indiees|0
-4337185352|HASTA QUE LLEGASTE|Lori Meyers|2026|indiees|0
-4337185282|DICTADURA|Lori Meyers|2026|indiees|0
-133095188|Carreteras Infinitas|Sidonie|2016|indiees|2
-4426346711|Tecnicolor|Sidonie|2026|indiees|2
-1079180972|Mi Vida Es la Música|Sidonie|2020|indiees|2
-2167429|Fascinado|Sidonie|2005|indiees|2
-3960499|El Incendio|Sidonie|2009|indiees|2
-72298431|En Mi Garganta|Sidonie|2009|indiees|0
-133095182|El Peor Grupo del Mundo|Sidonie|2016|indiees|2
-912295982|Me Llamo Abba|Sidonie|2020|indiees|0
-580595572|Fascinados|Sidonie, Joan Manuel Serrat y Leiva|2018|indiees|0
-75955485|Sierra y Canada (Historia de Amor Asincronico)|Sidonie|2014|indiees|0
-133095186|Siglo XX|Sidonie|2016|indiees|0
-2170916|Nuestro Baile del Viernes|Sidonie|2007|indiees|0
-75955487|Gainsbourg|Sidonie|2014|indiees|0
-2170915|Los Olvidados|Sidonie|2007|indiees|0
-580595862|Un Dia Mas en la Vida|Sidonie|2009|indiees|0
-2416543645|No salgo más|Sidonie|2023|indiees|0
-3245880231|Rodamos|Second|2008|indiees|2
-3245173271|Nivel Inexperto|Second|2015|indiees|2
-3245880211|Rincón Exquisito|Second|2008|indiees|2
-14669409|Sin aliento|Second|2011|indiees|2
-3245880241|Conocerte|Second y Fernando Rubio|2008|indiees|0
-3245173241|Nueva Sensación|Second|2015|indiees|2
-4087671|La Tormenta De Arena|Dorian|2009|indiees|2
-4087667|Verte Amanecer|Dorian|2009|indiees|0
-3247134521|Cualquier Otra Parte|Dorian|2015|indiees|2
-3245258251|Hasta Que Caiga el Sol|Dorian|2017|indiees|0
-3245258181|Duele|Dorian y León Larregui|2018|indiees|0
-3748371|A Cualquier Otra Parte|Dorian|2006|indiees|2
-3247134511|Arrecife|Dorian|2015|indiees|0
-3245258191|Justicia Universal|Dorian|2018|indiees|0
-3240131311|El Momento|La Casa Azul|2018|indiees|2
-3239831031|Podría Ser Peor|La Casa Azul|2016|indiees|2
-4406054411|Lo Profundo|La Casa Azul|2026|indiees|2
-3239841981|El Momento Más Feliz|La Casa Azul|2007|indiees|0
-3239842481|Todas Tus Amigas|La Casa Azul|2011|indiees|2
-4406054351|Bajo El Hielo De Titán|La Casa Azul|2026|indiees|2
-3239841961|La Revolución Sexual|La Casa Azul|2007|indiees|2
-4406054391|¿Cuándo Me Empezaste A Odiar?|La Casa Azul|2026|indiees|0
-4294481202|En Mi Cabeza|La Casa Azul y dani dicostas|2026|indiees|0
-4406054381|Terraformar|La Casa Azul|2026|indiees|0
-3240243611|Yo También|La Casa Azul|2009|indiees|0
-4406054371|Prometo No Olvidar|La Casa Azul|2023|indiees|0
-4406054401|Entra En Mi Vida|La Casa Azul|2021|indiees|0
-3239831051|A T A R A X I A|La Casa Azul|2018|indiees|0
-3239831081|Nunca Nadie Pudo Volar|La Casa Azul|2018|indiees|0
-3239831041|El Final Del Amor Eterno|La Casa Azul|2019|indiees|0
-13554862|Ni tú ni nadie|Fangoria|2010|indiees,dance|2
-3892579541|El síndrome de París|Fangoria|2026|indiees,dance|2
-3892579561|Todo existe a la vez|Fangoria|2026|indiees,dance|2
-631679642|Dame estrellas o limones|Fangoria|2018|indiees,dance|2
-3847464171|Me voy|Fangoria|2026|indiees,dance|2
-631679632|Historias de amor|Fangoria|2018|indiees,dance|0
-2913678|La pequeña edad de hielo|Fangoria|2008|indiees,dance|0
-3892579581|El punto de partida|Fangoria|2026|indiees,dance|0
-13554863|A quién le importa|Fangoria|2010|indiees,dance|0
-3892579551|Bailo|Fangoria|2026|indiees,dance|0
-631679722|Gritando amor|Fangoria|2018|indiees,dance|0
-631679712|Solo para ti|Fangoria|2018|indiees,dance|0
-3225957541|Eternamente Inocente|Fangoria|2001|indiees,dance|0
-3225957591|Hombres|Fangoria|2001|indiees,dance|0
-1650202422|La pregunta del millón|Fangoria|2021|indiees,dance|0
-139406613|Espectacular|Fangoria|2016|indiees,dance|0
-2720869902|Big Bang|Carlos Sadness|2024|indiees|2
-18225194|Siempre Esperandote|Carlos Sadness y Iván Ferreiro|2012|indiees|2
-18225192|Se fue|Carlos Sadness y bebe|2012|indiees|0
-18225184|El Dia Que Hizo Mas Viento Que Nunca|Carlos Sadness|2012|indiees|0
-94609816|Que Electricidad|Carlos Sadness|2014|indiees|2
-94609836|El Dia Que Volviste a la Tierra|Carlos Sadness|2014|indiees|2
-18225187|Fue Tan Importante|Carlos Sadness|2012|indiees|0
-457844232|Hale Bopp|Carlos Sadness|2017|indiees|0
-457844262|Te Quiero un Poco|Carlos Sadness|2017|indiees|0
-457844222|Física Moderna|Carlos Sadness|2017|indiees|0
-981382292|Todo Estaba Bien|Carlos Sadness y Manuel Medrano|2020|indiees|0
-806988012|Aloha|Carlos Sadness y Bomba Estéreo|2019|indiees|0
-18225188|Au Revoir|Carlos Sadness y Zahara|2012|indiees|0
-18225183|Hoy Es el Dia|Carlos Sadness|2012|indiees|0
-923317542|Soñé Contigo|Carlos Sadness y Marco Mares|2020|indiees|0
-139870843|Amor Papaya|Carlos Sadness|2016|indiees|0
-347523941|¡Oh! Sana|Miss Caffeina y Iván Ferreiro|2017|indiees|2
-1359619872|Me Voy|Miss Caffeina|2021|indiees|2
-1242437792|Punto muerto|Miss Caffeina y Ana Torroja|2021|indiees|2
-510558112|Capitán|Miss Caffeina|2010|indiees|2
-119106076|Mira cómo vuelo|Miss Caffeina|2015|indiees|2
-2555861382|Bla Bla Bla|Miss Caffeina|2023|indiees|2
-65087794|Venimos|Miss Caffeina|2012|indiees|2
-639532802|Fiesta nacional|Miss Caffeina|2018|indiees|0
-2180334787|Para toda la vida|Miss Caffeina|2023|indiees|0
-3547919161|Hoy va a ser el día|Miss Caffeina|2025|indiees|0
-3422818441|Argumento de mierda|Miss Caffeina|2025|indiees|0
-818588632|Dancetería|Miss Caffeina y Varry Brava|2019|indiees|0
-3313810781|Debería estar brillando|Miss Caffeina|2025|indiees|0
-617716932|Reina|Miss Caffeina|2018|indiees|0
-118278442|Ácido|Miss Caffeina|2015|indiees|0
-117847648|Detroit|Miss Caffeina|2015|indiees|0
-3223954881|Magnolia|Rufus T. Firefly|2016|indiees|2
-3245326501|Un Breve e Insignificante Momento en la Breve e Insignificante Historia de la Humanidad|Rufus T. Firefly|2018|indiees|0
-3232029481|Torre de marfil|Rufus T. Firefly|2021|indiees|2
-3231890571|Polvo de diamantes|Rufus T. Firefly|2021|indiees|2
-137308682|Río Wolf|Rufus T. Firefly|2016|indiees|2
-717653872|Ser Brigada|Leon Benavente|2013|indiees|2
-121440418|La ribera|Leon Benavente|2016|indiees|2
-717653862|Revolución|Leon Benavente|2013|indiees|0
-1597287262|Viejos rockeros viejos|Leon Benavente|2021|indiees|0
-3264949721|ÚSAME/TIRAME|Leon Benavente|2024|indiees|2
-3264949731|NADA|Leon Benavente|2024|indiees|2
-3264949741|EN EL FESTÍN|Leon Benavente|2024|indiees|2
-678990042|Como la piedra que flota|Leon Benavente|2019|indiees|0
-717653802|Estado Provisional|Leon Benavente|2013|indiees|0
-700683572|Amo|Leon Benavente y Eva Amaral|2019|indiees|0
-121271738|Gloria|Leon Benavente|2016|indiees|0
-121440416|Tipo D|Leon Benavente|2016|indiees|0
-717653782|Ánimo, Valiente|Leon Benavente|2013|indiees|0
-751138252|Ayer salí|Leon Benavente|2019|indiees|0
-2454899815|Elevarte Caer|Xoel López y Repion|2023|indiees|2
-1118223232|La Espina de la Flor en Tu Costado|Xoel López|2020|indiees|2
-880495602|Patagonia|Xoel López|2015|indiees|2
-880495702|Ningún Nombre, Ningún Lugar|Xoel López|2015|indiees|2
-1974836837|Lodo|Xoel López|2017|indiees|2
-877722092|Me Cuesta Tanto Olvidarte|Xoel López y El Combo Viramundo|2019|indiees|2
-3707807472|Cupido (muerte al amor romántico)|Xoel López|2025|indiees|2
-877722132|Hombre de Ninguna Parte|Xoel López|2012|indiees|0
-4299179812|Quemas|Xoel López|2026|indiees|0
-4229965|Con Las Ganas|Zahara|2009|indiees|2
-4034156141|SOY REBELDE|Zahara|2026|indiees|2
-3265332391|Yo solo quería escribir una canción de amor|Zahara|2024|indiees|0
-4426346681|De las Dudas Infinitas|Zahara|2026|indiees|2
-3343632671|<3CDMX|Zahara y Ximena Sariñana|2025|indiees|0
-4034156131|MARIMACHO|Zahara|2026|indiees|2
-121424236|Bengirongo|Zahara y Robbie Malinga|2015|indiees|2
-3974204451|La Luz Que Vendrá|Zahara|2026|indiees|0
-4229966|Tu Me llevas|Zahara|2009|indiees|0
-3234659941|MERICHANE|Zahara|2020|indiees|0
-3254620831|berlin U5 (REPUTA)|Zahara y Alizzz|2022|indiees|0
-121424232|Imali|Zahara|2015|indiees|0
-1438934202|Nqaba Yam|Zahara|2021|indiees|0
-413718412|Mgodi|Zahara|2017|indiees|0
-121424230|Bomibam|Zahara|2015|indiees|0
-3251702641|Al Alba (Canciones Confinadas 3)|Zahara|2020|indiees|0
-2968518601|Indestructibles|La Habitación Roja|2012|indiees|2
-2968512511|Ayer|La Habitación Roja|2012|indiees|2
-3220360511|Errante (Canción Mutante)|Niños Mutantes|2010|indiees|2
-3240290671|Es Lo Que Hay|Niños Mutantes|2014|indiees|0
-3246997061|No Puedo Más Contigo|Niños Mutantes|2013|indiees|2
-3226591561|Buena Suerte|Niños Mutantes|2022|indiees|0
-3245261381|A Galopar|Niños Mutantes|2018|indiees|2
-4426346651|En Mis Venas|Ivan Ferreiro|2026|indiees|2
-3068522371|Cuento de hadas en Madrid|Ivan Ferreiro y Guadi Galego|2024|indiees|2
-131744954|El pensamiento circular|Ivan Ferreiro|2016|indiees|2
-70508724|El dormilón|Ivan Ferreiro|2013|indiees|2
-3832596811|Te echaré de menos|Ivan Ferreiro y Sole Giménez|2026|indiees|0
-70508729|Cómo conocí a vuestra madre|Ivan Ferreiro|2013|indiees|0
-2054052007|En el alambre|Ivan Ferreiro|2022|indiees|0
-14645355|Turnedo|Ivan Ferreiro|2005|indiees|0
-70508721|Pájaro azul|Ivan Ferreiro|2013|indiees|0
-14645354|El viaje de Chihiro|Ivan Ferreiro|2005|indiees|0
-3557983231|Hoy por ayer|Ivan Ferreiro|2025|indiees|0
-3923034|Días azules|Ivan Ferreiro|2006|indiees|0
-801420|El equilibrio es imposible|Los Piratas|2000|indiees|2
-3882946|Inerte|Los Piratas|2003|indiees|0
-797717|Mi coco|Los Piratas|1997|indiees|2
-801425|Años 80|Los Piratas|2000|indiees|2
-797738|My Way|Los Piratas|1998|indiees|0
-3901520|"M"|Los Piratas|1997|indiees|2
-3880111|Oh, nena|Los Piratas|1993|indiees|2
-3251763361|Lo Que Comen las Brujas|Nacho Vegas|2011|indiees|2
-3251763381|El Mercado de Sonora|Nacho Vegas|2011|indiees|0
-3245379831|La última atrocidad|Nacho Vegas y Cristina Martinez|2018|indiees|2
-1725691|El Camino|Nacho Vegas|2001|indiees|0
-3406047|Por la paz y la canción|Nacho Vegas|2006|indiees|2
-3251763321|Reloj Sin Manecillas|Nacho Vegas|2011|indiees|0
-3251763291|Cuando Te Canses de Mí|Nacho Vegas|2011|indiees|2
-3406056|La fin|Nacho Vegas|2006|indiees|0
-3680495642|Piedras semipreciosas|Nacho Vegas|2025|indiees|0
-3406054|Bravo|Nacho Vegas|2006|indiees|0
-3680495602|Alivio|Nacho Vegas|2025|indiees|0
-2020076|Nuevos Planes, Idénticas Estrategias|Nacho Vegas|2004|indiees|0
-3680495662|Tiempos de lobos|Nacho Vegas|2025|indiees|0
-2638104|Crujidos|Nacho Vegas|2008|indiees|0
-3680495652|Llueven moscas|Nacho Vegas|2025|indiees|0
-3406043|Va a empezar a llover|Nacho Vegas|2006|indiees|0
-974672202|Adoration|Mantaray|1994|indiees|2
-1374851322|I Don't Make Promises|Mantaray|2020|indiees|2
-3248239551|Chup Chup|Australian Blonde|1993|indiees|2
-3248239601|I Want You|Australian Blonde|1993|indiees|2
-836695762|Preparada|El Columpio Asesino|2019|indiees|0
-836695772|Sirenas de mediodía|El Columpio Asesino|2019|indiees|0
-836695752|Huir|El Columpio Asesino|2019|indiees|0
-2968502671|Toro|El Columpio Asesino|2011|indiees|2
-2968594581|Babel|El Columpio Asesino|2014|indiees|0
-2968578461|Ballenas Muertas en San Sebastián|El Columpio Asesino y David Kano|2015|indiees|0
-2169236697|Perlas|El Columpio Asesino y Pucho (Vetusta Morla)|2023|indiees|0
-2997062441|De la Monarquía a la Criptocracia|Triángulo de Amor Bizarro|2010|indiees|2
-3441911161|Asmr para Ti|Triángulo de Amor Bizarro y Repion|2025|indiees|0
-3542121601|Baila Sumeria|Triángulo de Amor Bizarro y Karavana|2025|indiees|2
-3508445781|El Fantasma de la Transición|Triángulo de Amor Bizarro y Aiko el grupo|2025|indiees|2
-2968695981|Vigilantes del Espejo|Triángulo de Amor Bizarro|2020|indiees|0
-2968591251|A Cantiga de Juan C|Triángulo de Amor Bizarro|2016|indiees|2
-11746716|La primavera|Delafé y las flores azules|2009|indiees|2
-6590743|Espíritu santo|Delafé y las flores azules|2009|indiees|2
-77654518|El indio|Delafé y las flores azules|2014|indiees|2
-997405512|Girls Just Want to Have Fun|Russian Red|2007|indiees|2
-16433682|Fuerteventura|Russian Red|2011|indiees|2
-10214505|I Hate You But I Love You|Russian Red|2011|indiees|2
-997570162|Cigarettes|Russian Red|2007|indiees|2
-16433678|Everyday Everynight|Russian Red|2011|indiees|2
-346933441|I Want to Break Free|Russian Red|2017|indiees|2
-16433688|A Hat|Russian Red|2011|indiees|2
-16433684|Tarantino|Russian Red|2011|indiees|0
-17379474|We Will Rock You|Russian Red|2011|indiees|0
-16433689|Cigarettes Revisited|Russian Red|2011|indiees|0
-16433691|Conquer The World|Russian Red|2011|indiees|0
-3248491061|Take on Me|Anni B Sweet|2009|indiees|2
-3248491031|Tumbado En Mi Moqueta Azul|Anni B Sweet|2009|indiees|0
-3250116781|Buen Viaje|Anni B Sweet|2019|indiees|0
-4172676952|No le encuentro la gracia|Anni B Sweet|2026|indiees|0
-4296319492|Nada grave|Anni B Sweet|2026|indiees|0
-4296319482|Adiós con alegría|Anni B Sweet|2026|indiees|2
-3226122551|Chinches|Amatria|2014|indiees|2
-4129082291|Un Amor|Amatria|2019|indiees|2
-3258495781|Raffaella|Varry Brava|2021|indiees|2
-3260749831|Playa|Varry Brava|2014|indiees|2
-3220364991|No Gires|Varry Brava|2011|indiees|2
-3261260691|Bajo la Luz Perfecta|Varry Brava, Soleá Morente y Samuel Nagati|2022|indiees|2
-119540872|Misión y funeral|FULL|2016|indiees|2
-355838871|Tercera guerra mundial|FULL, Izal y Mikel Izal|2017|indiees|2
-132198728|Qué casualidad|Shinova|2016|indiees|0
-2470822691|Alas|Shinova|2023|indiees|2
-1242141032|Ovnis y estrellas|Shinova|2020|indiees|0
-1081037682|Te debo una canción|Shinova|2020|indiees|2
-3776628562|Lo que podría salvarnos|Shinova|2025|indiees|2
-132198716|Para cambiar el mundo|Shinova|2016|indiees|0
-3527799621|Los días que vendrán|Shinova y Nina de Juan|2025|indiees|2
-1242140952|La sonrisa intacta|Shinova|2020|indiees|0
-357998311|Volver|Shinova y Rozalén|2017|indiees|0
-1242141022|Gigantes|Shinova|2020|indiees|0
-3654474852|Todo gira y vuelve|Shinova|2025|indiees|0
-925098512|Ídolos (Los mejores momentos están por llegar)|Shinova|2020|indiees|0
-556334102|Cartas de Navegación|Shinova|2018|indiees|0
-2559966862|Berlín|Shinova|2023|indiees|0
-562758572|Mirlo Blanco|Shinova|2018|indiees|0
-2251996997|La Salvación|Arde Bogotá|2023|indiees|2
-1803291567|Sin Vergüenza|Arde Bogotá y Dani Fernández|2022|indiees|2
-2251996887|Los Perros|Arde Bogotá|2023|indiees|2
-4261513391|Instrucciones|Arde Bogotá|2026|indiees|2
-4261513431|Olivos|Arde Bogotá|2026|indiees|2
-4261513451|Hervidero|Arde Bogotá|2026|indiees|2
-4261513491|Sacude|Arde Bogotá|2026|indiees|2
-4261513411|Judas|Arde Bogotá|2026|indiees|0
-4261513421|Antifiesta|Arde Bogotá|2026|indiees|0
-4261513461|Bigger Splash|Arde Bogotá|2026|indiees|0
-2964219191|La Torre Picasso|Arde Bogotá|2024|indiees|0
-1345194482|Exoplaneta|Arde Bogotá|2021|indiees|0
-2251996977|Flor de la Mancha|Arde Bogotá|2023|indiees|0
-4261513441|Señor Herrero|Arde Bogotá|2026|indiees|0
-4426346701|Kevin McAlister|Arde Bogotá|2026|indiees|0
-2251996927|Cowboys de la A3|Arde Bogotá|2023|indiees|0
-3790398432|Amor Infinito|Siloé|2026|indiees|2
-2463451665|Esa Estrella|Siloé|2023|indiees|2
-2463451635|Sangre en las Venas|Siloé|2023|indiees|2
-2977752711|Reza por Mi|Siloé|2024|indiees|2
-2968525111|La Verdad|Siloé|2016|indiees|2
-2463451675|Que Merezca la Pena|Siloé|2023|indiees|2
-2463451685|Cierra los Ojos|Siloé|2023|indiees|2
-2463451645|La Oposición|Siloé|2023|indiees|0
-3899391661|Terrorismo Emocional|Siloé|2026|indiees|0
-3899391621|Regu|Siloé|2026|indiees|0
-2463451695|Amor Amargo|Siloé|2023|indiees|0
-2463178755|Si Me Necesitas, Llámame|Siloé|2023|indiees|0
-2968525151|Minas de Sal|Siloé|2016|indiees|0
-2463451615|Todos los Besos|Siloé|2023|indiees|0
-3899391611|Si Te Pones de Mi Parte|Siloé|2025|indiees|0
-3899391631|Quédate Esta Noche|Siloé|2025|indiees|0
-4113551151|Rechazada viva|Ginebras|2026|indiees|2
-4113551131|Mi diario|Ginebras|2025|indiees|2
-4113551241|Mundo hostil|Ginebras|2025|indiees|2
-4113551261|Intervención|Ginebras|2026|indiees|0
-4113551281|Novio o novia|Ginebras|2026|indiees|2
-4130870401|Con Altura|Ginebras|2019|indiees|2
-4113551211|Con las chicas en Berlín|Ginebras|2026|indiees|2
-4128668661|Crystal Fighters|Ginebras|2020|indiees|0
-4129096271|La Típica Canción|Ginebras|2019|indiees|0
-4129103631|Ansiedad|Ginebras|2022|indiees|0
-4113551191|Gigantes|Ginebras|2026|indiees|0
-4124014551|Paco y Carmela|Ginebras|2020|indiees|0
-4121746561|Desastre de persona|Ginebras y Dani Martin|2022|indiees|0
-4128668651|Vanana Megamix|Ginebras, Amatria y ELYELLA|2020|indiees|0
-4129103561|Billie Max|Ginebras|2023|indiees|0
-588269612|Perdona (Ahora Sí Que Sí)|Carolina Durante y Amaia|2018|indiees|2
-3050561421|Joderse La Vida|Carolina Durante|2024|indiees|2
-3050561541|Probablemente Tengas Razón|Carolina Durante|2024|indiees|2
-2338519425|Ya no hay verano|Carolina Durante y Depresión Sonora|2023|indiees|2
-3050561431|Normal|Carolina Durante|2024|indiees|2
-3050561451|San Juan|Carolina Durante|2024|indiees|2
-3050561441|TOMÉ CAFÉ|Carolina Durante|2024|indiees|2
-1628822662|10|Carolina Durante|2021|indiees|0
-4411197321|Mi Manera De Vivir|Carolina Durante|2026|indiees|0
-463906152|Cayetano|Carolina Durante|2018|indiees|0
-3050561491|Tempo 2|Carolina Durante|2024|indiees|0
-4411197311|Cuesta Arriba Sin Frenos|Carolina Durante|2026|indiees|0
-4411197301|Al Cielo, Devil May Cry|Carolina Durante|2026|indiees|0
-668936952|Cementerio (El Último Parque)|Carolina Durante|2019|indiees|0
-2299387715|Marta, Sebas, Guille y los demás|Carolina Durante|2023|indiees|0
-1628822612|Urbanitas|Carolina Durante|2021|indiees|0
-1735087707|sadmeal|Carino|2022|indiees|0
-2206364137|Locochona|Carino y Girl Ultra|2023|indiees|0
-3068937851|Y Yo Que Pensaba|Carino|2024|indiees|0
-3223768691|Canción De Pop De Amor|Carino|2018|indiees|2
-4380372121|Therapy|Carino|2026|indiees|0
-4380372191|Puto invierno|Carino|2026|indiees|0
-2280880737|Aún me acuerdo de todo|Carino|2023|indiees|2
-910994592|Excusas|Carino|2020|indiees|0
-1735087667|si quieres|Carino|2021|indiees|0
-3239753781|Nada Sigue Igual|Carino|2018|indiees|0
-3239625861|Bisexual|Carino|2018|indiees|0
-3068937891|Botellas A Pares|Carino|2024|indiees|0
-1064016812|Modo Avión|Carino y Natalia Lacunza|2020|indiees|0
-4380372141|Mi día favorito|Carino|2026|indiees|0
-3018297241|Lo Noto|Carino|2024|indiees|0
-939813742|Te Brillan|Carino|2020|indiees|0
-1234686122|Ya no siento nada|Alizzz|2021|indiees|2
-1112727422|El Encuentro|Alizzz y Amaia|2020|indiees|2
-1551459492|Todo me sabe a poco|Alizzz|2020|indiees|2
-3472415281|Callaito|Alizzz|2025|indiees|2
-2036089337|Todo está bien|Alizzz|2022|indiees|2
-1551459542|Ya no vales|Alizzz y C. Tangana|2021|indiees|0
-2307022595|Sexo en la playa|Alizzz y Amaia|2023|indiees|2
-2650716812|Despertar|Alizzz y Maria Arnal|2024|indiees|0
-2782042222|En tu casa o en la mía|Alizzz y Conociendo Rusia|2024|indiees|0
-1551459572|Salir|Alizzz|2021|indiees|0
-1551459512|Amanecer|Alizzz y Rigoberta Bandini|2021|indiees|0
-1551459532|Disimulao|Alizzz|2021|indiees|0
-2756792591|Dónde estás?|Alizzz|2023|indiees|0
-2756792581|Tiemblo|Alizzz|2024|indiees|0
-1930972587|Canciones de Amor a Ti|Rigoberta Bandini|2022|indiees|2
-1249977122|In Spain We Call It Soledad|Rigoberta Bandini|2018|indiees|2
-1804751607|Así Bailaba|Rigoberta Bandini y Amaia|2022|indiees|2
-1597437002|Ay Mamá|Rigoberta Bandini|2021|indiees,fiesta|1
-1930972607|A Todos Mis Amantes|Rigoberta Bandini|2022|indiees|2
-3179042671|KAIMAN|Rigoberta Bandini|2025|indiees|0
-1199648862|Perra|Rigoberta Bandini|2021|indiees|2
-1404004062|A ver qué pasa|Rigoberta Bandini|2017|indiees|0
-4258908001|chicle mal enganchado|Rigoberta Bandini|2026|indiees|0
-1526058342|Julio Iglesias|Rigoberta Bandini|2021|indiees|0
-3895086381|cançó de primavera|Rigoberta Bandini|2026|indiees|0
-2580482132|Qué Más Da|Rigoberta Bandini y Julieta Venegas|2023|indiees|0
-1930972667|La Emperatriz|Rigoberta Bandini|2022|indiees|0
-3219142301|Aprenderás|Rigoberta Bandini y Carmen Lancho|2025|indiees|0
-1250014542|Too Many Drugs|Rigoberta Bandini|2020|indiees|0
-2302438405|Yo Solo Quiero Amor|Rigoberta Bandini|2023|indiees|0
-3266469811|Si está bien|Cala Vento y Los Planetas|2025|indiees|2
-3233079971|Ya No Te Hago Falta|Sen Senra y Ed Maverick|2025|indiees|2
-2816257922|Hermosa Casualidad|Sen Senra y Aitana|2024|indiees|2
-796960372|Me Pillas Mal|Sen Senra|2019|indiees|2
-796960392|COMO el FUEGO|Sen Senra|2019|indiees|2
-1279936052|Euforia|Sen Senra|2020|indiees|2
-1279936092|Qué Facilidad|Sen Senra y C. Tangana|2020|indiees|2
-1148182452|Wu Wu|Sen Senra y Feid|2020|indiees|2
-796960332|No Me Sueltes Más|Sen Senra|2019|indiees|0
-2970642771|Un Cielo Azul|Sen Senra|2023|indiees|0
-3391295291|Si Yo No Supe Cuidarte|Sen Senra|2025|indiees|0
-796960452|Un Puñao de Sensaciones|Sen Senra|2019|indiees|0
-1441406622|De Ti|Sen Senra y Julieta Venegas|2021|indiees|0
-3391295261|Idea Loca|Sen Senra|2025|indiees|0
-3391295251|A Mí No Me Tumba Nadie|Sen Senra|2025|indiees|0
-948609612|Nada Y Nadie|Sen Senra|2020|indiees|0
-3391295231|No Sé Hacerlo Ya De Otra Manera|Sen Senra|2025|indiees|0
-4276283982|La Nieve|Guitarricadelafuente|2026|indiees|2
-3309311421|BABIECA!|Guitarricadelafuente|2025|indiees|2
-3219466701|Full time papi|Guitarricadelafuente|2025|indiees|2
-3309311491|Port Pelegrí|Guitarricadelafuente|2025|indiees|2
-3309311531|Tramuntana|Guitarricadelafuente|2025|indiees|2
-3953135001|Calypso|Guitarricadelafuente|2026|indiees|2
-3309311451|Puerta del Sol|Guitarricadelafuente|2025|indiees|2
-3309311461|Pipe dream|Guitarricadelafuente|2025|indiees|0
-3309311471|Poses|Guitarricadelafuente|2025|indiees|0
-3309311501|Mataleón|Guitarricadelafuente|2025|indiees|0
-2222707557|Gaita Margariteña|Guitarricadelafuente|2022|indiees|0
-3309311511|Quién teme a la máquina?|Guitarricadelafuente|2025|indiees|0
-3309311481|Los chicos del club|Guitarricadelafuente|2025|indiees|0
-3309311431|Futuros amantes|Guitarricadelafuente|2025|indiees|0
-2857020702|Nacido Pa Ganar|Guitarricadelafuente|2019|indiees|0
-3463370061|midsummer pipe dream|Guitarricadelafuente y Troye Sivan|2025|indiees|0
-1114795882|ay, amor|Valeria Castro|2020|indiees|2
-1393596152|cuídate|Valeria Castro|2021|indiees|2
-866692522|El universo sobre mí|Valeria Castro|2020|indiees|2
-856400052|Deseos de cosas imposibles|Valeria Castro|2020|indiees|0
-1298049152|guerrera|Valeria Castro|2021|indiees|2
-1197543762|la corriente|Valeria Castro|2020|indiees|2
-3975214161|la raíz|Valeria Castro|2022|indiees|2
-4096847661|el borde del mundo|Valeria Castro|2024|indiees|0
-3977917071|sentimentalmente|Valeria Castro|2024|indiees|0
-1393596142|culpa|Valeria Castro|2021|indiees|0
-922431732|Agua|Valeria Castro|2020|indiees|0
-3977917041|debe ser|Valeria Castro y Sílvia Pérez Cruz|2025|indiees|0
-3977917001|devota|Valeria Castro|2025|indiees|0
-886142222|Qué bonito|Valeria Castro|2020|indiees|0
-3977917011|la soledad|Valeria Castro|2024|indiees|0
-3977917151|sobra decirte|Valeria Castro|2025|indiees|0
-489821402|Dopamina|Veintiuno|2018|indiees|2
-4464345922|m5|Veintiuno y caspr|2026|indiees|0
-3826797021|Vidas pasadas|Veintiuno|2026|indiees|2
-2280425867|La Toscana|Veintiuno|2023|indiees|2
-1906537447|La vida moderna|Veintiuno y Love Of Lesbian|2022|indiees|2
-1652864682|La Ruina|Veintiuno|2022|indiees|2
-3506813441|Pide un deseo por mí|Veintiuno|2025|indiees|2
-546822982|Cabezabajo|Veintiuno|2018|indiees|0
-3250955461|Nena|Sexy Zebras|2021|indiees|2
-3222655611|Visitantes|Sexy Zebras|2012|indiees|2
-3145389521|Marisol|Sexy Zebras|2024|indiees|2
-2824194322|Días de Mierda|Sexy Zebras|2024|indiees|2
-3222649441|Puñales y Claveles|Sexy Zebras|2023|indiees|2
-3222641291|Quiero Follar Contigo|Sexy Zebras|2017|indiees|2
-3222652201|Jaleo|Sexy Zebras|2021|indiees|2
-3222652231|Sin Bandera|Sexy Zebras|2022|indiees|0
-3222652251|Tonterías|Sexy Zebras|2021|indiees|0
-4426346611|Niebla|Dani Fernández|2026|indiees|2
-1492609862|Frío|Dani Fernández|2021|indiees|2
-2605608482|Todo cambia|Dani Fernández|2024|indiees|2
-682817922|Bailemos|Dani Fernández|2018|indiees|2
-2935686241|Me has invitado a bailar|Dani Fernández|2024|indiees|2
-3014431021|¿Y si lo hacemos?|Dani Fernández y Valeria Castro|2024|indiees|2
-2358058665|Solo tienes que avisar|Dani Fernández|2023|indiees|2
-3570903391|No dejaré de abrazarte|Dani Fernández y Yarea|2025|indiees|0
-1297323672|Clima Tropical|Dani Fernández|2021|indiees|0
-1572192362|Dile a los demás|Dani Fernández|2021|indiees|0
-1425388982|Grace|Dani Fernández y Alberto Jiménez|2021|indiees|0
-682817972|No te pido que vuelvas|Dani Fernández|2019|indiees|0
-496370512|Te esperaré toda la vida|Dani Fernández|2018|indiees|0
-1963655567|Plan fatal|Dani Fernández y Juancho Sidecars|2022|indiees|0
-3014431111|Me sabe fatal|Dani Fernández|2024|indiees|0
-1635166852|Supersubmarina|Dani Fernández|2021|indiees|0
-545558282|Es Gratis|Arnau Griso|2018|indiees|2
-545558262|Ser y Estar|Arnau Griso|2018|indiees|0
-518943432|El Gusto Es Mío|Arnau Griso|2018|indiees|2
-545558272|Desamortil|Arnau Griso|2018|indiees|2
-688744652|Quiero, Quiero y Quiero|Arnau Griso|2019|indiees|2
-545558312|Malditharina|Arnau Griso|2018|indiees|0
-524281412|Para Que el Mundo lo Vea|Arnau Griso|2018|indiees|2
-1366326682|Pocho|Arnau Griso|2021|indiees|0
-3868881|A un minuto de ti|Mikel Erentxun|1992|indiees|2
-3868883|Esta luz nunca se apagará|Mikel Erentxun|1992|indiees|2
-6636061|Suelta las riendas de mi corazón|Mikel Erentxun|1995|indiees|2
-3868887|Jugando con el tiempo|Mikel Erentxun|1992|indiees|2
-1503782532|En algún lugar|Mikel Erentxun, Santi Balmes y Víctor Cabezuelo|2020|indiees|0
-3868885|Uña y carne|Mikel Erentxun|1992|indiees|0
-3919506|Aunque tú no lo sepas|Quique González|2006|indiees|2
-64330247|La Luna Debajo del Brazo|Quique González|2012|indiees|2
-3919515|Y los conserjes de noche|Quique González|2006|indiees|2
-3919510|Vidas cruzadas|Quique González y Iván Ferreiro|2006|indiees|2
-65227781|Crece La Hierba|Quique González|2001|indiees|0
-3919508|Pequeño rock & roll|Quique González y Bunbury|2006|indiees|2
-3875258|La vida te lleva por caminos raros|Quique González|2007|indiees|0
-3919504|Me agarraste|Quique González y Jorge Drexler|2006|indiees|0
-2471561261|Herida y cicatriz|Quique González|2023|indiees|0
-3128085301|Extraterrestre|Coque Malla y Dani Fernández|2024|indiees|2
-65375248|No puedo vivir sin ti|Coque Malla y Anni B Sweet|2013|indiees|2
-476831682|Este es el momento|Coque Malla|2018|indiees|0
-3074707161|¿Volverá?|Coque Malla, Rulo y la contrabanda y Dani Martin|2024|indiees|2
-4215146312|VA A LLOVER|Depedro y Iván Ferreiro|2026|indiees|0
-1512124812|Noche Oscura|Depedro y Leiva|2020|indiees|0
-444503422|Que te vaya bonito|Depedro y San Pascualito Rey|2017|indiees|2
-2189240037|Como el viento|Depedro|2008|indiees|2
-2189240087|Te sigo soñando|Depedro|2008|indiees|0
-2189240237|Levanta|Depedro|2010|indiees|0
-4323140082|HORIZONTES|Depedro|2026|indiees|2
-4323140112|LOS TERCOS|Depedro y Vivir Quintana|2026|indiees|0
-4323140102|A TODO QUE NO|Depedro|2026|indiees|0
-4323140062|DE MOMENTO|Depedro|2026|indiees|0
-4323140122|FURIA Y CALMA|Depedro|2026|indiees|0
-4323140072|VES|Depedro|2026|indiees|0
-553051882|Llorona|Depedro y fuel fandango|2018|indiees|0
-4323140152|UNA PROEZA|Depedro|2026|indiees|0
-4323140162|FIRMAMENTO|Depedro|2026|indiees|0
-2189240247|Diciembre|Depedro|2010|indiees|0
-3248775841|Por Tu Olor|El Kanka y Jorge Drexler|2017|indiees|2
-3221020311|Querría|El Kanka|2015|indiees|2
-3248775891|Después de Esta Mañana|El Kanka|2017|indiees|2
-3221029041|Qué Bello Es Vivir|El Kanka|2013|indiees|2
-3221029111|Rin Rin|El Kanka|2013|indiees|2
-3221020331|Para Quedarte|El Kanka|2015|indiees|2
-3221029071|Confesión|El Kanka|2013|indiees|2
-3221020371|Me Gusta|El Kanka|2015|indiees|0
-3246043221|Guapos y Guapas|El Kanka|2019|indiees|0
-3221027981|Vengas Cuando Vengas|El Kanka y Carmen Boza|2014|indiees|0
-3248775931|Tienes Que Saltar|El Kanka|2017|indiees|0
-3221029021|Canela en Rama|El Kanka|2013|indiees|0
-3221029061|Refunk|El Kanka|2013|indiees|0
-3221029101|Tarde|El Kanka|2013|indiees|0
-3261561441|Eres|El Kanka|2022|indiees|0
-3221028051|Del Miércoles al Martes|El Kanka|2014|indiees|0
+13231001|La Copa De Europa|Los Planetas|1998|indiees,es90|0
+13230998|Cumpleaños Total|Los Planetas|1998|indiees,es90|2
+13230995|Un Mundo De Gente Incompleta|Los Planetas|1998|indiees,es90|0
+13231021|La Playa|Los Planetas|1998|indiees,es90|2
+13231000|Linea 1|Los Planetas|1998|indiees,es90|0
+13230994|Parte De Lo Que Me Debes|Los Planetas|1998|indiees,es90|0
+3272149991|Estos últimos días|Los Planetas y El Mató A Un Policía Motorizado|2025|indiees,es20|2
+13230999|Toxicosmos|Los Planetas|1998|indiees,es90|0
+4388850931|Dile a tus padres|Los Planetas|2026|indiees,es20|2
+1022322|Nuevas Sensaciones|Los Planetas|1994|indiees,es90|0
+2280131|Pesadilla En El Parque De Atracciones|Los Planetas|2002|indiees,es00|0
+2453647|Vas a Verme por la Tele|Los Planetas|2000|indiees,es00|0
+2453648|Flotando Sobre Loscos II|Los Planetas|2000|indiees,es00|0
+5428672|No Se Como Te atreves|Los Planetas|2010|indiees,es10|0
+2453646|Anuncio para Coches|Los Planetas|2000|indiees,es00|0
+1022333|De Viaje|Los Planetas|1994|indiees,es90|0
+2170504|Alegrias Del Incendio|Los Planetas|2007|indiees,es00|0
+67350758|Ciencia Ficcion|Los Planetas|1998|indiees,es90|0
+4426346641|LN Granada|Lori Meyers|2026|indiees,es20|2
+1432115982|Hacerte Volar|Lori Meyers|2021|indiees,es20|2
+7905648|Tokio Ya No Nos Quiere|Lori Meyers|2006|indiees,es00|0
+980927|Alta Fidelidad|Lori Meyers|2008|indiees,es00|2
+4051330491|MALAFOLLÁ|Lori Meyers|2026|indiees,es20|2
+65105305|El Tiempo Pasará|Lori Meyers|2012|indiees,es10|2
+65105308|Emborracharme|Lori Meyers|2012|indiees,es10|2
+65105310|Una Señal|Lori Meyers|2012|indiees,es10|0
+142340735|Siempre Brilla El Sol|Lori Meyers|2016|indiees,es10|0
+1562574722|Primaveras|Lori Meyers|2021|indiees,es20|0
+980935|Luces De Neón|Lori Meyers|2008|indiees,es00|0
+4337185292|TUS AMIGOS|Lori Meyers|2026|indiees,es20|0
+4337185382|VIEJO AMANECER|Lori Meyers|2026|indiees,es20|0
+1520007932|No Hay Excusa|Lori Meyers|2021|indiees,es20|0
+4337185352|HASTA QUE LLEGASTE|Lori Meyers|2026|indiees,es20|0
+4337185282|DICTADURA|Lori Meyers|2026|indiees,es20|0
+133095188|Carreteras Infinitas|Sidonie|2016|indiees,es10|2
+4426346711|Tecnicolor|Sidonie|2026|indiees,es20|2
+1079180972|Mi Vida Es la Música|Sidonie|2020|indiees,es20|2
+2167429|Fascinado|Sidonie|2005|indiees,es00|2
+3960499|El Incendio|Sidonie|2009|indiees,es00|2
+72298431|En Mi Garganta|Sidonie|2009|indiees,es00|0
+133095182|El Peor Grupo del Mundo|Sidonie|2016|indiees,es10|2
+912295982|Me Llamo Abba|Sidonie|2020|indiees,es20|0
+580595572|Fascinados|Sidonie, Joan Manuel Serrat y Leiva|2018|indiees,es10|0
+75955485|Sierra y Canada (Historia de Amor Asincronico)|Sidonie|2014|indiees,es10|0
+133095186|Siglo XX|Sidonie|2016|indiees,es10|0
+2170916|Nuestro Baile del Viernes|Sidonie|2007|indiees,es00|0
+75955487|Gainsbourg|Sidonie|2014|indiees,es10|0
+2170915|Los Olvidados|Sidonie|2007|indiees,es00|0
+580595862|Un Dia Mas en la Vida|Sidonie|2009|indiees,es00|0
+2416543645|No salgo más|Sidonie|2023|indiees,es20|0
+3245880231|Rodamos|Second|2008|indiees,es00|2
+3245173271|Nivel Inexperto|Second|2015|indiees,es10|2
+3245880211|Rincón Exquisito|Second|2008|indiees,es00|2
+14669409|Sin aliento|Second|2011|indiees,es10|2
+3245880241|Conocerte|Second y Fernando Rubio|2008|indiees,es00|0
+3245173241|Nueva Sensación|Second|2015|indiees,es10|2
+4087671|La Tormenta De Arena|Dorian|2009|indiees,es00|2
+4087667|Verte Amanecer|Dorian|2009|indiees,es00|0
+3247134521|Cualquier Otra Parte|Dorian|2015|indiees,es10|2
+3245258251|Hasta Que Caiga el Sol|Dorian|2017|indiees,es10|0
+3245258181|Duele|Dorian y León Larregui|2018|indiees,es10|0
+3748371|A Cualquier Otra Parte|Dorian|2006|indiees,es00|2
+3247134511|Arrecife|Dorian|2015|indiees,es10|0
+3245258191|Justicia Universal|Dorian|2018|indiees,es10|0
+3240131311|El Momento|La Casa Azul|2018|indiees,es10|2
+3239831031|Podría Ser Peor|La Casa Azul|2016|indiees,es10|2
+4406054411|Lo Profundo|La Casa Azul|2026|indiees,es20|2
+3239841981|El Momento Más Feliz|La Casa Azul|2007|indiees,es00|0
+3239842481|Todas Tus Amigas|La Casa Azul|2011|indiees,es10|2
+4406054351|Bajo El Hielo De Titán|La Casa Azul|2026|indiees,es20|2
+3239841961|La Revolución Sexual|La Casa Azul|2007|indiees,es00|2
+4406054391|¿Cuándo Me Empezaste A Odiar?|La Casa Azul|2026|indiees,es20|0
+4294481202|En Mi Cabeza|La Casa Azul y dani dicostas|2026|indiees,es20|0
+4406054381|Terraformar|La Casa Azul|2026|indiees,es20|0
+3240243611|Yo También|La Casa Azul|2009|indiees,es00|0
+4406054371|Prometo No Olvidar|La Casa Azul|2023|indiees,es20|0
+4406054401|Entra En Mi Vida|La Casa Azul|2021|indiees,es20|0
+3239831051|A T A R A X I A|La Casa Azul|2018|indiees,es10|0
+3239831081|Nunca Nadie Pudo Volar|La Casa Azul|2018|indiees,es10|0
+3239831041|El Final Del Amor Eterno|La Casa Azul|2019|indiees,es10|0
+13554862|Ni tú ni nadie|Fangoria|2010|indiees,dance,es10|2
+3892579541|El síndrome de París|Fangoria|2026|indiees,dance,es20|2
+3892579561|Todo existe a la vez|Fangoria|2026|indiees,dance,es20|2
+631679642|Dame estrellas o limones|Fangoria|2018|indiees,dance,es10|2
+3847464171|Me voy|Fangoria|2026|indiees,dance,es20|2
+631679632|Historias de amor|Fangoria|2018|indiees,dance,es10|0
+2913678|La pequeña edad de hielo|Fangoria|2008|indiees,dance,es00|0
+3892579581|El punto de partida|Fangoria|2026|indiees,dance,es20|0
+13554863|A quién le importa|Fangoria|2010|indiees,dance,es10|0
+3892579551|Bailo|Fangoria|2026|indiees,dance,es20|0
+631679722|Gritando amor|Fangoria|2018|indiees,dance,es10|0
+631679712|Solo para ti|Fangoria|2018|indiees,dance,es10|0
+3225957541|Eternamente Inocente|Fangoria|2001|indiees,dance,es00|0
+3225957591|Hombres|Fangoria|2001|indiees,dance,es00|0
+1650202422|La pregunta del millón|Fangoria|2021|indiees,dance,es20|0
+139406613|Espectacular|Fangoria|2016|indiees,dance,es10|0
+2720869902|Big Bang|Carlos Sadness|2024|indiees,es20|2
+18225194|Siempre Esperandote|Carlos Sadness y Iván Ferreiro|2012|indiees,es10|2
+18225192|Se fue|Carlos Sadness y bebe|2012|indiees,es10|0
+18225184|El Dia Que Hizo Mas Viento Que Nunca|Carlos Sadness|2012|indiees,es10|0
+94609816|Que Electricidad|Carlos Sadness|2014|indiees,es10|2
+94609836|El Dia Que Volviste a la Tierra|Carlos Sadness|2014|indiees,es10|2
+18225187|Fue Tan Importante|Carlos Sadness|2012|indiees,es10|0
+457844232|Hale Bopp|Carlos Sadness|2017|indiees,es10|0
+457844262|Te Quiero un Poco|Carlos Sadness|2017|indiees,es10|0
+457844222|Física Moderna|Carlos Sadness|2017|indiees,es10|0
+981382292|Todo Estaba Bien|Carlos Sadness y Manuel Medrano|2020|indiees,es20|0
+806988012|Aloha|Carlos Sadness y Bomba Estéreo|2019|indiees,es10|0
+18225188|Au Revoir|Carlos Sadness y Zahara|2012|indiees,es10|0
+18225183|Hoy Es el Dia|Carlos Sadness|2012|indiees,es10|0
+923317542|Soñé Contigo|Carlos Sadness y Marco Mares|2020|indiees,es20|0
+139870843|Amor Papaya|Carlos Sadness|2016|indiees,es10|0
+347523941|¡Oh! Sana|Miss Caffeina y Iván Ferreiro|2017|indiees,es10|2
+1359619872|Me Voy|Miss Caffeina|2021|indiees,es20|2
+1242437792|Punto muerto|Miss Caffeina y Ana Torroja|2021|indiees,es20|2
+510558112|Capitán|Miss Caffeina|2010|indiees,es10|2
+119106076|Mira cómo vuelo|Miss Caffeina|2015|indiees,es10|2
+2555861382|Bla Bla Bla|Miss Caffeina|2023|indiees,es20|2
+65087794|Venimos|Miss Caffeina|2012|indiees,es10|2
+639532802|Fiesta nacional|Miss Caffeina|2018|indiees,es10|0
+2180334787|Para toda la vida|Miss Caffeina|2023|indiees,es20|0
+3547919161|Hoy va a ser el día|Miss Caffeina|2025|indiees,es20|0
+3422818441|Argumento de mierda|Miss Caffeina|2025|indiees,es20|0
+818588632|Dancetería|Miss Caffeina y Varry Brava|2019|indiees,es10|0
+3313810781|Debería estar brillando|Miss Caffeina|2025|indiees,es20|0
+617716932|Reina|Miss Caffeina|2018|indiees,es10|0
+118278442|Ácido|Miss Caffeina|2015|indiees,es10|0
+117847648|Detroit|Miss Caffeina|2015|indiees,es10|0
+3223954881|Magnolia|Rufus T. Firefly|2016|indiees,es10|2
+3245326501|Un Breve e Insignificante Momento en la Breve e Insignificante Historia de la Humanidad|Rufus T. Firefly|2018|indiees,es10|0
+3232029481|Torre de marfil|Rufus T. Firefly|2021|indiees,es20|2
+3231890571|Polvo de diamantes|Rufus T. Firefly|2021|indiees,es20|2
+137308682|Río Wolf|Rufus T. Firefly|2016|indiees,es10|2
+717653872|Ser Brigada|Leon Benavente|2013|indiees,es10|2
+121440418|La ribera|Leon Benavente|2016|indiees,es10|2
+717653862|Revolución|Leon Benavente|2013|indiees,es10|0
+1597287262|Viejos rockeros viejos|Leon Benavente|2021|indiees,es20|0
+3264949721|ÚSAME/TIRAME|Leon Benavente|2024|indiees,es20|2
+3264949731|NADA|Leon Benavente|2024|indiees,es20|2
+3264949741|EN EL FESTÍN|Leon Benavente|2024|indiees,es20|2
+678990042|Como la piedra que flota|Leon Benavente|2019|indiees,es10|0
+717653802|Estado Provisional|Leon Benavente|2013|indiees,es10|0
+700683572|Amo|Leon Benavente y Eva Amaral|2019|indiees,es10|0
+121271738|Gloria|Leon Benavente|2016|indiees,es10|0
+121440416|Tipo D|Leon Benavente|2016|indiees,es10|0
+717653782|Ánimo, Valiente|Leon Benavente|2013|indiees,es10|0
+751138252|Ayer salí|Leon Benavente|2019|indiees,es10|0
+2454899815|Elevarte Caer|Xoel López y Repion|2023|indiees,cantau,es20|2
+1118223232|La Espina de la Flor en Tu Costado|Xoel López|2020|indiees,cantau,es20|2
+880495602|Patagonia|Xoel López|2015|indiees,cantau,es10|2
+880495702|Ningún Nombre, Ningún Lugar|Xoel López|2015|indiees,cantau,es10|2
+1974836837|Lodo|Xoel López|2017|indiees,cantau,es10|2
+877722092|Me Cuesta Tanto Olvidarte|Xoel López y El Combo Viramundo|2019|indiees,cantau,es10|2
+3707807472|Cupido (muerte al amor romántico)|Xoel López|2025|indiees,cantau,es20|2
+877722132|Hombre de Ninguna Parte|Xoel López|2012|indiees,cantau,es10|0
+4299179812|Quemas|Xoel López|2026|indiees,cantau,es20|0
+4229965|Con Las Ganas|Zahara|2009|indiees,cantau,es00|2
+4034156141|SOY REBELDE|Zahara|2026|indiees,cantau,es20|2
+3265332391|Yo solo quería escribir una canción de amor|Zahara|2024|indiees,cantau,es20|0
+4426346681|De las Dudas Infinitas|Zahara|2026|indiees,cantau,es20|2
+3343632671|<3CDMX|Zahara y Ximena Sariñana|2025|indiees,cantau,es20|0
+4034156131|MARIMACHO|Zahara|2026|indiees,cantau,es20|2
+121424236|Bengirongo|Zahara y Robbie Malinga|2015|indiees,cantau,es10|2
+3974204451|La Luz Que Vendrá|Zahara|2026|indiees,cantau,es20|0
+4229966|Tu Me llevas|Zahara|2009|indiees,cantau,es00|0
+3234659941|MERICHANE|Zahara|2020|indiees,cantau,es20|0
+3254620831|berlin U5 (REPUTA)|Zahara y Alizzz|2022|indiees,cantau,es20|0
+121424232|Imali|Zahara|2015|indiees,cantau,es10|0
+1438934202|Nqaba Yam|Zahara|2021|indiees,cantau,es20|0
+413718412|Mgodi|Zahara|2017|indiees,cantau,es10|0
+121424230|Bomibam|Zahara|2015|indiees,cantau,es10|0
+3251702641|Al Alba (Canciones Confinadas 3)|Zahara|2020|indiees,cantau,es20|0
+2968518601|Indestructibles|La Habitación Roja|2012|indiees,es10|2
+2968512511|Ayer|La Habitación Roja|2012|indiees,es10|2
+3220360511|Errante (Canción Mutante)|Niños Mutantes|2010|indiees,es10|2
+3240290671|Es Lo Que Hay|Niños Mutantes|2014|indiees,es10|0
+3246997061|No Puedo Más Contigo|Niños Mutantes|2013|indiees,es10|2
+3226591561|Buena Suerte|Niños Mutantes|2022|indiees,es20|0
+3245261381|A Galopar|Niños Mutantes|2018|indiees,es10|2
+4426346651|En Mis Venas|Ivan Ferreiro|2026|indiees,es20|2
+3068522371|Cuento de hadas en Madrid|Ivan Ferreiro y Guadi Galego|2024|indiees,es20|2
+131744954|El pensamiento circular|Ivan Ferreiro|2016|indiees,es10|2
+70508724|El dormilón|Ivan Ferreiro|2013|indiees,es10|2
+3832596811|Te echaré de menos|Ivan Ferreiro y Sole Giménez|2026|indiees,es20|0
+70508729|Cómo conocí a vuestra madre|Ivan Ferreiro|2013|indiees,es10|0
+2054052007|En el alambre|Ivan Ferreiro|2022|indiees,es20|0
+14645355|Turnedo|Ivan Ferreiro|2005|indiees,es00|0
+70508721|Pájaro azul|Ivan Ferreiro|2013|indiees,es10|0
+14645354|El viaje de Chihiro|Ivan Ferreiro|2005|indiees,es00|0
+3557983231|Hoy por ayer|Ivan Ferreiro|2025|indiees,es20|0
+3923034|Días azules|Ivan Ferreiro|2006|indiees,es00|0
+801420|El equilibrio es imposible|Los Piratas|2000|indiees,es00|2
+3882946|Inerte|Los Piratas|2003|indiees,es00|0
+797717|Mi coco|Los Piratas|1997|indiees,es90|2
+801425|Años 80|Los Piratas|2000|indiees,es00|2
+797738|My Way|Los Piratas|1998|indiees,es90|0
+3901520|"M"|Los Piratas|1997|indiees,es90|2
+3880111|Oh, nena|Los Piratas|1993|indiees,es90|2
+3251763361|Lo Que Comen las Brujas|Nacho Vegas|2011|indiees,cantau,es10|2
+3251763381|El Mercado de Sonora|Nacho Vegas|2011|indiees,cantau,es10|0
+3245379831|La última atrocidad|Nacho Vegas y Cristina Martinez|2018|indiees,cantau,es10|2
+1725691|El Camino|Nacho Vegas|2001|indiees,cantau,es00|0
+3406047|Por la paz y la canción|Nacho Vegas|2006|indiees,cantau,es00|2
+3251763321|Reloj Sin Manecillas|Nacho Vegas|2011|indiees,cantau,es10|0
+3251763291|Cuando Te Canses de Mí|Nacho Vegas|2011|indiees,cantau,es10|2
+3406056|La fin|Nacho Vegas|2006|indiees,cantau,es00|0
+3680495642|Piedras semipreciosas|Nacho Vegas|2025|indiees,cantau,es20|0
+3406054|Bravo|Nacho Vegas|2006|indiees,cantau,es00|0
+3680495602|Alivio|Nacho Vegas|2025|indiees,cantau,es20|0
+2020076|Nuevos Planes, Idénticas Estrategias|Nacho Vegas|2004|indiees,cantau,es00|0
+3680495662|Tiempos de lobos|Nacho Vegas|2025|indiees,cantau,es20|0
+2638104|Crujidos|Nacho Vegas|2008|indiees,cantau,es00|0
+3680495652|Llueven moscas|Nacho Vegas|2025|indiees,cantau,es20|0
+3406043|Va a empezar a llover|Nacho Vegas|2006|indiees,cantau,es00|0
+974672202|Adoration|Mantaray|1994|indiees,es90|2
+1374851322|I Don't Make Promises|Mantaray|2020|indiees,es20|2
+3248239551|Chup Chup|Australian Blonde|1993|indiees,es90|2
+3248239601|I Want You|Australian Blonde|1993|indiees,es90|2
+836695762|Preparada|El Columpio Asesino|2019|indiees,es10|0
+836695772|Sirenas de mediodía|El Columpio Asesino|2019|indiees,es10|0
+836695752|Huir|El Columpio Asesino|2019|indiees,es10|0
+2968502671|Toro|El Columpio Asesino|2011|indiees,es10|2
+2968594581|Babel|El Columpio Asesino|2014|indiees,es10|0
+2968578461|Ballenas Muertas en San Sebastián|El Columpio Asesino y David Kano|2015|indiees,es10|0
+2169236697|Perlas|El Columpio Asesino y Pucho (Vetusta Morla)|2023|indiees,es20|0
+2997062441|De la Monarquía a la Criptocracia|Triángulo de Amor Bizarro|2010|indiees,es10|2
+3441911161|Asmr para Ti|Triángulo de Amor Bizarro y Repion|2025|indiees,es20|0
+3542121601|Baila Sumeria|Triángulo de Amor Bizarro y Karavana|2025|indiees,es20|2
+3508445781|El Fantasma de la Transición|Triángulo de Amor Bizarro y Aiko el grupo|2025|indiees,es20|2
+2968695981|Vigilantes del Espejo|Triángulo de Amor Bizarro|2020|indiees,es20|0
+2968591251|A Cantiga de Juan C|Triángulo de Amor Bizarro|2016|indiees,es10|2
+11746716|La primavera|Delafé y las flores azules|2009|indiees,es00|2
+6590743|Espíritu santo|Delafé y las flores azules|2009|indiees,es00|2
+77654518|El indio|Delafé y las flores azules|2014|indiees,es10|2
+997405512|Girls Just Want to Have Fun|Russian Red|2007|indiees,es00|2
+16433682|Fuerteventura|Russian Red|2011|indiees,es10|2
+10214505|I Hate You But I Love You|Russian Red|2011|indiees,es10|2
+997570162|Cigarettes|Russian Red|2007|indiees,es00|2
+16433678|Everyday Everynight|Russian Red|2011|indiees,es10|2
+346933441|I Want to Break Free|Russian Red|2017|indiees,es10|2
+16433688|A Hat|Russian Red|2011|indiees,es10|2
+16433684|Tarantino|Russian Red|2011|indiees,es10|0
+17379474|We Will Rock You|Russian Red|2011|indiees,es10|0
+16433689|Cigarettes Revisited|Russian Red|2011|indiees,es10|0
+16433691|Conquer The World|Russian Red|2011|indiees,es10|0
+3248491061|Take on Me|Anni B Sweet|2009|indiees,es00|2
+3248491031|Tumbado En Mi Moqueta Azul|Anni B Sweet|2009|indiees,es00|0
+3250116781|Buen Viaje|Anni B Sweet|2019|indiees,es10|0
+4172676952|No le encuentro la gracia|Anni B Sweet|2026|indiees,es20|0
+4296319492|Nada grave|Anni B Sweet|2026|indiees,es20|0
+4296319482|Adiós con alegría|Anni B Sweet|2026|indiees,es20|2
+3226122551|Chinches|Amatria|2014|indiees,es10|2
+4129082291|Un Amor|Amatria|2019|indiees,es10|2
+3258495781|Raffaella|Varry Brava|2021|indiees,es20|2
+3260749831|Playa|Varry Brava|2014|indiees,es10|2
+3220364991|No Gires|Varry Brava|2011|indiees,es10|2
+3261260691|Bajo la Luz Perfecta|Varry Brava, Soleá Morente y Samuel Nagati|2022|indiees,es20|2
+119540872|Misión y funeral|FULL|2016|indiees,es10|2
+355838871|Tercera guerra mundial|FULL, Izal y Mikel Izal|2017|indiees,es10|2
+132198728|Qué casualidad|Shinova|2016|indiees,es10|0
+2470822691|Alas|Shinova|2023|indiees,es20|2
+1242141032|Ovnis y estrellas|Shinova|2020|indiees,es20|0
+1081037682|Te debo una canción|Shinova|2020|indiees,es20|2
+3776628562|Lo que podría salvarnos|Shinova|2025|indiees,es20|2
+132198716|Para cambiar el mundo|Shinova|2016|indiees,es10|0
+3527799621|Los días que vendrán|Shinova y Nina de Juan|2025|indiees,es20|2
+1242140952|La sonrisa intacta|Shinova|2020|indiees,es20|0
+357998311|Volver|Shinova y Rozalén|2017|indiees,es10|0
+1242141022|Gigantes|Shinova|2020|indiees,es20|0
+3654474852|Todo gira y vuelve|Shinova|2025|indiees,es20|0
+925098512|Ídolos (Los mejores momentos están por llegar)|Shinova|2020|indiees,es20|0
+556334102|Cartas de Navegación|Shinova|2018|indiees,es10|0
+2559966862|Berlín|Shinova|2023|indiees,es20|0
+562758572|Mirlo Blanco|Shinova|2018|indiees,es10|0
+2251996997|La Salvación|Arde Bogotá|2023|indiees,es20|1
+1803291567|Sin Vergüenza|Arde Bogotá y Dani Fernández|2022|indiees,es20|1
+2251996887|Los Perros|Arde Bogotá|2023|indiees,es20|1
+4261513391|Instrucciones|Arde Bogotá|2026|indiees,es20|1
+4261513431|Olivos|Arde Bogotá|2026|indiees,es20|1
+4261513451|Hervidero|Arde Bogotá|2026|indiees,es20|1
+4261513491|Sacude|Arde Bogotá|2026|indiees,es20|2
+4261513411|Judas|Arde Bogotá|2026|indiees,es20|2
+4261513421|Antifiesta|Arde Bogotá|2026|indiees,es20|2
+4261513461|Bigger Splash|Arde Bogotá|2026|indiees,es20|2
+2964219191|La Torre Picasso|Arde Bogotá|2024|indiees,es20|2
+1345194482|Exoplaneta|Arde Bogotá|2021|indiees,es20|2
+2251996977|Flor de la Mancha|Arde Bogotá|2023|indiees,es20|2
+4261513441|Señor Herrero|Arde Bogotá|2026|indiees,es20|2
+4426346701|Kevin McAlister|Arde Bogotá|2026|indiees,es20|2
+2251996927|Cowboys de la A3|Arde Bogotá|2023|indiees,es20|2
+2251996957|Escorpio y Sagitario|Arde Bogotá|2023|indiees,es20|2
+2251996897|Nuestros Pecados|Arde Bogotá|2023|indiees,es20|2
+977268252|Virtud y Castigo|Arde Bogotá|2020|indiees,es20|0
+4261513481|Asidero|Arde Bogotá|2026|indiees,es20|0
+4261513401|El Tesoro|Arde Bogotá|2026|indiees,es20|0
+4261513471|El Club de la Gente Sola|Arde Bogotá|2026|indiees,es20|0
+1345194402|Cariño|Arde Bogotá|2021|indiees,es20|0
+1345194462|Tan Alto Como Tus Dudas|Arde Bogotá|2021|indiees,es20|0
+2235582607|Qué Vida Tan Dura|Arde Bogotá|2023|indiees,es20|0
+2251996917|Clávame tus Palabras|Arde Bogotá|2023|indiees,es20|0
+977268222|Antiaéreo|Arde Bogotá|2019|indiees,es10|0
+2251996947|Veneno|Arde Bogotá|2023|indiees,es20|0
+1492436102|Mi Carro|Arde Bogotá|2021|indiees,es20|0
+1345194432|El Beso|Arde Bogotá|2021|indiees,es20|0
+1111189952|Abajo|Arde Bogotá|2020|indiees,es20|0
+2251996967|Besos y Animales|Arde Bogotá|2023|indiees,es20|0
+2251996937|Copilotos|Arde Bogotá|2023|indiees,es20|0
+3079349821|Flores de Venganza|Arde Bogotá|2024|indiees,es20|0
+884933752|Big Bang|Arde Bogotá|2020|indiees,es20|0
+940697982|Quiero Casarme Contigo|Arde Bogotá|2020|indiees,es20|0
+3790398432|Amor Infinito|Siloé|2026|indiees,es20|2
+2463451665|Esa Estrella|Siloé|2023|indiees,es20|2
+2463451635|Sangre en las Venas|Siloé|2023|indiees,es20|2
+2977752711|Reza por Mi|Siloé|2024|indiees,es20|2
+2968525111|La Verdad|Siloé|2016|indiees,es10|2
+2463451675|Que Merezca la Pena|Siloé|2023|indiees,es20|2
+2463451685|Cierra los Ojos|Siloé|2023|indiees,es20|2
+2463451645|La Oposición|Siloé|2023|indiees,es20|0
+3899391661|Terrorismo Emocional|Siloé|2026|indiees,es20|0
+3899391621|Regu|Siloé|2026|indiees,es20|0
+2463451695|Amor Amargo|Siloé|2023|indiees,es20|0
+2463178755|Si Me Necesitas, Llámame|Siloé|2023|indiees,es20|0
+2968525151|Minas de Sal|Siloé|2016|indiees,es10|0
+2463451615|Todos los Besos|Siloé|2023|indiees,es20|0
+3899391611|Si Te Pones de Mi Parte|Siloé|2025|indiees,es20|0
+3899391631|Quédate Esta Noche|Siloé|2025|indiees,es20|0
+4113551151|Rechazada viva|Ginebras|2026|indiees,es20|2
+4113551131|Mi diario|Ginebras|2025|indiees,es20|2
+4113551241|Mundo hostil|Ginebras|2025|indiees,es20|2
+4113551261|Intervención|Ginebras|2026|indiees,es20|0
+4113551281|Novio o novia|Ginebras|2026|indiees,es20|2
+4130870401|Con Altura|Ginebras|2019|indiees,es10|2
+4113551211|Con las chicas en Berlín|Ginebras|2026|indiees,es20|2
+4128668661|Crystal Fighters|Ginebras|2020|indiees,es20|0
+4129096271|La Típica Canción|Ginebras|2019|indiees,es10|0
+4129103631|Ansiedad|Ginebras|2022|indiees,es20|0
+4113551191|Gigantes|Ginebras|2026|indiees,es20|0
+4124014551|Paco y Carmela|Ginebras|2020|indiees,es20|0
+4121746561|Desastre de persona|Ginebras y Dani Martin|2022|indiees,es20|0
+4128668651|Vanana Megamix|Ginebras, Amatria y ELYELLA|2020|indiees,es20|0
+4129103561|Billie Max|Ginebras|2023|indiees,es20|0
+588269612|Perdona (Ahora Sí Que Sí)|Carolina Durante y Amaia|2018|indiees,es10|2
+3050561421|Joderse La Vida|Carolina Durante|2024|indiees,es20|2
+3050561541|Probablemente Tengas Razón|Carolina Durante|2024|indiees,es20|2
+2338519425|Ya no hay verano|Carolina Durante y Depresión Sonora|2023|indiees,es20|2
+3050561431|Normal|Carolina Durante|2024|indiees,es20|2
+3050561451|San Juan|Carolina Durante|2024|indiees,es20|2
+3050561441|TOMÉ CAFÉ|Carolina Durante|2024|indiees,es20|2
+1628822662|10|Carolina Durante|2021|indiees,es20|0
+4411197321|Mi Manera De Vivir|Carolina Durante|2026|indiees,es20|0
+463906152|Cayetano|Carolina Durante|2018|indiees,es10|0
+3050561491|Tempo 2|Carolina Durante|2024|indiees,es20|0
+4411197311|Cuesta Arriba Sin Frenos|Carolina Durante|2026|indiees,es20|0
+4411197301|Al Cielo, Devil May Cry|Carolina Durante|2026|indiees,es20|0
+668936952|Cementerio (El Último Parque)|Carolina Durante|2019|indiees,es10|0
+2299387715|Marta, Sebas, Guille y los demás|Carolina Durante|2023|indiees,es20|0
+1628822612|Urbanitas|Carolina Durante|2021|indiees,es20|0
+1735087707|sadmeal|Carino|2022|indiees,es20|0
+2206364137|Locochona|Carino y Girl Ultra|2023|indiees,es20|0
+3068937851|Y Yo Que Pensaba|Carino|2024|indiees,es20|0
+3223768691|Canción De Pop De Amor|Carino|2018|indiees,es10|2
+4380372121|Therapy|Carino|2026|indiees,es20|0
+4380372191|Puto invierno|Carino|2026|indiees,es20|0
+2280880737|Aún me acuerdo de todo|Carino|2023|indiees,es20|2
+910994592|Excusas|Carino|2020|indiees,es20|0
+1735087667|si quieres|Carino|2021|indiees,es20|0
+3239753781|Nada Sigue Igual|Carino|2018|indiees,es10|0
+3239625861|Bisexual|Carino|2018|indiees,es10|0
+3068937891|Botellas A Pares|Carino|2024|indiees,es20|0
+1064016812|Modo Avión|Carino y Natalia Lacunza|2020|indiees,es20|0
+4380372141|Mi día favorito|Carino|2026|indiees,es20|0
+3018297241|Lo Noto|Carino|2024|indiees,es20|0
+939813742|Te Brillan|Carino|2020|indiees,es20|0
+1234686122|Ya no siento nada|Alizzz|2021|indiees,es20|2
+1112727422|El Encuentro|Alizzz y Amaia|2020|indiees,es20|2
+1551459492|Todo me sabe a poco|Alizzz|2020|indiees,es20|2
+3472415281|Callaito|Alizzz|2025|indiees,es20|2
+2036089337|Todo está bien|Alizzz|2022|indiees,es20|2
+1551459542|Ya no vales|Alizzz y C. Tangana|2021|indiees,es20|0
+2307022595|Sexo en la playa|Alizzz y Amaia|2023|indiees,es20|2
+2650716812|Despertar|Alizzz y Maria Arnal|2024|indiees,es20|0
+2782042222|En tu casa o en la mía|Alizzz y Conociendo Rusia|2024|indiees,es20|0
+1551459572|Salir|Alizzz|2021|indiees,es20|0
+1551459512|Amanecer|Alizzz y Rigoberta Bandini|2021|indiees,es20|0
+1551459532|Disimulao|Alizzz|2021|indiees,es20|0
+2756792591|Dónde estás?|Alizzz|2023|indiees,es20|0
+2756792581|Tiemblo|Alizzz|2024|indiees,es20|0
+1930972587|Canciones de Amor a Ti|Rigoberta Bandini|2022|indiees,es20|1
+1249977122|In Spain We Call It Soledad|Rigoberta Bandini|2018|indiees,es10|1
+1804751607|Así Bailaba|Rigoberta Bandini y Amaia|2022|indiees,es20|1
+1597437002|Ay Mamá|Rigoberta Bandini|2021|indiees,fiesta,es20|1
+1930972607|A Todos Mis Amantes|Rigoberta Bandini|2022|indiees,es20|1
+3179042671|KAIMAN|Rigoberta Bandini|2025|indiees,es20|1
+1199648862|Perra|Rigoberta Bandini|2021|indiees,es20|2
+1404004062|A ver qué pasa|Rigoberta Bandini|2017|indiees,es10|2
+4258908001|chicle mal enganchado|Rigoberta Bandini|2026|indiees,es20|2
+1526058342|Julio Iglesias|Rigoberta Bandini|2021|indiees,es20|2
+3895086381|cançó de primavera|Rigoberta Bandini|2026|indiees,es20|2
+2580482132|Qué Más Da|Rigoberta Bandini y Julieta Venegas|2023|indiees,es20|2
+1930972667|La Emperatriz|Rigoberta Bandini|2022|indiees,es20|0
+3219142301|Aprenderás|Rigoberta Bandini y Carmen Lancho|2025|indiees,es20|0
+1250014542|Too Many Drugs|Rigoberta Bandini|2020|indiees,es20|2
+2302438405|Yo Solo Quiero Amor|Rigoberta Bandini|2023|indiees,es20|2
+1930972637|Tú y Yo|Rigoberta Bandini|2022|indiees,es20|0
+3182168471|Busco un centro de gravedad permanente|Rigoberta Bandini|2025|indiees,es20|2
+3230415091|El Amor|Rigoberta Bandini|2025|indiees,es20|0
+3854431551|siete días|Rigoberta Bandini|2026|indiees,es20|0
+3182168431|Star|Rigoberta Bandini|2025|indiees,es20|0
+3182168621|Los milagros nunca ocurren al salir de un after|Rigoberta Bandini|2025|indiees,es20|0
+3182168491|Si muriera mañana|Rigoberta Bandini|2024|indiees,es20|0
+3182168571|JAJAJA|Rigoberta Bandini|2025|indiees,es20|0
+3182168541|La Pulga en el sofá|Rigoberta Bandini|2025|indiees,es20|0
+3182168501|VuelaaAAaa|Rigoberta Bandini|2025|indiees,es20|0
+3182168631|Brindis!!!|Rigoberta Bandini|2025|indiees,es20|0
+3182168441|Simpática pero problemática|Rigoberta Bandini|2025|indiees,es20|0
+3182168451|Enamorados|Rigoberta Bandini|2025|indiees,es20|0
+1249977282|Fiesta|Rigoberta Bandini|2020|indiees,es20|0
+3266469811|Si está bien|Cala Vento y Los Planetas|2025|indiees,es20|2
+3233079971|Ya No Te Hago Falta|Sen Senra y Ed Maverick|2025|indiees,es20|2
+2816257922|Hermosa Casualidad|Sen Senra y Aitana|2024|indiees,es20|2
+796960372|Me Pillas Mal|Sen Senra|2019|indiees,es10|2
+796960392|COMO el FUEGO|Sen Senra|2019|indiees,es10|2
+1279936052|Euforia|Sen Senra|2020|indiees,es20|2
+1279936092|Qué Facilidad|Sen Senra y C. Tangana|2020|indiees,es20|2
+1148182452|Wu Wu|Sen Senra y Feid|2020|indiees,es20|2
+796960332|No Me Sueltes Más|Sen Senra|2019|indiees,es10|0
+2970642771|Un Cielo Azul|Sen Senra|2023|indiees,es20|0
+3391295291|Si Yo No Supe Cuidarte|Sen Senra|2025|indiees,es20|0
+796960452|Un Puñao de Sensaciones|Sen Senra|2019|indiees,es10|0
+1441406622|De Ti|Sen Senra y Julieta Venegas|2021|indiees,es20|0
+3391295261|Idea Loca|Sen Senra|2025|indiees,es20|0
+3391295251|A Mí No Me Tumba Nadie|Sen Senra|2025|indiees,es20|0
+948609612|Nada Y Nadie|Sen Senra|2020|indiees,es20|0
+3391295231|No Sé Hacerlo Ya De Otra Manera|Sen Senra|2025|indiees,es20|0
+4276283982|La Nieve|Guitarricadelafuente|2026|indiees,cantau,es20|2
+3309311421|BABIECA!|Guitarricadelafuente|2025|indiees,cantau,es20|2
+3219466701|Full time papi|Guitarricadelafuente|2025|indiees,cantau,es20|2
+3309311491|Port Pelegrí|Guitarricadelafuente|2025|indiees,cantau,es20|2
+3309311531|Tramuntana|Guitarricadelafuente|2025|indiees,cantau,es20|2
+3953135001|Calypso|Guitarricadelafuente|2026|indiees,cantau,es20|2
+3309311451|Puerta del Sol|Guitarricadelafuente|2025|indiees,cantau,es20|2
+3309311461|Pipe dream|Guitarricadelafuente|2025|indiees,cantau,es20|0
+3309311471|Poses|Guitarricadelafuente|2025|indiees,cantau,es20|0
+3309311501|Mataleón|Guitarricadelafuente|2025|indiees,cantau,es20|0
+2222707557|Gaita Margariteña|Guitarricadelafuente|2022|indiees,cantau,es20|0
+3309311511|Quién teme a la máquina?|Guitarricadelafuente|2025|indiees,cantau,es20|0
+3309311481|Los chicos del club|Guitarricadelafuente|2025|indiees,cantau,es20|0
+3309311431|Futuros amantes|Guitarricadelafuente|2025|indiees,cantau,es20|0
+2857020702|Nacido Pa Ganar|Guitarricadelafuente|2019|indiees,cantau,es10|0
+3463370061|midsummer pipe dream|Guitarricadelafuente y Troye Sivan|2025|indiees,cantau,es20|0
+1114795882|ay, amor|Valeria Castro|2020|indiees,cantau,es20|2
+1393596152|cuídate|Valeria Castro|2021|indiees,cantau,es20|2
+866692522|El universo sobre mí|Valeria Castro|2020|indiees,cantau,es20|2
+856400052|Deseos de cosas imposibles|Valeria Castro|2020|indiees,cantau,es20|0
+1298049152|guerrera|Valeria Castro|2021|indiees,cantau,es20|2
+1197543762|la corriente|Valeria Castro|2020|indiees,cantau,es20|2
+3975214161|la raíz|Valeria Castro|2022|indiees,cantau,es20|2
+4096847661|el borde del mundo|Valeria Castro|2024|indiees,cantau,es20|0
+3977917071|sentimentalmente|Valeria Castro|2024|indiees,cantau,es20|0
+1393596142|culpa|Valeria Castro|2021|indiees,cantau,es20|0
+922431732|Agua|Valeria Castro|2020|indiees,cantau,es20|0
+3977917041|debe ser|Valeria Castro y Sílvia Pérez Cruz|2025|indiees,cantau,es20|0
+3977917001|devota|Valeria Castro|2025|indiees,cantau,es20|0
+886142222|Qué bonito|Valeria Castro|2020|indiees,cantau,es20|0
+3977917011|la soledad|Valeria Castro|2024|indiees,cantau,es20|0
+3977917151|sobra decirte|Valeria Castro|2025|indiees,cantau,es20|0
+489821402|Dopamina|Veintiuno|2018|indiees,es10|2
+4464345922|m5|Veintiuno y caspr|2026|indiees,es20|0
+3826797021|Vidas pasadas|Veintiuno|2026|indiees,es20|2
+2280425867|La Toscana|Veintiuno|2023|indiees,es20|2
+1906537447|La vida moderna|Veintiuno y Love Of Lesbian|2022|indiees,es20|2
+1652864682|La Ruina|Veintiuno|2022|indiees,es20|2
+3506813441|Pide un deseo por mí|Veintiuno|2025|indiees,es20|2
+546822982|Cabezabajo|Veintiuno|2018|indiees,es10|0
+3250955461|Nena|Sexy Zebras|2021|indiees,es20|2
+3222655611|Visitantes|Sexy Zebras|2012|indiees,es10|2
+3145389521|Marisol|Sexy Zebras|2024|indiees,es20|2
+2824194322|Días de Mierda|Sexy Zebras|2024|indiees,es20|2
+3222649441|Puñales y Claveles|Sexy Zebras|2023|indiees,es20|2
+3222641291|Quiero Follar Contigo|Sexy Zebras|2017|indiees,es10|2
+3222652201|Jaleo|Sexy Zebras|2021|indiees,es20|2
+3222652231|Sin Bandera|Sexy Zebras|2022|indiees,es20|0
+3222652251|Tonterías|Sexy Zebras|2021|indiees,es20|0
+4426346611|Niebla|Dani Fernández|2026|indiees,es20|1
+1492609862|Frío|Dani Fernández|2021|indiees,es20|1
+2605608482|Todo cambia|Dani Fernández|2024|indiees,es20|1
+682817922|Bailemos|Dani Fernández|2018|indiees,es10|1
+2935686241|Me has invitado a bailar|Dani Fernández|2024|indiees,es20|1
+3014431021|¿Y si lo hacemos?|Dani Fernández y Valeria Castro|2024|indiees,es20|1
+2358058665|Solo tienes que avisar|Dani Fernández|2023|indiees,es20|2
+3570903391|No dejaré de abrazarte|Dani Fernández y Yarea|2025|indiees,es20|2
+1297323672|Clima Tropical|Dani Fernández|2021|indiees,es20|2
+1572192362|Dile a los demás|Dani Fernández|2021|indiees,es20|2
+1425388982|Grace|Dani Fernández y Alberto Jiménez|2021|indiees,es20|0
+682817972|No te pido que vuelvas|Dani Fernández|2019|indiees,es10|0
+496370512|Te esperaré toda la vida|Dani Fernández|2018|indiees,es10|2
+1963655567|Plan fatal|Dani Fernández y Juancho Sidecars|2022|indiees,es20|2
+3014431111|Me sabe fatal|Dani Fernández|2024|indiees,es20|2
+1635166852|Supersubmarina|Dani Fernández|2021|indiees,es20|2
+3014426631|Por no bailar contigo|Dani Fernández|2024|indiees,es20|2
+496370522|Miedo|Dani Fernández|2018|indiees,es10|2
+3014431161|La trama principal|Dani Fernández|2024|indiees,es20|0
+1635166832|Guarda una parte|Dani Fernández|2021|indiees,es20|0
+3014430991|Criminal|Dani Fernández|2024|indiees,es20|0
+1635166822|Si tus piernas|Dani Fernández|2021|indiees,es20|0
+3014431041|Cariño, suéltate el pelo|Dani Fernández|2024|indiees,es20|0
+639490222|Disparos|Dani Fernández|2019|indiees,es10|0
+3014431071|Inertes|Dani Fernández|2024|indiees,es20|0
+1135880962|Puñales|Dani Fernández|2020|indiees,es20|0
+3014431051|Oaxaca|Dani Fernández y Iván Ferreiro|2024|indiees,es20|0
+682817912|Y te diré|Dani Fernández|2019|indiees,es10|0
+3014431011|Joderme la vida|Dani Fernández|2024|indiees,es20|0
+682817962|Ahora|Dani Fernández|2019|indiees,es10|0
+1996877317|Perdón por no llamar|Dani Fernández|2021|indiees,es20|0
+3014431131|Competir|Dani Fernández|2024|indiees,es20|0
+545558282|Es Gratis|Arnau Griso|2018|indiees,es10|2
+545558262|Ser y Estar|Arnau Griso|2018|indiees,es10|0
+518943432|El Gusto Es Mío|Arnau Griso|2018|indiees,es10|2
+545558272|Desamortil|Arnau Griso|2018|indiees,es10|2
+688744652|Quiero, Quiero y Quiero|Arnau Griso|2019|indiees,es10|2
+545558312|Malditharina|Arnau Griso|2018|indiees,es10|0
+524281412|Para Que el Mundo lo Vea|Arnau Griso|2018|indiees,es10|2
+1366326682|Pocho|Arnau Griso|2021|indiees,es20|0
+3868881|A un minuto de ti|Mikel Erentxun|1992|indiees,es90|2
+3868883|Esta luz nunca se apagará|Mikel Erentxun|1992|indiees,es90|2
+6636061|Suelta las riendas de mi corazón|Mikel Erentxun|1995|indiees,es90|2
+3868887|Jugando con el tiempo|Mikel Erentxun|1992|indiees,es90|2
+1503782532|En algún lugar|Mikel Erentxun, Santi Balmes y Víctor Cabezuelo|2020|indiees,es20|0
+3868885|Uña y carne|Mikel Erentxun|1992|indiees,es90|0
+3919506|Aunque tú no lo sepas|Quique González|2006|indiees,cantau,es00|2
+64330247|La Luna Debajo del Brazo|Quique González|2012|indiees,cantau,es10|2
+3919515|Y los conserjes de noche|Quique González|2006|indiees,cantau,es00|2
+3919510|Vidas cruzadas|Quique González y Iván Ferreiro|2006|indiees,cantau,es00|2
+65227781|Crece La Hierba|Quique González|2001|indiees,cantau,es00|0
+3919508|Pequeño rock & roll|Quique González y Bunbury|2006|indiees,cantau,es00|2
+3875258|La vida te lleva por caminos raros|Quique González|2007|indiees,cantau,es00|0
+3919504|Me agarraste|Quique González y Jorge Drexler|2006|indiees,cantau,es00|0
+2471561261|Herida y cicatriz|Quique González|2023|indiees,cantau,es20|0
+3128085301|Extraterrestre|Coque Malla y Dani Fernández|2024|indiees,cantau,es20|2
+65375248|No puedo vivir sin ti|Coque Malla y Anni B Sweet|2013|indiees,cantau,es10|2
+476831682|Este es el momento|Coque Malla|2018|indiees,cantau,es10|0
+3074707161|¿Volverá?|Coque Malla, Rulo y la contrabanda y Dani Martin|2024|indiees,cantau,es20|2
+4215146312|VA A LLOVER|Depedro y Iván Ferreiro|2026|indiees,cantau,es20|0
+1512124812|Noche Oscura|Depedro y Leiva|2020|indiees,cantau,es20|0
+444503422|Que te vaya bonito|Depedro y San Pascualito Rey|2017|indiees,cantau,es10|2
+2189240037|Como el viento|Depedro|2008|indiees,cantau,es00|2
+2189240087|Te sigo soñando|Depedro|2008|indiees,cantau,es00|0
+2189240237|Levanta|Depedro|2010|indiees,cantau,es10|0
+4323140082|HORIZONTES|Depedro|2026|indiees,cantau,es20|2
+4323140112|LOS TERCOS|Depedro y Vivir Quintana|2026|indiees,cantau,es20|0
+4323140102|A TODO QUE NO|Depedro|2026|indiees,cantau,es20|0
+4323140062|DE MOMENTO|Depedro|2026|indiees,cantau,es20|0
+4323140122|FURIA Y CALMA|Depedro|2026|indiees,cantau,es20|0
+4323140072|VES|Depedro|2026|indiees,cantau,es20|0
+553051882|Llorona|Depedro y fuel fandango|2018|indiees,cantau,es10|0
+4323140152|UNA PROEZA|Depedro|2026|indiees,cantau,es20|0
+4323140162|FIRMAMENTO|Depedro|2026|indiees,cantau,es20|0
+2189240247|Diciembre|Depedro|2010|indiees,cantau,es10|0
+3248775841|Por Tu Olor|El Kanka y Jorge Drexler|2017|indiees,cantau,es10|2
+3221020311|Querría|El Kanka|2015|indiees,cantau,es10|2
+3248775891|Después de Esta Mañana|El Kanka|2017|indiees,cantau,es10|2
+3221029041|Qué Bello Es Vivir|El Kanka|2013|indiees,cantau,es10|2
+3221029111|Rin Rin|El Kanka|2013|indiees,cantau,es10|2
+3221020331|Para Quedarte|El Kanka|2015|indiees,cantau,es10|2
+3221029071|Confesión|El Kanka|2013|indiees,cantau,es10|2
+3221020371|Me Gusta|El Kanka|2015|indiees,cantau,es10|0
+3246043221|Guapos y Guapas|El Kanka|2019|indiees,cantau,es10|0
+3221027981|Vengas Cuando Vengas|El Kanka y Carmen Boza|2014|indiees,cantau,es10|0
+3248775931|Tienes Que Saltar|El Kanka|2017|indiees,cantau,es10|0
+3221029021|Canela en Rama|El Kanka|2013|indiees,cantau,es10|0
+3221029061|Refunk|El Kanka|2013|indiees,cantau,es10|0
+3221029101|Tarde|El Kanka|2013|indiees,cantau,es10|0
+3261561441|Eres|El Kanka|2022|indiees,cantau,es20|0
+3221028051|Del Miércoles al Martes|El Kanka|2014|indiees,cantau,es10|0
 809938|Todo se transforma|Jorge Drexler|2004|indiees|2
 3861334221|Te llevo tatuada|Jorge Drexler y Young Miko|2025|indiees|2
 809929|Eco|Jorge Drexler|2004|indiees|2
@@ -3897,61 +4812,61 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 809981|Fusión|Jorge Drexler|2004|indiees|0
 3861334201|El tambor chico|Jorge Drexler y Rueda de Candombe|2025|indiees|0
 6903144|La trama y el desenlace|Jorge Drexler|2009|indiees|0
-626844642|Benvolgut|Manel|2011|indiees|2
-11513139|Roma|Manel|2008|indiees|2
-626844652|La cançó del soldadet|Manel|2011|indiees|2
-11513142|AL MAR!|Manel|2008|indiees|2
-3727403992|No t'enyoro|Manel|2025|indiees|2
-11513135|EN LA QUE EL BERNAT SE'T TROBA|Manel|2008|indiees|2
-585317132|Ai, Dolors|Manel|2008|indiees|0
-11513141|NIT FREDA PER SER ABRIL|Manel|2008|indiees|0
-753870682|Les Estrelles|Manel|2019|indiees|0
-1225446462|Ja era fort|Manel|2013|indiees|0
-753870592|Per la bona gent|Manel|2019|indiees|0
-1225446492|Mort d'un heroi romàntic|Manel|2013|indiees|0
-626844662|El gran salt|Manel|2011|indiees|0
-11513140|CAPTATIO BENEVOLENTIAE|Manel|2008|indiees|0
-626844732|Deixa-la, Toni, deixa-la|Manel|2011|indiees|0
-11513144|DONA ESTRANGERA|Manel|2008|indiees|0
-898824782|Jean-Luc|Els Amics de les Arts|2015|indiees|2
-3082325561|Ja no ens passa|Els Amics de les Arts y La Pegatina|2024|indiees|2
-898822842|Louisiana O Els Camps De Cotó|Els Amics de les Arts|2016|indiees|2
-11521572|Darrera una Revista|Antònia Font|2006|indiees|2
-11014679|Alegria|Antònia Font|2008|indiees|2
-11521568|Batiscafo Katiuscas|Antònia Font|2006|indiees|2
-12672262|Me Sobren Paraules|Antònia Font|2011|indiees|2
-11014643|Tots es motors|Antònia Font|2008|indiees|2
-10999314|Viure Sense Tu|Antònia Font|2007|indiees|2
-3868688071|Camins, Somnis i Promeses|Sopa de Cabra, Mon DJ y Suu|2026|indiees|2
-2978099621|Els Teus Somnis|Sopa de Cabra|2002|indiees|2
-2978099611|El Far del Sud|Sopa de Cabra|2002|indiees|2
-78998128|El Boig de la Ciutat|Sopa de Cabra|1991|indiees|2
-2978099601|Camins|Sopa de Cabra|2002|indiees|2
-78944345|L'Empordà|Sopa de Cabra|2000|indiees|2
-10866259|Bona Nit|Els Pets|2007|indiees|2
-10866248|Bon Dia|Els Pets|2007|indiees|2
-10994500|Més Que la Meva Sang|Lax'n'busto|1998|indiees|2
-10988492|Llença't|Lax'n'busto|1998|indiees|2
-11137615|Tinc Fam de Tu|Lax'n'busto|2007|indiees|2
-3234560241|Elefants|OQUES GRASSES|2021|indiees|2
-3250729591|Cresta|OQUES GRASSES|2018|indiees|0
-3234560291|De Bonesh|OQUES GRASSES|2021|indiees|2
-3263691671|BAMBI|OQUES GRASSES|2024|indiees|2
-3250729481|Serem Ocells|OQUES GRASSES|2018|indiees|2
-3234560281|Bye Bye|OQUES GRASSES|2021|indiees|2
-3263691751|TOCA|OQUES GRASSES y Figa Flawas|2024|indiees|2
-3263691711|JUBILAR-ME|OQUES GRASSES|2024|indiees|0
-3263691731|PINGPONG|OQUES GRASSES|2024|indiees|0
-3250714091|In the Night|OQUES GRASSES|2018|indiees|0
-3234560271|Talismà|OQUES GRASSES|2021|indiees|0
-3263691761|SORT DE TU|OQUES GRASSES|2024|indiees|0
-3263691701|CÓRRER PELS CAMPS|OQUES GRASSES|2024|indiees|0
-3250280831|Cantimplores|OQUES GRASSES|2014|indiees|0
-3234560321|La Gent Que Estimo|OQUES GRASSES y Rita Payés|2021|indiees|0
-3263691721|MOLTA TRALLA|OQUES GRASSES|2024|indiees|0
-3238590731|És Inútil Continuar|Sau|2006|indiees|0
-101391680|Tren de mitjanit|Sau|1993|indiees|2
-3238325401|Boig Per Tu|Sau|1990|indiees|2
+626844642|Benvolgut|Manel|2011|catala|1
+11513139|Roma|Manel|2008|catala|1
+626844652|La cançó del soldadet|Manel|2011|catala|2
+11513142|AL MAR!|Manel|2008|catala|2
+3727403992|No t'enyoro|Manel|2025|catala|2
+11513135|EN LA QUE EL BERNAT SE'T TROBA|Manel|2008|catala|2
+585317132|Ai, Dolors|Manel|2008|catala|0
+11513141|NIT FREDA PER SER ABRIL|Manel|2008|catala|0
+753870682|Les Estrelles|Manel|2019|catala|0
+1225446462|Ja era fort|Manel|2013|catala|0
+753870592|Per la bona gent|Manel|2019|catala|0
+1225446492|Mort d'un heroi romàntic|Manel|2013|catala|0
+626844662|El gran salt|Manel|2011|catala|0
+11513140|CAPTATIO BENEVOLENTIAE|Manel|2008|catala|0
+626844732|Deixa-la, Toni, deixa-la|Manel|2011|catala|0
+11513144|DONA ESTRANGERA|Manel|2008|catala|0
+898824782|Jean-Luc|Els Amics de les Arts|2015|catala|1
+3082325561|Ja no ens passa|Els Amics de les Arts y La Pegatina|2024|catala|1
+898822842|Louisiana O Els Camps De Cotó|Els Amics de les Arts|2016|catala|2
+11521572|Darrera una Revista|Antònia Font|2006|catala|1
+11014679|Alegria|Antònia Font|2008|catala|1
+11521568|Batiscafo Katiuscas|Antònia Font|2006|catala|2
+12672262|Me Sobren Paraules|Antònia Font|2011|catala|2
+11014643|Tots es motors|Antònia Font|2008|catala|2
+10999314|Viure Sense Tu|Antònia Font|2007|catala|2
+3868688071|Camins, Somnis i Promeses|Sopa de Cabra, Mon DJ y Suu|2026|catala|1
+2978099621|Els Teus Somnis|Sopa de Cabra|2002|catala|1
+2978099611|El Far del Sud|Sopa de Cabra|2002|catala|2
+78998128|El Boig de la Ciutat|Sopa de Cabra|1991|catala|2
+2978099601|Camins|Sopa de Cabra|2002|catala|2
+78944345|L'Empordà|Sopa de Cabra|2000|catala|2
+10866259|Bona Nit|Els Pets|2007|catala|1
+10866248|Bon Dia|Els Pets|2007|catala|1
+10994500|Més Que la Meva Sang|Lax'n'busto|1998|catala|1
+10988492|Llença't|Lax'n'busto|1998|catala|1
+11137615|Tinc Fam de Tu|Lax'n'busto|2007|catala|2
+3234560241|Elefants|OQUES GRASSES|2021|catala|1
+3250729591|Cresta|OQUES GRASSES|2018|catala|1
+3234560291|De Bonesh|OQUES GRASSES|2021|catala|2
+3263691671|BAMBI|OQUES GRASSES|2024|catala|2
+3250729481|Serem Ocells|OQUES GRASSES|2018|catala|2
+3234560281|Bye Bye|OQUES GRASSES|2021|catala|2
+3263691751|TOCA|OQUES GRASSES y Figa Flawas|2024|catala|2
+3263691711|JUBILAR-ME|OQUES GRASSES|2024|catala|0
+3263691731|PINGPONG|OQUES GRASSES|2024|catala|0
+3250714091|In the Night|OQUES GRASSES|2018|catala|0
+3234560271|Talismà|OQUES GRASSES|2021|catala|0
+3263691761|SORT DE TU|OQUES GRASSES|2024|catala|0
+3263691701|CÓRRER PELS CAMPS|OQUES GRASSES|2024|catala|0
+3250280831|Cantimplores|OQUES GRASSES|2014|catala|0
+3234560321|La Gent Que Estimo|OQUES GRASSES y Rita Payés|2021|catala|0
+3263691721|MOLTA TRALLA|OQUES GRASSES|2024|catala|0
+3238590731|És Inútil Continuar|Sau|2006|catala|1
+101391680|Tren de mitjanit|Sau|1993|catala|1
+3238325401|Boig Per Tu|Sau|1990|catala|2
 3261138111|Una Noche en Caracas (Tauro)|Bomba Estéreo, Rawayana y ASTROPICAL|2024|indiees|1
 100115954|Soy Yo|Bomba Estéreo|2015|indiees|2
 3200710711|Me Pasa (Piscis)|Bomba Estéreo, Rawayana y ASTROPICAL|2024|indiees|2
@@ -3968,25 +4883,151 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 4394892321|Quiero|Bomba Estéreo|2026|indiees|0
 100115952|Somos Dos|Bomba Estéreo|2015|indiees|0
 503143742|Fuego|Bomba Estéreo|2009|indiees|0
-2721880702|Boom Boom Back|Hinds y Beck|2024|indiees|2
-2973327851|The Bed, The Room, The Rain and You|Hinds|2024|indiees|2
-2973327901|Stranger|Hinds y Grian Chatten|2024|indiees|2
-2973328001|En Forma|Hinds|2024|indiees|2
-2973327951|Mala Vista|Hinds|2024|indiees|0
-2973327931|Superstar|Hinds|2024|indiees|2
-2973328021|Bats|Hinds|2024|indiees|0
-2973327821|Hi, How Are You|Hinds|2024|indiees|0
-2973328011|Bon Voyage|Hinds|2024|indiees|0
-616379262|Soy un Aeropuerto|Mucho|2018|indiees|2
-424572022|La Canción Del Tiempo|Lagartija Nick|2017|indiees|2
-363100491|El Crujido del Cangrejo|Surfin' Bichos|2017|indiees|2
-3387829|Bailando|Astrud|1999|indiees|2
-3387822|Esto debería de acabarse aquí|Astrud|1999|indiees|2
-3225698701|Bola de Cristal|Los Fresones Rebeldes|1997|indiees|0
-3225698611|Al Amanecer|Los Fresones Rebeldes|1997|indiees|2
-3225698631|Suave|Los Fresones Rebeldes|1997|indiees|2
-3248499061|¿Por Qué Me Tengo Yo Que Enamorar?|Los Fresones Rebeldes|1999|indiees|0
-2941253171|Un actor mejicano|La Buena Vida|2003|indiees|2
+2721880702|Boom Boom Back|Hinds y Beck|2024|indiees,es20|2
+2973327851|The Bed, The Room, The Rain and You|Hinds|2024|indiees,es20|2
+2973327901|Stranger|Hinds y Grian Chatten|2024|indiees,es20|2
+2973328001|En Forma|Hinds|2024|indiees,es20|2
+2973327951|Mala Vista|Hinds|2024|indiees,es20|0
+2973327931|Superstar|Hinds|2024|indiees,es20|2
+2973328021|Bats|Hinds|2024|indiees,es20|0
+2973327821|Hi, How Are You|Hinds|2024|indiees,es20|0
+2973328011|Bon Voyage|Hinds|2024|indiees,es20|0
+616379262|Soy un Aeropuerto|Mucho|2018|indiees,es10|2
+424572022|La Canción Del Tiempo|Lagartija Nick|2017|indiees,es10|2
+363100491|El Crujido del Cangrejo|Surfin' Bichos|2017|indiees,es10|2
+3387829|Bailando|Astrud|1999|indiees,es90|2
+3387822|Esto debería de acabarse aquí|Astrud|1999|indiees,es90|2
+3225698701|Bola de Cristal|Los Fresones Rebeldes|1997|indiees,es90|0
+3225698611|Al Amanecer|Los Fresones Rebeldes|1997|indiees,es90|2
+3225698631|Suave|Los Fresones Rebeldes|1997|indiees,es90|2
+3248499061|¿Por Qué Me Tengo Yo Que Enamorar?|Los Fresones Rebeldes|1999|indiees,es90|0
+2941253171|Un actor mejicano|La Buena Vida|2003|indiees,es00|2
+653771902|Hijo del corazón|Najwa|2019|indiees,es10|2
+2968671521|Bella ciao|Najwa|2019|indiees,es10|2
+2997058051|No Tengo Miedo a Llorar|Najwa|2019|indiees,es10|2
+2997055371|Mira Que Eres Linda|Najwa|2021|indiees,es20|0
+1660774462|Historia de un Amor|Najwa y Pablo Alborán|2021|indiees,es20|0
+2997055311|Muñequita Linda|Najwa|2021|indiees,es20|0
+2997057961|Lento|Najwa|2019|indiees,es10|2
+2997057981|Más Arriba|Najwa|2019|indiees,es10|0
+2997055321|Solamente Una Vez|Najwa y Israel Fernández|2021|indiees,es20|0
+3560351421|Suena ABBA cuando enciendes el motor|Niña Polaca|2025|indiees,es20|2
+3226377161|Los días malos|Niña Polaca|2023|indiees,es20|2
+3250530221|Dolores Rayo|Niña Polaca y Dani Fernández|2025|indiees,es20|2
+3250406061|Mucho tiempo contigo|Niña Polaca|2023|indiees,es20|2
+3856819201|El Hombre Planeta|Alcalá Norte|2026|indiees,es20|2
+4296345562|El Endemoniao|Alcalá Norte|2026|indiees,es20|2
+4296345672|Campos De Golf|Alcalá Norte|2026|indiees,es20|2
+3263127351|La Sangre del Pobre|Alcalá Norte|2024|indiees,es20|2
+3263127441|Langemarck|Alcalá Norte|2024|indiees,es20|0
+4296345582|Claudia|Alcalá Norte|2026|indiees,es20|2
+4296345522|En Valmy|Alcalá Norte|2026|indiees,es20|2
+3263127401|La Vida Cañón|Alcalá Norte|2024|indiees,es20|0
+3263127421|No Llores, Dr G|Alcalá Norte|2023|indiees,es20|0
+3263127431|La Calle Elfo|Alcalá Norte|2024|indiees,es20|0
+3263127361|Los Chavales|Alcalá Norte|2024|indiees,es20|0
+3263127381|Supermán|Alcalá Norte y Sunny Wright IV|2024|indiees,es20|0
+3263127411|El Rey De Los Judíos (Un Cosquilleo)|Alcalá Norte|2024|indiees,es20|0
+3263127391|Westminster|Alcalá Norte|2024|indiees,es20|0
+3263127371|420N|Alcalá Norte y Sunny Wright IV|2023|indiees,es20|0
+3091907111|saber de ti|Hey Kid|2024|indiees,es20|2
+2451519765|Los Lugares Donde Irás|Hey Kid y Malmö 040|2023|indiees,es20|2
+3641514212|nuestra historia|Hey Kid|2025|indiees,es20|0
+3840635391|y es bonito|Hey Kid y Paul Alone|2024|indiees,es20|0
+3091907061|noche de san juan|Hey Kid|2024|indiees,es20|2
+2712272111|donde estés tú|Hey Kid|2024|indiees,es20|2
+3840635311|el mundo contigo|Hey Kid|2026|indiees,es20|2
+3840635281|ahora que nos perdimos|Hey Kid|2026|indiees,es20|0
+2298246715|Nuestra Verdad|Hey Kid|2023|indiees,es20|0
+634976342|Lucha de Gigantes|Maren|2019|indiees,es10|2
+3234556361|El Silencio|Stay Homas y Manu Chao|2022|indiees,es20|2
+1134192292|Let it Out|Stay Homas|2020|indiees,es20|0
+3234560661|No Vull Baixar|Stay Homas y Albert Plá|2021|indiees,es20|2
+3264981541|to lo ke|Stay Homas y KICKBOMBO|2024|indiees,es20|2
+3234572821|Es por Ti|Stay Homas y Rubén Blades|2022|indiees,es20|2
+3262347881|QUIERO MÁS|Stay Homas|2023|indiees,es20|2
+1148120612|Mientras Respire|Stay Homas|2020|indiees,es20|0
+3262347891|DIME|Stay Homas|2023|indiees,es20|0
+3262347901|PETONS|Stay Homas|2023|indiees,es20|0
+1148120592|Cacatúa|Stay Homas y PJ Sin Suela|2020|indiees,es20|0
+3262325881|LA PLATJA|Stay Homas y The Tyets|2023|indiees,es20|0
+3234556331|Dos Besos|Stay Homas y Juanito Makandé|2022|indiees,es20|0
+943081952|Stay Homa|Stay Homas y Sr. Wilson|2020|indiees,es20|0
+1148120672|Days of Our Lives|Stay Homas|2020|indiees,es20|0
+1148120642|Al Ponerse el Sol|Stay Homas|2020|indiees,es20|0
+1148120632|Por el Camino|Stay Homas|2020|indiees,es20|0
+2947281451|El Noi de la Mare|Blaumut|2013|catala|1
+3238541641|Pa amb Oli I Sal|Blaumut|2012|catala|1
+3238541551|Bicicletes|Blaumut|2012|catala|2
+10446756|La vida sense tu|Obrint Pas y Xavi Sarrià|2011|catala|1
+1867529|Quan Es Fa Fosc|Obrint Pas|2007|catala|1
+1867549|Barricades|Obrint Pas|2007|catala|2
+1375917|El foc i la paraula|Obrint Pas|2006|catala|0
+1376315|Som|Obrint Pas|2006|catala|2
+1867548|Malaguenya De Barxeta|Obrint Pas|2007|catala|0
+10446757|Seguirem|Obrint Pas|2011|catala|0
+10446755|Coratge|Obrint Pas|2011|catala|0
+1867503|Benvingut Al Paradís|Obrint Pas, Alif Sound Sistem y Raynald Colom|2007|catala|0
+1867505|Viure|Obrint Pas y Xavi Sarrià|2007|catala|0
+10446759|I si demà no tornara|Obrint Pas|2011|catala|0
+1375922|La flama|Obrint Pas|2006|catala|0
+1376247|Caça De Bruixes|Obrint Pas|2006|catala|0
+79731236|La Nostra Sort|La Gossa Sorda|2014|catala|1
+80912296|Aire|La Gossa Sorda|2014|catala|1
+3687564|Quina Calitja|La Gossa Sorda|2008|catala|2
+3607368522|A Tornallom|La Gossa Sorda|2025|catala|0
+2955956031|Volcans|Buhos|2018|catala|1
+1434779122|Toca Hamelin|Buhos|2014|catala|1
+3280633861|HEM VINGUT A JUGAR|Buhos|2024|catala|2
+3264919561|ACTITUD|Buhos, Fraktal y Mon DJ|2024|catala|2
+3722977622|GRÀCIES|Buhos|2025|catala|2
+3280754891|Sempre dempeus|Buhos|2024|catala|2
+3262352511|El món de veritat|Buhos, Juan Magán y Víctor Magan|2023|catala|2
+2950758591|Barcelona S'il·lumina|Buhos|2016|catala|0
+3262116001|Sweet Caroline|Buhos|2023|catala|0
+3261448111|La Pluja Tropical|Buhos|2022|catala|0
+2927818061|Massa Bé|Doctor Prats|2021|catala|1
+2978307411|Les Teves Pigues|Doctor Prats|2018|catala|1
+3281764881|Extraordinàriament normal|Doctor Prats y La Fúmiga|2025|catala|2
+2955955771|Les Nits No Moren Mai|Doctor Prats|2017|catala|2
+3287585821|Un petonet|The Tyets y Juan Magán|2025|catala|1
+2149463937|Olívia|The Tyets|2023|catala|1
+2149463927|Bailoteo|The Tyets|2022|catala|2
+2149463977|Bomba de fum|The Tyets|2023|catala|0
+2149463917|Clar que t’he trobat a faltar|The Tyets y Julieta|2023|catala|2
+2149463957|De l'1 al què|The Tyets|2022|catala|2
+2149463967|El Tonteo|The Tyets y Mushkaa|2023|catala|2
+2149463907|Coti x Coti|The Tyets|2023|catala|0
+2149463947|Desembre|The Tyets|2023|catala|0
+1363323502|Amics, Tiets i Coneguts|The Tyets y Els Amics de les Arts|2021|catala|0
+3264997071|LA MARINA STA MORENA|Figa Flawas|2024|catala|1
+3263250581|QUE NO S'ACABI|Figa Flawas|2022|catala|1
+3426693231|a la freSka|Figa Flawas|2025|catala|2
+3263244441|SOLUCIONS i NO PROBLEMES|Figa Flawas|2023|catala|2
+3244282881|Mamipuladora|Mushkaa, Bexnil y Roots|2025|catala|1
+3152844261|LOTUS|Mushkaa, Bexnil y Roots|2024|catala|1
+3244282851|NOVA BOSSA|Mushkaa, Bexnil y Roots|2025|catala|2
+2724557622|SexeSexy|Mushkaa, Bad Gyal y Bexnil|2024|catala|2
+2605389912|El Disfraz|Mushkaa y Roots|2024|catala|2
+3463211521|miaumiau|Mushkaa, Bexnil y Roots|2025|catala|0
+2058338897|ENS BESEM|Julieta|2022|catala|1
+3112629121|Jean Blau|Julieta|2024|catala|1
+3470611381|Bikini Rojo|Julieta|2025|catala|2
+2804595042|Full Romance|Julieta|2024|catala|2
+1903363057|Trenca'm el cor|Julieta|2022|catala|2
+2957452851|Corren|Gossos|2007|catala|1
+3238314731|El Vol de L'Home Ocell|Sangtraït|1988|catala|1
+681461|Canço d'amor|Lluís Llach|1987|catala|1
+3223546061|L'estaca|Lluís Llach|2007|catala|1
+681497|Como un arbre nu|Lluís Llach|1991|catala|0
+3223546091|El Bandoler|Lluís Llach|2007|catala|0
+681479|Que tinguem sort|Lluís Llach|1991|catala|2
+681473|I si canto trist|Lluís Llach|1991|catala|0
+524877212|Dansa de la Primavera|Maria Del Mar Bonet|1985|catala|1
+558756192|Quiero una Novia Pechugona|La Trinca|1980|catala|1
+558756132|El IVA Hecho Fácil|La Trinca|2018|catala|1
+558756162|Sube all Avión|La Trinca|2018|catala|2
+3250706371|Tant de Bo|Suu|2019|catala|1
 67976293|Ni Mas Ni Menos|Los Chichos|2004|rumba|1
 100747292|Bailarás Con Alegría|Los Chichos|2015|rumba|1
 100747264|Esto Si Que Tiene Guasa|Los Chichos|2015|rumba|1
@@ -4063,28 +5104,28 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 3651875782|Cielo|Gipsy Kings y Tonino Baliardo|0|rumba,disco|2
 3651875722|Señorita|Gipsy Kings y Tonino Baliardo|0|rumba,disco|0
 3651875742|Historia|Gipsy Kings y Tonino Baliardo|0|rumba,disco|0
-1972882987|El Amor de Mi Vida|Rosario Flores|2022|rumba,latino|2
+1972882987|El Amor de Mi Vida|Rosario Flores|2022|rumba,latino,es20|1
 70996164|Abrázame|Lolita|1976|rumba|0
 70996165|No Notas Que Estoy Temblando|Lolita|1976|rumba|0
 70996167|No Renunciaré|Lolita|1976|rumba|2
 15248487|Si La Noche De Anoche Volviera|Lolita|1978|rumba|2
 15248490|Si, Pero No|Lolita|1978|rumba|2
-7724870|Sarandonga|Lolita|2001|rumba,fiesta|1
-72254226|Lo Voy a Dividir|Lolita|2013|rumba|0
+7724870|Sarandonga|Lolita|2001|rumba,fiesta,es00|1
+72254226|Lo Voy a Dividir|Lolita|2013|rumba,es10|0
 70996162|Qué Será De Mí|Lolita|1975|rumba|0
-1660091122|Estúpido|Lolita|2021|rumba|0
-103810298|Doll|Lolita|2014|rumba|0
-779910|A tu vera|Lolita|2005|rumba|0
+1660091122|Estúpido|Lolita|2021|rumba,es20|0
+103810298|Doll|Lolita|2014|rumba,es10|0
+779910|A tu vera|Lolita|2005|rumba,es00|0
 15248466|Quien Lo Va A Saber|Lolita|1975|rumba|0
-72254222|Amor, Amor|Lolita|2013|rumba|0
-758209|Pan y chocolate|Lolita|2002|rumba|0
-1067338192|Seemann (Deine Heimat ist das Meer)|Lolita|2018|rumba|0
-5104278|Vente Pá Madrid|Antonio Flores y Ketama|1999|rumba|0
-2467053|No Dudaria|Antonio Flores|1980|rumba|2
-2467067|Pongamos Que Hablo de Madrid|Antonio Flores|1981|rumba|2
-13231086|Isla de Palma|Antonio Flores|1994|rumba|0
-13231091|Siete Vidas|Antonio Flores|1994|rumba|2
-13231088|Cuerpo de Mujer|Antonio Flores|1994|rumba|2
+72254222|Amor, Amor|Lolita|2013|rumba,es10|0
+758209|Pan y chocolate|Lolita|2002|rumba,es00|0
+1067338192|Seemann (Deine Heimat ist das Meer)|Lolita|2018|rumba,es10|0
+5104278|Vente Pá Madrid|Antonio Flores y Ketama|1999|rumba,es90|1
+2467053|No Dudaria|Antonio Flores|1980|rumba|1
+2467067|Pongamos Que Hablo de Madrid|Antonio Flores|1981|rumba|1
+13231086|Isla de Palma|Antonio Flores|1994|rumba,es90|1
+13231091|Siete Vidas|Antonio Flores|1994|rumba,es90|1
+13231088|Cuerpo de Mujer|Antonio Flores|1994|rumba,es90|1
 96994870|Angelitos Negros|Lola Flores|2014|rumba|0
 3544245401|Que me coma el tigre|Lola Flores|1991|rumba|0
 621361242|La Zarzamora|Lola Flores|2019|rumba|2
@@ -4103,98 +5144,115 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 7410306|La Zarzamora|Las Grecas|1974|rumba|0
 110953152|Asingara|Las Grecas|1974|rumba|2
 7410591|Al Pasar la Barca|Las Grecas|1976|rumba|0
-65466007|Pena, tristeza y dolor|Los Amaya|2009|rumba|0
-3834639311|Vete|Los Amaya|1996|rumba|2
-3190759|Rin, rin|Los Amaya|2006|rumba|2
+65466007|Pena, tristeza y dolor|Los Amaya|2009|rumba,es00|0
+3834639311|Vete|Los Amaya|1996|rumba,es90|2
+3190759|Rin, rin|Los Amaya|2006|rumba,es00|2
 65466006|Qué mala suerte la mía|Los Amaya|1971|rumba|2
 65466009|Vive la vida hoy|Los Amaya|1971|rumba|2
-654141452|Llorarás|Los Amaya|2019|rumba|2
-12566136|Caramelos|Los Amaya|2011|rumba|2
+654141452|Llorarás|Los Amaya|2019|rumba,es10|2
+12566136|Caramelos|Los Amaya|2011|rumba,es10|2
 65466008|El bueno, el feo y el malo|Los Amaya|1970|rumba|0
-3044653341|Palillos y Panderos|Niña Pastori|2024|rumba|2
-1645282592|Osú Qué Niña|Niña Pastori|2021|rumba|0
-994426|De Boca en Boca|Niña Pastori|2002|rumba|2
-4005694011|El Incomprendido|Niña Pastori|2026|rumba|2
-994420|Dulce Canela|Niña Pastori|2002|rumba|0
-11219857|Cuando Te Beso|Niña Pastori|2011|rumba|0
+3044653341|Palillos y Panderos|Niña Pastori|2024|rumba,es20|1
+1645282592|Osú Qué Niña|Niña Pastori|2021|rumba,es20|1
+994426|De Boca en Boca|Niña Pastori|2002|rumba,es00|1
+4005694011|El Incomprendido|Niña Pastori|2026|rumba,es20|1
+994420|Dulce Canela|Niña Pastori|2002|rumba,es00|1
+11219857|Cuando Te Beso|Niña Pastori|2011|rumba,es10|1
 3044653241|Navidad Navidad|Niña Pastori|2024|navidad|2
-994434|Válgame Dios|Niña Pastori|2002|rumba|0
-578616|Pájaros de Barro|Niña Pastori|2005|rumba|0
-578621|Todavía|Niña Pastori|2005|rumba|0
-578603|Burbujas de Amor|Niña Pastori|2005|rumba|0
-3044653231|Blanca Navidad|Niña Pastori|2024|navidad|0
-111775610|Te Quiero Te Quiero|Niña Pastori|2015|rumba|0
-601869|En Tres Minutos|Niña Pastori|2004|rumba|0
-1061435|Tú Me Camelas (Tangos)|Niña Pastori|1995|rumba|0
-578605|Vivir Sin Aire|Niña Pastori|2005|rumba|0
-3514651|Aire|José Mercé|2000|rumba|2
-3514087|"La Filarmoney" Del Barrio De Santiago (Fiesta Por|José Mercé|2002|rumba|2
-3514082|El rey|José Mercé|2005|rumba|0
-3514660|Al alba|José Mercé|2000|rumba|2
-1663427952|Tengo Cosas Que Contarte|José Mercé, Mala Rodríguez y Tomatito|2021|rumba|0
-124688160|Milonga del moro judío|José Mercé y Jorge Drexler|2016|rumba|2
-3195688311|Sé Que Encontraré|José Mercé|1999|rumba|2
-571841152|Mundo De Paz|José Mercé y Tomatito|2018|rumba|0
-124688158|Y sin embargo|José Mercé y Joaquín Sabina|2016|rumba|0
+994434|Válgame Dios|Niña Pastori|2002|rumba,es00|2
+578616|Pájaros de Barro|Niña Pastori|2005|rumba,es00|0
+578621|Todavía|Niña Pastori|2005|rumba,es00|0
+578603|Burbujas de Amor|Niña Pastori|2005|rumba,es00|0
+3044653231|Blanca Navidad|Niña Pastori|2024|navidad|2
+111775610|Te Quiero Te Quiero|Niña Pastori|2015|rumba,es10|0
+601869|En Tres Minutos|Niña Pastori|2004|rumba,es00|0
+1061435|Tú Me Camelas (Tangos)|Niña Pastori|1995|rumba,es90|0
+578605|Vivir Sin Aire|Niña Pastori|2005|rumba,es00|0
+995520|Aire de Molino|Niña Pastori|2002|rumba,es00|2
+111775618|Yo Tengo una Cosa|Niña Pastori|2015|rumba,es10|0
+3044653291|Dodi-Li|Niña Pastori|2024|rumba,es20|0
+987325|Cai|Niña Pastori|2000|rumba,es00|0
+111775626|Si Tu No Bailas Conmigo|Niña Pastori|2015|rumba,es10|0
+62083400|Noche de Luz|Niña Pastori|2000|rumba,es00|0
+994418|Amor de San Juan|Niña Pastori|2002|rumba,es00|0
+11219862|Y Para Qué...(Asere)|Niña Pastori|2011|rumba,es10|0
+3044653301|Orillo Orillo|Niña Pastori|2024|rumba,es20|0
+467142472|La Habitación|Niña Pastori|2018|rumba,es10|0
+3044653261|Noche de Paz|Niña Pastori|2024|navidad|0
+994985|Quién Te Va a Querer|Niña Pastori|2002|rumba,es00|0
+578614|Mediterráneo|Niña Pastori|2005|rumba,es00|0
+3958203971|Periódico de ayer|Niña Pastori|2026|rumba,es20|0
+971022|Cartita de Amor|Niña Pastori|1998|rumba,es90|0
+994424|Dime Quién Soy Yo|Niña Pastori|2002|rumba,es00|0
+3044653251|Vienen los Reyes|Niña Pastori|2024|rumba,es20|0
+3514651|Aire|José Mercé|2000|rumba,es00|2
+3514087|"La Filarmoney" Del Barrio De Santiago (Fiesta Por|José Mercé|2002|rumba,es00|2
+3514082|El rey|José Mercé|2005|rumba,es00|0
+3514660|Al alba|José Mercé|2000|rumba,es00|2
+1663427952|Tengo Cosas Que Contarte|José Mercé, Mala Rodríguez y Tomatito|2021|rumba,es20|0
+124688160|Milonga del moro judío|José Mercé y Jorge Drexler|2016|rumba,es10|2
+3195688311|Sé Que Encontraré|José Mercé|1999|rumba,es90|2
+571841152|Mundo De Paz|José Mercé y Tomatito|2018|rumba,es10|0
+124688158|Y sin embargo|José Mercé y Joaquín Sabina|2016|rumba,es10|0
 91238542|Villancico de el Gloria|José Mercé, Parrilla De Jerez y Moraito Chico|2014|navidad|0
-124261418|Tu frialdad|José Mercé y Pablo Alborán|2016|rumba|0
-124688162|Contigo aprendí|José Mercé y Alejandro Sanz|2016|rumba|0
-3514079|Mammy Blue|José Mercé|2005|rumba|0
-3514620|Del amanecer|José Mercé|1998|rumba|0
-571841072|Jerez|José Mercé y Tomatito|2018|rumba|0
-3514621|En tu silencio|José Mercé|1998|rumba|0
-90270219|Entre Dos Aguas|Paco de Lucía|2004|rumba|1
+124261418|Tu frialdad|José Mercé y Pablo Alborán|2016|rumba,es10|0
+124688162|Contigo aprendí|José Mercé y Alejandro Sanz|2016|rumba,es10|0
+3514079|Mammy Blue|José Mercé|2005|rumba,es00|0
+3514620|Del amanecer|José Mercé|1998|rumba,es90|0
+571841072|Jerez|José Mercé y Tomatito|2018|rumba,es10|0
+3514621|En tu silencio|José Mercé|1998|rumba,es90|0
+90270219|Entre Dos Aguas|Paco de Lucía|1973|rumba|1
 4228603|Quizás, Quizás, Quizás|Paco de Lucía y Ramón De Algeciras|1969|rumba|2
-626307702|La Niña De Puerta Oscura|Paco de Lucía y Ricardo Modrego|1996|rumba|2
-2599908|Midsummer Night|Paco de Lucía, John McLaughlin y Al Di Meola|1996|rumba|2
-2599913|Azzura|Paco de Lucía, John McLaughlin y Al Di Meola|1996|rumba|2
-2255470|La Flor De La Canela|Paco de Lucía y Ramón De Algeciras|1999|rumba|2
-4228605|Lamento Borincano|Paco de Lucía y Ramón De Algeciras|1996|rumba|0
-90270209|Panaderos Flamencos|Paco de Lucía|2014|rumba|0
-2599914|Cardeosa|Paco de Lucía, John McLaughlin y Al Di Meola|1996|rumba|0
-3538865341|Reflejo De Luna|Paco de Lucía|1999|rumba|0
-2599910|Letter From India|Paco de Lucía, John McLaughlin y Al Di Meola|1996|rumba|0
-626307632|Río Ancho|Paco de Lucía|1999|rumba|0
+626307702|La Niña De Puerta Oscura|Paco de Lucía y Ricardo Modrego|1996|rumba,es90|2
+2599908|Midsummer Night|Paco de Lucía, John McLaughlin y Al Di Meola|1996|rumba,es90|2
+2599913|Azzura|Paco de Lucía, John McLaughlin y Al Di Meola|1996|rumba,es90|2
+2255470|La Flor De La Canela|Paco de Lucía y Ramón De Algeciras|1999|rumba,es90|2
+4228605|Lamento Borincano|Paco de Lucía y Ramón De Algeciras|1996|rumba,es90|0
+90270209|Panaderos Flamencos|Paco de Lucía|2014|rumba,es10|0
+2599914|Cardeosa|Paco de Lucía, John McLaughlin y Al Di Meola|1996|rumba,es90|0
+3538865341|Reflejo De Luna|Paco de Lucía|1999|rumba,es90|0
+2599910|Letter From India|Paco de Lucía, John McLaughlin y Al Di Meola|1996|rumba,es90|0
+626307632|Río Ancho|Paco de Lucía|1999|rumba,es90|0
 2497479|La Cañada|Paco de Lucía|1988|rumba|0
-90270223|Plaza Alta|Paco de Lucía|2014|rumba|0
-626307742|El Vito|Paco de Lucía y Ramón De Algeciras|2003|rumba|0
-77766954|Zambra Gitana|Paco de Lucía y Parrita|2014|rumba|0
-78161617|Al Tío Juan Habichuela|Tomatito|2008|rumba|2
-1160010|Alquimia|Tomatito|2001|rumba|0
-1160013|La Vacilona|Tomatito y George Benson|2001|rumba|0
-2158024|En Casa Del Herrero|Tomatito|2004|rumba|2
-1160011|Paseo De Los Castanos|Tomatito|2001|rumba|0
-64734341|Soy Flamenco|Tomatito|2013|rumba|2
-1160012|Aire De Tango|Tomatito|2001|rumba|0
-1160009|Pa La Pimpi|Tomatito|2001|rumba|0
-1160015|Dulce Manant Al|Tomatito|2001|rumba|0
-64734344|Despacito|Tomatito|2013|rumba|0
-64734350|Our Spain|Tomatito|2013|rumba|0
-1160017|Ahi Te Quedas|Tomatito|2001|rumba|0
-64734343|Asomao A Mi Ventana|Tomatito|2013|rumba|0
-78161621|La Destemplá|Tomatito|2002|rumba|0
-64734345|Cerro De San Cristóbal|Tomatito|2013|rumba|0
-78161610|Mundi|Tomatito y Raimundo Amador|2000|rumba|0
-1010166|Pedro el Morato (Taranto en Tono de Rondeña)|Enrique Morente|1990|rumba|2
-114026852|A la hora de la muerte (Tangos de Morente)|Enrique Morente|2015|rumba|0
-71003091|Estrella|Enrique Morente|1996|rumba|0
-1010174|La Malanga (Guajira)|Enrique Morente|1990|rumba|2
-3455302|Volver|Estrella Morente|2005|rumba|2
-3088737|En lo alto del cerro (Tangos)|Estrella Morente|2001|rumba|2
-3088738|Moguer|Estrella Morente|2001|rumba|0
-134948268|Bulerías por soleá|Estrella Morente|2001|rumba|2
-3088748|Que Llegue El Domingo (Bulería)|Estrella Morente|2001|rumba|0
-3088739|La Noche (Soleá)|Estrella Morente|2001|rumba|0
-3088742|A Pastora (Sevillanas)|Estrella Morente|2001|rumba|0
-403823312|Tabanco|Estrella Morente|2001|rumba|0
-3088741|Alcazaba|Estrella Morente|2001|rumba|0
-3088744|A qué niegas el delirio (Malagueñas)|Estrella Morente|2001|rumba|0
-3088740|Bulerias Of The Bola|Estrella Morente|2001|rumba|0
-403823252|Los cuatro muleros|Estrella Morente|2001|rumba|0
-3115309|La gazpacha - La repompa - La tía Concha|Estrella Morente y Enrique Morente|2006|rumba|0
-3115320|Nina Simone: Ne me quitte pas|Estrella Morente y Enrique Morente|2006|rumba|0
-403823232|Qué quieres que te traiga, que voy a Burgos|Estrella Morente|2001|rumba|0
-403823272|Tangos del Chavico|Estrella Morente|2001|rumba|0
+90270223|Plaza Alta|Paco de Lucía|2014|rumba,es10|0
+626307742|El Vito|Paco de Lucía y Ramón De Algeciras|2003|rumba,es00|0
+77766954|Zambra Gitana|Paco de Lucía y Parrita|2014|rumba,es10|0
+78161617|Al Tío Juan Habichuela|Tomatito|2008|rumba,es00|2
+1160010|Alquimia|Tomatito|2001|rumba,es00|0
+1160013|La Vacilona|Tomatito y George Benson|2001|rumba,es00|0
+2158024|En Casa Del Herrero|Tomatito|2004|rumba,es00|2
+1160011|Paseo De Los Castanos|Tomatito|2001|rumba,es00|0
+64734341|Soy Flamenco|Tomatito|2013|rumba,es10|2
+1160012|Aire De Tango|Tomatito|2001|rumba,es00|0
+1160009|Pa La Pimpi|Tomatito|2001|rumba,es00|0
+1160015|Dulce Manant Al|Tomatito|2001|rumba,es00|0
+64734344|Despacito|Tomatito|2013|rumba,es10|0
+64734350|Our Spain|Tomatito|2013|rumba,es10|0
+1160017|Ahi Te Quedas|Tomatito|2001|rumba,es00|0
+64734343|Asomao A Mi Ventana|Tomatito|2013|rumba,es10|0
+78161621|La Destemplá|Tomatito|2002|rumba,es00|0
+64734345|Cerro De San Cristóbal|Tomatito|2013|rumba,es10|0
+78161610|Mundi|Tomatito y Raimundo Amador|2000|rumba,es00|0
+1010166|Pedro el Morato (Taranto en Tono de Rondeña)|Enrique Morente|1990|rumba,es90|2
+114026852|A la hora de la muerte (Tangos de Morente)|Enrique Morente|2015|rumba,es10|0
+71003091|Estrella|Enrique Morente|1996|rumba,es90|0
+1010174|La Malanga (Guajira)|Enrique Morente|1990|rumba,es90|2
+3455302|Volver|Estrella Morente|2005|rumba,es00|2
+3088737|En lo alto del cerro (Tangos)|Estrella Morente|2001|rumba,es00|2
+3088738|Moguer|Estrella Morente|2001|rumba,es00|0
+134948268|Bulerías por soleá|Estrella Morente|2001|rumba,es00|2
+3088748|Que Llegue El Domingo (Bulería)|Estrella Morente|2001|rumba,es00|0
+3088739|La Noche (Soleá)|Estrella Morente|2001|rumba,es00|0
+3088742|A Pastora (Sevillanas)|Estrella Morente|2001|rumba,es00|0
+403823312|Tabanco|Estrella Morente|2001|rumba,es00|0
+3088741|Alcazaba|Estrella Morente|2001|rumba,es00|0
+3088744|A qué niegas el delirio (Malagueñas)|Estrella Morente|2001|rumba,es00|0
+3088740|Bulerias Of The Bola|Estrella Morente|2001|rumba,es00|0
+403823252|Los cuatro muleros|Estrella Morente|2001|rumba,es00|0
+3115309|La gazpacha - La repompa - La tía Concha|Estrella Morente y Enrique Morente|2006|rumba,es00|0
+3115320|Nina Simone: Ne me quitte pas|Estrella Morente y Enrique Morente|2006|rumba,es00|0
+403823232|Qué quieres que te traiga, que voy a Burgos|Estrella Morente|2001|rumba,es00|0
+403823272|Tangos del Chavico|Estrella Morente|2001|rumba,es00|0
 966990362|Si Tú Me Dices Ven|Diego el Cigala|0|rumba,boleros|2
 966990372|Se Me Olvidó Otra Vez|Diego el Cigala|0|rumba,boleros|0
 966990322|De Qué Manera Te Olvido|Diego el Cigala|0|rumba,boleros|2
@@ -4211,76 +5269,76 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 134031668|El Ratón|Diego el Cigala|0|rumba,boleros|0
 6791984|El día que me quieras (Tango canción)|Diego el Cigala|0|rumba,boleros|0
 134947276|Se Nos Rompió el Amor|Diego el Cigala|0|rumba,boleros|0
-3296286|Tú eres mío|Remedios Amaya|2000|rumba|0
-3296283|El zarandeo|Remedios Amaya y Caracter flamenco|2000|rumba|2
-3296280|Turu turai|Remedios Amaya|1997|rumba|2
-1008926|Tangos De La Frontera|Remedios Amaya|2001|rumba|0
-3296273|Me voy contigo|Remedios Amaya|1997|rumba|2
-990761|Macarena|Los Del Río|1993|rumba,fiesta|1
-4421687211|Hey Macarena|Los Del Río, Shonci y mc pl alves|2026|rumba|2
-1008892|Sevilla Tiene un Color Especial|Los Del Río|2001|rumba|2
-1763742767|Soy Un Truhán Soy Un Señor|Los Del Río y Julio Iglesias|2017|rumba|0
+3296286|Tú eres mío|Remedios Amaya|2000|rumba,es00|0
+3296283|El zarandeo|Remedios Amaya y Caracter flamenco|2000|rumba,es00|2
+3296280|Turu turai|Remedios Amaya|1997|rumba,es90|2
+1008926|Tangos De La Frontera|Remedios Amaya|2001|rumba,es00|0
+3296273|Me voy contigo|Remedios Amaya|1997|rumba,es90|2
+990761|Macarena|Los Del Río|1993|rumba,fiesta,es90|1
+4421687211|Hey Macarena|Los Del Río, Shonci y mc pl alves|2026|rumba,es20|2
+1008892|Sevilla Tiene un Color Especial|Los Del Río|2001|rumba,es00|2
+1763742767|Soy Un Truhán Soy Un Señor|Los Del Río y Julio Iglesias|2017|rumba,es10|0
 7701770|Campana sobre campana / Ya vienen los Reyes Magos|Siempre Asi|2010|navidad|2
-993908|A Mi Manera|Siempre Asi|2001|rumba|2
-13237719|Vamo A Escucharlas|Siempre Asi|1997|rumba|2
-661991592|Se Me Va|Siempre Asi|1994|rumba|2
-661991652|No Te Marches Ahora|Siempre Asi|1998|rumba|2
-13248646|Si Me Das A Elegir|Siempre Asi|1998|rumba|0
-13239674|Para Toda la Vida|Siempre Asi|2000|rumba|2
-108253236|Esta tarde vi llover|Siempre Asi|2015|rumba|0
-661991682|En un Rincón del Alma|Siempre Asi|1994|rumba|0
-661991772|19 Días y 500 Noches|Siempre Asi|2006|rumba|0
-599395772|Para Volver a Volver|Siempre Asi|1994|rumba|0
-108253234|Esa mujer|Siempre Asi|2015|rumba|0
-661991562|Siempre Asi|Siempre Asi|1997|rumba|0
+993908|A Mi Manera|Siempre Asi|2001|rumba,es00|2
+13237719|Vamo A Escucharlas|Siempre Asi|1997|rumba,es90|2
+661991592|Se Me Va|Siempre Asi|1994|rumba,es90|2
+661991652|No Te Marches Ahora|Siempre Asi|1998|rumba,es90|2
+13248646|Si Me Das A Elegir|Siempre Asi|1998|rumba,es90|0
+13239674|Para Toda la Vida|Siempre Asi|2000|rumba,es00|2
+108253236|Esta tarde vi llover|Siempre Asi|2015|rumba,es10|0
+661991682|En un Rincón del Alma|Siempre Asi|1994|rumba,es90|0
+661991772|19 Días y 500 Noches|Siempre Asi|2006|rumba,es00|0
+599395772|Para Volver a Volver|Siempre Asi|1994|rumba,es90|0
+108253234|Esa mujer|Siempre Asi|2015|rumba,es10|0
+661991562|Siempre Asi|Siempre Asi|1997|rumba,es90|0
 7701769|Blanca Navidad|Siempre Asi|2010|navidad|0
-661991752|Tu Seras Mi Amanecer|Siempre Asi|1998|rumba|0
-6626281|La vida en rosa|Siempre Asi|2009|rumba|0
-71994355|Abuelo|Ecos Del Rocio|2006|rumba|2
-71994348|Porque Te Llamas Rocio|Ecos Del Rocio|2006|rumba|2
-1090267202|El Adios|Los Romeros de la Puebla|2006|rumba|2
-1090267222|Palabras Que Se Dicen por la Arena|Los Romeros de la Puebla|2007|rumba|2
-3190746|Dame tu mano|Cantores de Hispalis|2006|rumba|2
+661991752|Tu Seras Mi Amanecer|Siempre Asi|1998|rumba,es90|0
+6626281|La vida en rosa|Siempre Asi|2009|rumba,es00|0
+71994355|Abuelo|Ecos Del Rocio|2006|rumba,es00|2
+71994348|Porque Te Llamas Rocio|Ecos Del Rocio|2006|rumba,es00|2
+1090267202|El Adios|Los Romeros de la Puebla|2006|rumba,es00|2
+1090267222|Palabras Que Se Dicen por la Arena|Los Romeros de la Puebla|2007|rumba,es00|2
+3190746|Dame tu mano|Cantores de Hispalis|2006|rumba,es00|2
 3190756|La adoración|Cantores de Hispalis|1984|rumba|2
 3408303|Tócala, tócala|Cantores de Hispalis|1989|rumba|2
-89569475|Sevillanas de los pastores|Cantores de Hispalis|2014|rumba|0
+89569475|Sevillanas de los pastores|Cantores de Hispalis|2014|rumba,es10|0
 97639786|La danza del amor|Cantores de Hispalis|1987|rumba|0
-2584052022|A Tu Madre|Las Carlotas|2007|rumba|2
+2584052022|A Tu Madre|Las Carlotas|2007|rumba,es00|2
 72323330|Jingle Bells|Raya Real|2010|navidad|2
 72323331|Blanca Navidad|Raya Real|2010|navidad|2
 72323329|Ya Es Navidad Popurrí: Ya Es Navidad: Zúmbale a la Pandereta: Ya Vienen los Reyes Magos: Arre Borriquito: Ya Es Navidad|Raya Real|2010|navidad|2
-72323335|La Virgen Gitana|Raya Real|1994|rumba|2
-143171884|Pídeme|Raya Real|2016|rumba|2
+72323335|La Virgen Gitana|Raya Real|1994|rumba,es90|2
+143171884|Pídeme|Raya Real|2016|rumba,es10|2
 7712786|Noche de Paz|Raya Real|2010|navidad|2
-72323349|La Marimorena|Raya Real|1994|rumba|2
-72323347|Pero Mira Como Beben|Raya Real|1994|rumba|0
-72323333|De Su Carita Divina|Raya Real|1994|rumba|0
-72323351|Campanilleros|Raya Real|1994|rumba|0
-120427796|Homenaje a Paco Palacios "El Pali": Vámonos Pa la Feria / Sevilla Tuvo una Niña / Orgullo Rociero / Recuerdo de Mi Patio|Raya Real|2002|rumba|0
-1384226|Yo Siempre Fui con Triana / Peregrino / El Rocío Manda / Mi Envidia Rociera|Raya Real|1995|rumba|0
-1383697|Sevillanas: Tu Promesa - Los Palillos - La Buena Gente - Que No Sé Leer|Raya Real|2006|rumba|0
-61684781|Tarantán|Raya Real|1994|rumba|0
-72323332|Nana de la Seña Santa Ana|Raya Real|2000|rumba|0
-136332676|Dile|Raya Real|2016|rumba|0
-5709146|Cántame|Maria Del Monte|1999|rumba|2
-3940923651|AGÜITA DE MANANTIAL|Maria Del Monte|2026|rumba|0
-5709140|Así es Triana|Maria Del Monte|1999|rumba|2
-429470572|Asi Fue|Isabel Pantoja|2001|rumba|2
+72323349|La Marimorena|Raya Real|1994|rumba,es90|2
+72323347|Pero Mira Como Beben|Raya Real|1994|rumba,es90|0
+72323333|De Su Carita Divina|Raya Real|1994|rumba,es90|0
+72323351|Campanilleros|Raya Real|1994|rumba,es90|0
+120427796|Homenaje a Paco Palacios "El Pali": Vámonos Pa la Feria / Sevilla Tuvo una Niña / Orgullo Rociero / Recuerdo de Mi Patio|Raya Real|2002|rumba,es00|0
+1384226|Yo Siempre Fui con Triana / Peregrino / El Rocío Manda / Mi Envidia Rociera|Raya Real|1995|rumba,es90|0
+1383697|Sevillanas: Tu Promesa - Los Palillos - La Buena Gente - Que No Sé Leer|Raya Real|2006|rumba,es00|0
+61684781|Tarantán|Raya Real|1994|rumba,es90|0
+72323332|Nana de la Seña Santa Ana|Raya Real|2000|rumba,es00|0
+136332676|Dile|Raya Real|2016|rumba,es10|0
+5709146|Cántame|Maria Del Monte|1999|rumba,es90|2
+3940923651|AGÜITA DE MANANTIAL|Maria Del Monte|2026|rumba,es20|0
+5709140|Así es Triana|Maria Del Monte|1999|rumba,es90|2
+429470572|Asi Fue|Isabel Pantoja|2001|rumba,es00|2
 1131461|Marinero de Luces|Isabel Pantoja|1986|rumba|2
 429470582|Hoy Quiero Confesarme|Isabel Pantoja|1985|rumba|2
 90726571|Rumba de Navidad|Isabel Pantoja|2005|navidad|2
-1057702|Porque Me Gusta a Morir|Isabel Pantoja|1993|rumba|0
-966286|Que Voy a Hacer Contigo|Isabel Pantoja|2001|rumba|0
+1057702|Porque Me Gusta a Morir|Isabel Pantoja|1993|rumba,es90|0
+966286|Que Voy a Hacer Contigo|Isabel Pantoja|2001|rumba,es00|0
 15087272|Tú Serás Mi Navidad|Isabel Pantoja|1987|navidad|2
 429470672|Hazme Tuya una Vez Mas|Isabel Pantoja|1988|rumba|0
 429470682|Virgen del Rocio|Isabel Pantoja|1988|rumba|0
-3254605311|A Mi Manera|Isabel Pantoja|2020|rumba|0
+3254605311|A Mi Manera|Isabel Pantoja|2020|rumba,es20|0
 429470642|Se Me Enamora el Alma|Isabel Pantoja|1989|rumba|0
 1076235|Queriendo y No|Isabel Pantoja|1988|rumba|0
-135875916|Abrázame Muy Fuerte|Isabel Pantoja|2015|rumba|0
-135875920|Hasta Que Te Conocí|Isabel Pantoja|2015|rumba|0
-913752|A Belén Pastores - Popurrí|Isabel Pantoja|2003|rumba|0
-671482102|Pero Vas A Extrañarme|Isabel Pantoja|1998|rumba|0
+135875916|Abrázame Muy Fuerte|Isabel Pantoja|2015|rumba,es10|0
+135875920|Hasta Que Te Conocí|Isabel Pantoja|2015|rumba,es10|0
+913752|A Belén Pastores - Popurrí|Isabel Pantoja|2003|rumba,es00|0
+671482102|Pero Vas A Extrañarme|Isabel Pantoja|1998|rumba,es90|0
 14393472|Ese Hombre|Rocio Jurado|1979|rumba,boleros|2
 82578142|Señora|Rocio Jurado|1979|rumba,boleros|0
 125972181|Paloma brava|Rocio Jurado|1985|rumba,boleros|0
@@ -4289,10 +5347,10 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 1005242|Como Yo Te Amo|Rocio Jurado|1979|rumba,boleros|2
 629084|Lo Siento Mi Amor|Rocio Jurado|1975|rumba,boleros|2
 555093|Muera el Amor|Rocio Jurado|0|rumba,boleros|0
-124989944|Todo Se Derrumbó Dentro de Mí|Rocio Jurado|1991|rumba,boleros|0
-70610701|El Amor Acaba|Rocio Jurado|1991|rumba,boleros|0
+124989944|Todo Se Derrumbó Dentro de Mí|Rocio Jurado|1991|rumba,boleros,es90|0
+70610701|El Amor Acaba|Rocio Jurado|1991|rumba,boleros,es90|0
 555089|Me Ha Dicho la Luna|Rocio Jurado y CHAYANNE|0|rumba,boleros|0
-124989956|Amor Callado|Rocio Jurado y Ana Gabriel|1993|rumba,boleros|0
+124989956|Amor Callado|Rocio Jurado y Ana Gabriel|1993|rumba,boleros,es90|0
 1005246|Mi Amante Amigo|Rocio Jurado|1976|rumba,boleros|0
 3288390|¿Quién te crees que eres tú?|Rocio Jurado|0|rumba,boleros|0
 555085|Punto De Partida|Rocio Jurado y Mónica Naranjo|0|rumba,boleros|0
@@ -4301,47 +5359,47 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 3384173|Soy minero|Antonio Molina|1955|rumba|1
 1029149252|Adiós a España|Antonio Molina|1953|rumba|2
 3384184|Cocinero, cocinero|Antonio Molina|2006|rumba|2
-1263338632|Esta Cobardía|Chiquetete|2001|rumba|2
-11903534|Aprende a soñar|Chiquetete|2009|rumba|2
-1374454702|Te Quiero Niña (Tangos)|Chiquetete|2001|rumba|0
+1263338632|Esta Cobardía|Chiquetete|2001|rumba,es00|2
+11903534|Aprende a soñar|Chiquetete|2009|rumba,es00|2
+1374454702|Te Quiero Niña (Tangos)|Chiquetete|2001|rumba,es00|0
 1374454672|Tu y Yo|Chiquetete|1981|rumba|0
 1374454752|Secretos|Chiquetete|1983|rumba|0
 1374454692|Ser Amante|Chiquetete|1983|rumba|0
 1374454652|Corazon de Acero|Chiquetete|1982|rumba|0
 1374454762|Cometa Blanca|Chiquetete|1983|rumba|0
 1374454742|De Pequeño|Chiquetete|1982|rumba|0
-2502766891|Lola... Eres Nuestra|Parrita|2005|rumba|2
-54677601|No Me Lo Creo|Parrita|2012|rumba|2
-54677561|Yo Soy de Ti|Parrita|2012|rumba|2
-54677651|Cositas del Ayer|Parrita|2012|rumba|2
-5783704|Entre dos corazones|Parrita|2000|rumba|0
-54677621|De Viento y de Agua|Parrita|2012|rumba|2
-1161745932|Una Gitana Del Rastro|Parrita|2005|rumba|2
-1161745982|Ella Es La Culpable|Parrita y Tomatito|2005|rumba|0
-73486048|No Me Controles|Parrita|1997|rumba|0
-1161745942|Hoy Tengo Ganas De Ti|Parrita y Tamara|2009|rumba|0
-5783713|Recuerdos|Parrita|2001|rumba|0
-3889930711|Al Galope|Junco y El Popo|2026|rumba|2
-2111538667|Jardín Prohibido|Junco|2005|rumba|2
-1205654522|¡Hola, Mi Amor!|Junco|2005|rumba|2
-1205654532|Celos|Junco|2005|rumba|2
-1205654542|Cómo Te Amo|Junco|2005|rumba|0
-1766462477|Y Dime Cómo Es Él|Junco, La Cebolla y Negro Jari|2022|rumba|2
-1008851|No Puedo Quitar Mis Ojos de Tí|Los Manolos|2001|rumba|2
-1008859|Dulce Veneno|Los Manolos|2001|rumba|0
-1008846|Gitana Hechicera|Los Manolos|2001|rumba|2
-1008848|El Ventilador|Los Manolos|2001|rumba|0
-1060188|All My Loving|Los Manolos|1991|rumba|2
-1008849|Una Aventura|Los Manolos|2001|rumba|2
-1008643|Strangers in the Night|Los Manolos|2001|rumba|2
-1008894|La Noche del Hawaiano|Los Manolos|2001|rumba|0
-1008842|Amigos para Siempre|Los Manolos|2001|rumba|0
-1008855|La Balsa (Para Tí Gato)|Los Manolos|2001|rumba|0
-1008857|Carta de Amor|Los Manolos|2001|rumba|0
-373915341|El Meu Avi|Los Manolos|1991|rumba|0
+2502766891|Lola... Eres Nuestra|Parrita|2005|rumba,es00|2
+54677601|No Me Lo Creo|Parrita|2012|rumba,es10|2
+54677561|Yo Soy de Ti|Parrita|2012|rumba,es10|2
+54677651|Cositas del Ayer|Parrita|2012|rumba,es10|2
+5783704|Entre dos corazones|Parrita|2000|rumba,es00|0
+54677621|De Viento y de Agua|Parrita|2012|rumba,es10|2
+1161745932|Una Gitana Del Rastro|Parrita|2005|rumba,es00|2
+1161745982|Ella Es La Culpable|Parrita y Tomatito|2005|rumba,es00|0
+73486048|No Me Controles|Parrita|1997|rumba,es90|0
+1161745942|Hoy Tengo Ganas De Ti|Parrita y Tamara|2009|rumba,es00|0
+5783713|Recuerdos|Parrita|2001|rumba,es00|0
+3889930711|Al Galope|Junco y El Popo|2026|rumba,es20|2
+2111538667|Jardín Prohibido|Junco|2005|rumba,es00|2
+1205654522|¡Hola, Mi Amor!|Junco|2005|rumba,es00|2
+1205654532|Celos|Junco|2005|rumba,es00|2
+1205654542|Cómo Te Amo|Junco|2005|rumba,es00|0
+1766462477|Y Dime Cómo Es Él|Junco, La Cebolla y Negro Jari|2022|rumba,es20|2
+1008851|No Puedo Quitar Mis Ojos de Tí|Los Manolos|2001|rumba,es00|2
+1008859|Dulce Veneno|Los Manolos|2001|rumba,es00|0
+1008846|Gitana Hechicera|Los Manolos|2001|rumba,es00|2
+1008848|El Ventilador|Los Manolos|2001|rumba,es00|0
+1060188|All My Loving|Los Manolos|1991|rumba,es90|2
+1008849|Una Aventura|Los Manolos|2001|rumba,es00|2
+1008643|Strangers in the Night|Los Manolos|2001|rumba,es00|2
+1008894|La Noche del Hawaiano|Los Manolos|2001|rumba,es00|0
+1008842|Amigos para Siempre|Los Manolos|2001|rumba,es00|0
+1008855|La Balsa (Para Tí Gato)|Los Manolos|2001|rumba,es00|0
+1008857|Carta de Amor|Los Manolos|2001|rumba,es00|0
+373915341|El Meu Avi|Los Manolos|1991|rumba,es90|0
 2454288|Cambia De Forma De Ser|Tijeritas y Los Chunguitos|1986|rumba|2
-1671097|Agüita De La Fuente|Tijeritas|2002|rumba|2
-3106346211|Libre Soy|Tijeritas|2017|rumba|2
+1671097|Agüita De La Fuente|Tijeritas|2002|rumba,es00|2
+3106346211|Libre Soy|Tijeritas|2017|rumba,es10|2
 2092048|Soy lo prohibido|Moncho|0|rumba,boleros|0
 92371590|Puede Ser|Moncho|0|rumba,boleros|0
 92371636|Llevatela|Moncho|0|rumba,boleros|0
@@ -4353,137 +5411,157 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 414416032|Si a Veces Hablo de Ti|Moncho y Niña Pastori|0|rumba,boleros|0
 112751454|Que Sabes Tú|Moncho|0|rumba,boleros|0
 1749165|La Nave Del Olvido|Moncho|0|rumba,boleros|0
-4081745011|Agua Fresca|El Barrio|2019|rumba|2
-4305362532|Horizontes De Agua|El Barrio|2026|rumba|2
-4305362372|Misifú|El Barrio|2026|rumba|2
-4305362552|El Color De La Primavera|El Barrio|2026|rumba|2
-4062172101|Sr. Zapatones|El Barrio|2013|rumba|2
-4061721371|Curandero|El Barrio|2022|rumba|2
-4305362452|Querencia|El Barrio|2026|rumba|2
-4305362432|Laberintos|El Barrio|2026|rumba|0
-4305362502|Resiliencia|El Barrio|2026|rumba|0
-4062172091|He Vuelto|El Barrio|2013|rumba|0
-4305362342|El Pastor De Mareas|El Barrio|2026|rumba|0
-4305362392|Aquella Primera Vez|El Barrio|2026|rumba|0
-4305362512|PELICULÓN|El Barrio|2026|rumba|0
-4061965491|Torpe Canción|El Barrio|2017|rumba|0
-4081745031|Custodia|El Barrio|2019|rumba|0
-4305362472|Filtros Y Matices|El Barrio|2026|rumba|0
-1475611962|Siempre que quiera|Muchachito Bombo Infierno|2005|rumba|2
-1475612092|La quiero a morir|Muchachito Bombo Infierno|2010|rumba|2
-2547717022|Qué puede salir mal|Muchachito Bombo Infierno|2023|rumba|2
-9996285|Cuatro Dias Tu Y Yo (Jairo Perera)|Muchachito Bombo Infierno|2010|rumba|2
-1578656972|Tu nombre|Muchachito Bombo Infierno|2021|rumba|2
-1475612022|Caraguapa|Muchachito Bombo Infierno|2010|rumba|2
-10443617|Runali|Ojos de Brujo|2005|rumba,reggae|2
-10324336|Todos mortales|Ojos de Brujo y Roldán De Orishas|2010|rumba,reggae|2
-5413532|Naita|Ojos de Brujo|2002|rumba,reggae|2
-5413533|Quien engaña no gana|Ojos de Brujo|2002|rumba,reggae|2
-10324343|Get Up, Stand Up|Ojos de Brujo|2010|rumba,reggae|2
-5413534|Zambra|Ojos de Brujo|2002|rumba,reggae|2
-10443615|Sultanas De Merkaillo|Ojos de Brujo|2005|rumba,reggae|2
-5413535|Ley de gravedad|Ojos de Brujo|2002|rumba,reggae|0
-10443623|Corre Lola corre|Ojos de Brujo|2005|rumba,reggae|0
-10443625|Piedras vs. tanques|Ojos de Brujo|2005|rumba,reggae|0
-5413530|Tiempo de soleá|Ojos de Brujo|2002|rumba,reggae|0
-10324340|Lluvia|Ojos de Brujo y Najwa|2010|rumba,reggae|0
-10443620|Silencio|Ojos de Brujo|2005|rumba,reggae|0
-5413537|Tanguillo de María|Ojos de Brujo|2002|rumba,reggae|0
-10443621|No somos máquinas|Ojos de Brujo|2005|rumba,reggae|0
-3225961801|Todo Tiene Su Fin|La Hungara|2004|rumba|0
-1983136697|Tu Calorro|La Hungara|2022|rumba|0
-3046555891|Mi León|La Hungara y Laury "La Hungarilla"|2024|rumba|0
-2563558482|La Niña Bonita|La Hungara, Laury "La Hungarilla" y Sonia O'Hara|2016|rumba|2
-5545155|A Mallorca|La Hungara y Laury "La Hungarilla"|2010|rumba|2
-2889931|Tengo Que Impedir Esa Boda|La Hungara|2009|rumba|2
+4081745011|Agua Fresca|El Barrio|2019|rumba,es10|1
+4305362532|Horizontes De Agua|El Barrio|2026|rumba,es20|1
+4305362372|Misifú|El Barrio|2026|rumba,es20|1
+4305362552|El Color De La Primavera|El Barrio|2026|rumba,es20|1
+4062172101|Sr. Zapatones|El Barrio|2013|rumba,es10|1
+4061721371|Curandero|El Barrio|2022|rumba,es20|1
+4305362452|Querencia|El Barrio|2026|rumba,es20|2
+4305362432|Laberintos|El Barrio|2026|rumba,es20|2
+4305362502|Resiliencia|El Barrio|2026|rumba,es20|2
+4062172091|He Vuelto|El Barrio|2013|rumba,es10|2
+4305362342|El Pastor De Mareas|El Barrio|2026|rumba,es20|2
+4305362392|Aquella Primera Vez|El Barrio|2026|rumba,es20|2
+4305362512|PELICULÓN|El Barrio|2026|rumba,es20|2
+4061965491|Torpe Canción|El Barrio|2017|rumba,es10|2
+4081745031|Custodia|El Barrio|2019|rumba,es10|2
+4305362472|Filtros Y Matices|El Barrio|2026|rumba,es20|2
+4062172161|Buenas Noches Amor|El Barrio|2013|rumba,es10|0
+4062172321|No Volveré|El Barrio|2014|rumba,es10|2
+4061721391|Amores Maníos|El Barrio|2022|rumba,es20|0
+4061965501|Playa De La Luneta|El Barrio|2017|rumba,es10|0
+4061965541|Estirpe|El Barrio|2017|rumba,es10|0
+4061965721|Tesoros|El Barrio|2019|rumba,es10|0
+4061965581|Sin Timón|El Barrio|2017|rumba,es10|0
+4305362592|Relicario|El Barrio|2026|rumba,es20|0
+4081745021|Amor Propio|El Barrio|2019|rumba,es10|0
+4305362572|Tu Imagen Y Semejanza|El Barrio|2026|rumba,es20|0
+4062172121|Amada Mía|El Barrio|2013|rumba,es10|0
+4062172191|De Lobo A Cordero|El Barrio|2013|rumba,es10|0
+4061965571|Ojalá Amiga|El Barrio|2017|rumba,es10|0
+4062172251|Un Repasito|El Barrio|2013|rumba,es10|0
+4061721361|Vamo Niña Un Poquito|El Barrio|2022|rumba,es20|0
+4062172151|Toreando Al Destino|El Barrio|2013|rumba,es10|0
+4081745101|Las Lágrimas Del Agua|El Barrio|2019|rumba,es10|0
+4061965481|Las Costuras Del Alma|El Barrio|2017|rumba,es10|0
+4305362612|La Desnudez De Cupido|El Barrio|2026|rumba,es20|0
+4061965831|Cádiz|El Barrio|2020|rumba,es20|0
+1475611962|Siempre que quiera|Muchachito Bombo Infierno|2005|rumba,es00|2
+1475612092|La quiero a morir|Muchachito Bombo Infierno|2010|rumba,es10|2
+2547717022|Qué puede salir mal|Muchachito Bombo Infierno|2023|rumba,es20|2
+9996285|Cuatro Dias Tu Y Yo (Jairo Perera)|Muchachito Bombo Infierno|2010|rumba,es10|2
+1578656972|Tu nombre|Muchachito Bombo Infierno|2021|rumba,es20|2
+1475612022|Caraguapa|Muchachito Bombo Infierno|2010|rumba,es10|2
+10443617|Runali|Ojos de Brujo|2005|rumba,reggae,es00|2
+10324336|Todos mortales|Ojos de Brujo y Roldán De Orishas|2010|rumba,reggae,es10|2
+5413532|Naita|Ojos de Brujo|2002|rumba,reggae,es00|2
+5413533|Quien engaña no gana|Ojos de Brujo|2002|rumba,reggae,es00|2
+10324343|Get Up, Stand Up|Ojos de Brujo|2010|rumba,reggae,es10|2
+5413534|Zambra|Ojos de Brujo|2002|rumba,reggae,es00|2
+10443615|Sultanas De Merkaillo|Ojos de Brujo|2005|rumba,reggae,es00|2
+5413535|Ley de gravedad|Ojos de Brujo|2002|rumba,reggae,es00|0
+10443623|Corre Lola corre|Ojos de Brujo|2005|rumba,reggae,es00|0
+10443625|Piedras vs. tanques|Ojos de Brujo|2005|rumba,reggae,es00|0
+5413530|Tiempo de soleá|Ojos de Brujo|2002|rumba,reggae,es00|0
+10324340|Lluvia|Ojos de Brujo y Najwa|2010|rumba,reggae,es10|0
+10443620|Silencio|Ojos de Brujo|2005|rumba,reggae,es00|0
+5413537|Tanguillo de María|Ojos de Brujo|2002|rumba,reggae,es00|0
+10443621|No somos máquinas|Ojos de Brujo|2005|rumba,reggae,es00|0
+3225961801|Todo Tiene Su Fin|La Hungara|2004|rumba,es00|0
+1983136697|Tu Calorro|La Hungara|2022|rumba,es20|0
+3046555891|Mi León|La Hungara y Laury "La Hungarilla"|2024|rumba,es20|0
+2563558482|La Niña Bonita|La Hungara, Laury "La Hungarilla" y Sonia O'Hara|2016|rumba,es10|2
+5545155|A Mallorca|La Hungara y Laury "La Hungarilla"|2010|rumba,es10|2
+2889931|Tengo Que Impedir Esa Boda|La Hungara|2009|rumba,es00|2
 4412329551|Aquella Navidad|La Hungara|2025|navidad|0
-3225946931|Pá Que lo Bailes|La Hungara|2004|rumba|0
-3220359661|No Te Enamores|La Hungara|2006|rumba|0
-3225947871|Mala, Malita, Mala|La Hungara|2006|rumba|0
-3225947961|Fiesta Con ¡La Húngara!|La Hungara|2006|rumba|0
-4322050642|LA GANADORA|La Hungara|2025|rumba|0
-898849252|Es ist, wie es ist|Haze|2019|rumba|2
-460188132|Kletter nicht durchs Fenster rein|Haze|2015|rumba|2
-898849142|Deshalb bin ich high|Haze|2019|rumba|2
-460188022|Becher & Blunt|Haze|2015|rumba|2
-1536052912|Gabe und Fluch|Haze|2021|rumba|2
-1509417452|Instinkt|Haze|2021|rumba|2
-460188032|9er|Haze y Bozza|2015|rumba|2
-1988497547|Kein Schlaf|Haze|2022|rumba|0
-2576715052|Vaterunser|Haze|2023|rumba|0
-460188012|Fluch|Haze|2015|rumba|0
-2294552885|Erfolg|Haze|2016|rumba|0
-460187992|Leise|Haze|2015|rumba|0
-460188052|Weisch Weisch|Haze|2015|rumba|0
-460188072|Schreibe mein Schicksal|Haze y Amar|2015|rumba|0
-1352227162|Hustle & Flow|Haze y Kiko 76|2021|rumba|0
-3111070011|Aah Klick|Haze, Mc Hero y O.g.|2024|rumba|0
-2692402102|A Bocaitos|Decai|2024|rumba|2
-930603|Pobre Diabla|Decai|2008|rumba|2
-930591|Ella Y Yo (Rumba)|Decai|2008|rumba|2
-3390823521|Perdío|Decai y Los Rebujitos|2025|rumba|2
-674213432|Tres Deseos|Decai|2019|rumba|2
-499850912|Que Caprichoso Es El Amor|Decai|2018|rumba|2
-3817631291|El Plan Perfecto|Decai|2026|rumba|2
-888682032|Tú No Te Vas|Decai|2020|rumba|0
-4374148891|Somos Ricos|Decai|2026|rumba|0
-7408569|Te Haria Una Casita|Decai|2005|rumba|0
-2354065665|El Mambo|Kiko Rivera|2023|rumba|2
-3663728122|PA TI NA MÁ|Kiko Rivera|2025|rumba|2
-3774099902|Malibu|Kiko Rivera|2024|rumba|2
-1529139292|Te Necesito|Kiko Rivera y Los Rebujitos|2021|rumba|2
-3126319051|Rulay|Kiko Rivera, Tayson Kryss y Daveartt|2024|rumba|0
-790651972|Amor Prohibido|Kiko Rivera y Decai|2019|rumba|0
-468893982|Choka Choka|Kiko Rivera y Henry Mendez|2018|rumba|0
-1725733637|Tu y Yo|Kiko Rivera, Shakira Martínez y Decai|2022|rumba|0
-99236284|Dale|Kiko Rivera y Dasoul|2015|rumba|0
-17828111|Me pones tierno|Rasel y Carlos Baute|2012|rumba|2
-3725170842|Poderosa|Rasel y La Cebolla|2025|rumba|2
-862555212|Gitana|Rasel, Sergio Contreras y Demarco Flamenco|2020|rumba|2
-1260244762|La Cartita|Rasel y Keen Levy|2021|rumba|2
-643125492|Candela|Rasel y Nyno Vargas|2018|rumba|0
-4242845632|Las 3000 Maravillas|Rasel, Demarco Flamenco y Haze|2026|rumba|2
-468407442|Jaleo|Rasel y Danny Romero|2018|rumba|2
-355504291|La consulta|Rasel, Bebe y Xantos|2017|rumba|0
-1755003|Racismo|Sergio Contreras|2005|rumba|2
-466079232|La reina del local|Sergio Contreras y MANUEL DELGADO|2018|rumba|2
-1405719042|Ojitos Negros|Sergio Contreras, Nyno Vargas y La Cebolla|2021|rumba|2
-4366329|Me Recuerda A Ella|Sergio Contreras|2008|rumba|2
-4287294272|La maleta|Sergio Contreras y Nyno Vargas|2026|rumba|2
-3557854351|En qué pensabas|Sergio Contreras y Decai|2025|rumba|0
-66764789|Princesa de mi cuento|Sergio Contreras|2013|rumba|2
-3188249751|Llena de luz y de sal|Sergio Contreras y Fernando Caro|2024|rumba|0
-1754890|Letras Malditas|Sergio Contreras|2005|rumba|0
-1185243012|Cuando Te Vuelva A Ver|Sergio Contreras, Alejandro Mora y Borja Rubio|2020|rumba|0
-7820537|Oju|Las Niñas|2003|rumba|2
-600933|Un Mundo Raro|Falete|2004|rumba|0
-600928|Procuro Olvidarte|Falete|2004|rumba|2
-601966|Señora|Falete|2004|rumba|0
-600925|S.O.S.|Falete|2004|rumba|2
-14539410|Nosotros|Pitingo|2011|rumba|2
-479276532|Ayamontino "Sevillanas mestizas y fronterizas"|Pitingo|2018|rumba|2
-2464295|Killing Me Softly With His Song|Pitingo|2008|rumba|2
-78671299|Leilah|Pitingo y Farah Siraj|2014|rumba|0
-78671301|Y Llegó Manuel, Momento Papá|Pitingo y Manuel Álvarez Fernández|2014|rumba|2
-14539421|Toda Una Vida|Pitingo|2011|rumba|2
-123487964|A puro dolor|Pitingo|2016|rumba|2
-7725678|Te Llamo Para Decirte Que Te Quiero ( I Just Called To Say I Love You)|Pitingo|2010|rumba|0
-2464308|Cuéntame|Pitingo|2008|rumba|0
-2464302|Yesterday (Ayer)|Pitingo|2008|rumba|0
-7725679|Cu Cu Rru Cu Cu Paloma|Pitingo|2010|rumba|0
-11510209|Alfileres De Colores|Miguel Poveda, Diego Carrasco y Juan Carlos Romero|2006|rumba|2
-832368792|¡Qué Felicidad La Mía!|Miguel Poveda y María Jiménez|2019|rumba|2
-593627302|Extraños En La Noche / Sabor A Mi|Miguel Poveda|2018|rumba|2
-579842402|Voy A Perder La Cabeza Por Tu Amor|Miguel Poveda|2018|rumba|2
-3630236022|FUERA LAS PENAS|Miguel Poveda|2025|rumba|2
-73775616|Con Esa Morena|Miguel Poveda|2013|rumba|2
-3906782|Con golpes de pecho|Maria Jimenez|1991|rumba|2
-766615772|19 Días Y 500 Noches|Maria Jimenez|2002|rumba|2
-766615742|El Diario No Hablaba De Ti|Maria Jimenez y Estopa|2002|rumba|2
-766615672|Con Dos Camas Vacías|Maria Jimenez|2002|rumba|2
-3906928|Se acabó|Maria Jimenez|1991|rumba|2
-766615722|Y Nos Dieron Las Diez|Maria Jimenez|2002|rumba|2
-3917669|En un rincon del alma|Maria Jimenez|1992|rumba|0
+3225946931|Pá Que lo Bailes|La Hungara|2004|rumba,es00|0
+3220359661|No Te Enamores|La Hungara|2006|rumba,es00|0
+3225947871|Mala, Malita, Mala|La Hungara|2006|rumba,es00|0
+3225947961|Fiesta Con ¡La Húngara!|La Hungara|2006|rumba,es00|0
+4322050642|LA GANADORA|La Hungara|2025|rumba,es20|0
+898849252|Es ist, wie es ist|Haze|2019|rumba,rapes,es10|2
+460188132|Kletter nicht durchs Fenster rein|Haze|2015|rumba,rapes,es10|2
+898849142|Deshalb bin ich high|Haze|2019|rumba,rapes,es10|2
+460188022|Becher & Blunt|Haze|2015|rumba,rapes,es10|2
+1536052912|Gabe und Fluch|Haze|2021|rumba,rapes,es20|2
+1509417452|Instinkt|Haze|2021|rumba,rapes,es20|2
+460188032|9er|Haze y Bozza|2015|rumba,rapes,es10|2
+1988497547|Kein Schlaf|Haze|2022|rumba,rapes,es20|0
+2576715052|Vaterunser|Haze|2023|rumba,rapes,es20|0
+460188012|Fluch|Haze|2015|rumba,rapes,es10|0
+2294552885|Erfolg|Haze|2016|rumba,rapes,es10|0
+460187992|Leise|Haze|2015|rumba,rapes,es10|0
+460188052|Weisch Weisch|Haze|2015|rumba,rapes,es10|0
+460188072|Schreibe mein Schicksal|Haze y Amar|2015|rumba,rapes,es10|0
+1352227162|Hustle & Flow|Haze y Kiko 76|2021|rumba,rapes,es20|0
+3111070011|Aah Klick|Haze, Mc Hero y O.g.|2024|rumba,rapes,es20|0
+2692402102|A Bocaitos|Decai|2024|rumba,urbes,es20|2
+930603|Pobre Diabla|Decai|2008|rumba,urbes,es00|2
+930591|Ella Y Yo (Rumba)|Decai|2008|rumba,urbes,es00|2
+3390823521|Perdío|Decai y Los Rebujitos|2025|rumba,urbes,es20|2
+674213432|Tres Deseos|Decai|2019|rumba,urbes,es10|2
+499850912|Que Caprichoso Es El Amor|Decai|2018|rumba,urbes,es10|2
+3817631291|El Plan Perfecto|Decai|2026|rumba,urbes,es20|2
+888682032|Tú No Te Vas|Decai|2020|rumba,urbes,es20|0
+4374148891|Somos Ricos|Decai|2026|rumba,urbes,es20|0
+7408569|Te Haria Una Casita|Decai|2005|rumba,urbes,es00|0
+2354065665|El Mambo|Kiko Rivera|2023|rumba,urbes,es20|2
+3663728122|PA TI NA MÁ|Kiko Rivera|2025|rumba,urbes,es20|2
+3774099902|Malibu|Kiko Rivera|2024|rumba,urbes,es20|2
+1529139292|Te Necesito|Kiko Rivera y Los Rebujitos|2021|rumba,urbes,es20|2
+3126319051|Rulay|Kiko Rivera, Tayson Kryss y Daveartt|2024|rumba,urbes,es20|0
+790651972|Amor Prohibido|Kiko Rivera y Decai|2019|rumba,urbes,es10|0
+468893982|Choka Choka|Kiko Rivera y Henry Mendez|2018|rumba,urbes,es10|0
+1725733637|Tu y Yo|Kiko Rivera, Shakira Martínez y Decai|2022|rumba,urbes,es20|0
+99236284|Dale|Kiko Rivera y Dasoul|2015|rumba,urbes,es10|0
+17828111|Me pones tierno|Rasel y Carlos Baute|2012|rumba,urbes,es10|2
+3725170842|Poderosa|Rasel y La Cebolla|2025|rumba,urbes,es20|2
+862555212|Gitana|Rasel, Sergio Contreras y Demarco Flamenco|2020|rumba,urbes,es20|2
+1260244762|La Cartita|Rasel y Keen Levy|2021|rumba,urbes,es20|2
+643125492|Candela|Rasel y Nyno Vargas|2018|rumba,urbes,es10|0
+4242845632|Las 3000 Maravillas|Rasel, Demarco Flamenco y Haze|2026|rumba,urbes,es20|2
+468407442|Jaleo|Rasel y Danny Romero|2018|rumba,urbes,es10|2
+355504291|La consulta|Rasel, Bebe y Xantos|2017|rumba,urbes,es10|0
+1755003|Racismo|Sergio Contreras|2005|rumba,es00|2
+466079232|La reina del local|Sergio Contreras y MANUEL DELGADO|2018|rumba,es10|2
+1405719042|Ojitos Negros|Sergio Contreras, Nyno Vargas y La Cebolla|2021|rumba,es20|2
+4366329|Me Recuerda A Ella|Sergio Contreras|2008|rumba,es00|2
+4287294272|La maleta|Sergio Contreras y Nyno Vargas|2026|rumba,es20|2
+3557854351|En qué pensabas|Sergio Contreras y Decai|2025|rumba,es20|0
+66764789|Princesa de mi cuento|Sergio Contreras|2013|rumba,es10|2
+3188249751|Llena de luz y de sal|Sergio Contreras y Fernando Caro|2024|rumba,es20|0
+1754890|Letras Malditas|Sergio Contreras|2005|rumba,es00|0
+1185243012|Cuando Te Vuelva A Ver|Sergio Contreras, Alejandro Mora y Borja Rubio|2020|rumba,es20|0
+7820537|Oju|Las Niñas|2003|rumba,rapes,es00|2
+600933|Un Mundo Raro|Falete|2004|rumba,es00|0
+600928|Procuro Olvidarte|Falete|2004|rumba,es00|2
+601966|Señora|Falete|2004|rumba,es00|0
+600925|S.O.S.|Falete|2004|rumba,es00|2
+14539410|Nosotros|Pitingo|2011|rumba,es10|2
+479276532|Ayamontino "Sevillanas mestizas y fronterizas"|Pitingo|2018|rumba,es10|2
+2464295|Killing Me Softly With His Song|Pitingo|2008|rumba,es00|2
+78671299|Leilah|Pitingo y Farah Siraj|2014|rumba,es10|0
+78671301|Y Llegó Manuel, Momento Papá|Pitingo y Manuel Álvarez Fernández|2014|rumba,es10|2
+14539421|Toda Una Vida|Pitingo|2011|rumba,es10|2
+123487964|A puro dolor|Pitingo|2016|rumba,es10|2
+7725678|Te Llamo Para Decirte Que Te Quiero ( I Just Called To Say I Love You)|Pitingo|2010|rumba,es10|0
+2464308|Cuéntame|Pitingo|2008|rumba,es00|0
+2464302|Yesterday (Ayer)|Pitingo|2008|rumba,es00|0
+7725679|Cu Cu Rru Cu Cu Paloma|Pitingo|2010|rumba,es10|0
+11510209|Alfileres De Colores|Miguel Poveda, Diego Carrasco y Juan Carlos Romero|2006|rumba,es00|2
+832368792|¡Qué Felicidad La Mía!|Miguel Poveda y María Jiménez|2019|rumba,es10|2
+593627302|Extraños En La Noche / Sabor A Mi|Miguel Poveda|2018|rumba,es10|2
+579842402|Voy A Perder La Cabeza Por Tu Amor|Miguel Poveda|2018|rumba,es10|2
+3630236022|FUERA LAS PENAS|Miguel Poveda|2025|rumba,es20|2
+73775616|Con Esa Morena|Miguel Poveda|2013|rumba,es10|2
+3906782|Con golpes de pecho|Maria Jimenez|1991|rumba,es90|2
+766615772|19 Días Y 500 Noches|Maria Jimenez|2002|rumba,es00|2
+766615742|El Diario No Hablaba De Ti|Maria Jimenez y Estopa|2002|rumba,es00|2
+766615672|Con Dos Camas Vacías|Maria Jimenez|2002|rumba,es00|2
+3906928|Se acabó|Maria Jimenez|1991|rumba,es90|2
+766615722|Y Nos Dieron Las Diez|Maria Jimenez|2002|rumba,es00|2
+3917669|En un rincon del alma|Maria Jimenez|1992|rumba,es90|0
 459783852|En tierra extraña|Concha Piquer|2017|rumba|2
 3423860|Tatuaje|Concha Piquer|1941|rumba|2
 139617151|Ni un Padre Nuestro|Juanita Reina|2016|rumba|2
@@ -4500,117 +5578,178 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 2245512|La Reina del "Pay-Pay"|Pasion Vega|0|rumba,boleros|0
 815925392|Natural|Pasion Vega|0|rumba,boleros|0
 33543731|Tan Poquita Cosa|Pasion Vega|0|rumba,boleros|0
-4114870|Campanera|Diana Navarro|2008|rumba|2
-14497190|Cuplerías|Diana Navarro|2011|rumba|2
-4114878|Camino verde|Diana Navarro|2008|rumba|2
-457022882|Sortija de oro|Antonita Moreno|2017|rumba|2
-3544290481|El Cordón de Mi Corpiño|Antonita Moreno|2005|rumba|2
-143171432|Como Te Imaginé|Demarco Flamenco|2016|rumba|2
-1765177107|Ilusión|Demarco Flamenco|2022|rumba|0
-917578452|Bachata Flamenca Te Has Marchado|Demarco Flamenco y Marina|2020|rumba|2
-143171450|La Isla del Amor|Demarco Flamenco y MAKI|2016|rumba|2
-420172072|Una Pequeña Historia|Demarco Flamenco|2016|rumba|0
-654762942|Tus Ojos y los Míos|Demarco Flamenco|2019|rumba|2
-3086381361|Si tu Quisieras|Demarco Flamenco|2024|rumba|2
-2533319651|La Marimorena|Demarco Flamenco|2022|rumba|0
-143171438|¿Qué Nos ha Pasado?|Demarco Flamenco y María Artés Lamorena|2016|rumba|0
-841915752|Prefiero Ser Yo|Demarco Flamenco|2019|rumba|0
-624606162|Te Entiendo|Demarco Flamenco|2019|rumba|0
-1484650262|No Necesito Más|Demarco Flamenco|2021|rumba|0
-3239948161|Vives en mis sueños|Demarco Flamenco|2025|rumba|0
-647233642|Pa Ti y Pa Mí Na Má|Demarco Flamenco|2019|rumba|0
-4160272662|Como a nadie|Demarco Flamenco|2026|rumba|0
-143171454|Mírame Bien|Demarco Flamenco|2016|rumba|0
-15931230|Mil y una noches|Maki y María Artés|2011|rumba|2
-3426953181|Te bajaré la luna|Maki, María Artés y Kike & Manu|2025|rumba|2
-4278201392|Quisiera parar el tiempo 2|Maki, María Artés y Andy|2026|rumba|2
-3612969572|CONTIGO|Maki y María Artés|2025|rumba|0
-4406138481|Mil y una noches 2|Maki y María Artés|2026|rumba|2
-1288033242|Loquita loca|Maki y La Cebolla|2021|rumba|2
-3612969452|AMÉN|Maki, María Artés y Miki Martz|2025|rumba|0
-1988022947|Yo tengo un sueño|Maki y María Artés|2022|rumba|0
-2258149967|Nainoná|Maki y María Artés|2023|rumba|0
-672935292|Una foto tuya|Maki y Andy & Lucas|2019|rumba|0
-1900353967|Bachata Triste|Maki y Aida Ramírez|2022|rumba|0
-73497205|De fantasía|Maki y Demarco|2013|rumba|0
-2231729897|Yo no soy pa ti|Maki, Barroso y Dani MDR|2023|rumba|0
-476831532|Flamenca|Maki, Nyno Vargas y Demarco Flamenco|2018|rumba|0
-929446682|Volver a ser Romeo|Maki y Galvan Real|2020|rumba|0
-1073754532|Hasta el infinito|Maki y Shakira Martínez|2020|rumba|0
-1540415302|Lo Que Hará Mi Boca|Antonio José y Morat|2021|rumba|2
-355724021|Tú Me Obligaste|Antonio José y Cali Y El Dandee|2017|rumba|2
-568086422|A Un Milímetro De Ti|Antonio José|2017|rumba|2
-2290814135|La Noche Perfecta|Antonio José|2023|rumba|2
-422235342|Ódiame|Antonio José|2017|rumba|0
-3792168782|Inevitable|Antonio José|2025|rumba|0
-1906057137|Sin Buscarte|Antonio José|2022|rumba|0
-3855975841|La Canción De Nuestro Baile|Antonio José|2025|rumba|0
-508117642|Se Vive Mejor|Antonio José y Juan Magán|2018|rumba|0
-3855975831|Como Un Mendigo|Antonio José|2025|rumba|0
-1401759802|Te Han Visto Llorar|Antonio José|2021|rumba|0
-1976335537|Tengo|Antonio José y Kurt|2022|rumba|0
-422235322|Me Haces Falta|Antonio José|2017|rumba|0
-616972172|A Dónde Vas|Antonio José y Diogo Piçarra|2018|rumba|0
-2626319752|Ya Se Me Olvidó|Antonio José y Denise Rosenthal|2023|rumba|0
-128547615|Contigo|Antonio José|2016|rumba|0
-2584426692|Mi Estrella Blanca|Fondo Flamenco|2008|rumba|2
-2584487822|Escúchame Mujer|Fondo Flamenco|2007|rumba|2
-2226819637|Borrachera|Fondo Flamenco|2023|rumba|2
-2773583511|Ojala|Fondo Flamenco|2007|rumba|2
-1976335407|Princesa|Fondo Flamenco|2022|rumba|0
-110007136|Intento|Fondo Flamenco|2012|rumba|2
-2600725372|El Misterio|Fondo Flamenco|2010|rumba|2
-2226819647|Otra Lenta|Fondo Flamenco|2023|rumba|0
-3920584741|Sevilla|Fondo Flamenco|2020|rumba|0
-2202148537|Dos Días|Fondo Flamenco|2023|rumba|0
-2584487892|Rompecabezas|Fondo Flamenco|2007|rumba|0
-2584426592|Q, Tal|Fondo Flamenco|2008|rumba|0
-2226819687|Que tal|Fondo Flamenco|2023|rumba|0
-2226819667|Lo Nuestro|Fondo Flamenco|2023|rumba|0
-2584487872|Acariciándote|Fondo Flamenco|2007|rumba|0
-2584426572|El Ultimo Adiós|Fondo Flamenco|2008|rumba|0
-123720384|Todos los Besos|Los Rebujitos|2011|rumba|2
-14313720|Me Quedo Contigo|Los Rebujitos y Los Chunguitos|2011|rumba|2
-123720366|Lo Que Me Gusta de Ti|Los Rebujitos|2016|rumba|2
-123720374|Quiero Ser|Los Rebujitos|2016|rumba|2
-2702762|Quiero|Los Rebujitos|2007|rumba|2
-3194086331|Cuando decías|Los Rebujitos|2025|rumba|2
-632440102|Desordenada|Los Rebujitos y Belén Rodas|2019|rumba|2
-123720368|Por Ti|Los Rebujitos|2016|rumba|0
-96857486|Devuélveme los Sueños|Los Rebujitos|2015|rumba|0
-1359920052|La Callejera|Los Rebujitos, Sergio Contreras y Manu Keño|2021|rumba|0
-2702767|A Dos Amigos|Los Rebujitos|2007|rumba|0
-2702771|Volar|Los Rebujitos y Zinkiyos|2006|rumba|0
-1678799137|Este Amor|Los Rebujitos|2022|rumba|0
-5612537|Dejaría Todo|Los Rebujitos|2010|rumba|0
-2702765|Cuatro Soldaditos|Los Rebujitos|2007|rumba|0
-123720370|Y Caíste del Cielo|Los Rebujitos|2016|rumba|0
-1560328262|Fiesta (Bulería)|Israel Fernández|2021|rumba|2
-487055322|La Niña Del Paiti|Israel Fernández|2018|rumba|0
-1084100302|Querencia|Israel Fernández y Diego del Morao|2020|rumba|0
-1084100282|Bulería Del Reproche|Israel Fernández y Diego del Morao|2020|rumba|2
-1345053812|La Inocencia|Israel Fernández, Diego del Morao y El Guincho|2021|rumba|2
-2988905771|Yo Me Asomé A La Muralla|Israel Fernández y Antonio "El Relojero"|2024|rumba|2
-1012513842|El Anhelo|Israel Fernández y Diego del Morao|2020|rumba|0
-2164253487|Al Tercer Mundo|Israel Fernández, Diego del Morao y Pional|2022|rumba|0
-2526273831|Platero|Israel Fernández|2023|rumba|0
-2290813555|Caminos Y Vereas|Israel Fernández|2023|rumba|0
-1463893762|Ojalá Supiera|Canelita, Simon Cortes y Juan de Juan|2017|rumba|2
-3403542821|Las Cosas Muy Claras|Canelita|2025|rumba|2
-1463802132|Dale Comba|Canelita|2021|rumba|2
-1464012242|Cantar y Bailar|Canelita|2020|rumba|2
-1467711692|Llama Viva|Canelita|2019|rumba|2
-7809234|Baila Reggaeton|Canelita|2010|rumba|2
-3368510931|Tangos Añejos|Canelita|2025|rumba|2
-13448162|Lerele|Canelita|2011|rumba|0
-4469594|Kimbala|Canelita|2009|rumba|0
-1908584|La Llave Del Amor|Canelita|2008|rumba|0
-1708088107|Me Quemas|Canelita|2022|rumba|0
-1463911732|Tú dile|Canelita|2021|rumba|0
-1467711612|Intentaré Olvidarte|Canelita|2019|rumba|0
-1936133|Como Te Camelo|Canelita|2004|rumba|0
-21774411|A los Morancos|Canelita|2012|rumba|0
-415191722|Amor, Amor|Canelita|2017|rumba|0
+4114870|Campanera|Diana Navarro|2008|rumba,es00|2
+14497190|Cuplerías|Diana Navarro|2011|rumba,es10|2
+4114878|Camino verde|Diana Navarro|2008|rumba,es00|2
+457022882|Sortija de oro|Antonita Moreno|2017|rumba,es10|2
+3544290481|El Cordón de Mi Corpiño|Antonita Moreno|2005|rumba,es00|2
+143171432|Como Te Imaginé|Demarco Flamenco|2016|rumba,es10|2
+1765177107|Ilusión|Demarco Flamenco|2022|rumba,es20|0
+917578452|Bachata Flamenca Te Has Marchado|Demarco Flamenco y Marina|2020|rumba,es20|2
+143171450|La Isla del Amor|Demarco Flamenco y MAKI|2016|rumba,es10|2
+420172072|Una Pequeña Historia|Demarco Flamenco|2016|rumba,es10|0
+654762942|Tus Ojos y los Míos|Demarco Flamenco|2019|rumba,es10|2
+3086381361|Si tu Quisieras|Demarco Flamenco|2024|rumba,es20|2
+2533319651|La Marimorena|Demarco Flamenco|2022|rumba,es20|0
+143171438|¿Qué Nos ha Pasado?|Demarco Flamenco y María Artés Lamorena|2016|rumba,es10|0
+841915752|Prefiero Ser Yo|Demarco Flamenco|2019|rumba,es10|0
+624606162|Te Entiendo|Demarco Flamenco|2019|rumba,es10|0
+1484650262|No Necesito Más|Demarco Flamenco|2021|rumba,es20|0
+3239948161|Vives en mis sueños|Demarco Flamenco|2025|rumba,es20|0
+647233642|Pa Ti y Pa Mí Na Má|Demarco Flamenco|2019|rumba,es10|0
+4160272662|Como a nadie|Demarco Flamenco|2026|rumba,es20|0
+143171454|Mírame Bien|Demarco Flamenco|2016|rumba,es10|0
+15931230|Mil y una noches|Maki y María Artés|2011|rumba,es10|2
+3426953181|Te bajaré la luna|Maki, María Artés y Kike & Manu|2025|rumba,es20|2
+4278201392|Quisiera parar el tiempo 2|Maki, María Artés y Andy|2026|rumba,es20|2
+3612969572|CONTIGO|Maki y María Artés|2025|rumba,es20|0
+4406138481|Mil y una noches 2|Maki y María Artés|2026|rumba,es20|2
+1288033242|Loquita loca|Maki y La Cebolla|2021|rumba,es20|2
+3612969452|AMÉN|Maki, María Artés y Miki Martz|2025|rumba,es20|0
+1988022947|Yo tengo un sueño|Maki y María Artés|2022|rumba,es20|0
+2258149967|Nainoná|Maki y María Artés|2023|rumba,es20|0
+672935292|Una foto tuya|Maki y Andy & Lucas|2019|rumba,es10|0
+1900353967|Bachata Triste|Maki y Aida Ramírez|2022|rumba,es20|0
+73497205|De fantasía|Maki y Demarco|2013|rumba,es10|0
+2231729897|Yo no soy pa ti|Maki, Barroso y Dani MDR|2023|rumba,es20|0
+476831532|Flamenca|Maki, Nyno Vargas y Demarco Flamenco|2018|rumba,es10|0
+929446682|Volver a ser Romeo|Maki y Galvan Real|2020|rumba,es20|0
+1073754532|Hasta el infinito|Maki y Shakira Martínez|2020|rumba,es20|0
+1540415302|Lo Que Hará Mi Boca|Antonio José y Morat|2021|rumba,es20|2
+355724021|Tú Me Obligaste|Antonio José y Cali Y El Dandee|2017|rumba,es10|2
+568086422|A Un Milímetro De Ti|Antonio José|2017|rumba,es10|2
+2290814135|La Noche Perfecta|Antonio José|2023|rumba,es20|2
+422235342|Ódiame|Antonio José|2017|rumba,es10|0
+3792168782|Inevitable|Antonio José|2025|rumba,es20|0
+1906057137|Sin Buscarte|Antonio José|2022|rumba,es20|0
+3855975841|La Canción De Nuestro Baile|Antonio José|2025|rumba,es20|0
+508117642|Se Vive Mejor|Antonio José y Juan Magán|2018|rumba,es10|0
+3855975831|Como Un Mendigo|Antonio José|2025|rumba,es20|0
+1401759802|Te Han Visto Llorar|Antonio José|2021|rumba,es20|0
+1976335537|Tengo|Antonio José y Kurt|2022|rumba,es20|0
+422235322|Me Haces Falta|Antonio José|2017|rumba,es10|0
+616972172|A Dónde Vas|Antonio José y Diogo Piçarra|2018|rumba,es10|0
+2626319752|Ya Se Me Olvidó|Antonio José y Denise Rosenthal|2023|rumba,es20|0
+128547615|Contigo|Antonio José|2016|rumba,es10|0
+2584426692|Mi Estrella Blanca|Fondo Flamenco|2008|rumba,es00|2
+2584487822|Escúchame Mujer|Fondo Flamenco|2007|rumba,es00|2
+2226819637|Borrachera|Fondo Flamenco|2023|rumba,es20|2
+2773583511|Ojala|Fondo Flamenco|2007|rumba,es00|2
+1976335407|Princesa|Fondo Flamenco|2022|rumba,es20|0
+110007136|Intento|Fondo Flamenco|2012|rumba,es10|2
+2600725372|El Misterio|Fondo Flamenco|2010|rumba,es10|2
+2226819647|Otra Lenta|Fondo Flamenco|2023|rumba,es20|0
+3920584741|Sevilla|Fondo Flamenco|2020|rumba,es20|0
+2202148537|Dos Días|Fondo Flamenco|2023|rumba,es20|0
+2584487892|Rompecabezas|Fondo Flamenco|2007|rumba,es00|0
+2584426592|Q, Tal|Fondo Flamenco|2008|rumba,es00|0
+2226819687|Que tal|Fondo Flamenco|2023|rumba,es20|0
+2226819667|Lo Nuestro|Fondo Flamenco|2023|rumba,es20|0
+2584487872|Acariciándote|Fondo Flamenco|2007|rumba,es00|0
+2584426572|El Ultimo Adiós|Fondo Flamenco|2008|rumba,es00|0
+123720384|Todos los Besos|Los Rebujitos|2011|rumba,es10|2
+14313720|Me Quedo Contigo|Los Rebujitos y Los Chunguitos|2011|rumba,es10|2
+123720366|Lo Que Me Gusta de Ti|Los Rebujitos|2016|rumba,es10|2
+123720374|Quiero Ser|Los Rebujitos|2016|rumba,es10|2
+2702762|Quiero|Los Rebujitos|2007|rumba,es00|2
+3194086331|Cuando decías|Los Rebujitos|2025|rumba,es20|2
+632440102|Desordenada|Los Rebujitos y Belén Rodas|2019|rumba,es10|2
+123720368|Por Ti|Los Rebujitos|2016|rumba,es10|0
+96857486|Devuélveme los Sueños|Los Rebujitos|2015|rumba,es10|0
+1359920052|La Callejera|Los Rebujitos, Sergio Contreras y Manu Keño|2021|rumba,es20|0
+2702767|A Dos Amigos|Los Rebujitos|2007|rumba,es00|0
+2702771|Volar|Los Rebujitos y Zinkiyos|2006|rumba,es00|0
+1678799137|Este Amor|Los Rebujitos|2022|rumba,es20|0
+5612537|Dejaría Todo|Los Rebujitos|2010|rumba,es10|0
+2702765|Cuatro Soldaditos|Los Rebujitos|2007|rumba,es00|0
+123720370|Y Caíste del Cielo|Los Rebujitos|2016|rumba,es10|0
+1560328262|Fiesta (Bulería)|Israel Fernández|2021|rumba,es20|2
+487055322|La Niña Del Paiti|Israel Fernández|2018|rumba,es10|0
+1084100302|Querencia|Israel Fernández y Diego del Morao|2020|rumba,es20|0
+1084100282|Bulería Del Reproche|Israel Fernández y Diego del Morao|2020|rumba,es20|2
+1345053812|La Inocencia|Israel Fernández, Diego del Morao y El Guincho|2021|rumba,es20|2
+2988905771|Yo Me Asomé A La Muralla|Israel Fernández y Antonio "El Relojero"|2024|rumba,es20|2
+1012513842|El Anhelo|Israel Fernández y Diego del Morao|2020|rumba,es20|0
+2164253487|Al Tercer Mundo|Israel Fernández, Diego del Morao y Pional|2022|rumba,es20|0
+2526273831|Platero|Israel Fernández|2023|rumba,es20|0
+2290813555|Caminos Y Vereas|Israel Fernández|2023|rumba,es20|0
+1463893762|Ojalá Supiera|Canelita, Simon Cortes y Juan de Juan|2017|rumba,es10|2
+3403542821|Las Cosas Muy Claras|Canelita|2025|rumba,es20|2
+1463802132|Dale Comba|Canelita|2021|rumba,es20|2
+1464012242|Cantar y Bailar|Canelita|2020|rumba,es20|2
+1467711692|Llama Viva|Canelita|2019|rumba,es10|2
+7809234|Baila Reggaeton|Canelita|2010|rumba,es10|2
+3368510931|Tangos Añejos|Canelita|2025|rumba,es20|2
+13448162|Lerele|Canelita|2011|rumba,es10|0
+4469594|Kimbala|Canelita|2009|rumba,es00|0
+1908584|La Llave Del Amor|Canelita|2008|rumba,es00|0
+1708088107|Me Quemas|Canelita|2022|rumba,es20|0
+1463911732|Tú dile|Canelita|2021|rumba,es20|0
+1467711612|Intentaré Olvidarte|Canelita|2019|rumba,es10|0
+1936133|Como Te Camelo|Canelita|2004|rumba,es00|0
+21774411|A los Morancos|Canelita|2012|rumba,es10|0
+415191722|Amor, Amor|Canelita|2017|rumba,es10|0
+698745|Alegría de vivir|La Barberia Del Sur|1998|rumba,es90|2
+810284|Sevillanas Billy|MARTIRES DEL COMPAS|2002|rumba,es00|2
+85143764|Colores|MARTIRES DEL COMPAS|2004|rumba,es00|2
+85143794|El secreto I (Hidden Track)|MARTIRES DEL COMPAS|2004|rumba,es00|2
+749725|Rigui Martir|MARTIRES DEL COMPAS y Jo Dworniak|1999|rumba,es90|2
+85143790|Taranto eh' bilis|MARTIRES DEL COMPAS|2002|rumba,es00|2
+85143792|Serengueti|MARTIRES DEL COMPAS|2004|rumba,es00|2
+810277|Por tu ventana|MARTIRES DEL COMPAS|2002|rumba,es00|0
+14634229|Chu lailo la leilo|MARTIRES DEL COMPAS|2004|rumba,es00|0
+78243715|Alegría de Vivir|Ray Heredia|1991|rumba,es90|2
+78243724|Quien No Corre, Vuela|Ray Heredia|1991|rumba,es90|2
+78243725|El Padre de la Criatura|Ray Heredia|1991|rumba,es90|2
+78243717|Yo Solo|Ray Heredia|1991|rumba,es90|2
+78243722|Súmamela Bien|Ray Heredia|1991|rumba,es90|0
+78243721|Lo Bueno y Lo Malo|Ray Heredia|1991|rumba,es90|2
+78243723|Su Pelo|Ray Heredia|1991|rumba,es90|2
+78243719|Dos Hermanos|Ray Heredia|1991|rumba,es90|0
+78243716|Cobarde|Ray Heredia|1991|rumba,es90|0
+1953469327|Me Encanta|Nyno Vargas y Daviles de Novelda|2022|rumba,urbes,es20|2
+1384376482|70 Grados|Nyno Vargas, Yubeili y Nanpa Básico|2021|rumba,urbes,es20|2
+4047931721|Ganas|Nyno Vargas|2026|rumba,urbes,es20|2
+937004822|Hola, Nena|Nyno Vargas y Omar Montes|2020|rumba,urbes,es20|2
+3472107341|Voy a ser|Nyno Vargas|2025|rumba,urbes,es20|2
+1075503122|TOTO|Nyno Vargas y Mala Rodríguez|2020|rumba,urbes,es20|2
+1903058177|Fuera de Mi|Nyno Vargas, José El Francés y José Alma|2022|rumba,urbes,es20|2
+3648580652|Soltera|Nyno Vargas, Charly & Johayron y Roberto Ferrante|2025|rumba,urbes,es20|0
+679552212|Ve y dile|Nyno Vargas y Antonio José|2019|rumba,urbes,es10|0
+3027321701|Que le den al amor|Nyno Vargas y Lorena Santos|2024|rumba,urbes,es20|0
+1242454192|No te enamores|Nyno Vargas, Rvfv y Maikel Delacalle|2021|rumba,urbes,es20|0
+107009560|Dame una razón|Nyno Vargas|2015|rumba,urbes,es10|0
+1621368642|Tubaru|Nyno Vargas, Moncho Chavea y Banis|2022|rumba,urbes,es20|0
+2693878412|Saca La Botella 2.0|Nyno Vargas, Los Yakis y Big Lois|2024|rumba,urbes,es20|0
+4344974092|Pero qué guapa|Nyno Vargas y Descemer Bueno|2026|rumba,urbes,es20|0
+1178132992|Hola, mi amor|Nyno Vargas, Junco y Lerica|2020|rumba,urbes,es20|0
+3789338222|PAM PAM|Moncho Chavea, Oscar el Ruso y Samueliyo Baby|2024|rumba,urbes,es20|2
+1201182722|Conmigo|Moncho Chavea y Omar Montes|2017|rumba,urbes,es10|2
+1389282602|Me Llaman Loco|Moncho Chavea, Liderj y José Rey|2021|rumba,urbes,es20|2
+1405548932|Rakata|Moncho Chavea, Yotuel y Original Elias|2021|rumba,urbes,es20|2
+887094882|Mil Amores|Moncho Chavea y Mayel Jimenez|2020|rumba,urbes,es20|2
+3788860042|Plata Y Plomo|Moncho Chavea y Mala Rodríguez|2022|rumba,urbes,es20|2
+1320860182|No Me Enamoro|Moncho Chavea|2021|rumba,urbes,es20|0
+3788861742|Fory|Moncho Chavea|2024|rumba,urbes,es20|0
+3930205001|Mi primer Amor|Moncho Chavea, Omar Montes y Xiyo|2026|rumba,urbes,es20|0
+1254778732|Tambale|Moncho Chavea, Daviles de Novelda y El Greco|2021|rumba,urbes,es20|0
+3788859942|Roneanta|Moncho Chavea y Gente De Zona|2022|rumba,urbes,es20|0
+3684614152|El Gato Marinero|María Peláe|2022|rumba,es20|0
+3788171642|La Niña|María Peláe|2019|rumba,es10|2
+3923283671|Estoy Buscona|María Peláe|2026|rumba,es20|2
+3761257612|Letra Menàºa|María Peláe|2023|rumba,es20|2
+3761257642|La Putukita|María Peláe y Melody|2023|rumba,es20|2
+3788169392|La Quería|María Peláe y Pastora Soler|2022|rumba,es20|0
+4378840411|Hemos Venío|María Peláe y Raya Real|2026|rumba,es20|2
+3787939622|Que Digan (Según Sta. Rocio)|María Peláe y Falete|2025|rumba,es20|0
+3788169362|No lo Diré|María Peláe|2022|rumba,es20|0
+3787939632|Santoral (Según Sta. Matilde)|María Peláe|2025|rumba,es20|0
+3788171492|Por Si Te Vas|María Peláe|2022|rumba,es20|0
+4043088361|No Estoy Católica|María Peláe|2026|rumba,es20|0
+4378840401|A Ti|María Peláe y Raya Real|2026|rumba,es20|0
+3718509882|Qué Barbaridad|María Peláe, Antoñito Molina y David Palomar|2024|rumba,es20|0
+3788171472|La Confesión|María Peláe|2020|rumba,es20|0
+3788171612|Mi Tio Juan|María Peláe|2021|rumba,es20|0
 4015341011|Dai Dai|Shakira y Burna Boy|2026|latino,pop|1
 3389132901|Hips Don't Lie|Shakira y Wyclef Jean|2005|latino,pop|1
 76066883|Can't Remember to Forget You|Shakira y Rihanna|2013|latino,pop|1
@@ -5873,70 +7012,70 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 1540077462|Mama Tetema|Maluma y Rayvanny|2021|urbano|0
 493108522|El Préstamo|Maluma|2018|urbano|0
 4020135581|Tu recuerdo|Maluma|2026|urbano|0
-1685337397|LA FAMA|ROSALÍA y The Weeknd|2021|urbano|1
-1841999507|DESPECHÁ|ROSALÍA|2022|urbano|1
-3640140952|La Perla|ROSALÍA y Yahritza Y Su Esencia|2025|urbano|1
-2200304467|BESO|ROSALÍA y Rauw Alejandro|2023|urbano|1
-3961034571|Focu 'Ranni|ROSALÍA|2025|urbano|1
-3640140942|Berghain|ROSALÍA, Björk y Yves Tumor|2025|urbano|1
-731498882|Yo x Ti, Tu x Mi|ROSALÍA y Ozuna|2019|urbano|2
-1685337377|SAOKO|ROSALÍA|2021|urbano|2
-656027552|Con Altura|ROSALÍA, J. Balvin y El Guincho|2019|urbano|1
-3640140902|Reliquia|ROSALÍA|2025|urbano|2
-3640141032|Magnolias|ROSALÍA|2025|urbano|2
-3640140892|Sexo, Violencia y Llantas|ROSALÍA|2025|urbano|2
-3640140912|Divinize|ROSALÍA|2025|urbano|2
-1685337387|CANDY|ROSALÍA|2021|urbano|2
-3640140982|Dios Es Un Stalker|ROSALÍA|2025|urbano|0
-1685337817|COMO UN G|ROSALÍA|2021|urbano|0
-3640141012|La Rumba Del Perdón|ROSALÍA, Estrella Morente y Sílvia Pérez Cruz|2025|urbano|0
-3640140932|Mio Cristo Piange Diamanti|ROSALÍA|2025|urbano|0
-3640140992|La Yugular|ROSALÍA|2025|urbano|0
-3640140922|Porcelana|ROSALÍA y Dougie F|2025|urbano|0
-2200304477|VAMPIROS|ROSALÍA y Rauw Alejandro|2023|urbano|0
-555188232|MALAMENTE|ROSALÍA|2018|urbano|1
-3640141002|Sauvignon Blanc|ROSALÍA|2025|urbano|0
-3961034601|Novia Robot|ROSALÍA|2025|urbano|0
-3961034591|Jeanne|ROSALÍA|2025|urbano|0
-1685337607|BIZCOCHITO|ROSALÍA|2021|urbano|0
-2120686497|LLYLM|ROSALÍA|2023|urbano|0
-3640140972|De Madrugá|ROSALÍA|2025|urbano|0
-3961034531|Mundo Nuevo|ROSALÍA|2025|urbano|0
-3640141022|Memória|ROSALÍA y Carminho|2025|urbano|0
-972669712|TKN|ROSALÍA y Travis Scott|2020|urbano|0
-798480562|A Palé|ROSALÍA|2019|urbano|0
-3981853831|LA GRACIOSA|Quevedo y Elvis Crespo|2026|urbano|1
-2350185445|Columbia|Quevedo|2023|urbano|1
-3981853771|AL GOLPITO|Quevedo y Nueva Línea|2026|urbano|1
-3447342231|TUCHAT|Quevedo|2024|urbano|1
-1958545857|PUNTO G|Quevedo|2022|urbano|1
-3981853781|2010YPICO|Quevedo|2026|urbano|1
-3981853751|GÁLDAR|Quevedo y Tonny Tun Tun|2026|urbano|2
-1879352107|VISTA AL MAR|Quevedo|2022|urbano|2
-3104740921|SHIBATTO|Quevedo|2024|urbano|2
-3981853841|NI BORRACHO|Quevedo|2026|urbano|2
-3104740961|TE FALLÉ|Quevedo y Sech|2024|urbano|0
-3981853741|EL BAIFO|Quevedo|2026|urbano|2
-2090510987|WANDA|Quevedo|2022|urbano|2
-2045122487|PLAYA DEL INGLÉS|Quevedo y Myke Towers|2022|urbano|1
-3981853731|CAPRICHOSO|Quevedo|2026|urbano|0
-2090510897|YANKEE|Quevedo|2022|urbano|0
-1795793437|SIN SEÑAL|Quevedo y Ovy On The Drums|2022|urbano|0
-2452581845|Buenas|Quevedo y Saiko|2023|urbano|0
-3981853801|HOOKAH Y CALOR|Quevedo|2026|urbano|0
-3104740681|KASSANDRA|Quevedo|2024|urbano|0
-3104740761|GRAN VÍA|Quevedo y Aitana|2024|urbano|0
-2090510887|AHORA QUÉ|Quevedo|2022|urbano|0
-1727764947|Piel de Cordero|Quevedo y La Pantera|2021|urbano|0
-2090511027|DONDE QUIERO ESTAR|Quevedo|2022|urbano|0
-3104740951|AMANECIÓ|Quevedo, De La Rose y De La Ghetto|2024|urbano|0
-3104740891|MR. MOONDIAL|Quevedo y Pitbull|2024|urbano|0
-3981853761|SCANDIC|Quevedo|2026|urbano|0
-3104740931|LOS DÍAS CONTADOS|Quevedo y rels b|2024|urbano|0
-1727766907|Ahora y Siempre|Quevedo y Linton|2021|urbano|0
-3981853821|MI BALCÓN|Quevedo|2026|urbano|0
-2090510937|DAME|Quevedo y Omar Montes|2022|urbano|0
-3981853791|ALGO VA A PASAR|Quevedo, La Pantera y Lucho RK|2026|urbano|0
+1685337397|LA FAMA|ROSALÍA y The Weeknd|2021|urbano,urbes,es20|1
+1841999507|DESPECHÁ|ROSALÍA|2022|urbano,urbes,es20|1
+3640140952|La Perla|ROSALÍA y Yahritza Y Su Esencia|2025|urbano,urbes,es20|1
+2200304467|BESO|ROSALÍA y Rauw Alejandro|2023|urbano,urbes,es20|1
+3961034571|Focu 'Ranni|ROSALÍA|2025|urbano,urbes,es20|1
+3640140942|Berghain|ROSALÍA, Björk y Yves Tumor|2025|urbano,urbes,es20|1
+731498882|Yo x Ti, Tu x Mi|ROSALÍA y Ozuna|2019|urbano,urbes,es10|2
+1685337377|SAOKO|ROSALÍA|2021|urbano,urbes,es20|2
+656027552|Con Altura|ROSALÍA, J. Balvin y El Guincho|2019|urbano,urbes,es10|1
+3640140902|Reliquia|ROSALÍA|2025|urbano,urbes,es20|2
+3640141032|Magnolias|ROSALÍA|2025|urbano,urbes,es20|2
+3640140892|Sexo, Violencia y Llantas|ROSALÍA|2025|urbano,urbes,es20|2
+3640140912|Divinize|ROSALÍA|2025|urbano,urbes,es20|2
+1685337387|CANDY|ROSALÍA|2021|urbano,urbes,es20|2
+3640140982|Dios Es Un Stalker|ROSALÍA|2025|urbano,urbes,es20|0
+1685337817|COMO UN G|ROSALÍA|2021|urbano,urbes,es20|0
+3640141012|La Rumba Del Perdón|ROSALÍA, Estrella Morente y Sílvia Pérez Cruz|2025|urbano,urbes,es20|0
+3640140932|Mio Cristo Piange Diamanti|ROSALÍA|2025|urbano,urbes,es20|0
+3640140992|La Yugular|ROSALÍA|2025|urbano,urbes,es20|0
+3640140922|Porcelana|ROSALÍA y Dougie F|2025|urbano,urbes,es20|0
+2200304477|VAMPIROS|ROSALÍA y Rauw Alejandro|2023|urbano,urbes,es20|0
+555188232|MALAMENTE|ROSALÍA|2018|urbano,urbes,es10|1
+3640141002|Sauvignon Blanc|ROSALÍA|2025|urbano,urbes,es20|0
+3961034601|Novia Robot|ROSALÍA|2025|urbano,urbes,es20|0
+3961034591|Jeanne|ROSALÍA|2025|urbano,urbes,es20|0
+1685337607|BIZCOCHITO|ROSALÍA|2021|urbano,urbes,es20|0
+2120686497|LLYLM|ROSALÍA|2023|urbano,urbes,es20|0
+3640140972|De Madrugá|ROSALÍA|2025|urbano,urbes,es20|0
+3961034531|Mundo Nuevo|ROSALÍA|2025|urbano,urbes,es20|0
+3640141022|Memória|ROSALÍA y Carminho|2025|urbano,urbes,es20|0
+972669712|TKN|ROSALÍA y Travis Scott|2020|urbano,urbes,es20|0
+798480562|A Palé|ROSALÍA|2019|urbano,urbes,es10|0
+3981853831|LA GRACIOSA|Quevedo y Elvis Crespo|2026|urbano,urbes,es20|1
+2350185445|Columbia|Quevedo|2023|urbano,urbes,es20|1
+3981853771|AL GOLPITO|Quevedo y Nueva Línea|2026|urbano,urbes,es20|1
+3447342231|TUCHAT|Quevedo|2024|urbano,urbes,es20|1
+1958545857|PUNTO G|Quevedo|2022|urbano,urbes,es20|1
+3981853781|2010YPICO|Quevedo|2026|urbano,urbes,es20|1
+3981853751|GÁLDAR|Quevedo y Tonny Tun Tun|2026|urbano,urbes,es20|2
+1879352107|VISTA AL MAR|Quevedo|2022|urbano,urbes,es20|2
+3104740921|SHIBATTO|Quevedo|2024|urbano,urbes,es20|2
+3981853841|NI BORRACHO|Quevedo|2026|urbano,urbes,es20|2
+3104740961|TE FALLÉ|Quevedo y Sech|2024|urbano,urbes,es20|0
+3981853741|EL BAIFO|Quevedo|2026|urbano,urbes,es20|2
+2090510987|WANDA|Quevedo|2022|urbano,urbes,es20|2
+2045122487|PLAYA DEL INGLÉS|Quevedo y Myke Towers|2022|urbano,urbes,es20|1
+3981853731|CAPRICHOSO|Quevedo|2026|urbano,urbes,es20|0
+2090510897|YANKEE|Quevedo|2022|urbano,urbes,es20|0
+1795793437|SIN SEÑAL|Quevedo y Ovy On The Drums|2022|urbano,urbes,es20|0
+2452581845|Buenas|Quevedo y Saiko|2023|urbano,urbes,es20|0
+3981853801|HOOKAH Y CALOR|Quevedo|2026|urbano,urbes,es20|0
+3104740681|KASSANDRA|Quevedo|2024|urbano,urbes,es20|0
+3104740761|GRAN VÍA|Quevedo y Aitana|2024|urbano,urbes,es20|0
+2090510887|AHORA QUÉ|Quevedo|2022|urbano,urbes,es20|0
+1727764947|Piel de Cordero|Quevedo y La Pantera|2021|urbano,urbes,es20|0
+2090511027|DONDE QUIERO ESTAR|Quevedo|2022|urbano,urbes,es20|0
+3104740951|AMANECIÓ|Quevedo, De La Rose y De La Ghetto|2024|urbano,urbes,es20|0
+3104740891|MR. MOONDIAL|Quevedo y Pitbull|2024|urbano,urbes,es20|0
+3981853761|SCANDIC|Quevedo|2026|urbano,urbes,es20|0
+3104740931|LOS DÍAS CONTADOS|Quevedo y rels b|2024|urbano,urbes,es20|0
+1727766907|Ahora y Siempre|Quevedo y Linton|2021|urbano,urbes,es20|0
+3981853821|MI BALCÓN|Quevedo|2026|urbano,urbes,es20|0
+2090510937|DAME|Quevedo y Omar Montes|2022|urbano,urbes,es20|0
+3981853791|ALGO VA A PASAR|Quevedo, La Pantera y Lucho RK|2026|urbano,urbes,es20|0
 15515244|Dile|Don Omar|2003|urbano|1
 15515256|Dale Don Dale|Don Omar|2003|urbano|1
 979011|Bandoleros|Don Omar y Tego Calderón|2005|urbano|1
@@ -6001,37 +7140,37 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 6821406|Irresistible|Wisin & Yandel|2010|urbano|0
 15425487|Aprovechalo|Wisin & Yandel|2007|urbano|0
 15494681|Déjame Hablar|Wisin & Yandel|2008|urbano|0
-3380325281|SUPERESTRELLA|Aitana|2025|urbano|1
-1566795482|Formentera|Aitana y Nicki Nicole|2021|urbano|1
-3345503111|6 DE FEBRERO|Aitana|2025|urbano|1
-3380325271|CONEXIÓN PSÍQUICA|Aitana|2025|urbano|1
-1033236192|Más De Lo Que Aposté|Aitana y Morat|2020|urbano|1
-2204492107|Los Ángeles|Aitana|2023|urbano|1
-1164958832|SI NO VAS A VOLVER|Aitana|2020|urbano|0
-3380325191|DESDE QUE YA NO HABLAMOS|Aitana|2025|urbano|0
-2035204787|Oasis|Aitana|2022|urbano|0
-1825853207|Quieres|Aitana, Emilia y Ptazeta|2022|urbano|2
-2455267015|AQYNE|Aitana y DANNA|2023|urbano|0
-3380325151|DUELE UN MONTÓN DESPEDIRME DE TI|Aitana y Jay Wheeler|2025|urbano|2
-1436299642|Aunque No Sea Conmigo|Aitana y Evaluna Montaner|2021|urbano|0
-2757069431|Akureyri|Aitana y Sebastián Yatra|2024|urbano|0
-955863782|Enemigos|Aitana y Reik|2020|urbano|0
-3380325231|CUANDO HABLES CON ÉL|Aitana|2025|urbano|0
-3380325321|LA CHICA PERFECTA|Aitana y Fangoria|2025|urbano|0
-1090972972|Corazón Sin Vida|Aitana y Sebastián Yatra|2020|urbano|0
-480866212|Lo Malo|Aitana y Ana Guerra|2018|urbano|1
-593589572|Vas A Quedarte|Aitana|2018|urbano|0
-3380325161|SEGUNDO INTENTO|Aitana|2024|urbano|0
-2867389812|4TO 23|Aitana|2024|urbano|0
-3380325291|EX EX EX|Aitana y Kenia Os|2025|urbano|0
-3380325181|CUARTO AZUL|Aitana|2025|urbano|0
-2416491895|miamor|Aitana y rels b|2023|urbano|0
-3380325301|HOY ES TU CUMPLEAÑOS|Aitana y Danny Ocean|2025|urbano|0
-3380325221|MÚSICA EN EL CIELO|Aitana|2025|urbano|0
-1490258492|Berlín|Aitana|2021|urbano|0
-685799152|Con La Miel En Los Labios|Aitana|2019|urbano|0
-1164958752|NO TE HAS IDO Y YA TE EXTRAÑO|Aitana|2020|urbano|0
-1999216187|La última|Aitana|2022|urbano|0
+3380325281|SUPERESTRELLA|Aitana|2025|urbano,urbes,ot,es20|1
+1566795482|Formentera|Aitana y Nicki Nicole|2021|urbano,urbes,ot,es20|1
+3345503111|6 DE FEBRERO|Aitana|2025|urbano,urbes,ot,es20|1
+3380325271|CONEXIÓN PSÍQUICA|Aitana|2025|urbano,urbes,ot,es20|1
+1033236192|Más De Lo Que Aposté|Aitana y Morat|2020|urbano,urbes,ot,es20|1
+2204492107|Los Ángeles|Aitana|2023|urbano,urbes,ot,es20|1
+1164958832|SI NO VAS A VOLVER|Aitana|2020|urbano,urbes,ot,es20|0
+3380325191|DESDE QUE YA NO HABLAMOS|Aitana|2025|urbano,urbes,ot,es20|0
+2035204787|Oasis|Aitana|2022|urbano,urbes,ot,es20|0
+1825853207|Quieres|Aitana, Emilia y Ptazeta|2022|urbano,urbes,ot,es20|2
+2455267015|AQYNE|Aitana y DANNA|2023|urbano,urbes,ot,es20|0
+3380325151|DUELE UN MONTÓN DESPEDIRME DE TI|Aitana y Jay Wheeler|2025|urbano,urbes,ot,es20|2
+1436299642|Aunque No Sea Conmigo|Aitana y Evaluna Montaner|2021|urbano,urbes,ot,es20|0
+2757069431|Akureyri|Aitana y Sebastián Yatra|2024|urbano,urbes,ot,es20|0
+955863782|Enemigos|Aitana y Reik|2020|urbano,urbes,ot,es20|0
+3380325231|CUANDO HABLES CON ÉL|Aitana|2025|urbano,urbes,ot,es20|0
+3380325321|LA CHICA PERFECTA|Aitana y Fangoria|2025|urbano,urbes,ot,es20|0
+1090972972|Corazón Sin Vida|Aitana y Sebastián Yatra|2020|urbano,urbes,ot,es20|0
+480866212|Lo Malo|Aitana y Ana Guerra|2018|urbano,urbes,ot,es10|1
+593589572|Vas A Quedarte|Aitana|2018|urbano,urbes,ot,es10|0
+3380325161|SEGUNDO INTENTO|Aitana|2024|urbano,urbes,ot,es20|0
+2867389812|4TO 23|Aitana|2024|urbano,urbes,ot,es20|0
+3380325291|EX EX EX|Aitana y Kenia Os|2025|urbano,urbes,ot,es20|0
+3380325181|CUARTO AZUL|Aitana|2025|urbano,urbes,ot,es20|0
+2416491895|miamor|Aitana y rels b|2023|urbano,urbes,ot,es20|0
+3380325301|HOY ES TU CUMPLEAÑOS|Aitana y Danny Ocean|2025|urbano,urbes,ot,es20|0
+3380325221|MÚSICA EN EL CIELO|Aitana|2025|urbano,urbes,ot,es20|0
+1490258492|Berlín|Aitana|2021|urbano,urbes,ot,es20|0
+685799152|Con La Miel En Los Labios|Aitana|2019|urbano,urbes,ot,es10|0
+1164958752|NO TE HAS IDO Y YA TE EXTRAÑO|Aitana|2020|urbano,urbes,ot,es20|0
+1999216187|La última|Aitana|2022|urbano,urbes,ot,es20|0
 3086954731|Qué Pasaría...|Rauw Alejandro y Bad Bunny|2024|urbano|1
 4292571032|Macacoa 2000|Rauw Alejandro y Grand Theft Auto VI|2026|urbano|1
 1563415172|Aquel Nap ZzZz|Rauw Alejandro|2021|urbano|1
@@ -6340,23 +7479,23 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 4171205842|Eu Não Sou Santa|Anitta y Mestrinho|2026|urbano|0
 4171205872|Abre Caminho|Anitta y Alexandre Carlo|2026|urbano|0
 4171205852|Feitiço|Anitta y Mart'nália|2026|urbano|0
-1811481707|Quevedo: Bzrp Music Sessions, Vol. 52/66|Bizarrap y Quevedo|2022|urbano|1
-2103405097|Shakira: Bzrp Music Sessions, Vol. 53/66|Bizarrap y Shakira|2023|urbano|1
-3638389092|Daddy Yankee: Bzrp Music Sessions, Vol. 0/66|Bizarrap y Daddy Yankee|2025|urbano|2
-2304090785|Peso Pluma: Bzrp Music Sessions, Vol. 55/66|Bizarrap y Peso Pluma|2023|urbano|2
-2735945631|Entre las de 20|Bizarrap y Natanael Cano|2024|urbano|2
-2615439452|Young Miko: Bzrp Music Sessions, Vol. 58/66|Bizarrap y Young Miko|2024|urbano|2
-1933474937|Snow Tha Product: Bzrp Music Sessions, Vol. 39/66|Bizarrap y Snow Tha Product|2021|urbano|0
-2203675167|Arcángel: Bzrp Music Sessions, Vol. 54/66|Bizarrap y Arcángel|2023|urbano|0
-2484352101|No soy Eterno|Bizarrap y Milo j|2023|urbano|0
-2732842691|Natanael Cano: Bzrp Music Sessions, Vol. 59/66|Bizarrap y Natanael Cano|2024|urbano|0
-1779614647|Villano Antillano: Bzrp Music Sessions, Vol. 51/66|Bizarrap y Villano Antillano|2022|urbano|0
-750835382|Aleman: Bzrp Music Sessions, Vol. 15/66|Bizarrap y Alemán|2019|urbano|0
-1536083052|Anuel AA: Bzrp Music Sessions, Vol. 46/66|Bizarrap y Anuel AA|2021|urbano|0
-2482772641|Milo J: Bzrp Music Sessions, Vol. 57/66|Bizarrap y Milo j|2023|urbano|0
-2484352111|Fruto|Bizarrap y Milo j|2023|urbano|0
-1674827497|Residente: Bzrp Music Sessions, Vol. 49/66|Bizarrap y Residente|2022|urbano|0
-3739682752|J Balvin: Bzrp Music Sessions, Vol. 62/66|Bizarrap y J. Balvin|2025|urbano|0
+1811481707|Quevedo: Bzrp Music Sessions, Vol. 52/66|Bizarrap y Quevedo|2022|urbano,urbes,es20|1
+2103405097|Shakira: Bzrp Music Sessions, Vol. 53/66|Bizarrap y Shakira|2023|urbano,urbes,es20|1
+3638389092|Daddy Yankee: Bzrp Music Sessions, Vol. 0/66|Bizarrap y Daddy Yankee|2025|urbano,urbes,es20|2
+2304090785|Peso Pluma: Bzrp Music Sessions, Vol. 55/66|Bizarrap y Peso Pluma|2023|urbano,urbes,es20|2
+2735945631|Entre las de 20|Bizarrap y Natanael Cano|2024|urbano,urbes,es20|2
+2615439452|Young Miko: Bzrp Music Sessions, Vol. 58/66|Bizarrap y Young Miko|2024|urbano,urbes,es20|2
+1933474937|Snow Tha Product: Bzrp Music Sessions, Vol. 39/66|Bizarrap y Snow Tha Product|2021|urbano,urbes,es20|0
+2203675167|Arcángel: Bzrp Music Sessions, Vol. 54/66|Bizarrap y Arcángel|2023|urbano,urbes,es20|0
+2484352101|No soy Eterno|Bizarrap y Milo j|2023|urbano,urbes,es20|0
+2732842691|Natanael Cano: Bzrp Music Sessions, Vol. 59/66|Bizarrap y Natanael Cano|2024|urbano,urbes,es20|0
+1779614647|Villano Antillano: Bzrp Music Sessions, Vol. 51/66|Bizarrap y Villano Antillano|2022|urbano,urbes,es20|0
+750835382|Aleman: Bzrp Music Sessions, Vol. 15/66|Bizarrap y Alemán|2019|urbano,urbes,es10|0
+1536083052|Anuel AA: Bzrp Music Sessions, Vol. 46/66|Bizarrap y Anuel AA|2021|urbano,urbes,es20|0
+2482772641|Milo J: Bzrp Music Sessions, Vol. 57/66|Bizarrap y Milo j|2023|urbano,urbes,es20|0
+2484352111|Fruto|Bizarrap y Milo j|2023|urbano,urbes,es20|0
+1674827497|Residente: Bzrp Music Sessions, Vol. 49/66|Bizarrap y Residente|2022|urbano,urbes,es20|0
+3739682752|J Balvin: Bzrp Music Sessions, Vol. 62/66|Bizarrap y J. Balvin|2025|urbano,urbes,es20|0
 4391845911|Hablan de Mí|DUKI y Salastkbron|2026|urbano|1
 3069012211|Vida De Rock|DUKI y Milo j|2024|urbano|2
 3443790451|En Parte... No lo sé|DUKI|2025|urbano|0
@@ -6490,96 +7629,200 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 4358546372|DIME|LIT killah|2026|urbano|0
 1462940642|A tus Pies|LIT killah y Rusherking|2021|urbano|0
 548049692|Si Te Vas|LIT killah|2018|urbano|0
-3407512021|TU VAS SIN (fav)|rels b|2025|urbano|1
-822049022|A Mí|rels b|2019|urbano|2
-1840161207|cómo dormiste?|rels b|2022|urbano|2
-2178368337|lo que hay x aquí|rels b|2023|urbano|2
-3407511991|Mis Días A Tu Suerte|rels b|2025|urbano|0
-2550710492|Por Dentro|rels b y Kenia Os|2023|urbano|0
-3118049311|Te Regalo|rels b y J Abecia|2024|urbano|0
-1990316727|pa quererte|rels b|2022|urbano|0
-2361572515|Un Rodeoooo|rels b|2023|urbano|0
-3407511981|UYUNI|rels b|2025|urbano|0
-2763377581|caída del cielo <3|rels b|2024|urbano|0
-2763377641|Un Desperdicio|rels b y Junior H|2024|urbano|0
-1112702042|Tú Me Dejaste De Querer|C. Tangana, Niño de Elche y La Hungara|2020|urbano,fiesta|1
-587038362|Un Veneno|C. Tangana y Niño de Elche|2018|urbano|2
-361314781|Mala Mujer|C. Tangana|2017|urbano|2
-1507773472|Ateo|C. Tangana y Nathy Peluso|2021|urbano,fiesta|1
-568490672|Booty|C. Tangana y Becky G|2018|urbano|0
-1236513562|Demasiadas Mujeres|C. Tangana|2020|urbano|0
-1236513612|Ingobernable|C. Tangana, Gipsy Kings y Nicolas Reyes|2021|urbano|0
-1236513642|Te Olvidaste|C. Tangana y Omar Apollo|2021|urbano|0
-3829058471|Choque|Bad Gyal y Chencho Corleone|2026|urbano|2
-2328294525|Chulo pt.2|Bad Gyal, Tokischa y Young Miko|2023|urbano|2
-3879794841|Fashion Girl pt.2|Bad Gyal y Jadiel el Incomparable|2026|urbano|2
-3247664311|Fiebre|Bad Gyal|2016|urbano|0
-3391299811|Da Me|Bad Gyal|2025|urbano|0
-2135184247|Chulo|Bad Gyal|2023|urbano|0
-712740112|Hookah|Bad Gyal|2019|urbano|0
-3879794711|Te Daré|Bad Gyal|2026|urbano|0
-4039128361|Lo Que Tiene|Morad, Beny Jr y Rvfv|2024|urbano|1
-4039129871|Lamine|Morad|2025|urbano|2
-4039128971|Walou Bla Bla|Morad|2023|urbano|0
-4457367222|Pa Mi|Morad|2026|urbano|2
-4039128951|Desespero|Morad y Rvfv|2023|urbano|0
-4039128941|Ojos Sin Ver|Morad y ElGrandeToto|2023|urbano|0
-4039139751|Soñar|Morad|2021|urbano|0
-4039128921|Se Grita|Morad y Jul|2023|urbano|0
-4039137161|Yo No Voy|Morad|2020|urbano|0
-4039128321|París Como Hakimi|Morad|2024|urbano|0
-4039128861|Andando|Morad, Eladio Carrion y Beny Jr|2023|urbano|0
-4039128851|No Estuviste En Lo Malo|Morad|2023|urbano|0
-4131183171|Sigue|Beny Jr, Morad y K y B|2022|urbano|2
-1407355182|Color Caramelo|Beny Jr y El Guincho|2021|urbano|2
-2186623127|Sello|Beny Jr y Steve Lean|2021|urbano|0
-2661522072|Luna llena|Beny Jr|2024|urbano|0
-3729291922|HFG|Beny Jr y El Guincho|2025|urbano|0
-1407355142|Dvd Ting|Beny Jr y El Guincho|2021|urbano|0
-2186625987|Me Quieres Ver?|Beny Jr|2021|urbano|0
-2661522032|Aruba Bay|Beny Jr|2024|urbano|0
-2285704557|Arena y Sal|Omar Montes, Saiko y Tunvao|2023|urbano|2
-2728122081|LA SEVILLANA|Omar Montes|2024|urbano|2
-2875328472|YOTULOKO|Omar Montes y rels b|2024|urbano|2
-2814820362|PACQUIAO|Omar Montes y Israel Fernández|2024|urbano|0
-2814820322|EL PANTALON|Omar Montes, Lola Indigo y Las Chuches|2024|urbano|0
-2864253792|Goteras|Omar Montes y JC Reyes|2024|urbano|0
-1637285742|Bésame|Omar Montes y KEVIN ROLDAN|2022|urbano|0
-1452958272|Beba Qué Quieres Que Haga|Omar Montes y JC El Diamante|2021|urbano|0
-2637475742|UNA BACHATA|Lola Indigo y Saiko|2024|urbano|2
-1415274362|La Niña de la Escuela|Lola Indigo, TINI y Belinda|2021|urbano|2
-2835962342|LA REINA|Lola Indigo|2024|urbano|2
-606099762|Mujer Bruja|Lola Indigo y Mala Rodríguez|2018|urbano|0
-2683558882|1000COSAS|Lola Indigo y Manuel Turizo|2024|urbano|0
-1873136997|DISCOTEKA|Lola Indigo y Maria Becerra|2022|urbano|0
-3105192241|PERREITO PA LLORAR|Lola Indigo y Paulo Londra|2024|urbano|0
-2981577271|PESADILLAS|Lola Indigo|2024|urbano|0
-4052755441|pa ti toa <3|Ana Mena y Lola Indigo|2026|urbano|2
-1034257422|A Un Paso De La Luna|Ana Mena y Rocco Hunt|2020|urbano|2
-2454933765|Madrid City|Ana Mena|2023|urbano|2
-1787751117|LAS 12|Ana Mena y Belinda|2022|urbano|0
-3578014741|Lárgate|Ana Mena|2025|urbano|0
-1566422042|Música Ligera|Ana Mena|2021|urbano|0
-2950507841|CARITA TRISTE|Ana Mena y Emilia|2024|urbano|0
-2670541952|La Gata Bajo la Lluvia|Ana Mena|2024|urbano|0
-1260416052|Trakatá|Ptazeta, FARIANA y Juacko|2021|urbano|2
-841591472|Mami|Ptazeta y Juacko|2002|urbano|2
-1810827297|Ponte Pal XXX|Ptazeta|2022|urbano|0
-1629729432|Fin de Fiesta (Mujer)|Ptazeta y Juacko|1967|urbano|0
-1629729352|Azucar|Ptazeta y Juacko|1967|urbano|0
-3276167851|REMEDIO|JC Reyes y Pirlo|2025|urbano|2
-2656602722|FARDOS|JC Reyes y De La Ghetto|2024|urbano|2
-3684771892|BARRIO FINO|JC Reyes y Hades66|2025|urbano|0
-3276167871|FLIPA|JC Reyes y Dei V|2025|urbano|0
-3243436021|DESEO|JC Reyes y Sky|2025|urbano|0
-2576502642|CORLEONE|SAIKO y Yandel|2023|urbano|2
-2766940991|BADGYAL|SAIKO, JC Reyes y Dei V|2024|urbano|2
-1489803022|COSAS QUE NO TE DIJE|SAIKO|2021|urbano|2
-2374141995|Antidepresivos|SAIKO|2023|urbano|0
-2766940981|ESKELETO|SAIKO y Bryant Myers|2024|urbano|0
-2753785761|YO LO SOÑÉ|SAIKO y Omar Montes|2024|urbano|0
-4089085811|PaToLasGyales|SAIKO y Chencho Corleone|2024|urbano|0
-2576441182|Xxx_Rosario_xxX|SAIKO|2023|urbano|0
+3407512021|TU VAS SIN (fav)|rels b|2025|urbano,urbes,es20|1
+822049022|A Mí|rels b|2019|urbano,urbes,es10|2
+1840161207|cómo dormiste?|rels b|2022|urbano,urbes,es20|2
+2178368337|lo que hay x aquí|rels b|2023|urbano,urbes,es20|2
+3407511991|Mis Días A Tu Suerte|rels b|2025|urbano,urbes,es20|0
+2550710492|Por Dentro|rels b y Kenia Os|2023|urbano,urbes,es20|0
+3118049311|Te Regalo|rels b y J Abecia|2024|urbano,urbes,es20|0
+1990316727|pa quererte|rels b|2022|urbano,urbes,es20|0
+2361572515|Un Rodeoooo|rels b|2023|urbano,urbes,es20|0
+3407511981|UYUNI|rels b|2025|urbano,urbes,es20|0
+2763377581|caída del cielo <3|rels b|2024|urbano,urbes,es20|0
+2763377641|Un Desperdicio|rels b y Junior H|2024|urbano,urbes,es20|0
+1112702042|Tú Me Dejaste De Querer|C. Tangana, Niño de Elche y La Hungara|2020|urbano,fiesta,urbes,es20|1
+587038362|Un Veneno|C. Tangana y Niño de Elche|2018|urbano,urbes,es10|1
+361314781|Mala Mujer|C. Tangana|2017|urbano,urbes,es10|1
+1507773472|Ateo|C. Tangana y Nathy Peluso|2021|urbano,fiesta,urbes,es20|1
+568490672|Booty|C. Tangana y Becky G|2018|urbano,urbes,es10|1
+1236513562|Demasiadas Mujeres|C. Tangana|2020|urbano,urbes,es20|1
+1236513612|Ingobernable|C. Tangana, Gipsy Kings y Nicolas Reyes|2021|urbano,urbes,es20|2
+1236513642|Te Olvidaste|C. Tangana y Omar Apollo|2021|urbano,urbes,es20|2
+744459022|No Te Debí Besar|C. Tangana y Paloma Mami|2019|urbano,urbes,es10|2
+1236513582|Comerte Entera|C. Tangana y Toquinho|2020|urbano,urbes,es20|2
+3255030181|Antes de Morirme|C. Tangana y ROSALÍA|2016|urbano,urbes,es10|2
+1236513592|Nunca Estoy|C. Tangana|2020|urbano,urbes,es20|2
+1236513602|Párteme La Cara|C. Tangana y Ed Maverick|2021|urbano,urbes,es20|2
+1236513662|CAMBIA!|C. Tangana, Carín León y Adriel Favela|2021|urbano,urbes,es20|2
+1236513682|Los Tontos|C. Tangana y Kiko Veneno|2021|urbano,urbes,es20|0
+1341633272|Me Maten|C. Tangana y Antonio Carmona|2021|urbano,urbes,es20|0
+4365010601|Milko Freestyle|C. Tangana y Agorazein|2026|urbano,urbes,es20|0
+2242042187|Pussy Call|C. Tangana y The Rudeboyz|2018|urbano,urbes,es10|0
+1236513622|Nominao|C. Tangana y Jorge Drexler|2021|urbano,urbes,es20|0
+511372702|Bien Duro|C. Tangana|2018|urbano,urbes,es10|0
+3255029241|Persiguiéndonos|C. Tangana|2016|urbano,urbes,es10|0
+1236513652|Muriendo De Envidia|C. Tangana y Eliades Ochoa|2021|urbano,urbes,es20|0
+851821202|Viene y Va|C. Tangana y Natti Natasha|2019|urbano,urbes,es10|0
+1109158692|Bien:(|C. Tangana y rusowsky|2020|urbano,urbes,es20|0
+2242042127|Cuando Me Miras|C. Tangana y Enry-K|2018|urbano,urbes,es10|0
+1109158722|adelante_ruffdemo2016|C. Tangana|2020|urbano,urbes,es20|0
+606429952|Pa' Llamar Tu Atención|C. Tangana, MC Bin Laden y Mc Binn|2018|urbano,urbes,es10|0
+2242042137|Na de Na|C. Tangana, Danni Ble y Royce Rolo|2018|urbano,urbes,es10|0
+1656130422|La Culpa|C. Tangana, Omar Montes y Daviles de Novelda|2022|urbano,urbes,es20|0
+1236513692|Hong Kong|C. Tangana y Andrés Calamaro|2021|urbano,urbes,es20|0
+475164112|Llorando en la Limo|C. Tangana y Alizzz|2018|urbano,urbes,es10|0
+1236513672|Cuándo Olvidaré|C. Tangana y Pepe Blanco|2021|urbano,urbes,es20|0
+3829058471|Choque|Bad Gyal y Chencho Corleone|2026|urbano,urbes,es20|1
+2328294525|Chulo pt.2|Bad Gyal, Tokischa y Young Miko|2023|urbano,urbes,es20|1
+3879794841|Fashion Girl pt.2|Bad Gyal y Jadiel el Incomparable|2026|urbano,urbes,es20|1
+3247664311|Fiebre|Bad Gyal|2016|urbano,urbes,es10|1
+3391299811|Da Me|Bad Gyal|2025|urbano,urbes,es20|1
+2135184247|Chulo|Bad Gyal|2023|urbano,urbes,es20|1
+712740112|Hookah|Bad Gyal|2019|urbano,urbes,es10|0
+3879794711|Te Daré|Bad Gyal|2026|urbano,urbes,es20|2
+1939604327|Sin Carné|Bad Gyal|2022|urbano,urbes,es20|2
+3879794751|Mi Debili|Bad Gyal|2026|urbano,urbes,es20|2
+1759176717|La Prendo|Bad Gyal|2022|urbano,urbes,es20|2
+3879794781|Tic Tac (Hour Love)|Bad Gyal, Maureen y 8belial|2026|urbano,urbes,es20|2
+3177818391|Angelito|Bad Gyal y Trueno|2025|urbano,urbes,es20|2
+2612817402|Bota Niña|Bad Gyal y Anitta|2023|urbano,urbes,es20|2
+2626776342|La Que No Se Mueva|Bad Gyal y Tommy Lee Sparta|2023|urbano,urbes,es20|0
+3879794701|Un Coro y Ya :)|Bad Gyal|2026|urbano,urbes,es20|0
+705006022|Santa Maria|Bad Gyal y Busy Signal|2019|urbano,urbes,es10|0
+1133385342|Blin Blin|Bad Gyal y Juanka|2020|urbano,urbes,es20|0
+3879794741|La Iniciativa|Bad Gyal y J Alvarez|2026|urbano,urbes,es20|0
+3879794831|Perro|Bad Gyal y Victor Mendivil|2026|urbano,urbes,es20|0
+3879794851|Muñeca|Bad Gyal y De La Rose|2026|urbano,urbes,es20|0
+2626776402|Así Soy|Bad Gyal y Morad|2023|urbano,urbes,es20|0
+3456039351|Última Noche|Bad Gyal y Ozuna|2025|urbano,urbes,es20|0
+3879794691|Más Cara|Bad Gyal|2026|urbano,urbes,es20|0
+3879794731|Noticia de Ayer|Bad Gyal|2026|urbano,urbes,es20|0
+3879794771|Fahion Killa|Bad Gyal|2026|urbano,urbes,es20|0
+1516195502|Flow 2000|Bad Gyal|2021|urbano,urbes,es20|0
+3879794861|Gatitas|Bad Gyal|2026|urbano,urbes,es20|0
+2626776442|Otra Vez Más|Bad Gyal|2023|urbano,urbes,es20|0
+2576771282|Give Me|Bad Gyal|2023|urbano,urbes,es20|0
+2805853972|Perdió|Bad Gyal y Ivy Queen|2024|urbano,urbes,es20|0
+827411482|Zorra|Bad Gyal|2019|urbano,urbes,es10|0
+4039128361|Lo Que Tiene|Morad, Beny Jr y Rvfv|2024|urbano,urbes,es20|1
+4039129871|Lamine|Morad|2025|urbano,urbes,es20|2
+4039128971|Walou Bla Bla|Morad|2023|urbano,urbes,es20|0
+4457367222|Pa Mi|Morad|2026|urbano,urbes,es20|2
+4039128951|Desespero|Morad y Rvfv|2023|urbano,urbes,es20|0
+4039128941|Ojos Sin Ver|Morad y ElGrandeToto|2023|urbano,urbes,es20|0
+4039139751|Soñar|Morad|2021|urbano,urbes,es20|0
+4039128921|Se Grita|Morad y Jul|2023|urbano,urbes,es20|0
+4039137161|Yo No Voy|Morad|2020|urbano,urbes,es20|0
+4039128321|París Como Hakimi|Morad|2024|urbano,urbes,es20|0
+4039128861|Andando|Morad, Eladio Carrion y Beny Jr|2023|urbano,urbes,es20|0
+4039128851|No Estuviste En Lo Malo|Morad|2023|urbano,urbes,es20|0
+4131183171|Sigue|Beny Jr, Morad y K y B|2022|urbano,urbes,es20|2
+1407355182|Color Caramelo|Beny Jr y El Guincho|2021|urbano,urbes,es20|2
+2186623127|Sello|Beny Jr y Steve Lean|2021|urbano,urbes,es20|0
+2661522072|Luna llena|Beny Jr|2024|urbano,urbes,es20|0
+3729291922|HFG|Beny Jr y El Guincho|2025|urbano,urbes,es20|0
+1407355142|Dvd Ting|Beny Jr y El Guincho|2021|urbano,urbes,es20|0
+2186625987|Me Quieres Ver?|Beny Jr|2021|urbano,urbes,es20|0
+2661522032|Aruba Bay|Beny Jr|2024|urbano,urbes,es20|0
+2285704557|Arena y Sal|Omar Montes, Saiko y Tunvao|2023|urbano,urbes,es20|1
+2728122081|LA SEVILLANA|Omar Montes|2024|urbano,urbes,es20|1
+2875328472|YOTULOKO|Omar Montes y rels b|2024|urbano,urbes,es20|1
+2814820362|PACQUIAO|Omar Montes y Israel Fernández|2024|urbano,urbes,es20|1
+2814820322|EL PANTALON|Omar Montes, Lola Indigo y Las Chuches|2024|urbano,urbes,es20|1
+2864253792|Goteras|Omar Montes y JC Reyes|2024|urbano,urbes,es20|1
+1637285742|Bésame|Omar Montes y KEVIN ROLDAN|2022|urbano,urbes,es20|0
+1452958272|Beba Qué Quieres Que Haga|Omar Montes y JC El Diamante|2021|urbano,urbes,es20|0
+2223123967|Delincuente|Omar Montes y Farruko|2023|urbano,urbes,es20|2
+3140223821|Oh, Baby!|Omar Montes, Dei V y Ovy On The Drums|2024|urbano,urbes,es20|0
+1804651217|Si Tú Me Llamas|Omar Montes y Belinda|2022|urbano,urbes,es20|2
+2223123957|Patio de la Cárcel|Omar Montes y Farruko|2023|urbano,urbes,es20|2
+780552352|Alocao|Omar Montes y Bad Gyal|2019|urbano,urbes,es10|2
+1795296967|La Llama del Amor|Omar Montes, Jairo deRemache y Farruquito|2022|urbano,urbes,es20|2
+1068706192|No Puedo Amar|Omar Montes y Rvfv|2020|urbano,urbes,es20|0
+1949476987|Una y Mil Veces|Omar Montes y C. Tangana|2022|urbano,urbes,es20|0
+3300669651|Zendaya|Omar Montes y Zouhair Bahaoui|2025|urbano,urbes,es20|0
+2009774897|Limón|Omar Montes|2022|urbano,urbes,es20|0
+2814820272|MONCLER|Omar Montes|2024|urbano,urbes,es20|0
+3960287071|Pa que Brinque|Omar Montes y Lucho RK|2026|urbano,urbes,es20|0
+2508110321|Oye BB|Omar Montes y Nicky Jam|2023|urbano,urbes,es20|0
+2009774847|Junto a los Míos|Omar Montes y Estrella Morente|2022|urbano,urbes,es20|0
+2637475742|UNA BACHATA|Lola Indigo y Saiko|2024|urbano,urbes,ot,es20|1
+1415274362|La Niña de la Escuela|Lola Indigo, TINI y Belinda|2021|urbano,urbes,ot,es20|1
+2835962342|LA REINA|Lola Indigo|2024|urbano,urbes,ot,es20|1
+606099762|Mujer Bruja|Lola Indigo y Mala Rodríguez|2018|urbano,urbes,ot,es10|1
+2683558882|1000COSAS|Lola Indigo y Manuel Turizo|2024|urbano,urbes,ot,es20|1
+1873136997|DISCOTEKA|Lola Indigo y Maria Becerra|2022|urbano,urbes,ot,es20|1
+3105192241|PERREITO PA LLORAR|Lola Indigo y Paulo Londra|2024|urbano,urbes,ot,es20|0
+2981577271|PESADILLAS|Lola Indigo|2024|urbano,urbes,ot,es20|0
+2233549207|EL TONTO|Lola Indigo y Quevedo|2022|urbano,urbes,ot,es20|2
+910124592|4 besos|Lola Indigo, Rauw Alejandro y Lalo Ebratt|2020|urbano,urbes,ot,es20|2
+1117981602|cómo te va?|Lola Indigo y Beret|2020|urbano,urbes,ot,es20|0
+2089477747|CORAZONES ROTOS|Lola Indigo y Luis Fonsi|2022|urbano,urbes,ot,es20|0
+528315841|Ya No Quiero Ná|Lola Indigo|2018|urbano,urbes,ot,es10|0
+719612662|Lola Bunny|Lola Indigo y Don Patricio|2019|urbano,urbes,ot,es10|0
+2184918187|LA SANTA|Lola Indigo|2022|urbano,urbes,ot,es20|0
+822606852|LUNA|Lola Indigo|2019|urbano,urbes,ot,es10|0
+3401683391|MOJA1TA|Lola Indigo|2025|urbano,urbes,ot,es20|0
+2581981622|YO TENGO UN NOVIO|Lola Indigo y La Zowi|2023|urbano,urbes,ot,es20|0
+2425647185|MALA SUERTE|Lola Indigo y DELLAFUENTE|2023|urbano,urbes,ot,es20|0
+2237188657|DRAGÓN|Lola Indigo|2022|urbano,urbes,ot,es20|0
+1059202662|Santería|Lola Indigo, DANNA y Denise Rosenthal|2020|urbano,urbes,ot,es20|0
+1415274402|Nada A Nadie|Lola Indigo y Mala Rodríguez|2021|urbano,urbes,ot,es20|0
+1768110107|AN1MAL|Lola Indigo|2022|urbano,urbes,ot,es20|0
+2237188637|ULTRAVIOLETA|Lola Indigo y Emilia|2022|urbano,urbes,ot,es20|0
+3401685331|MI COLETA|Lola Indigo|2025|urbano,urbes,ot,es20|0
+4022603891|EL BACHATÓN DE LA L|Lola Indigo y Lucho RK|2026|urbano,urbes,ot,es20|0
+3957612011|TUS INICIALES|Lola Indigo, Lía Kali y Queralt Lahoz|2026|urbano,urbes,ot,es20|0
+3401685281|MISSION005|Lola Indigo|2025|urbano,urbes,ot,es20|0
+1707850717|Toy Story|Lola Indigo|2022|urbano,urbes,ot,es20|0
+4052755441|pa ti toa <3|Ana Mena y Lola Indigo|2026|urbano,urbes,es20|1
+1034257422|A Un Paso De La Luna|Ana Mena y Rocco Hunt|2020|urbano,urbes,es20|1
+2454933765|Madrid City|Ana Mena|2023|urbano,urbes,es20|1
+1787751117|LAS 12|Ana Mena y Belinda|2022|urbano,urbes,es20|1
+3578014741|Lárgate|Ana Mena|2025|urbano,urbes,es20|1
+1566422042|Música Ligera|Ana Mena|2021|urbano,urbes,es20|1
+2950507841|CARITA TRISTE|Ana Mena y Emilia|2024|urbano,urbes,es20|2
+2670541952|La Gata Bajo la Lluvia|Ana Mena|2024|urbano,urbes,es20|0
+493126892|Ya Es Hora|Ana Mena, Becky G y De La Ghetto|2018|urbano,urbes,es10|2
+3769757032|CUTE GUAPO|Ana Mena|2025|urbano,urbes,es20|0
+493126912|Ahora Lloras Tú|Ana Mena y CNCO|2016|urbano,urbes,es10|0
+2773069701|La Razón|Ana Mena y GALE|2024|urbano,urbes,es20|2
+2190770697|Un Millón de Lunas|Ana Mena|2022|urbano,urbes,es20|0
+1593468131|Navidad Contigo|Ana Mena y Jean & Alex|2021|navidad|0
+2376501525|CRIMINAL|Ana Mena y Fred De Palma|2023|urbano,urbes,es20|0
+1408344462|Un beso de improviso|Ana Mena y Rocco Hunt|2021|urbano,urbes,es20|0
+1642153352|Duecentomila ore|Ana Mena|2022|urbano,urbes,es20|0
+3769757042|UN LATIDO|Ana Mena|2025|urbano,urbes,es20|0
+2149090897|Me He Pillao x Ti|Ana Mena y Natalia Lacunza|2022|urbano,urbes,es20|0
+2190770627|Lentamente|Ana Mena|2022|urbano,urbes,es20|0
+2190770707|Me Enamoro|Ana Mena|2022|urbano,urbes,es20|0
+493126902|Mentira|Ana Mena y RK|2017|urbano,urbes,es10|0
+1674577817|Cuando la noche arriba|Ana Mena|2022|urbano,urbes,es20|0
+2325793065|Acquamarina|Ana Mena y Guè|2023|urbano,urbes,es20|0
+493126972|No Soy Como Tú Crees|Ana Mena|2015|urbano,urbes,es10|0
+2190770667|Llorando en la Disco|Ana Mena|2022|urbano,urbes,es20|0
+2190770687|Mañana dios dirá|Ana Mena|2023|urbano,urbes,es20|0
+2190770677|Ben & Jerry´s|Ana Mena|2022|urbano,urbes,es20|0
+2190770727|Mentirás|Ana Mena y Ir Sais|2022|urbano,urbes,es20|0
+1260416052|Trakatá|Ptazeta, FARIANA y Juacko|2021|urbano,urbes,es20|2
+841591472|Mami|Ptazeta y Juacko|2002|urbano,urbes,es00|2
+1810827297|Ponte Pal XXX|Ptazeta|2022|urbano,urbes,es20|0
+1629729432|Fin de Fiesta (Mujer)|Ptazeta y Juacko|1967|urbano,urbes|0
+1629729352|Azucar|Ptazeta y Juacko|1967|urbano,urbes|0
+3276167851|REMEDIO|JC Reyes y Pirlo|2025|urbano,urbes,es20|2
+2656602722|FARDOS|JC Reyes y De La Ghetto|2024|urbano,urbes,es20|2
+3684771892|BARRIO FINO|JC Reyes y Hades66|2025|urbano,urbes,es20|0
+3276167871|FLIPA|JC Reyes y Dei V|2025|urbano,urbes,es20|0
+3243436021|DESEO|JC Reyes y Sky|2025|urbano,urbes,es20|0
+2576502642|CORLEONE|SAIKO y Yandel|2023|urbano,urbes,es20|2
+2766940991|BADGYAL|SAIKO, JC Reyes y Dei V|2024|urbano,urbes,es20|2
+1489803022|COSAS QUE NO TE DIJE|SAIKO|2021|urbano,urbes,es20|2
+2374141995|Antidepresivos|SAIKO|2023|urbano,urbes,es20|0
+2766940981|ESKELETO|SAIKO y Bryant Myers|2024|urbano,urbes,es20|0
+2753785761|YO LO SOÑÉ|SAIKO y Omar Montes|2024|urbano,urbes,es20|0
+4089085811|PaToLasGyales|SAIKO y Chencho Corleone|2024|urbano,urbes,es20|0
+2576441182|Xxx_Rosario_xxX|SAIKO|2023|urbano,urbes,es20|0
 1230481012|512|Mora y JHAYCO|2021|urbano|1
 1704442327|LA INOCENTE|Mora y Feid|2022|urbano|2
 3345133651|DROGA|Mora y C. Tangana|2025|urbano|2
@@ -6816,39 +8059,59 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 1906158367|Soltera|Cali Y El Dandee y Omar Montes|2022|urbano|0
 41149941|Te Doy Mi Corazón|Cali Y El Dandee|2012|urbano|0
 140343535|Lumbra|Cali Y El Dandee y Shaggy|2016|urbano|0
-3849394771|Ayer La Vi (BPA26)|Juan Magan y Omar Montes|2026|urbano,dance|1
-12000067|Bailando por Ahi|Juan Magan|2011|urbano,dance|2
-3060266|Verano Azul|Juan Magan|2009|urbano,dance|2
-14896925|No Sigue Modas|Juan Magan|2011|urbano,dance|2
-13975669|Bailando por el Mundo|Juan Magan, Pitbull y El Cata|2011|urbano,dance|0
-109704096|He Llorado (Como Un Niño)|Juan Magan y Gente De Zona|2015|urbano,dance|0
-3653199082|No Se Enamora|Juan Magan, Anthony & Yeigo y Chimbala|2025|urbano,dance|0
-432207732|Déjate Llevar|Juan Magan, Belinda y Manuel Turizo|2017|urbano,dance|0
-109704100|Si No Te Quisiera|Juan Magan, Belinda y Lapiz Conciente|2014|urbano,dance|0
-81107738|Mal De Amores|Juan Magan|2013|urbano,dance|0
-525341932|Escondidos|Juan Magan y B-Case|2018|urbano,dance|0
-602416752|Muñequita Linda|Juan Magan, Deorro y MAKJ|2018|urbano,dance|0
-4145834452|Rayos de Sol|Henry Mendez, Juan Magán y Chino & Nacho|2026|urbano|2
-66923259|El Tiburón (The Shark)|Henry Mendez|2013|urbano|2
-3111078201|SA SA SA|Henry Mendez|2024|urbano|0
-2147440097|No Toy En Ti|Henry Mendez y Victor R -Swag|2023|urbano|0
-3272333071|Loco Enamorao|Henry Mendez y Lennis Rodriguez|2025|urbano|0
-68457830|Mi Reina|Henry Mendez|2013|urbano|0
-1372364932|Romo y Hookah|Henry Mendez|2019|urbano|0
-3818577201|Que Pasa Niña|Henry Mendez|2026|urbano|0
-2659885332|LLORANDO EN EL LAMBO|Lerica, Mar Lucas y Daviles de Novelda|2024|urbano|2
-457274632|Mentirosa Compulsiva|Lerica y Abraham Mateo|2018|urbano|0
-3745708232|Los Borrachos No Mienten|Lerica y Sarayma|2025|urbano|0
-1394046892|Hamaca|Lerica, Beret y Lalo Ebratt|2021|urbano|0
-616949372|Un Traguito|Lerica y Belinda|2018|urbano|0
-138130433|Agachate|Danny Romero|2012|urbano|2
-97310044|Bandida|Danny Romero y Maluma|2013|urbano|2
-135374142|No Creo en el Amor|Danny Romero y Sanco|2016|urbano|2
-698283232|De Tranquilote|Danny Romero y Lerica|2019|urbano|0
-4051363621|La Piñata|Danny Romero|2026|urbano|0
-3841470401|Peligrosa|Danny Romero|2026|urbano|0
-67943649|Motívate|Danny Romero|2013|urbano|0
-3669137952|SECUELAS|Danny Romero y AlenGC|2025|urbano|0
+3849394771|Ayer La Vi (BPA26)|Juan Magan y Omar Montes|2026|urbano,dance,urbes,es20|1
+12000067|Bailando por Ahi|Juan Magan|2011|urbano,dance,urbes,es10|1
+3060266|Verano Azul|Juan Magan|2009|urbano,dance,urbes,es00|1
+14896925|No Sigue Modas|Juan Magan|2011|urbano,dance,urbes,es10|1
+13975669|Bailando por el Mundo|Juan Magan, Pitbull y El Cata|2011|urbano,dance,urbes,es10|1
+109704096|He Llorado (Como Un Niño)|Juan Magan y Gente De Zona|2015|urbano,dance,urbes,es10|1
+3653199082|No Se Enamora|Juan Magan, Anthony & Yeigo y Chimbala|2025|urbano,dance,urbes,es20|0
+432207732|Déjate Llevar|Juan Magan, Belinda y Manuel Turizo|2017|urbano,dance,urbes,es10|2
+109704100|Si No Te Quisiera|Juan Magan, Belinda y Lapiz Conciente|2014|urbano,dance,urbes,es10|2
+81107738|Mal De Amores|Juan Magan|2013|urbano,dance,urbes,es10|2
+525341932|Escondidos|Juan Magan y B-Case|2018|urbano,dance,urbes,es10|0
+602416752|Muñequita Linda|Juan Magan, Deorro y MAKJ|2018|urbano,dance,urbes,es10|2
+109704106|Como El Viento|Juan Magan y Farruko|2013|urbano,dance,urbes,es10|0
+477391932|Usted|Juan Magan y Mala Rodríguez|2018|urbano,dance,urbes,es10|2
+712113662|Sobrenatural|Juan Magan, Alvaro Soler y Marielle Hazlo|2019|urbano,dance,urbes,es10|0
+462930652|Le Encanta|Juan Magan y B-Case|2018|urbano,dance,urbes,es10|0
+109704094|Vuelve|Juan Magan, Paulina Rubio y DCS|2015|urbano,dance,urbes,es10|0
+921879832|Madrid X Marbella|Juan Magan y Belinda|2020|urbano,dance,urbes,es20|0
+127676539|Baila Conmigo|Juan Magan y Luciana|2016|urbano,dance,urbes,es10|0
+52262591|Te Voy a Esperar|Juan Magan y Belinda|2012|urbano,dance,urbes,es10|0
+34957611|Como Yo|Juan Magan y Buxxi|2012|urbano,dance,urbes,es10|0
+634478592|Internacional|Juan Magan, CeeLo Green y Andre' Truth|2019|urbano,dance,urbes,es10|0
+4077733901|Algo Más|Juan Magan y Maikel Delacalle|2026|urbano,dance,urbes,es20|0
+4179732682|TOM & ZENDAYA|Juan Magan y Polima WestCoast|2026|urbano,dance,urbes,es20|0
+534372132|Echa Pa Aca|Juan Magan, Pitbull y Rich The Kid|2018|urbano,dance,urbes,es10|0
+109704110|Tentándome|Juan Magan y Maffio|2014|urbano,dance,urbes,es10|0
+4023456511|Wilfrido|Juan Magan|2026|urbano,dance,urbes,es20|0
+505506102|#Idiota|Juan Magan|2018|urbano,dance,urbes,es10|0
+2418016315|RESPIRAR|Juan Magan, Miranda! y Uri|2023|urbano,dance,urbes,es20|0
+3485858611|Si Juegas Conmigo (ASA25)|Juan Magan y Abraham Mateo|2025|urbano,dance,urbes,es20|0
+1539022002|Claro Que Si|Juan Magan, Hyenas y Mohombie|2019|urbano,dance,urbes,es10|0
+127676515|Quiero Que Sepas|Juan Magan|2016|urbano,dance,urbes,es10|0
+4145834452|Rayos de Sol|Henry Mendez, Juan Magán y Chino & Nacho|2026|urbano,urbes,es20|2
+66923259|El Tiburón (The Shark)|Henry Mendez|2013|urbano,urbes,es10|2
+3111078201|SA SA SA|Henry Mendez|2024|urbano,urbes,es20|0
+2147440097|No Toy En Ti|Henry Mendez y Victor R -Swag|2023|urbano,urbes,es20|0
+3272333071|Loco Enamorao|Henry Mendez y Lennis Rodriguez|2025|urbano,urbes,es20|0
+68457830|Mi Reina|Henry Mendez|2013|urbano,urbes,es10|0
+1372364932|Romo y Hookah|Henry Mendez|2019|urbano,urbes,es10|0
+3818577201|Que Pasa Niña|Henry Mendez|2026|urbano,urbes,es20|0
+2659885332|LLORANDO EN EL LAMBO|Lerica, Mar Lucas y Daviles de Novelda|2024|urbano,urbes,es20|2
+457274632|Mentirosa Compulsiva|Lerica y Abraham Mateo|2018|urbano,urbes,es10|0
+3745708232|Los Borrachos No Mienten|Lerica y Sarayma|2025|urbano,urbes,es20|0
+1394046892|Hamaca|Lerica, Beret y Lalo Ebratt|2021|urbano,urbes,es20|0
+616949372|Un Traguito|Lerica y Belinda|2018|urbano,urbes,es10|0
+138130433|Agachate|Danny Romero|2012|urbano,urbes,es10|2
+97310044|Bandida|Danny Romero y Maluma|2013|urbano,urbes,es10|2
+135374142|No Creo en el Amor|Danny Romero y Sanco|2016|urbano,urbes,es10|2
+698283232|De Tranquilote|Danny Romero y Lerica|2019|urbano,urbes,es10|0
+4051363621|La Piñata|Danny Romero|2026|urbano,urbes,es20|0
+3841470401|Peligrosa|Danny Romero|2026|urbano,urbes,es20|0
+67943649|Motívate|Danny Romero|2013|urbano,urbes,es10|0
+3669137952|SECUELAS|Danny Romero y AlenGC|2025|urbano,urbes,es20|0
 1352072082|Se Me Nota (Agarrame)|Chimbala y Omega|2021|urbano|2
 2738267561|Che Che|Chimbala|2024|urbano|2
 1753464567|Feliz|Chimbala|2022|urbano|2
@@ -6950,211 +8213,306 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 3564544421|La Del Proceso|Grupo Frontera y Manuel Turizo|2025|urbano|0
 3564544381|Mutuo|Grupo Frontera y Carín León|2025|urbano|0
 3564489591|LE VA DOLER|Grupo Frontera|2023|urbano|0
-2425509745|CRUEL|Recycled J y Villano Antillano|2023|urbano|0
-3194452251|SKR SKR|Recycled J y MVRK|2025|urbano|0
-879730152|Angelito|Recycled J y Aleesha|2020|urbano|0
-1120467822|Raíces|Recycled J y Delaossa|2020|urbano|0
-1848880257|In love|Natos y Waor, Recycled J y Hijos de la ruina|2016|urbano|0
-4388830381|MI VIDA|Natos y Waor, Recycled J y Morad|2026|urbano|2
-4447791021|IMPAGABLES|Natos y Waor, Recycled J y Duki|2026|urbano|0
-2425373775|Montecarlo|Natos y Waor, Delaossa y Ill Pekeño|2023|urbano|0
-3777917192|OVEJA NEGRA|Natos y Waor, Recycled J y Hijos de la ruina|2025|urbano|0
-2143222097|Gold Diggers|Natos y Waor y Al Safir|2023|urbano|0
-1844932687|Cicatrices|Natos y Waor|2017|urbano|0
-3777917082|LA TRAMPA|Natos y Waor, Recycled J y Hijos de la ruina|2025|urbano|0
-3274807471|Still Luvin|DELAOSSA, Quevedo y Bigla The kid|2025|urbano|2
-1516989522|Veneno|DELAOSSA|2021|urbano|0
-1970229697|Shining|DELAOSSA y ABHIR|2022|urbano|0
-1530353882|El Callejón|DELAOSSA, El Negro y J.Moods|2019|urbano|0
-1532425042|La Placita|DELAOSSA, EazyBoi y J.Moods|2019|urbano|0
-1677999227|El León|Ayax y Prok y Tavo Rose|2022|urbano|2
-1536172452|Cinderella|Ayax y Prok|2020|urbano|2
-1536172072|De Graná a Maracay|Ayax y Prok, Akapellah y Blasfem|2018|urbano|2
-1564312012|Guajiro|Ayax y Prok y Dollar Selmouni|2021|urbano|0
-1536172122|Zinedine|Ayax y Prok|2020|urbano|0
-4395626771|ZEPPELIN|Ayax y Prok|2026|urbano|0
-1536242742|A veces se me pasa, a veces paso|Ayax y Prok y Blasfem|2018|urbano|0
-2761849741|Selma y Patty|Ayax y Prok|2024|urbano|0
-3257007501|Ringui Dingui|Kase.O y SFDK|2021|urbano|2
-3237818151|Pavos Reales|Kase.O, Hermano L y Shabu One Shant|2016|urbano|2
-3237608811|Boogaloo A.K.A. Tarantula|Kase.O|2011|urbano|2
-3237818171|Mazas y Catapultas|Kase.O|2016|urbano|0
-3237608731|A Solas Con un Ritmo 2011|Kase.O|2011|urbano|0
-3237818161|Mitad y Mitad|Kase.O y Najwa|2016|urbano|0
-3260887381|Tiranosaurius Rex|Kase.O, Harto y Escandaloso Xpósito|2020|urbano|0
-3237818221|Repartiendo Arte|Kase.O|2016|urbano|0
-3237500131|Cantando|Violadores del Verso|2006|urbano|2
-3237936171|Trae Ese Ron|Violadores del Verso|2001|urbano|2
-3237500071|Pura Droga Sin Cortar|Violadores del Verso|2006|urbano|2
-3220348481|Balantains|Violadores del Verso|2001|urbano|0
-3237500161|No Somos Ciegos|Violadores del Verso y Suizo|2006|urbano|0
-3237936231|Cerdo Agridulce|Violadores del Verso|2001|urbano|0
-3237936221|Ninguna Chavala Tiene Dueño - Porque Ella Me Lo Dijo|Violadores del Verso|2001|urbano|0
-3237500061|Asómate|Violadores del Verso|2006|urbano|0
-4328645472|Deuda Moral|SFDK|2026|urbano|0
-4328645552|Donde lo Puedan Ver|SFDK|2026|urbano|0
-3237804821|El Niño Güei|SFDK|2005|urbano|0
-4328645532|Juégala|SFDK y Ana Rey|2026|urbano|0
-3263425231|Orgullo Banderillero|SFDK|2014|urbano|0
-3237804881|No Eres Feo Ni Ná|SFDK|2005|urbano|0
-3261607141|El Blues del Condenado|SFDK y Lía Kali|2022|urbano|0
-3261027221|Pastillitas Chicas|SFDK|2022|urbano|0
-3219520231|Nosotros Mismos|Toteking|2006|urbano|0
-3219520261|Un Año Más|Toteking|2006|urbano|0
-3258227381|Bumaye|Toteking|2021|urbano|0
-3257492081|No Hay Manera|Toteking, Foyone y Sho-Hai|2021|urbano|0
-3263424571|La vida padre|Toteking|2024|urbano|0
-114138626|Por La Noche|Mala Rodríguez|2006|urbano|2
-4470008152|Llámame|Mala Rodríguez y Ibeyi|2026|urbano|2
-110148860|Tengo Un Trato|Mala Rodríguez|2015|urbano|2
-763349682|La Niña|Mala Rodríguez|2003|urbano|0
-1147305432|Quien Manda|Mala Rodríguez y Shotta|2013|urbano|0
-2807560892|FELIZ|Mala Rodríguez|2024|urbano|0
-2237975187|Sombrilla|Mala Rodríguez|2023|urbano|0
-780583682|Dame Bien|Mala Rodríguez, Guaynaa y Big Freedia|2019|urbano|0
-3256612021|Hay Siempre un Sentimiento Muerto en un Corazón Roto|Porta|2017|urbano|1
-501945202|Dragon Ball Rap|Porta|2007|urbano|1
-3256612041|Distancia|Porta|2017|urbano|0
-3256612101|Mi Rosa Negra|Porta y Bazzel|2017|urbano|2
-4254800|Nota De Suicidio|Porta y SOMA|2009|urbano|2
-3247018061|Vacío|Porta|2014|urbano|0
-3256612141|El 90% de Mí Eres Tu|Porta y ZPU|2017|urbano|0
-501945062|Aprecia Lo Que Tienes|Porta|2007|urbano|0
-3256612181|El Jugador También Forma Parte del Juego|Porta|2017|urbano|0
-3256612051|Erase una Vez|Porta y 2Karas|2017|urbano|0
-4254805|Querida Alma Gemela|Porta|2009|urbano|0
-4254808|La Bella Y La Bestia|Porta y Norykko|2009|urbano|0
-3226887591|Dragon Ball GT Rap|Porta|2018|urbano|0
-3256611351|De Otro Color|Porta y Mizok|2017|urbano|0
-3240254701|Palabras Mudas|Porta y Gema|2012|urbano|0
-3256611261|Cosas de la Vida|Porta|2017|urbano|0
-3256611391|Corazón, Boli y Papel|Porta|2017|urbano|0
-3837165501|Calma|El Chojin|2021|urbano|2
-10047253|Rap Vs. Racismo|El Chojin|2011|urbano|2
-3834996921|El Mundo Sigue Girando|El Chojin|2015|urbano|2
-3834997161|Por las Segundas Oportunidades|El Chojin y Tosko|2017|urbano|0
-3837165041|Dejad Que Hablen|El Chojin|2015|urbano|0
-3834996841|Guapa|El Chojin y ZPU|2015|urbano|0
-3834997471|Rap Contra Racismo 3.0|El Chojin, Gabylonia y Kaze|2019|urbano|0
-3840986801|Gané|El Chojin y Nach|2023|urbano|0
-3237600211|Felicidad|Shotta y Morodo|2014|urbano|2
-2585529462|Y Si Fuera...|Shotta, AMBKOR y Morodo|2021|urbano|2
-2109514057|Mañana Estás Muerto|Shotta, Toteking y Kaze|2023|urbano|0
-3279459131|Estaba Loca|Shotta|2007|urbano|0
-3219518101|El Tren|Shotta y Kase.O|2008|urbano|0
-670951632|De caceria|C.P.V.|2005|urbano|2
-3237611941|Las de Perder|Duo Kie, SFDK y Fyahbwoy|2013|urbano|2
-3405088491|Yeah!|Duo Kie|2008|urbano|0
-3405088391|Odia Mi Música|Duo Kie|2008|urbano|0
-963129482|Yalo Yale|DELLAFUENTE|2020|urbano|2
-4048597881|Caravaggio|DELLAFUENTE|2026|urbano|0
-2543522491|Manos Rotas|DELLAFUENTE y Morad|2023|urbano|2
-4096812551|Espíritu Santo|DELLAFUENTE|2026|urbano|0
-1036937802|Romea y Julieto|DELLAFUENTE|2017|urbano|0
-2239729467|El camino|DELLAFUENTE, Ralphie Choo y rusowsky|2023|urbano|0
-2205836927|Ni soy santo...|DELLAFUENTE y vatocholo|2023|urbano|0
-2239729507|No te lo niego, ma dolío|DELLAFUENTE|2023|urbano|0
-1307386172|METALLICA|Yung Beef|2013|urbano|0
-446384292|Amor a Quemarropa|Yung Beef, Steve Lean y Kaydy Cain|2011|urbano|0
-3835933991|EN EL BARRIO DE LAS FLORES|Yung Beef, Xiyo y Fernandezz|2017|urbano|0
-446759392|Ready Pa Morir|Yung Beef y Steve Lean|2011|urbano|0
-2687997192|Konbini Wars|Yung Beef, Cookin Soul y Cruzzi|2024|urbano|0
-669540192|Serpiente Veneno|Kidd Keo y Ele A El Dominio|2019|urbano|1
-505273122|Touchdown|Kidd Keo y Alemán|2018|urbano|2
-559048132|Dracukeo|Kidd Keo|2018|urbano|2
-533493392|Let M3 Xplain|Kidd Keo|2018|urbano|2
-986473702|Ma Vie|Kidd Keo y Yay|2020|urbano|0
-952189452|Bando Boyz Free|Kidd Keo|2020|urbano|0
-1258448702|Olvídate|Kidd Keo|2021|urbano|0
-444718332|Lollypop|Kidd Keo|2017|urbano|0
-3379786121|L'AMOUR|Kidd Keo|2025|urbano|0
-3050126591|Diabla|Kidd Keo|2024|urbano|0
-1827201027|Sucio Guapo|Kidd Keo|2022|urbano|0
-1502520322|Corrido Espacial|Kidd Keo, Dan Sanchez y Yay|2021|urbano|0
-3773860772|Ganas|Maikel Delacalle|2016|urbano|2
-3818354741|Tambores|Maikel Delacalle, Pressure 9X19 y Soul|2026|urbano|0
-3773860782|Mi Nena|Maikel Delacalle|2016|urbano|0
-3774571742|Condiciones|Maikel Delacalle|2017|urbano|0
-561835172|Replay|Maikel Delacalle|2018|urbano|0
-1540651082|Ya no quiero un Lambo|Pimp Flaco, Kinder Malo y BLACKTHOVEN|2021|urbano|2
-3613160592|Ya No TK|Pimp Flaco|2025|urbano|0
-3263869081|Dora Black, Vol.1|Pimp Flaco y Kinder Malo|2024|urbano|0
-3266275641|Brillo Más|Pimp Flaco y Kinder Malo|2024|urbano|0
-3262036941|Distraido|Pimp Flaco|2023|urbano|0
+2425509745|CRUEL|Recycled J y Villano Antillano|2023|urbano,urbes,es20|0
+3194452251|SKR SKR|Recycled J y MVRK|2025|urbano,urbes,es20|0
+879730152|Angelito|Recycled J y Aleesha|2020|urbano,urbes,es20|0
+1120467822|Raíces|Recycled J y Delaossa|2020|urbano,urbes,es20|0
+1848880257|In love|Natos y Waor, Recycled J y Hijos de la ruina|2016|urbano,rapes,es10|0
+4388830381|MI VIDA|Natos y Waor, Recycled J y Morad|2026|urbano,rapes,es20|2
+4447791021|IMPAGABLES|Natos y Waor, Recycled J y Duki|2026|urbano,rapes,es20|0
+2425373775|Montecarlo|Natos y Waor, Delaossa y Ill Pekeño|2023|urbano,rapes,es20|0
+3777917192|OVEJA NEGRA|Natos y Waor, Recycled J y Hijos de la ruina|2025|urbano,rapes,es20|0
+2143222097|Gold Diggers|Natos y Waor y Al Safir|2023|urbano,rapes,es20|0
+1844932687|Cicatrices|Natos y Waor|2017|urbano,rapes,es10|0
+3777917082|LA TRAMPA|Natos y Waor, Recycled J y Hijos de la ruina|2025|urbano,rapes,es20|0
+3274807471|Still Luvin|DELAOSSA, Quevedo y Bigla The kid|2025|urbano,rapes,es20|2
+1516989522|Veneno|DELAOSSA|2021|urbano,rapes,es20|0
+1970229697|Shining|DELAOSSA y ABHIR|2022|urbano,rapes,es20|0
+1530353882|El Callejón|DELAOSSA, El Negro y J.Moods|2019|urbano,rapes,es10|0
+1532425042|La Placita|DELAOSSA, EazyBoi y J.Moods|2019|urbano,rapes,es10|0
+1677999227|El León|Ayax y Prok y Tavo Rose|2022|urbano,rapes,es20|2
+1536172452|Cinderella|Ayax y Prok|2020|urbano,rapes,es20|2
+1536172072|De Graná a Maracay|Ayax y Prok, Akapellah y Blasfem|2018|urbano,rapes,es10|2
+1564312012|Guajiro|Ayax y Prok y Dollar Selmouni|2021|urbano,rapes,es20|0
+1536172122|Zinedine|Ayax y Prok|2020|urbano,rapes,es20|0
+4395626771|ZEPPELIN|Ayax y Prok|2026|urbano,rapes,es20|0
+1536242742|A veces se me pasa, a veces paso|Ayax y Prok y Blasfem|2018|urbano,rapes,es10|0
+2761849741|Selma y Patty|Ayax y Prok|2024|urbano,rapes,es20|0
+3257007501|Ringui Dingui|Kase.O y SFDK|2021|urbano,rapes,es20|1
+3237818151|Pavos Reales|Kase.O, Hermano L y Shabu One Shant|2016|urbano,rapes,es10|1
+3237608811|Boogaloo A.K.A. Tarantula|Kase.O|2011|urbano,rapes,es10|1
+3237818171|Mazas y Catapultas|Kase.O|2016|urbano,rapes,es10|1
+3237608731|A Solas Con un Ritmo 2011|Kase.O|2011|urbano,rapes,es10|1
+3237818161|Mitad y Mitad|Kase.O y Najwa|2016|urbano,rapes,es10|1
+3260887381|Tiranosaurius Rex|Kase.O, Harto y Escandaloso Xpósito|2020|urbano,rapes,es20|2
+3237818221|Repartiendo Arte|Kase.O|2016|urbano,rapes,es10|2
+3237818091|Esto No Para|Kase.O|2016|urbano,rapes,es10|2
+3237818101|Yemen|Kase.O|2016|urbano,rapes,es10|2
+3237818121|Guapo Tarde|Kase.O|2016|urbano,rapes,es10|2
+3246719411|Quién No?|Kase.O, Andrés Calamaro y SFDK|2018|urbano,rapes,es10|0
+3237818211|Rap Superdotado|Kase.O y Violadores del Verso|2016|urbano,rapes,es10|2
+3237608711|Como el Sol 2011|Kase.O|2011|urbano,rapes,es10|2
+3237608761|Que No Hay Alcohol 2011|Kase.O|2011|urbano,rapes,es10|0
+3237818231|Basureta (Tiempos Raros)|Kase.O|2016|urbano,rapes,es10|0
+3237842931|Pequeñas Dosis|Kase.O|2018|urbano,rapes,es10|0
+3253468801|Orígenes Secretos|Kase.O, Elphomega y R de Rumba|2020|urbano,rapes,es20|0
+3237818181|Amor Sin Cláusulas|Kase.O|2016|urbano,rapes,es10|0
+3237809461|Hardcore Funk|Kase.O y PMD|2015|urbano,rapes,es10|0
+3260887371|El Gordo Que la Pisa Bien|Kase.O, Harto y Escandaloso Xpósito|2020|urbano,rapes,es20|0
+3237818201|Interludio Risoterapia|Kase.O|2016|urbano,rapes,es10|0
+3237850321|Bacalao|Kase.O y El Momo|2018|urbano,rapes,es10|0
+3237608831|Mc Escandaloso Xposito|Kase.O|2011|urbano,rapes,es10|0
+3237818111|Triste|Kase.O|2016|urbano,rapes,es10|0
+3237608741|Suave Seda A.K.A. Nací Muerto|Kase.O|2011|urbano,rapes,es10|0
+3237608721|Trabajos Manuales A.K.A. Geto Boys|Kase.O|2011|urbano,rapes,es10|0
+3237608751|Quieres 2011 Con Kami|Kase.O|2011|urbano,rapes,es10|0
+3237608701|Libertad|Kase.O|2011|urbano,rapes,es10|0
+3246719401|Super Natural Flow|Kase.O, Akapellah y Inanna K.|2018|urbano,rapes,es10|0
+3257007511|Bécquer|Kase.O y Ara Malikian|2021|urbano,rapes,es20|0
+3237608781|En 2 Minutos 2011|Kase.O|2011|urbano,rapes,es10|0
+3237500131|Cantando|Violadores del Verso|2006|urbano,rapes,es00|1
+3237936171|Trae Ese Ron|Violadores del Verso|2001|urbano,rapes,es00|1
+3237500071|Pura Droga Sin Cortar|Violadores del Verso|2006|urbano,rapes,es00|1
+3220348481|Balantains|Violadores del Verso|2001|urbano,rapes,es00|1
+3237500161|No Somos Ciegos|Violadores del Verso y Suizo|2006|urbano,rapes,es00|1
+3237936231|Cerdo Agridulce|Violadores del Verso|2001|urbano,rapes,es00|1
+3237936221|Ninguna Chavala Tiene Dueño - Porque Ella Me Lo Dijo|Violadores del Verso|2001|urbano,rapes,es00|2
+3237500061|Asómate|Violadores del Verso|2006|urbano,rapes,es00|0
+3240252441|El Rey de las Cantinas|Violadores del Verso|1999|urbano,rapes,es90|0
+3237500091|A las Cosas por Su Nombre|Violadores del Verso|2006|urbano,rapes,es00|2
+3237500151|Vivir para Contarlo|Violadores del Verso|2006|urbano,rapes,es00|2
+3237936151|Vicios y Virtudes|Violadores del Verso|2001|urbano,rapes,es00|2
+3220348471|Mierda|Violadores del Verso|2001|urbano,rapes,es00|0
+3240252401|No Esperaban Menos|Violadores del Verso|1999|urbano,rapes,es90|0
+3240252531|No Paseis por Alto a los Genios|Violadores del Verso|1999|urbano,rapes,es90|0
+3237936201|No Pasa Nada|Violadores del Verso y Supernafamacho|2001|urbano,rapes,es00|0
+3237936211|Modestia Aparte|Violadores del Verso|2001|urbano,rapes,es00|0
+3237500081|Informacion Planta Calle|Violadores del Verso|2006|urbano,rapes,es00|0
+3237500181|Dale Tiempo al Rumor|Violadores del Verso|2006|urbano,rapes,es00|0
+3237500051|Filosofía y Letras|Violadores del Verso|2006|urbano,rapes,es00|0
+3237936271|Por Honor|Violadores del Verso y Mr. Rango|2001|urbano,rapes,es00|0
+3237843961|Bombo Clap|Violadores del Verso y Rebel|2002|urbano,rapes,es00|0
+3237500121|Ocho Lineas|Violadores del Verso|2006|urbano,rapes,es00|0
+3237936281|La Ciudad Nunca Duerme|Violadores del Verso|2001|urbano,rapes,es00|0
+3240252391|Maximo Exponente|Violadores del Verso|1999|urbano,rapes,es90|0
+3240252411|A Solas Con un Ritmo Kase.O|Violadores del Verso|1999|urbano,rapes,es90|0
+3237936181|No Es Ningún Trofeo Noble|Violadores del Verso|2001|urbano,rapes,es00|0
+3220348431|Virtuosos|Violadores del Verso|2001|urbano,rapes,es00|0
+3240252421|Doble V|Violadores del Verso|1999|urbano,rapes,es90|0
+3240252491|A Solas Con un Ritmo Sho-Hai|Violadores del Verso|1999|urbano,rapes,es90|0
+3237936161|Marrones, Morenas, Coronas|Violadores del Verso|2001|urbano,rapes,es00|0
+3237936191|Tú y Tus Historias|Violadores del Verso|2001|urbano,rapes,es00|0
+4328645472|Deuda Moral|SFDK|2026|urbano,rapes,es20|1
+4328645552|Donde lo Puedan Ver|SFDK|2026|urbano,rapes,es20|1
+3237804821|El Niño Güei|SFDK|2005|urbano,rapes,es00|1
+4328645532|Juégala|SFDK y Ana Rey|2026|urbano,rapes,es20|1
+3263425231|Orgullo Banderillero|SFDK|2014|urbano,rapes,es10|1
+3237804881|No Eres Feo Ni Ná|SFDK|2005|urbano,rapes,es00|1
+3261607141|El Blues del Condenado|SFDK y Lía Kali|2022|urbano,rapes,es20|0
+3261027221|Pastillitas Chicas|SFDK|2022|urbano,rapes,es20|0
+4328645582|Un Hombre Adulto Enfadado en Hawái|SFDK|2026|urbano,rapes,es20|0
+3237819171|Volver|SFDK|2017|urbano,rapes,es10|0
+3251773191|Ternera Podrida|SFDK y Shotta|2006|urbano,rapes,es00|0
+4328645462|Dos de Enero|SFDK|2026|urbano,rapes,es20|0
+4328645562|Más Náh|SFDK|2026|urbano,rapes,es20|0
+98981528|El liricista en el tejado|SFDK|2002|urbano,rapes,es00|0
+3237834931|Agua Pasá|SFDK y Kaze|2018|urbano,rapes,es10|0
+4328645512|Piruleta|SFDK|2026|urbano,rapes,es20|0
+3237834901|La Amalgama|SFDK y Rubio de Pruna|2018|urbano,rapes,es10|0
+3237804771|La Habitación Que Más Me Gusta de Mi Keli|SFDK|2005|urbano,rapes,es00|0
+3237935881|Un Pobre Con Dinero|SFDK|2019|urbano,rapes,es10|0
+98981530|Esta cancion va dedicada...|SFDK|2002|urbano,rapes,es00|0
+3262157641|Mambo|SFDK y Kaze|2023|urbano,rapes,es20|0
+98981540|Yo contra todos|SFDK|2002|urbano,rapes,es00|0
+3263425091|Lo Intenté|SFDK|2014|urbano,rapes,es10|0
+3262157631|Amaneceres|SFDK|2023|urbano,rapes,es20|0
+3263425081|Sin Miedo a Vivir|SFDK|2014|urbano,rapes,es10|0
+3237834841|Cara B|SFDK y Beret|2018|urbano,rapes,es10|0
+4328645612|¡Ay, Ay, Ay!|SFDK, Fyahbwoy y Legendario|2026|urbano,rapes,es20|0
+3237503511|Esclavos|SFDK|2007|urbano,rapes,es00|0
+98981536|A donde van|SFDK|2002|urbano,rapes,es00|0
+3237834961|Ovarios y Pelotas|SFDK|2018|urbano,rapes,es10|0
+4328645572|Jaula Dorada|SFDK y Vera GRV|2026|urbano,rapes,es20|0
+4328645622|Lugares Comunes|SFDK y La Pantera|2026|urbano,rapes,es20|0
+3219520231|Nosotros Mismos|Toteking|2006|urbano,rapes,es00|0
+3219520261|Un Año Más|Toteking|2006|urbano,rapes,es00|0
+3258227381|Bumaye|Toteking|2021|urbano,rapes,es20|0
+3257492081|No Hay Manera|Toteking, Foyone y Sho-Hai|2021|urbano,rapes,es20|0
+3263424571|La vida padre|Toteking|2024|urbano,rapes,es20|0
+114138626|Por La Noche|Mala Rodríguez|2006|urbano,rapes,es00|1
+4470008152|Llámame|Mala Rodríguez y Ibeyi|2026|urbano,rapes,es20|1
+110148860|Tengo Un Trato|Mala Rodríguez|2015|urbano,rapes,es10|1
+763349682|La Niña|Mala Rodríguez|2003|urbano,rapes,es00|1
+1147305432|Quien Manda|Mala Rodríguez y Shotta|2013|urbano,rapes,es10|1
+2807560892|FELIZ|Mala Rodríguez|2024|urbano,rapes,es20|1
+2237975187|Sombrilla|Mala Rodríguez|2023|urbano,rapes,es20|2
+780583682|Dame Bien|Mala Rodríguez, Guaynaa y Big Freedia|2019|urbano,rapes,es10|2
+552377452|Contigo|Mala Rodríguez y Stylo G|2018|urbano,rapes,es10|2
+2373569885|Yo No Soy Un Ángel|Mala Rodríguez y Omar Montes|2023|urbano,rapes,es20|0
+700710322|Aguante|Mala Rodríguez|2019|urbano,rapes,es10|0
+114138600|Volveré|Mala Rodríguez|2007|urbano,rapes,es00|0
+114138612|Toca Toca|Mala Rodríguez|2007|urbano,rapes,es00|0
+2807560832|PAGANI|Mala Rodríguez|2024|urbano,rapes,es20|0
+114138614|Enfermo|Mala Rodríguez y Tego Calderón|2007|urbano,rapes,es00|0
+2807560852|YA NOS CONOCEMOS|Mala Rodríguez|2024|urbano,rapes,es20|0
+2807560802|BRAVA|Mala Rodríguez|2024|urbano,rapes,es20|0
+2752406931|Casi Nada|Mala Rodríguez|2024|urbano,rapes,es20|0
+2807560812|ROMPIENDO|Mala Rodríguez y JC Reyes|2024|urbano,rapes,es20|0
+110148872|La Cocinera|Mala Rodríguez|2015|urbano,rapes,es10|0
+521601982|Gitanas|Mala Rodríguez|2018|urbano,rapes,es10|0
+4058832151|Aguas Internacionales|Mala Rodríguez y MARC3LA|2026|urbano,rapes,es20|0
+114138610|Tiempo Pa Pensá|Mala Rodríguez y Julieta Venegas|2007|urbano,rapes,es00|0
+6576217|Galaxias Cercanas|Mala Rodríguez|2010|urbano,rapes,es10|0
+4380360331|Sirenas|Mala Rodríguez y Yung Beef|2026|urbano,rapes,es20|0
+763349642|Jugadoras, Jugadores|Mala Rodríguez|2003|urbano,rapes,es00|0
+2807560792|UN MUNDO RARO|Mala Rodríguez|2024|urbano,rapes,es20|0
+2807560822|PELIGROSA|Mala Rodríguez|2024|urbano,rapes,es20|0
+110148870|En Mi Ciudad Hace Caló|Mala Rodríguez y Kase O|2015|urbano,rapes,es10|0
+6576216|No Pidas Perdón|Mala Rodríguez|2010|urbano,rapes,es10|0
+971391022|Like|Mala Rodríguez|2020|urbano,rapes,es20|0
+3256612021|Hay Siempre un Sentimiento Muerto en un Corazón Roto|Porta|2017|urbano,rapes,es10|1
+501945202|Dragon Ball Rap|Porta|2007|urbano,rapes,es00|1
+3256612041|Distancia|Porta|2017|urbano,rapes,es10|0
+3256612101|Mi Rosa Negra|Porta y Bazzel|2017|urbano,rapes,es10|2
+4254800|Nota De Suicidio|Porta y SOMA|2009|urbano,rapes,es00|2
+3247018061|Vacío|Porta|2014|urbano,rapes,es10|0
+3256612141|El 90% de Mí Eres Tu|Porta y ZPU|2017|urbano,rapes,es10|0
+501945062|Aprecia Lo Que Tienes|Porta|2007|urbano,rapes,es00|0
+3256612181|El Jugador También Forma Parte del Juego|Porta|2017|urbano,rapes,es10|0
+3256612051|Erase una Vez|Porta y 2Karas|2017|urbano,rapes,es10|0
+4254805|Querida Alma Gemela|Porta|2009|urbano,rapes,es00|0
+4254808|La Bella Y La Bestia|Porta y Norykko|2009|urbano,rapes,es00|0
+3226887591|Dragon Ball GT Rap|Porta|2018|urbano,rapes,es10|0
+3256611351|De Otro Color|Porta y Mizok|2017|urbano,rapes,es10|0
+3240254701|Palabras Mudas|Porta y Gema|2012|urbano,rapes,es10|0
+3256611261|Cosas de la Vida|Porta|2017|urbano,rapes,es10|0
+3256611391|Corazón, Boli y Papel|Porta|2017|urbano,rapes,es10|0
+3837165501|Calma|El Chojin|2021|urbano,rapes,es20|2
+10047253|Rap Vs. Racismo|El Chojin|2011|urbano,rapes,es10|2
+3834996921|El Mundo Sigue Girando|El Chojin|2015|urbano,rapes,es10|2
+3834997161|Por las Segundas Oportunidades|El Chojin y Tosko|2017|urbano,rapes,es10|0
+3837165041|Dejad Que Hablen|El Chojin|2015|urbano,rapes,es10|0
+3834996841|Guapa|El Chojin y ZPU|2015|urbano,rapes,es10|0
+3834997471|Rap Contra Racismo 3.0|El Chojin, Gabylonia y Kaze|2019|urbano,rapes,es10|0
+3840986801|Gané|El Chojin y Nach|2023|urbano,rapes,es20|0
+3237600211|Felicidad|Shotta y Morodo|2014|urbano,rapes,es10|2
+2585529462|Y Si Fuera...|Shotta, AMBKOR y Morodo|2021|urbano,rapes,es20|2
+2109514057|Mañana Estás Muerto|Shotta, Toteking y Kaze|2023|urbano,rapes,es20|0
+3279459131|Estaba Loca|Shotta|2007|urbano,rapes,es00|0
+3219518101|El Tren|Shotta y Kase.O|2008|urbano,rapes,es00|0
+670951632|De caceria|C.P.V.|2005|urbano,rapes,es00|2
+3237611941|Las de Perder|Duo Kie, SFDK y Fyahbwoy|2013|urbano,rapes,es10|2
+3405088491|Yeah!|Duo Kie|2008|urbano,rapes,es00|0
+3405088391|Odia Mi Música|Duo Kie|2008|urbano,rapes,es00|0
+963129482|Yalo Yale|DELLAFUENTE|2020|urbano,urbes,es20|2
+4048597881|Caravaggio|DELLAFUENTE|2026|urbano,urbes,es20|0
+2543522491|Manos Rotas|DELLAFUENTE y Morad|2023|urbano,urbes,es20|2
+4096812551|Espíritu Santo|DELLAFUENTE|2026|urbano,urbes,es20|0
+1036937802|Romea y Julieto|DELLAFUENTE|2017|urbano,urbes,es10|0
+2239729467|El camino|DELLAFUENTE, Ralphie Choo y rusowsky|2023|urbano,urbes,es20|0
+2205836927|Ni soy santo...|DELLAFUENTE y vatocholo|2023|urbano,urbes,es20|0
+2239729507|No te lo niego, ma dolío|DELLAFUENTE|2023|urbano,urbes,es20|0
+1307386172|METALLICA|Yung Beef|2013|urbano,urbes,es10|0
+446384292|Amor a Quemarropa|Yung Beef, Steve Lean y Kaydy Cain|2011|urbano,urbes,es10|0
+3835933991|EN EL BARRIO DE LAS FLORES|Yung Beef, Xiyo y Fernandezz|2017|urbano,urbes,es10|0
+446759392|Ready Pa Morir|Yung Beef y Steve Lean|2011|urbano,urbes,es10|0
+2687997192|Konbini Wars|Yung Beef, Cookin Soul y Cruzzi|2024|urbano,urbes,es20|0
+669540192|Serpiente Veneno|Kidd Keo y Ele A El Dominio|2019|urbano,urbes,es10|1
+505273122|Touchdown|Kidd Keo y Alemán|2018|urbano,urbes,es10|2
+559048132|Dracukeo|Kidd Keo|2018|urbano,urbes,es10|2
+533493392|Let M3 Xplain|Kidd Keo|2018|urbano,urbes,es10|2
+986473702|Ma Vie|Kidd Keo y Yay|2020|urbano,urbes,es20|0
+952189452|Bando Boyz Free|Kidd Keo|2020|urbano,urbes,es20|0
+1258448702|Olvídate|Kidd Keo|2021|urbano,urbes,es20|0
+444718332|Lollypop|Kidd Keo|2017|urbano,urbes,es10|0
+3379786121|L'AMOUR|Kidd Keo|2025|urbano,urbes,es20|0
+3050126591|Diabla|Kidd Keo|2024|urbano,urbes,es20|0
+1827201027|Sucio Guapo|Kidd Keo|2022|urbano,urbes,es20|0
+1502520322|Corrido Espacial|Kidd Keo, Dan Sanchez y Yay|2021|urbano,urbes,es20|0
+3773860772|Ganas|Maikel Delacalle|2016|urbano,urbes,es10|2
+3818354741|Tambores|Maikel Delacalle, Pressure 9X19 y Soul|2026|urbano,urbes,es20|0
+3773860782|Mi Nena|Maikel Delacalle|2016|urbano,urbes,es10|0
+3774571742|Condiciones|Maikel Delacalle|2017|urbano,urbes,es10|0
+561835172|Replay|Maikel Delacalle|2018|urbano,urbes,es10|0
+1540651082|Ya no quiero un Lambo|Pimp Flaco, Kinder Malo y BLACKTHOVEN|2021|urbano,urbes,es20|2
+3613160592|Ya No TK|Pimp Flaco|2025|urbano,urbes,es20|0
+3263869081|Dora Black, Vol.1|Pimp Flaco y Kinder Malo|2024|urbano,urbes,es20|0
+3266275641|Brillo Más|Pimp Flaco y Kinder Malo|2024|urbano,urbes,es20|0
+3262036941|Distraido|Pimp Flaco|2023|urbano,urbes,es20|0
 4028140461|123 KARMA ☆|DANI RIDE y AQROSS|2026|urbano|2
 4168591412|Si No Estás|DANI RIDE|2020|urbano|2
-4306243732|Gloria Bendita|Kaydy Cain y JAKOBB|2026|urbano|2
-4331552052|No Se Me Ocurre Na´ Bueno|Kaydy Cain, Yeyo y JAKOBB|2026|urbano|2
-3027820111|Contigo Me Voy|Kaydy Cain y EL IMA|2021|urbano|0
-3027815331|Como Yo Lo Hago|Kaydy Cain, Zaramay y The BestSoundz|2020|urbano|0
-3027904941|La Emperatriz|Kaydy Cain y Los del Control|2017|urbano|0
-1934237467|Tranquilísimo|Israel B, C. Tangana y Lowlight|2021|urbano|2
-1660716092|Mercury|Israel B y Selecta|2022|urbano|0
-3050320861|Winnie The Plug|Israel B y Lowlight|2024|urbano|0
-1635103192|Yyanosé|Israel B y Lowlight|2018|urbano|0
-1933582857|Bobby Fischer|Israel B y Lowlight|2022|urbano|0
-583165082|Rolas|Hard GZ, Lil GZ y Fernando Costa|2018|urbano|0
-3731952532|DÍA GRIS|Hard GZ y Marcelus Airlinez|2023|urbano|0
-3690737702|LACOSTA|Hard GZ y Marcelus Airlinez|2023|urbano|0
-3689452352|Lo Real|Hard GZ y Nikone|2020|urbano|0
-583165102|Estorbando|Hard GZ, Lupita's Friends y Lil GZ|2018|urbano|0
-1872362317|#RapSinCorte L|Foyone, Recycled J y Sceno|2021|urbano|2
-1872313717|Presidentes|Foyone y Akapellah|2016|urbano|0
-1870634977|El Síndrome Anuel|Foyone y Sceno|2021|urbano|0
-1872362287|#RapSinCorte XLVII|Foyone y Sceno|2021|urbano|0
-1870109327|Guerrero Psicodélico|Foyone, Sceno y Kase.O|2017|urbano|0
-1409146742|Haciendo na|Walls, Xavibo y Marc Segui|2021|urbano|2
-2557383962|Una noche más|Walls y Bruses|2023|urbano|2
-1089390292|Mentiras y Azar|Walls|2019|urbano|0
-1152366492|Qué bien te quedaba|Walls|2020|urbano|0
-1089390502|A Solas|Walls|2020|urbano|0
-3264954481|Obligación|Delarue, Morad y ElGrandeToto|2024|urbano|2
-3261010621|Falta de Respeto|Delarue y Morad|2022|urbano|2
-4500369471|4 BALAS|Delarue, Beny Jr y Bigla The kid|2026|urbano|0
-4045295521|Maquiavélico|Delarue, Morad y Voluptyk|2026|urbano|0
-3406112601|Picala|Delarue y Tagne|2025|urbano|0
-3335244681|Revolá|Sanguijuelas del Guadiana|2020|urbano|2
-4412871841|Volvió la luz|Sanguijuelas del Guadiana|2026|urbano|2
-3335244571|La brecha|Sanguijuelas del Guadiana|2020|urbano|0
-3335244561|100 AMAPOLAS|Sanguijuelas del Guadiana|2020|urbano|0
-4336336952|La Falda|Judeline|2026|urbano|2
-4108651481|BESITO|Judeline|2026|urbano|2
-2478072631|2+1|Judeline|2023|urbano|0
-3706146582|tiempo pasa|Judeline y DELLAFUENTE|2025|urbano|0
-3401413801|chica de cristal|Judeline|2025|urbano|0
-4406574441|El Hueso|Ralphie Choo|2026|urbano|2
-4337899132|Amarillo nena|Ralphie Choo|2026|urbano|2
-2424398435|NHF|Ralphie Choo|2023|urbano|0
-2424398495|GATA|Ralphie Choo y rusowsky|2023|urbano|0
-3713779632|ROCCO|Ralphie Choo|2025|urbano|0
-2939478241|neo roneo|Rusowsky y Latin Mafia|2024|urbano|2
-3348923451|malibU|Rusowsky|2025|urbano|2
-3348923391|Johnny Glamour|Rusowsky y Las Ketchup|2025|urbano|0
-3348923411|BBY ROMEO|Rusowsky y Ralphie Choo|2024|urbano|0
-2887015472|mwah :3|Rusowsky y Dinamarca|2022|urbano|0
+4306243732|Gloria Bendita|Kaydy Cain y JAKOBB|2026|urbano,urbes,es20|2
+4331552052|No Se Me Ocurre Na´ Bueno|Kaydy Cain, Yeyo y JAKOBB|2026|urbano,urbes,es20|2
+3027820111|Contigo Me Voy|Kaydy Cain y EL IMA|2021|urbano,urbes,es20|0
+3027815331|Como Yo Lo Hago|Kaydy Cain, Zaramay y The BestSoundz|2020|urbano,urbes,es20|0
+3027904941|La Emperatriz|Kaydy Cain y Los del Control|2017|urbano,urbes,es10|0
+1934237467|Tranquilísimo|Israel B, C. Tangana y Lowlight|2021|urbano,urbes,es20|2
+1660716092|Mercury|Israel B y Selecta|2022|urbano,urbes,es20|0
+3050320861|Winnie The Plug|Israel B y Lowlight|2024|urbano,urbes,es20|0
+1635103192|Yyanosé|Israel B y Lowlight|2018|urbano,urbes,es10|0
+1933582857|Bobby Fischer|Israel B y Lowlight|2022|urbano,urbes,es20|0
+583165082|Rolas|Hard GZ, Lil GZ y Fernando Costa|2018|urbano,rapes,es10|0
+3731952532|DÍA GRIS|Hard GZ y Marcelus Airlinez|2023|urbano,rapes,es20|0
+3690737702|LACOSTA|Hard GZ y Marcelus Airlinez|2023|urbano,rapes,es20|0
+3689452352|Lo Real|Hard GZ y Nikone|2020|urbano,rapes,es20|0
+583165102|Estorbando|Hard GZ, Lupita's Friends y Lil GZ|2018|urbano,rapes,es10|0
+1872362317|#RapSinCorte L|Foyone, Recycled J y Sceno|2021|urbano,rapes,es20|2
+1872313717|Presidentes|Foyone y Akapellah|2016|urbano,rapes,es10|0
+1870634977|El Síndrome Anuel|Foyone y Sceno|2021|urbano,rapes,es20|0
+1872362287|#RapSinCorte XLVII|Foyone y Sceno|2021|urbano,rapes,es20|0
+1870109327|Guerrero Psicodélico|Foyone, Sceno y Kase.O|2017|urbano,rapes,es10|0
+1409146742|Haciendo na|Walls, Xavibo y Marc Segui|2021|urbano,urbes,es20|2
+2557383962|Una noche más|Walls y Bruses|2023|urbano,urbes,es20|2
+1089390292|Mentiras y Azar|Walls|2019|urbano,urbes,es10|0
+1152366492|Qué bien te quedaba|Walls|2020|urbano,urbes,es20|0
+1089390502|A Solas|Walls|2020|urbano,urbes,es20|0
+3264954481|Obligación|Delarue, Morad y ElGrandeToto|2024|urbano,urbes,es20|2
+3261010621|Falta de Respeto|Delarue y Morad|2022|urbano,urbes,es20|2
+4500369471|4 BALAS|Delarue, Beny Jr y Bigla The kid|2026|urbano,urbes,es20|0
+4045295521|Maquiavélico|Delarue, Morad y Voluptyk|2026|urbano,urbes,es20|0
+3406112601|Picala|Delarue y Tagne|2025|urbano,urbes,es20|0
+3335244681|Revolá|Sanguijuelas del Guadiana|2020|urbano,urbes,es20|2
+4412871841|Volvió la luz|Sanguijuelas del Guadiana|2026|urbano,urbes,es20|2
+3335244571|La brecha|Sanguijuelas del Guadiana|2020|urbano,urbes,es20|0
+3335244561|100 AMAPOLAS|Sanguijuelas del Guadiana|2020|urbano,urbes,es20|0
+4336336952|La Falda|Judeline|2026|urbano,urbes,es20|2
+4108651481|BESITO|Judeline|2026|urbano,urbes,es20|2
+2478072631|2+1|Judeline|2023|urbano,urbes,es20|0
+3706146582|tiempo pasa|Judeline y DELLAFUENTE|2025|urbano,urbes,es20|0
+3401413801|chica de cristal|Judeline|2025|urbano,urbes,es20|0
+4406574441|El Hueso|Ralphie Choo|2026|urbano,urbes,es20|2
+4337899132|Amarillo nena|Ralphie Choo|2026|urbano,urbes,es20|2
+2424398435|NHF|Ralphie Choo|2023|urbano,urbes,es20|0
+2424398495|GATA|Ralphie Choo y rusowsky|2023|urbano,urbes,es20|0
+3713779632|ROCCO|Ralphie Choo|2025|urbano,urbes,es20|0
+2939478241|neo roneo|Rusowsky y Latin Mafia|2024|urbano,urbes,es20|2
+3348923451|malibU|Rusowsky|2025|urbano,urbes,es20|2
+3348923391|Johnny Glamour|Rusowsky y Las Ketchup|2025|urbano,urbes,es20|0
+3348923411|BBY ROMEO|Rusowsky y Ralphie Choo|2024|urbano,urbes,es20|0
+2887015472|mwah :3|Rusowsky y Dinamarca|2022|urbano,urbes,es20|0
 4464304932|Otro Hotel|MVRK y Quevedo|2026|urbano|2
 4464304942|YES|MVRK y Quevedo|2026|urbano|2
 3373709341|Apretar +|MVRK|2025|urbano|0
 4455292602|Tiendas|MVRK, Raul Clyde y Arcones|2024|urbano|0
 3092237091|Como enamorarme|MVRK|2023|urbano|0
-4395328801|SHARINGAN|La Pantera|2026|urbano,metal|2
-4366542101|DOGGY|La Pantera y Quevedo|2026|urbano,metal|2
-1640690782|Cayó La Noche|La Pantera, Quevedo y Juseph|2021|urbano,metal|0
-4168317842|Quiero más|La Pantera|2026|urbano,metal|0
-4395328811|TOO|La Pantera|2026|urbano,metal|0
-4337962072|RETRICA|Lucho RK|2026|urbano|2
-4337962092|RIGHT NOW|Lucho RK|2026|urbano|2
-3666173712|BANE|Lucho RK y La Pantera|2025|urbano|0
-4337962152|SENTADILLA|Lucho RK y Sech|2026|urbano|0
-4337962062|SUMISA|Lucho RK|2026|urbano|0
-3028697181|Muchoperro|Juseph, Cruzzi y Wiso Rivera|2022|urbano|2
-4468025522|CASI CASI|Juseph|2026|urbano|0
-3668430692|CHUOS|Juseph y Quevedo|2025|urbano|0
-3028526781|Yatekomo|Juseph y Quevedo|2022|urbano|0
-3028526961|La nena|Juseph y Quevedo|2021|urbano|0
-521606862|Ni La Hora|Ana Guerra y Juan Magán|2018|urbano|2
-725586202|Sayonara|Ana Guerra y Mike Bahía|2019|urbano|0
-2857313132|Contar Mentiras|Ana Guerra|2024|urbano|0
+4395328801|SHARINGAN|La Pantera|2026|urbano,metal,urbes,es20|2
+4366542101|DOGGY|La Pantera y Quevedo|2026|urbano,metal,urbes,es20|2
+1640690782|Cayó La Noche|La Pantera, Quevedo y Juseph|2021|urbano,metal,urbes,es20|0
+4168317842|Quiero más|La Pantera|2026|urbano,metal,urbes,es20|0
+4395328811|TOO|La Pantera|2026|urbano,metal,urbes,es20|0
+4337962072|RETRICA|Lucho RK|2026|urbano,urbes,es20|2
+4337962092|RIGHT NOW|Lucho RK|2026|urbano,urbes,es20|2
+3666173712|BANE|Lucho RK y La Pantera|2025|urbano,urbes,es20|0
+4337962152|SENTADILLA|Lucho RK y Sech|2026|urbano,urbes,es20|0
+4337962062|SUMISA|Lucho RK|2026|urbano,urbes,es20|0
+3028697181|Muchoperro|Juseph, Cruzzi y Wiso Rivera|2022|urbano,urbes,es20|2
+4468025522|CASI CASI|Juseph|2026|urbano,urbes,es20|0
+3668430692|CHUOS|Juseph y Quevedo|2025|urbano,urbes,es20|0
+3028526781|Yatekomo|Juseph y Quevedo|2022|urbano,urbes,es20|0
+3028526961|La nena|Juseph y Quevedo|2021|urbano,urbes,es20|0
+521606862|Ni La Hora|Ana Guerra y Juan Magán|2018|urbano,urbes,ot,es10|2
+725586202|Sayonara|Ana Guerra y Mike Bahía|2019|urbano,urbes,ot,es10|0
+2857313132|Contar Mentiras|Ana Guerra|2024|urbano,urbes,ot,es20|0
 470744772|Chas! Y Aparezco A Tu Lado|Aitana Ocaña|2017|urbano|0
 454940862|Lo Malo|Aitana Ocaña y Ana Guerra|2018|urbano|2
 2946309491|TU FEO|Lenny Tavarez y Prince Royce|2024|urbano|1
@@ -7272,6 +8630,121 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 16970731|Bomba Para Afincar|Vico C|2000|urbano|0
 11732615|Traigo la Bomba|Vico C y Toño Rosario|2009|urbano|0
 16970738|Te Voy A Tomar|Vico C|2001|urbano|0
+1162694732|Smartphone|Soto Asa y La Zowi|2020|urbano,urbes,es20|2
+3464351251|Bachata|Soto Asa y Chico Blanco|2021|urbano,urbes,es20|2
+1839454317|Su Nota|Soto Asa y Yassir|2022|urbano,urbes,es20|0
+1609030542|Ayúdame a Imaginar|Soto Asa y Pablo Chill-E|2022|urbano,urbes,es20|0
+2540573361|Y4M4|Soto Asa|2023|urbano,urbes,es20|0
+2774835791|Jálale alv|Bb Trickz y Kevin AMF|2024|urbano,urbes,es20|2
+3294572911|Malvada|Bb Trickz|2025|urbano,urbes,es20|2
+3294572871|Super|Bb Trickz|2025|urbano,urbes,es20|0
+3294572841|Tipz & Trickz|Bb Trickz|2025|urbano,urbes,es20|0
+2774835781|Soy la Más Mala de España|Bb Trickz y Bryant LR|2024|urbano,urbes,es20|0
+3470448291|LAS PLÁSTICAS|Metrika y D.Basto|2025|urbano,urbes,es20|2
+4365910801|PERFECTA|Metrika y D.Basto|2026|urbano,urbes,es20|2
+2603072512|Su Alma, Pt. 1|Metrika y D.Basto|2023|urbano,urbes,es20|0
+4365910821|BRRRUM|Metrika, La Joaqui y DiseloWaliyo|2026|urbano,urbes,es20|0
+4365910781|LAS TERRORES (MINIFALDA)|Metrika, Kristina y D.Basto|2026|urbano,urbes,es20|0
+3810662702|Sugar Mami|La Zowi, Albany y Pipo Beatz|2020|urbano,urbes,es20|2
+2747444991|ORGASM|La Zowi|2024|urbano,urbes,es20|2
+3811020672|La 9|La Zowi|2023|urbano,urbes,es20|0
+3695784252|Miami Freestyle|La Zowi|2025|urbano,urbes,es20|0
+2925484341|Delito|La Zowi, Yassir y Pipo Beatz|2024|urbano,urbes,es20|0
+3243290871|Mirándote|Rvfv|2019|urbano,urbes,es10|2
+3243198751|Corazón Puro|Rvfv, Morad y rels b|2025|urbano,urbes,es20|2
+3243218261|Mi Luz|Rvfv y rels b|2022|urbano,urbes,es20|2
+3243218251|Mami|Rvfv y Pablo Mas|2022|urbano,urbes,es20|0
+3243226961|Dominicana|Rvfv, Morad y Pablo Mas|2022|urbano,urbes,es20|0
+3243290961|Tigini|Rvfv, Kikimoteleba y Wesh Music|2022|urbano,urbes,es20|0
+3243218241|No Me Quiere Ver|Rvfv y Javiielo|2022|urbano,urbes,es20|0
+3243290931|Pantera|Rvfv y Duki|2022|urbano,urbes,es20|0
+1949643357|Guts & Griffith|Sticky M.a., Rojuu y Fabianni|2021|urbano,urbes,es20|0
+2821947492|Reg|Sticky M.a. y Saramalacara|2024|urbano,urbes,es20|0
+1949676797|Bajo la Lluvia|Sticky M.a., LEÏTI y Iamtommy|2020|urbano,urbes,es20|0
+1949654527|Piensa en Mí|Sticky M.a., Steve Lean y Duki|2019|urbano,urbes,es10|0
+1949654517|Tom Ford|Sticky M.a. y Steve Lean|2019|urbano,urbes,es10|0
+2472359641|NO PIENSO LLAMAR|Soge Culebra, Quevedo y GARABATTO|2023|urbano,urbes,es20|0
+4123774011|TRX|Soge Culebra y Izaak|2026|urbano,urbes,es20|0
+3411281521|El Corrido|Soge Culebra y Manuel Turizo|2025|urbano,urbes,es20|0
+2955573171|1 FOTO TUYA|Soge Culebra y FMK|2024|urbano,urbes,es20|0
+2810758292|IBIZA|Soge Culebra, Lucho RK y Mr. Naisgai|2024|urbano,urbes,es20|0
+2150021107|Tensión|Lía Kali y SFDK|2022|urbano,urbes,es20|0
+3208217681|Chulx|Lía Kali, Eladio Carrion y Toni Anzis|2025|urbano,urbes,es20|2
+2150021117|Soñar|Lía Kali y Toni Anzis|2022|urbano,urbes,es20|0
+2107374917|Volvernos a Amar|Lía Kali, Nanpa Básico y Toni Anzis|2022|urbano,urbes,es20|0
+2150021087|Veneno|Lía Kali y Accion Sanchez|2022|urbano,urbes,es20|0
+3542644901|Temporada 3, Episodio 1|Hens|2025|urbano,urbes,es20|2
+1126467102|Otra Ronda Más|Hens y Belén Aguilera|2020|urbano,urbes,es20|0
+1361683702|Me Encanta(s)|Hens y Walls|2021|urbano,urbes,es20|0
+2210489427|Mami|Hens|2022|urbano,urbes,es20|0
+3612053042|Menos mal|Hens y Xavibo|2025|urbano,urbes,es20|0
+2876917142|Yo pensaba que me había tocado Dios|Barry B y Carolina Durante|2024|urbano,urbes,es20|2
+4380359991|Fortuna|Barry B|2026|urbano,urbes,es20|2
+4304787512|Una vida en llamas|Barry B|2026|urbano,urbes,es20|0
+4159070012|No pega igual (Stuck on replay)|Barry B|2026|urbano,urbes,es20|0
+4022603001|Silverado|Barry B|2026|urbano,urbes,es20|0
+3917865|Es lo que queda|La Excepcion|2006|urbano,rapes,es00|2
+3056378311|Un Día Gris|Juaninacka, Frainstrumentos y Dj Perez|2019|urbano,rapes,es10|0
+3056378291|Puro Recuerdo|Juaninacka y Frainstrumentos|2019|urbano,rapes,es10|0
+3056378261|Nerón|Juaninacka y Frainstrumentos|2019|urbano,rapes,es10|0
+3359726011|Buenos Tiempos|Juaninacka y Ciclo|2025|urbano,rapes,es20|0
+3056378301|El Verso Libre|Juaninacka, Frainstrumentos y Rxnde Akozta|2019|urbano,rapes,es10|0
+3219561161|Realidad Al Caminar|Falsalarma y Gordo Master|2011|urbano,rapes,es10|2
+3219561171|Aire|Falsalarma|2011|urbano,rapes,es10|0
+3237933111|Se Nos Fue de las Manos|Falsalarma y Hippy Migue|2019|urbano,rapes,es10|0
+3219517671|Se Ke Nada Se|Falsalarma|2008|urbano,rapes,es00|0
+3219517641|Hazte el Muerto|Falsalarma|2008|urbano,rapes,es00|0
+4470577522|Emeice|Rapsusklei y Hazhe|2014|urbano,rapes,es10|0
+3722408882|Simbolos|Rapsusklei, Sharif y Juaninacka|2014|urbano,rapes,es10|2
+3726074522|Punto y Coma (C'est la Vie)|Rapsusklei|2022|urbano,rapes,es20|0
+3722408862|Enero|Rapsusklei, Sharif y Juaninacka|2014|urbano,rapes,es10|0
+3725318282|Los Ojos Cerrados|Rapsusklei, Sharif y Sr. Wilson|2016|urbano,rapes,es10|0
+3219511091|Soledad|Rapsusklei y Los Aldeanos|2010|urbano,rapes,es10|0
+3219511001|Te Quiero|Rapsusklei|2010|urbano,rapes,es10|0
+3725318242|60 Veces por Minuto|Rapsusklei|2016|urbano,rapes,es10|0
+710243712|La rebelión de las máquinas|Hablando En Plata y Violadores del Verso|1996|urbano,rapes,es90|0
+710243292|Capítulo IX|Hablando En Plata y Kase. O|2003|urbano,rapes,es00|2
+3247505681|Mi Mejor Amigo|ZPU|2016|urbano,rapes,es10|2
+3218666721|Mamá Me Dijo|ZPU|2008|urbano,rapes,es00|2
+3247505651|Calles Frías|ZPU|2016|urbano,rapes,es10|0
+3247505671|Carta Abierta|ZPU|2016|urbano,rapes,es10|0
+3251049641|Me Bajo|ZPU|2020|urbano,rapes,es20|0
+3220347071|Noches en BCN|ZPU y Nach|2006|urbano,rapes,es00|0
+3225307591|Hay Vida|ZPU|2016|urbano,rapes,es10|0
+3218666761|Dulce Otoño|ZPU|2008|urbano,rapes,es00|0
+12097704|Las Dos Caras|Santaflow y Eneyser|2010|urbano,rapes,es10|0
+12097712|Segundos Fuera|Santaflow, Norykko y Porta|2010|urbano,rapes,es10|2
+1082524342|La Locura Está en Mí|Santaflow, Porta y Eneyser|2015|urbano,rapes,es10|2
+955043082|Regalitos|Santaflow|2015|urbano,rapes,es10|0
+674863402|Viento y Marea|Santaflow y Aitor|2015|urbano,rapes,es10|0
+12097699|Nos Veremos|Santaflow|2010|urbano,rapes,es10|0
+12097708|Hala Madrid|Santaflow|2010|urbano,rapes,es10|0
+95861122|Las Cartas Sobre la Mesa|Santaflow|2015|urbano,rapes,es10|0
+3240254901|Solo Importa el Rap|Xhelazz y Violadores del Verso|2007|urbano,rapes,es00|2
+3240254871|Hijos del Orgasmo|Xhelazz|2007|urbano,rapes,es00|2
+3240254861|La Soledad Comienza|Xhelazz|2007|urbano,rapes,es00|0
+3240254931|Hamor|Xhelazz y Sho-Hai|2007|urbano,rapes,es00|0
+3240254891|Una Mirada|Xhelazz|2007|urbano,rapes,es00|0
+3381418491|No Puede Ser|Hoke|2024|urbano,rapes,es20|0
+3232017531|96ERS|Hoke y Atari Hanzo|2020|urbano,rapes,es20|0
+3141215671|Triple Six|Hoke|2024|urbano,rapes,es20|0
+1912261197|Five O|Hoke y Louis Amoeba|2020|urbano,rapes,es20|0
+3232017741|Moondial|Hoke y Atari Hanzo|2019|urbano,rapes,es10|0
+1589554862|Valkirias|Al Safir|2020|urbano,rapes,es20|2
+1589535772|Who's Next|Al Safir|2020|urbano,rapes,es20|0
+1589616112|Shars 2020|Al Safir|2020|urbano,rapes,es20|0
+1589550922|808|Al Safir|2020|urbano,rapes,es20|0
+2978100111|Hidetoshi Nakata|Al Safir y DistrictBeats|2024|urbano,rapes,es20|0
+1766934007|María y José|El Jincho|2021|urbano,rapes,es20|2
+1766934467|Los Porros No|El Jincho|2020|urbano,rapes,es20|0
+1766993877|El Cantante|El Jincho y JC Reyes|2021|urbano,rapes,es20|0
+1766941627|Pedrito Pica Piedras|El Jincho|2021|urbano,rapes,es20|0
+1699737677|Ellos Dicen|El Jincho|2019|urbano,rapes,es10|0
+3232208361|Ebay|ERGO PRO, Israel B y Cruzzi|2021|urbano,rapes,es20|2
+3258661981|Triple Filtrado|ERGO PRO, Israel B y Lowlight|2022|urbano,rapes,es20|0
+3376035241|Fishcales|ERGO PRO, Primo Profit y DJ Cec|2025|urbano,rapes,es20|0
+3258661991|El Manual|ERGO PRO, Ill Pekeño y Dano|2022|urbano,rapes,es20|0
+3232889201|Social Drive|ERGO PRO, Ill Pekeño y Toteking|2022|urbano,rapes,es20|0
 3515321|La Travesia|Juan Luis Guerra y Juan Luis Guerra 4.40|2007|bailes|1
 1857077897|Vale la Pena|Juan Luis Guerra y Juan Luis Guerra 4.40|1998|bailes|1
 1857061907|Burbujas de Amor|Juan Luis Guerra y Juan Luis Guerra 4.40|1995|bailes|1
@@ -24800,7 +26273,6 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 3685508042|The Rhythm of the Night|Corona|1993|fiesta|1
 2467495|Un ramito de violetas|Cecilia|1975|fiesta|1
 1565453732|Boys (Summertime Love)|Sabrina|1987|fiesta|1
-1938537427|Sueño su boca|Raúl|2000|fiesta|1
 66764418|Rayos de sol|José de Rico|2012|fiesta|1
 434625962|Mambo No. 5|Lou Bega|1999|fiesta|1
 3389258|Who Let the Dogs Out|Baha Men|2000|fiesta|1
@@ -24820,9 +26292,8 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 67163992|Unbreak My Heart|Toni Braxton|1996|fiesta|1
 72526917|Live Is Life|Opus|1984|fiesta|1
 3533478361|Flying Free|Pont Aeri|1999|fiesta|1
-2570901852|Zorra|Nebulossa|2023|fiesta|1
 3281862341|Esa diva|Melody|2025|fiesta|1
-891171052|Europe's Living a Celebration|Rosa López|2002|fiesta|1
+891171052|Europe's Living a Celebration|Rosa López|2002|fiesta,ot,es00|1
 70715513|El baile del gorila|Melody|2001|fiesta|1
 25592261|Una paloma blanca|George Baker Selection|1975|fiesta|1
 3908627|Saca el güisqui, Cheli|Desmadre 75|1975|fiesta|1
@@ -25099,15 +26570,14 @@ export const DB = `3631973792|About You|The 1975|2022|alter|1
 6472495|Bailando|Paradisio|1996|fiesta|1
 2071874767|Tractor amarillo|Zapato Veloz|1992|fiesta|1
 7600267|Danza Kuduro|Don Omar|2010|fiesta|1
-3138145|Marta, Sebas, Guille y los demás|Amaral|2005|popes|1
-15387503|El sol no regresa|La Quinta Estación|2004|popes|1
-71312434|Me muero|La Quinta Estación|2006|popes|1
+3138145|Marta, Sebas, Guille y los demás|Amaral|2005|popes,es00|1
+15387503|El sol no regresa|La Quinta Estación|2004|popes,es00|1
+71312434|Me muero|La Quinta Estación|2006|popes,es00|1
 765849012|Bailando|Enrique Iglesias|2014|latino|1
 1096588622|Sofía|Alvaro Soler|2016|latino|1
 427935102|Échame la culpa|Luis Fonsi|2017|latino|1
 3275839161|Mon amour|Zzoilo y Aitana|2021|latino|1
 3263304441|Potra salvaje|Isabel Aaiún|2024|latino|1
-3801318612|SloMo|Chanel|2022|latino|1
 4763457|La raja de tu falda|Estopa|1999|latino|1
 4092312801|We Will Rock You|Queen|1977|rock|1
 884025|Dancing Queen|ABBA|1976|rock|1

@@ -1,8 +1,8 @@
-import { GROUPS, CATS, ERAS } from './cats.js?v=4';
+import { GROUPS, CATS, ERAS } from './cats.js?v=5';
 import { titleOk, artistOk } from './match.js';
 import { resolve, resolveGap, byArtist } from './music.js?v=4';
 import * as net from './net.js?v=3';
-import { says, isWord, toks, guess, withWord, warm, listen, canHear } from './palabra.js?v=1';
+import { says, isWord, toks, guess, withWord, warm, listen, canHear } from './palabra.js?v=2';
 
 const $ = q => document.querySelector(q), app = $('#app');
 const COLORS = ['#ff6b4f', '#ffcb3d', '#45d9a6', '#74c7ff', '#ff9ecb', '#cbb0ff'];
@@ -19,7 +19,7 @@ const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.f
 
 // El catálogo pesa: solo lo descarga quien crea la partida, no los móviles.
 let DB = null, GAPS = {}, BYID = {}, WORDS = [];
-const loadDb = () => DB ? Promise.resolve() : Promise.all([import('./db.js?v=8'), import('./gaps.js?v=8'), import('./words.js?v=1')]).then(m => {
+const loadDb = () => DB ? Promise.resolve() : Promise.all([import('./db.js?v=9'), import('./gaps.js?v=9'), import('./words.js?v=2')]).then(m => {
   GAPS = m[1].GAPS;
   WORDS = m[2].WORDS.split('\n').map(l => { const x = l.split('|'); return { w: x[0], lang: x[1], ex: x[2].split(',').map(e => e.split(':').map(Number)) }; });
   DB = m[0].DB.split('\n').map(l => { const x = l.split('|'); return { id: +x[0], t: x[1], a: x[2], y: +x[3], c: x[4].split(','), lv: x[5][0], film: x[5][1] === 'f' }; });

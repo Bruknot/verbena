@@ -5,7 +5,7 @@ Juego de adivinar canciones para la familia. Son archivos estáticos: basta con 
 - **En la tele**: abre la web en un portátil conectado a la tele (o en el navegador de la tele) y elige «Crear partida en la tele». Los móviles entran con el QR.
 - **Un solo móvil**: el teléfono en el centro de la mesa, un botón por equipo.
 - **Instalarlo en el móvil**: menú del navegador, «Añadir a pantalla de inicio».
-- **Catálogo**: unas 27.500 canciones en `db.js`, generadas con `tools/`. Para añadir artistas o canciones, edita `tools/artistas.txt`, `tools/sueltas.txt`, `tools/peliculas.txt` o `tools/seriestv.txt` y ejecuta los pasos 0, 0c, 0e, 0f, 0d, 0b, 0d, 1, 2, 3 y 4 (cada archivo explica su uso).
+- **Catálogo**: unas 29.000 canciones en `db.js`, generadas con `tools/`. Para añadir artistas o canciones, edita `tools/artistas.txt`, `tools/sueltas.txt`, `tools/espana.txt`, `tools/peliculas.txt` o `tools/seriestv.txt` y ejecuta los pasos 0, 0c, 0e, 0f, 0d, 0b, 0d, 1, 2, 3 y 4 (cada archivo explica su uso).
 - **Jugar a distancia**: en los ajustes, «También en los móviles». Abrid una llamada aparte para oíros; el juego no transmite la voz.
 - **Modo huecos**: solo entran las canciones de `gaps.js`, que guarda tiempos, no letras (las letras se piden a LRCLIB al jugar). Si añades canciones, regénéralo con los dos pasos de `tools/`.
 - **Modo palabra**: el móvil de quien canta usa el reconocimiento de voz del navegador (en Chrome lo procesa Google; en Safari, Apple) y el texto se compara con el índice de `lyr/`, que solo dice qué palabras lleva cada canción. Necesita permiso de micrófono. Si el navegador no sabe escuchar, deciden los rivales.

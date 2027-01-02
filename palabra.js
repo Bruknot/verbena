@@ -5,7 +5,7 @@ export const isWord = (t, w) => forms(w).indexOf(t) >= 0;
 export const says = (text, w) => toks(text).some(t => isWord(t, w));
 
 /* ---------- índice: qué palabras tiene cada canción (carpeta lyr) ---------- */
-const V = '1';
+const V = '2';
 let IDS = null; const shards = {};
 let load = f => fetch('./lyr/' + f + '.txt?v=' + V).then(r => { if (!r.ok) throw new Error('indice'); return r.text(); });
 export const setLoader = f => { load = f; };
