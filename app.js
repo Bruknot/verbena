@@ -1,5 +1,5 @@
 import { GROUPS, CATS, ERAS } from './cats.js?v=5';
-import { titleOk, artistOk } from './match.js';
+import { titleOk, artistOk, norm } from './match.js';
 import { resolve, resolveGap, byArtist } from './music.js?v=4';
 import * as net from './net.js?v=3';
 import { says, isWord, toks, guess, withWord, warm, listen, canHear } from './palabra.js?v=2';
@@ -8,7 +8,7 @@ const $ = q => document.querySelector(q), app = $('#app');
 const COLORS = ['#ff6b4f', '#ffcb3d', '#45d9a6', '#74c7ff', '#ff9ecb', '#cbb0ff'];
 const NAMES = ['Tomates', 'Limones', 'Mentas', 'Arándanos', 'Chicles', 'Uvas'];
 const LEVELS = [1, 2, 5, 10, 29], LPTS = [200, 150, 100, 70, 50];
-const ANSWER_S = 25, WORD_S = 45, AGAIN_S = 20, SING_S = 40;
+const ANSWER_S = 25, WORD_S = 45, AGAIN_S = 20, SING_S = 40, OPT_S = 20;
 const store = {
   get(k, d) { try { const v = JSON.parse(localStorage.getItem('vb_' + k)); return v === null ? d : v; } catch (e) { return d; } },
   set(k, v) { try { localStorage.setItem('vb_' + k, JSON.stringify(v)); } catch (e) { /* modo privado */ } },
@@ -43,7 +43,7 @@ let role = 'home';            // home | setup | host | join | phone
 let S = null, link = null, online = true, busy = false;
 let quiet = false;             // la tele lleva un rato callada
 let P = null, got = null;     // móvil: sesión y último estado recibido
-let cfg = Object.assign({ kind: 'mezcla', wlang: 'es', rounds: 10, answer: 'texto', sound: 'tele', level: 'hits', from: 0, to: 0, cats: CATS.filter(c => c.def).map(c => c.id), artists: '', teams: NAMES.slice(0, 2), local: false }, store.get('cfg', {}));
+let cfg = Object.assign({ kind: 'mezcla', wlang: 'es', rounds: 10, answer: 'texto', sound: 'tele', minus: 0, phones: false, level: 'hits', from: 0, to: 0, cats: CATS.filter(c => c.def).map(c => c.id), artists: '', teams: NAMES.slice(0, 2), local: false }, store.get('cfg', {}));
 
 /* ---------- audio ---------- */
 const A = new Audio(); A.preload = 'auto';
@@ -79,13 +79,15 @@ function newGame() {
   return {
     code: '', local: cfg.local, phase: 'lobby', round: 0, rounds: cfg.rounds, kindCfg: cfg.kind, kind: 'clasico',
     answer: cfg.local ? 'voz' : cfg.answer, level: 0, buzz: null, out: [], claim: {}, queue: [], error: '',
-    teams: makeTeams(), players: {}, hear: cfg.sound === 'todos', sk: 0, turnN: 0, sung: []
+    teams: makeTeams(), players: {}, hear: hearAll(), minus: cfg.minus, sk: 0, turnN: 0, sung: []
   };
 }
+// Sin tele, o eligiendo entre cuatro, cada móvil pone la música.
+const hearAll = () => cfg.sound === 'todos' || cfg.phones || cfg.kind === 'opciones';
 const makeTeams = () => cfg.teams.map((n, i) => ({ name: n.trim() || NAMES[i], color: COLORS[i], score: 0 }));
 // Ajustes nuevos en la misma sala: nadie tiene que volver a entrar.
 function applyCfg() {
-  S.rounds = cfg.rounds; S.kindCfg = cfg.kind; S.answer = S.local ? 'voz' : cfg.answer; S.hear = cfg.sound === 'todos';
+  S.rounds = cfg.rounds; S.kindCfg = cfg.kind; S.answer = S.local ? 'voz' : cfg.answer; S.hear = hearAll(); S.minus = cfg.minus;
   S.teams = makeTeams(); S.queue = []; ahead = null; S.round = 0; S.song = null; S.error = ''; S.sung = [];
   Object.keys(S.players).forEach(k => { S.players[k].team = Math.min(S.players[k].team, S.teams.length - 1); });
   S.editing = false;
@@ -103,7 +105,7 @@ function pub() {
     phase: S.phase, round: S.round, rounds: S.rounds, kind: S.kind, answer: S.answer, level: S.level, stopped: !!S.stopped,
     buzz: S.buzz, out: S.out, claim: S.claim, teams: S.teams, players: S.players, film: !!(S.song && S.song.film),
     song: show && S.song ? { t: S.song.t, a: S.song.a, y: S.song.y || 0 } : null, rb: !!S.rb, editing: !!S.editing, hear: !!S.hear,
-    left: ['buzz', 'word', 'wsing'].indexOf(S.phase) >= 0 && S.limit ? Math.max(0, S.limit - 1500 - Date.now()) : 0, turn: S.turn, val: S.val, nobody: !!S.nobody, gain: S.gain, snd: snd(), lyr: lyrPub(), w: S.kind === 'palabra' ? { w: S.word, cut: S.cut || 0, sample: !!S.sample, lang: S.wlang, heard: S.heard || '', note: S.note || '', guess: S.phase === 'wjudge' ? S.guess || null : null } : null
+    left: ['buzz', 'word', 'wsing'].indexOf(S.phase) >= 0 && S.limit ? Math.max(0, S.limit - 1500 - Date.now()) : 0, turn: S.turn, val: S.val, nobody: !!S.nobody, gain: S.gain, snd: snd(), opt: optPub(), lyr: lyrPub(), w: S.kind === 'palabra' ? { w: S.word, cut: S.cut || 0, sample: !!S.sample, lang: S.wlang, heard: S.heard || '', note: S.note || '', guess: S.phase === 'wjudge' ? S.guess || null : null } : null
   };
 }
 // Lo que necesita un móvil para sonar igual que la tele. sk cambia cada vez que se arranca desde otro punto.
@@ -112,7 +114,7 @@ function top() {
   return S.kind === 'segundo' && S.phase !== 'reveal' ? LEVELS[S.level] : 29.5;
 }
 function snd() {
-  if (!S.song || !S.song.url || ['play', 'buzz', 'judge', 'sing', 'check', 'reveal'].indexOf(S.phase) < 0) return null;
+  if (!S.song || !S.song.url || ['play', 'opts', 'buzz', 'judge', 'sing', 'check', 'reveal'].indexOf(S.phase) < 0) return null;
   const mode = S.phase === 'buzz' || S.phase === 'judge' ? 'pause' : S.phase === 'sing' || S.stopped ? 'stop' : 'play';
   return { url: S.song.url, key: S.sk, pos: A.currentTime, top: top(), mode };
 }
@@ -131,6 +133,50 @@ const open = () => active().filter(i => S.out.indexOf(i) < 0);
 function points() {
   if (S.kind === 'palabra') return Math.max(50, Math.round((100 - 50 * (1 - Math.max(0, S.limit - 1500 - Date.now()) / (WORD_S * 1000))) / 5) * 5);
   return S.kind === 'segundo' ? LPTS[S.level] : Math.max(50, Math.round((100 - A.currentTime * 50 / 29) / 5) * 5);
+}
+/* ---------- cuatro opciones ---------- */
+// Cada pantalla cuenta desde que le empieza a sonar: una conexión lenta no quita puntos.
+const optPts = ms => Math.max(40, Math.round(200 - 160 * ms / (OPT_S * 1000)));
+// Tres respuestas falsas que podrían ser: mismo estilo, época parecida y, a veces, del mismo artista.
+function fakes(s) {
+  const me = BYID[s.id] || { c: [], y: s.y, lv: '1' }, who = x => norm(x.a.split(/, | y | & /)[0]), used = [me.id || 0], out = [], ts = [s.t];
+  const ok = x => used.indexOf(x.id) < 0 && !!x.film === !!s.film && !ts.some(t => titleOk(t, x.t) || titleOk(x.t, t));
+  const add = x => { used.push(x.id); ts.push(x.t); out.push({ t: x.t, a: x.a }); };
+  const pick = (f, n, alone) => { for (const x of shuffle(DB.filter(f))) { if (n <= 0 || out.length > 2) return; if (ok(x) && (!alone || (who(x) !== who(s) && !out.some(o => who(o) === who(x))))) { add(x); n--; } } };
+  const near = (x, d) => !s.y || (x.y && Math.abs(x.y - s.y) <= d), kin = x => x.c.some(c => me.c.indexOf(c) >= 0), known = x => x.lv !== '0' || me.lv === '0';
+  if (Math.random() < 0.5) pick(x => who(x) === who(s) && known(x), 1);
+  pick(x => kin(x) && known(x) && near(x, 6), 3, 1);
+  pick(x => kin(x) && near(x, 15), 3, 1);
+  pick(x => known(x) && near(x, 15), 3, 1);
+  pick(() => true, 3, 1);
+  return out;
+}
+function withOpts(s) {
+  const good = { t: s.t, a: s.a, ok: 1 }, o = shuffle([good].concat(fakes(s)));
+  return { opts: o.map(x => ({ t: x.t, a: x.a })), okI: o.indexOf(good) };
+}
+// La buena no viaja hasta el final.
+function optPub() {
+  if (S.kind !== 'opciones' || !S.song || !S.song.opts) return null;
+  const end = S.phase === 'reveal', done = {};
+  Object.keys(S.ans).forEach(t => { done[t] = S.ans[t].name; });
+  return { L: S.song.opts, done, k: S.sk0, ok: end ? S.song.okI : -1, res: end ? S.res : null, minus: S.minus };
+}
+const optTeams = () => S.local ? [S.turn] : active();
+function pickOpt(m, pl, team) {
+  if (S.phase !== 'opts' || m.q !== S.sk0 || S.ans[team] || optTeams().indexOf(team) < 0 || !S.song.opts[m.i]) return;
+  const el = Date.now() - S.optT, ms = Math.min(el, Math.max(el - 8000, 0, Number(m.ms) || 0));
+  S.ans[team] = { i: m.i, ms, name: pl ? pl.name : S.teams[team].name };
+  if (optTeams().every(t => S.ans[t])) optEnd(); else { beep([740]); sync(); }
+}
+function optEnd() {
+  const r = Object.keys(S.ans).map(t => Object.assign({ team: +t, ok: S.ans[t].i === S.song.okI }, S.ans[t])).sort((a, b) => b.ok - a.ok || a.ms - b.ms);
+  r.forEach((x, n) => {
+    x.first = x.ok && n === 0 && optTeams().length > 1;
+    x.p = x.ok ? optPts(x.ms) + (x.first ? 50 : 0) : S.minus ? -50 : 0;
+    S.teams[x.team].score = Math.max(0, S.teams[x.team].score + x.p);
+  });
+  S.res = r; beep(r.length && r[0].ok ? [660, 880, 1320] : [220, 160]); reveal();
 }
 async function buildQueue() {
   await loadDb();
@@ -180,7 +226,7 @@ async function findNext(round) {
     let kind = kindOf(round), i = 0;
     if (kind === 'huecos') { i = S.queue.findIndex(gapOf); if (i < 0) { i = 0; kind = 'clasico'; } }
     const s = S.queue.splice(i, 1)[0];
-    try { const r = kind === 'huecos' ? await resolveGap(s.id, gapOf(s)) : await resolve(s); net2 = 0; if (r) return Object.assign({ kind }, s, r); }
+    try { const r = kind === 'huecos' ? await resolveGap(s.id, gapOf(s)) : await resolve(s); net2 = 0; if (r) return Object.assign({ kind }, s, r, kind === 'opciones' ? withOpts(s) : {}); }
     catch (e) { S.queue.push(s); if (++net2 >= 3) throw e; }
   }
   return null;
@@ -211,12 +257,14 @@ async function nextRound() {
     S.phase = 'word'; S.limit = Date.now() + WORD_S * 1000 + 1500; A.pause(); beep([523, 784]); keepAwake(); sync();
   } else {
     const seen = store.get('seen', []); seen.push(skey(song)); store.set('seen', seen.slice(-4000));
-    A.src = song.url; from(0); keepAwake(); sync();
+    A.src = song.url; from(0); keepAwake();
+    if (S.kind === 'opciones') { S.phase = 'opts'; S.ans = {}; S.res = null; S.sk0 = S.sk; S.optT = Date.now(); S.limit = S.optT + OPT_S * 1000 + 2500; }
+    sync();
   }
   const p = findNext(S.round + 1); p.catch(() => {}); ahead = { p, at: Date.now() };
 }
 A.addEventListener('error', () => {
-  if (role !== 'host' || !S || S.phase !== 'play' || !S.song || A.src.indexOf('data:') === 0) return;
+  if (role !== 'host' || !S || (S.phase !== 'play' && S.phase !== 'opts') || !S.song || A.src.indexOf('data:') === 0) return;
   S.round--; S.fails = (S.fails || 0) + 1;
   if (S.fails > 4) { S.phase = 'loading'; S.error = 'Las canciones no cargan. Comprueba la conexión a internet.'; S.fails = 0; sync(); }
   else nextRound();
@@ -281,7 +329,7 @@ function award(title, artist) {
   if (artist && S.claim.artist === undefined) { S.claim.artist = i; S.teams[i].score += pts; }
   beep(title || artist ? [660, 880, 1320] : [220, 160]);
 }
-const PHONE_OK = ['join', 'start', 'buzz', 'answer', 'more', 'pass', 'next', 'show', 'judge', 'unbuzz', 'lobby', 'rebote', 'check', 'grade', 'heard', 'sung', 'wgrade', 'wtitle'];
+const PHONE_OK = ['join', 'start', 'buzz', 'answer', 'more', 'pass', 'next', 'show', 'judge', 'unbuzz', 'lobby', 'rebote', 'check', 'grade', 'heard', 'sung', 'wgrade', 'wtitle', 'pick'];
 function fromPhone(m) {
   if (!S || !m || PHONE_OK.indexOf(m.a) < 0 || typeof m.id !== 'string' || m.id.length > 24) return;
   if (m.id === 'tv' && !P) return;
@@ -353,7 +401,9 @@ function act(m, pl, id) {
     case 'pass':
       if ((S.phase !== 'play' && S.phase !== 'word') || S.out.indexOf(team) >= 0) return;
       S.out.push(team); if (!open().length) { S.nobody = S.sample = S.kind === 'palabra'; reveal(); } else sync(); return;
-    case 'giveup': if (S.phase === 'play' || S.phase === 'word') { S.nobody = S.sample = S.kind === 'palabra'; reveal(); } return;
+    case 'pick': pickOpt(m, pl, S.local ? S.turn : team); return;
+    case 'giveup': if (S.phase === 'opts') { optEnd(); return; }
+      if (S.phase === 'play' || S.phase === 'word') { S.nobody = S.sample = S.kind === 'palabra'; reveal(); } return;
     case 'more':
       if (S.phase !== 'play' || S.kind !== 'segundo' || !S.stopped) return;
       if (S.level >= LEVELS.length - 1) { reveal(); return; }
@@ -380,12 +430,12 @@ setInterval(() => {
       if (S.kind === 'segundo' && S.level < LEVELS.length - 1) act({ a: 'more' }); else reveal();
     }
   } else if (S.phase === 'buzz' && S.limit && now > S.limit) { if (S.answer === 'voz') act({ a: 'rebote' }); else act({ a: 'answer' }, { team: S.buzz.team }, S.buzz.id); }
-  else if (S.phase === 'word' && now > S.limit) act({ a: 'giveup' });
+  else if ((S.phase === 'word' || S.phase === 'opts') && now > S.limit) act({ a: 'giveup' });
   else if (S.phase === 'wsing' && now > S.limit) act({ a: 'sung' });
   else if (S.phase === 'wsing' && want && now - askAt > 1500) identify(false);
   else if (S.phase === 'check' && !S.stopped && (A.currentTime >= top() || A.ended)) { A.pause(); S.stopped = true; sync(); }
   if (S.limit) dead = S.limit - 1500;
-  tickCount(); tickLyr(); tickMic();
+  tickCount(); tickLyr(); tickMic(); tickOpt();
   const pts = $('#pts'), vin = $('#vinyl'), left = $('#left');
   if (pts && (S.phase === 'play' || S.phase === 'word')) pts.textContent = points();
   if (vin) { vin.classList.toggle('spin', !A.paused); vin.style.setProperty('--p', (302 * (1 - Math.min(1, A.currentTime / 29.5))).toFixed(1)); }
@@ -394,8 +444,9 @@ setInterval(() => {
 
 /* ---------- vistas ---------- */
 const btn = (a, txt, cls, extra) => `<button class="b ${cls || ''}" data-a='${esc(JSON.stringify(typeof a === 'string' ? { a } : a))}' ${extra || ''}>${txt}</button>`;
-const KINDS = { clasico: ['Clásico', 'Suena la canción. Cuanto antes pulses, más puntos.'], huecos: ['Huecos', 'Sale la letra, se corta la música y os toca cantar lo que falta.'], palabra: ['Palabra', 'Sale una palabra y cantáis una canción que la lleve. El móvil escucha y la reconoce.'], segundo: ['Un segundo', 'Suena 1 segundo, luego 2, 5, 10… Acierta con lo mínimo.'], mezcla: ['Mezcla', 'Los cuatro modos, uno detrás de otro.'] };
+const KINDS = { clasico: ['Clásico', 'Suena la canción. Cuanto antes pulses, más puntos.'], opciones: ['Cuatro opciones', 'Suena en cada móvil y elegís entre cuatro. Cuanto antes acertéis, más puntos.'], huecos: ['Huecos', 'Sale la letra, se corta la música y os toca cantar lo que falta.'], palabra: ['Palabra', 'Sale una palabra y cantáis una canción que la lleve. El móvil escucha y la reconoce.'], segundo: ['Un segundo', 'Suena 1 segundo, luego 2, 5, 10… Acierta con lo mínimo.'], mezcla: ['Mezcla', 'Clásico, Huecos, Palabra y Un segundo, uno detrás de otro.'] };
 const ICON = {
+  opciones: '<rect x="5" y="8" width="16" height="13" rx="3"/><rect x="27" y="8" width="16" height="13" rx="3" class="f"/><rect x="5" y="28" width="16" height="13" rx="3"/><rect x="27" y="28" width="16" height="13" rx="3"/>',
   clasico: '<circle cx="24" cy="24" r="19"/><circle cx="24" cy="24" r="11"/><circle cx="24" cy="24" r="3" class="f"/>',
   huecos: '<path d="M6 12h36M6 24h10M36 24h6M6 36h24"/><path d="M20 24h12" class="k"/>',
   segundo: '<circle cx="24" cy="27" r="16"/><path d="M24 27v-9M19 5h10M37 12l3 3"/>',
@@ -414,20 +465,21 @@ function vHome() {
   const g = store.get('game', null);   // sin S: aquí no hay partida en marcha
   return `${garland(11, 11)}<main class="home front"><div class="sign"><h1>Verbena</h1><p class="lead">El juego de canciones para jugar en familia</p></div>
   <div class="stack">
-  ${g && g.phase !== 'lobby' && g.phase !== 'end' ? btn('resume', `Continuar la partida<small>Ronda ${g.round} de ${g.rounds}</small>`, 'yellow') : ''}
+  ${g && g.phase !== 'lobby' && g.phase !== 'end' ? btn('resume', `Continuar la partida<small>Ronda ${g.round} de ${g.rounds}</small>`, 'line') : ''}
   ${btn({ a: 'setup', local: false }, 'Crear partida en la tele<small>La música suena aquí y cada móvil es un pulsador</small>', 'red')}
-  ${btn('goJoin', 'Unirme con mi móvil<small>Con el código que sale en la tele</small>', 'green')}
+  ${btn('goJoin', 'Unirme con mi móvil<small>Con el código de la sala</small>', 'green')}
+  ${btn({ a: 'setup', local: false, phones: true }, 'Cada uno con su móvil, sin tele<small>También a distancia: la música suena en todos</small>', 'yellow')}
   ${btn({ a: 'setup', local: true }, 'Jugar con un solo móvil<small>En el centro de la mesa, un botón por equipo</small>', 'line')}
   </div>${vinyl('var(--yellow)')}</main>`;
 }
 function vSetup() {
   const opt = (k, v, t, d) => btn({ a: 'set', k, v }, t + (d ? `<small>${d}</small>` : ''), 'opt ' + (cfg[k] === v ? 'on' : ''), `aria-pressed="${cfg[k] === v}"`);
-  return `<main class="setup"><header>${S && S.editing ? btn('cancelEdit', 'Volver', 'mini') : btn('home', 'Volver', 'mini')}<h2>${S && S.editing && !S.local ? `Ajustes de la sala ${esc(S.code)}` : cfg.local ? 'Un solo móvil' : 'Partida en la tele'}</h2></header>
+  return `<main class="setup"><header>${S && S.editing ? btn('cancelEdit', 'Volver', 'mini') : btn('home', 'Volver', 'mini')}<h2>${S && S.editing && !S.local ? `Ajustes de la sala ${esc(S.code)}` : cfg.local ? 'Un solo móvil' : cfg.phones ? 'Cada uno con su móvil' : 'Partida en la tele'}</h2></header>
   <section><h3>Equipos</h3><div class="teams">${cfg.teams.map((n, i) => `<label style="--c:${COLORS[i]}"><input data-team="${i}" maxlength="14" value="${esc(n)}" aria-label="Nombre del equipo ${i + 1}"></label>`).join('')}</div>
   <div class="row">${cfg.teams.length < 6 ? btn('addTeam', 'Añadir equipo', 'mini') : ''}${cfg.teams.length > (cfg.local ? 1 : 2) ? btn('delTeam', 'Quitar el último', 'mini') : ''}</div></section>
   <section><h3>Modo</h3><div class="opts modes">${Object.keys(KINDS).map(k => opt('kind', k, icon(k) + KINDS[k][0], KINDS[k][1])).join('')}</div>${cfg.kind === 'palabra' || cfg.kind === 'mezcla' ? `<h4>Palabras del modo Palabra</h4><div class="opts">${opt('wlang', 'es', 'En español')}${opt('wlang', 'todas', 'También en inglés')}</div>` : ''}</section>
-  ${cfg.local ? '' : `<section><h3>Cómo se responde</h3><div class="opts">${opt('answer', 'texto', 'Escribiendo', 'El móvil corrige solo y perdona erratas')}${opt('answer', 'voz', 'En voz alta', 'Los rivales dicen si está bien')}</div></section>
-  <section><h3>Dónde suena</h3><div class="opts">${opt('sound', 'tele', 'Solo en la tele', 'Para jugar todos en el mismo salón')}${opt('sound', 'todos', 'También en los móviles', 'Para jugar a distancia, con una llamada abierta para oíros')}</div></section>`}
+  ${cfg.kind === 'opciones' ? `<section><h3>Si alguien falla</h3><div class="opts">${opt('minus', 0, 'No pasa nada', 'Solo se queda sin puntos')}${opt('minus', 1, 'Pierde 50 puntos', 'Para que nadie pulse a boleo')}</div></section>` : cfg.local ? '' : `<section><h3>Cómo se responde</h3><div class="opts">${opt('answer', 'texto', 'Escribiendo', 'El móvil corrige solo y perdona erratas')}${opt('answer', 'voz', 'En voz alta', 'Los rivales dicen si está bien')}</div></section>
+  ${cfg.phones ? '' : `<section><h3>Dónde suena</h3><div class="opts">${opt('sound', 'tele', 'Solo en la tele', 'Para jugar todos en el mismo salón')}${opt('sound', 'todos', 'También en los móviles', 'Para jugar a distancia, con una llamada abierta para oíros')}</div></section>`}`}
   <section><h3>Música</h3><p class="lead count2">${DB ? `<b>${count().toLocaleString('es')}</b> canciones con estos ajustes` : 'Cargando el catálogo…'}</p>
   <div class="opts">${opt('level', 'hits', 'Las más conocidas', 'Para jugar todos')}${opt('level', 'medias', 'Nivel intermedio', 'Añade éxitos menos evidentes')}${opt('level', 'todas', 'Todo el catálogo', 'Para muy melómanos')}</div>
   <h4>Años</h4><div class="chips">${ERAS.map(e => btn({ a: 'era', f: e[1], t: e[2] }, e[0], 'chip ' + (cfg.from === e[1] && cfg.to === e[2] ? 'on' : ''), `aria-pressed="${cfg.from === e[1] && cfg.to === e[2]}"`)).join('')}</div>
@@ -440,7 +492,7 @@ function vSetup() {
 }
 function qr(url) { const q = window.qrcode(0, 'M'); q.addData(url); q.make(); return q.createSvgTag({ cellSize: 4, margin: 2, scalable: true }); }
 const joinUrl = code => location.origin + location.pathname + (location.search || '') + '#' + code;
-const SELF = ['play', 'buzz', 'judge', 'sing', 'check', 'word', 'wsing', 'wjudge', 'wok'];
+const SELF = ['play', 'opts', 'buzz', 'judge', 'sing', 'check', 'word', 'wsing', 'wjudge', 'wok'];
 function vHost() {
   if (S.editing) return vSetup();
   if (S.selfJoin) { got = pub(); return joinForm(got); }
@@ -449,13 +501,14 @@ function vHost() {
     const n = Object.keys(S.players).length;
     return `${garland(S.teams.length * 2 + 3, n ? 99 : 0)}<main class="lobby"><div class="ticket"><div class="qr">${qr(joinUrl(S.code))}</div><div class="side"><p class="lead">Apunta con la cámara del móvil, o entra en<br><b>${esc((location.host + location.pathname).replace(/\/$/, ''))}</b><br>y escribe este código</p><p class="code">${esc(S.code)}</p></div></div>
     <div class="rosters">${S.teams.map((t, i) => `<div style="--c:${t.color}"><h3>${esc(t.name)}</h3><p>${Object.keys(S.players).filter(k => S.players[k].team === i).map(k => esc(S.players[k].name)).join(', ') || 'Sin nadie todavía'}</p></div>`).join('')}</div>
-    <div class="row">${btn('start', n ? 'Empezar' : 'Esperando móviles…', 'red big', n ? '' : 'disabled')}${btn('settings', 'Ajustes', 'line')}${btn('selfJoin', S.players.tv ? 'Cambiar mi equipo' : 'Jugar también desde aquí', 'line')}${btn('quit', 'Cerrar sala', 'mini')}</div></main>`;
+    <div class="row">${btn('start', n ? 'Empezar' : 'Esperando móviles…', 'red big', n ? '' : 'disabled')}${btn('settings', 'Ajustes', 'line')}${btn('selfJoin', S.players.tv ? 'Cambiar mi equipo' : 'Jugar también desde aquí', 'line')}${navigator.share ? btn('share', 'Enviar enlace', 'line') : ''}${btn('quit', 'Cerrar sala', 'mini')}</div></main>`;
   }
   const bar = `<header class="bar"><span>Ronda ${S.round} de ${S.rounds}</span>${S.phase === 'end' ? '' : `<span class="kind">${icon(S.kind)}${KINDS[S.kind][0]}</span>`}${S.local ? '' : `<span class="tag">${esc(S.code)}</span>`}${btn('quit', 'Salir', 'mini')}</header>`;
   let mid = ''; const v = S.kind === 'huecos' ? pub() : null;
   if (S.phase === 'loading') mid = S.error ? `<h2>${esc(S.error)}</h2><div class="row">${btn('start', 'Reintentar', 'red')}</div>` : `${vinyl()}<h2>Poniendo el disco…</h2>`;
   else if (S.kind === 'palabra' && SELF.indexOf(S.phase) >= 0) mid = wordView(pub(), null);
   else if (v && SELF.indexOf(S.phase) >= 0) mid = gapView(v, null);
+  else if (S.phase === 'opts') mid = optView(pub(), S.local ? S.turn : null);
   else if (S.phase === 'play') {
     const lab = `<b id="pts">${points()}</b><small>puntos</small>`;
     const seg = S.kind === 'segundo' ? `<div class="levels">${LEVELS.map((l, i) => `<span class="${i === S.level ? 'on' : i < S.level ? 'past' : ''}">${l === 29 ? 30 : l} s</span>`).join('')}</div>` : '';
@@ -467,7 +520,7 @@ function vHost() {
     mid = `${vinyl(t.color, `<b>${S.buzz.pts}</b><small>puntos</small>`)}<h2 class="who" style="--c:${t.color}">${esc(S.buzz.name || t.name)}</h2>
     ${S.answer === 'texto' ? `<p class="lead">está escribiendo… <b id="left"></b></p>` : `<p class="lead">¡Dilo en voz alta! Título y ${second(S).toLowerCase()} <b id="left"></b></p><div class="row">${btn('show', 'Ver respuesta', 'yellow')}${btn('rebote', 'No la sabe: rebote', 'line')}${btn('unbuzz', 'Sin querer, que siga', 'mini')}</div>`}`;
   } else if (S.phase === 'judge') mid = `${songCard(S.song)}<h3 style="color:${S.teams[S.buzz.team].color}">¿Qué ha acertado ${esc(S.buzz.name || S.teams[S.buzz.team].name)}?</h3>${judgeBtns(S)}`;
-  else if (S.phase === 'reveal') mid = `${S.kind === 'palabra' ? wordTop(pub()) : ''}${songCard(S.song)}${v || S.kind === 'palabra' ? gained(S) : doneLine(S, 1)}${S.last ? `<p class="lead">${esc(S.teams[S.last.team].name)} ha escrito: «${esc([S.last.t, S.last.r].filter(Boolean).join(', ') || 'nada')}»</p>` : ''}<div class="row">${btn('next', S.round >= S.rounds ? 'Ver el resultado' : 'Siguiente canción', 'red big')}</div>`;
+  else if (S.phase === 'reveal') mid = `${S.kind === 'palabra' ? wordTop(pub()) : ''}${songCard(S.song)}${S.kind === 'opciones' ? optRes(S, S.res) : v || S.kind === 'palabra' ? gained(S) : doneLine(S, 1)}${S.last ? `<p class="lead">${esc(S.teams[S.last.team].name)} ha escrito: «${esc([S.last.t, S.last.r].filter(Boolean).join(', ') || 'nada')}»</p>` : ''}<div class="row">${btn('next', S.round >= S.rounds ? 'Ver el resultado' : 'Siguiente canción', 'red big')}</div>`;
   else if (S.phase === 'end') {
     const o = S.teams.slice().sort((a, b) => b.score - a.score), tie = o[1] && o[0].score === o[1].score;
     const top = Math.max(1, o[0].score);
@@ -528,10 +581,35 @@ function wordView(s, me) {
   ${alone ? '<p class="lead">Los rivales deciden…</p>' : `<div class="row">${btn({ a: 'wgrade', v: 1 }, `Vale, ${b.pts}`, 'green big')}${btn({ a: 'wgrade', v: 0 }, 'No vale', 'line')}</div>`}
   <form id="ftitle" class="ask" autocomplete="off"><input id="wt" maxlength="80" aria-label="Título de la canción" placeholder="¿Dudas? Su título" autocorrect="off" spellcheck="false"><button class="b line">Comprobar</button></form>`;
 }
+// me: equipo de quien mira, o null en la pantalla común
+let opt = { k: '', at: 0, seen: 0, pick: -1 }, heardK = '';
+function optView(s, me) {
+  const o = s.opt, on = opt.k === optKey(s) && opt.at, done = me !== null && o.done[me] !== undefined, mine = opt.k === optKey(s) ? opt.pick : -1, left = (role === 'host' && S.local ? [me] : (role === 'host' ? optTeams() : onTeams(s))).filter(t => o.done[t] === undefined);
+  const row = o.L.map((x, i) => me === null ? `<div class="optn"><b>${esc(x.t)}</b><small>${esc(x.a)}</small></div>` : btn({ a: 'pick', i }, `<b>${esc(x.t)}</b><small>${esc(x.a)}</small>`, 'optn ' + (mine === i ? 'mine' : ''), on && !done && mine < 0 ? '' : 'disabled')).join('');
+  const head = done || mine >= 0 ? `<h2>${mine >= 0 ? `Contestado en ${(opt.ms / 1000).toFixed(1).replace('.', ',')} s` : `${esc(o.done[me])} ya ha contestado`}</h2>` : `<p class="optp"><b id="optp">200</b> puntos</p><div class="optb"><i id="optb"></i></div>`;
+  return `${head}${role === 'host' && S.needTap ? btn('tap', 'Toca para que suene', 'yellow') : ''}${role === 'host' && S.local && s.teams.length > 1 ? `<h2 style="color:${s.teams[me].color}">Le toca a ${esc(s.teams[me].name)}</h2>` : ''}<div class="optg ${on || me === null ? '' : 'wait'}">${row}</div>
+  ${me === null || done || mine >= 0 ? `<p class="lead">${left.length ? (left.length > 1 ? 'Faltan ' : 'Falta ') + left.map(t => esc(s.teams[t].name)).join(', ') : '&nbsp;'}</p>` : ''}${me === null ? `<div class="row">${btn('giveup', 'Cerrar la ronda', 'mini')}</div>` : ''}`;
+}
+const onTeams = s => s.teams.map((_, i) => i).filter(i => Object.keys(s.players).some(k => s.players[k].team === i));
+const optKey = s => [(P && P.code) || '', role === 'host' ? S.sk0 : s.opt && s.opt.k].join('|');
+const optRes = (s, r) => r && r.length ? `<ol class="optr">${r.map(x => `<li style="--c:${s.teams[x.team].color}" class="${x.ok ? '' : 'bad'}"><span>${esc(x.name === s.teams[x.team].name ? x.name : x.name + ', ' + s.teams[x.team].name)}</span><small>${x.ok ? (x.ms / 1000).toFixed(1).replace('.', ',') + ' s' + (x.first ? ', el más rápido' : '') : 'Falla'}</small><b>${x.p > 0 ? '+' : x.p < 0 ? '−' : ''}${Math.abs(x.p)}</b></li>`).join('')}</ol>` : '<p class="lead">Nadie ha contestado</p>';
+// El reloj de cada pantalla arranca cuando oye la canción; si no puede sonar, a los 5 segundos.
+A.addEventListener('playing', () => { heardK = role === 'host' ? (S ? S.sk : '') : aud.key; });
+function tickOpt() {
+  const s = role === 'host' ? S : got; if (!s || s.phase !== 'opts') return;
+  const k = optKey(s), now = Date.now(), sk = role === 'host' ? S.sk0 : s.opt.k;
+  if (opt.k !== k) opt = { k, at: 0, seen: now, pick: -1, ms: 0 };
+  if (!opt.at && ((heardK === sk && !A.paused) || (role === 'phone' && !hearing()) || now - opt.seen > 5000)) { opt.at = now; render(); }
+  // si el aviso se perdió por el camino, se repite con el mismo tiempo
+  if (role === 'phone' && opt.pick >= 0 && s.players[P.id] && s.opt.done[s.players[P.id].team] === undefined && now - opt.sent > 2000) { opt.sent = now; sendP({ a: 'pick', i: opt.pick, ms: opt.ms, q: sk }); }
+  const ms = opt.at ? now - opt.at : 0, n = $('#optp'), b = $('#optb');
+  if (n) n.textContent = optPts(ms);
+  if (b) b.style.transform = `scaleX(${Math.max(0, 1 - ms / (OPT_S * 1000)).toFixed(3)})`;
+}
 const judgeBtns = s => `<div class="judge">${btn({ a: 'judge', t: 1, r: 1 }, `Título y ${second(s).toLowerCase()}`, 'green')}${btn({ a: 'judge', t: 1 }, 'Solo título', 'line')}${btn({ a: 'judge', r: 1 }, `Solo ${second(s).toLowerCase()}`, 'line')}${btn({ a: 'judge' }, 'Nada', 'line')}</div>`;
 
 function vJoin() {
-  return `${garland(7, 7)}<main class="home"><h2>Unirme a la partida</h2><form id="fcode" class="stack"><label class="field">Código de la tele<input id="code" class="codein" maxlength="5" autocapitalize="characters" autocomplete="off" spellcheck="false" autofocus></label><button class="b green big">Entrar</button></form>${btn('home', 'Volver', 'mini')}</main>`;
+  return `${garland(7, 7)}<main class="home"><h2>Unirme a la partida</h2><form id="fcode" class="stack"><label class="field">Código de la sala<input id="code" class="codein" maxlength="5" autocapitalize="characters" autocomplete="off" spellcheck="false" autofocus></label><button class="b green big">Entrar</button></form>${btn('home', 'Volver', 'mini')}</main>`;
 }
 const joinForm = s => `<main class="phone"><form id="fjoin" class="center stack"><label class="field">Tu nombre<input id="pname" maxlength="14" value="${esc(P.name)}" autocomplete="off"></label><h3>Elige equipo</h3>${s.teams.map((t, i) => `<button class="b team" name="team" value="${i}" style="--c:${t.color}">${esc(t.name)}</button>`).join('')}</form></main>`;
 function vPhone() {
@@ -551,9 +629,10 @@ function vPhone() {
   const mine = s.buzz && s.buzz.team === me.team;
   if (s.editing) return wrap('<h2>Cambiando los ajustes…</h2><p class="lead">No te vayas: seguís todos dentro.</p>');
   if (s.kind === 'palabra' && SELF.indexOf(s.phase) >= 0) return wrap(wordView(s, me.team));
+  if (s.phase === 'opts' && s.opt) return wrap(optView(s, me.team));
   if (s.kind === 'huecos' && SELF.indexOf(s.phase) >= 0) return wrap(gapView(s, me.team));
   if (s.phase === 'lobby') return wrap(`<h2>¡Estás dentro!</h2><p class="lead">Cuando estéis todos, que alguien empiece.</p>${btn('start', 'Empezar', 'red big')}${btn('edit', 'Cambiar nombre o equipo', 'mini')}`);
-  if (s.phase === 'loading') return wrap('<h2>Poniendo el disco…</h2><p class="lead">Atentos a la tele</p>');
+  if (s.phase === 'loading') return wrap(`<h2>Poniendo el disco…</h2><p class="lead">${s.hear ? 'Preparados' : 'Atentos a la tele'}</p>`);
   if (s.phase === 'play') {
     if (s.out.indexOf(me.team) >= 0) return wrap('<h2>Ya habéis jugado esta</h2><p class="lead">A ver si los demás la sacan.</p>');
     return wrap(`${s.rb ? `<h2>${rebound(s)}</h2>` : ''}${doneLine(s)}${btn('buzz', '¡La sé!', 'bigbuzz')}<div class="row">${s.kind === 'segundo' && s.stopped && s.level < 4 ? btn('more', 'Más segundos', 'yellow') : ''}${btn('pass', 'Pasamos', 'mini')}</div>`);
@@ -567,7 +646,7 @@ function vPhone() {
     return wrap('<p class="count" id="count"></p>' + (mine ? '<h2>¡Dilo en voz alta!</h2>' + (s.teams.length > 1 && others(s, me.team) ? '' : btn('show', 'Ver respuesta', 'yellow')) : `<h2>Responde ${esc(s.buzz.name)}</h2><p class="lead">Cuando lo haya dicho, mira la respuesta.</p>${btn('show', 'Ver respuesta', 'yellow big')}${btn('rebote', 'No la sabe: rebote', 'line')}${btn('unbuzz', 'Sin querer, que siga', 'mini')}`));
   }
   if (s.phase === 'judge') return wrap(`<h2>${esc(s.song.t)}</h2><p class="lead">${esc(s.song.a)}</p>` + (mine && others(s, me.team) ? '<p class="lead">Los rivales deciden…</p>' : `<h3>¿Qué ha acertado ${esc(s.buzz.name)}?</h3>${judgeBtns(s)}`));
-  if (s.phase === 'reveal') return wrap(`${s.kind === 'palabra' ? wordTop(s) : ''}<h2>${esc(s.song.t || '¡Dada por buena!')}</h2><p class="lead">${esc(s.song.a)}</p>${s.kind === 'huecos' || s.kind === 'palabra' ? gained(s) : doneLine(s, 1)}${btn('next', s.round >= s.rounds ? 'Ver el resultado' : 'Siguiente canción', 'red big')}`);
+  if (s.phase === 'reveal') return wrap(`${s.kind === 'palabra' ? wordTop(s) : ''}<h2>${esc(s.song.t || '¡Dada por buena!')}</h2><p class="lead">${esc(s.song.a)}</p>${s.opt ? optRes(s, s.opt.res) : s.kind === 'huecos' || s.kind === 'palabra' ? gained(s) : doneLine(s, 1)}${btn('next', s.round >= s.rounds ? 'Ver el resultado' : 'Siguiente canción', 'red big')}`);
   const best = Math.max.apply(null, s.teams.map(x => x.score));
   return wrap(`<h2>${t.score === best ? (s.teams.filter(x => x.score === best).length > 1 ? '¡Empate!' : '¡Habéis ganado!') : 'Otra vez será'}</h2>${scores(s)}${btn('lobby', 'Otra partida', 'red big')}`);
 }
@@ -600,7 +679,7 @@ function tickLyr() {
   if (e.dataset.k !== k) { e.dataset.k = k; e.innerHTML = x[1]; }
 }
 function tickPhone() {
-  tickCount(); tickLyr(); tickMic();
+  tickCount(); tickLyr(); tickMic(); tickOpt();
   if (!A.paused && aud.top && A.currentTime >= aud.top) A.pause();
 }
 // El móvil suena por su cuenta siguiendo a la tele: mismo fragmento, mismo punto.
@@ -660,11 +739,12 @@ function phoneStart(code) {
 const needDb = () => loadDb().then(() => render(), () => toast('No se ha podido cargar el catálogo. Recarga la página.'));
 const UI = {
   home() { role = 'home'; history.replaceState(null, '', location.pathname + location.search); },
-  setup(m) { cfg.local = m.local; role = 'setup'; needDb(); },
+  setup(m) { cfg.local = m.local; cfg.phones = !!m.phones; if (m.phones) cfg.kind = 'opciones'; role = 'setup'; needDb(); },
   settings() { edit(); needDb(); },
   cancelEdit() { if (S.local) { S.editing = false; UI.quit(); } else { S.editing = false; sync(); } },
   selfJoin() { S.selfJoin = true; P = { id: 'tv', code: S.code, name: store.get('pname', '') }; },
   mic() { startMic(); },
+  share() { navigator.share({ title: 'Verbena', text: 'Entra en mi sala de Verbena: ' + S.code, url: joinUrl(S.code) }).catch(() => {}); },
   hear() { P.hear = !hearing(); blocked = false; aud = {}; phoneAudio(); },
   hearTap() { aud = {}; phoneAudio(); },
   set(m) { cfg[m.k] = m.v; },
@@ -683,7 +763,7 @@ const UI = {
     if (S && S.editing) { applyCfg(); if (S.local) nextRound(); else sync(); return; }
     S = newGame(); ahead = null;
     if (S.local) { role = 'host'; nextRound(); return; }
-    if (await openRoom('')) { role = 'host'; sync(); }
+    if (await openRoom('')) { role = 'host'; if (cfg.phones) UI.selfJoin(); sync(); render(); }
   },
   async resume() {
     await loadDb().catch(() => {});
@@ -697,12 +777,19 @@ const UI = {
   },
   quit() {
     if (S.phase !== 'end' && S.phase !== 'lobby' && !confirm('¿Terminar la partida?')) return;
-    A.pause(); if (link) link.close(); link = null; S = null; ahead = null; store.del('game'); role = 'home';
+    A.pause(); if (link) link.close(); link = null; S = null; P = null; ahead = null; store.del('game'); role = 'home';
   },
   tap() { S.needTap = false; play(); },
   adj(m) { S.teams[m.i].score = Math.max(0, S.teams[m.i].score + m.d); sync(); }
 };
 function run(m) {
+  if (m.a === 'pick') {
+    if (!opt.at || opt.pick >= 0) return;
+    opt.pick = m.i; opt.ms = Date.now() - opt.at; opt.sent = Date.now(); m = Object.assign({}, m, { ms: opt.ms, q: role === 'host' ? S.sk0 : got.opt.k });
+    if (role === 'phone' && !online) { opt.pick = -1; toast('Sin conexión, reconectando…'); return; }
+    if (role === 'host' && S.local) act(m); else sendP(m);
+    render(); return;
+  }
   if (UI[m.a]) { UI[m.a](m); saveCfg(); render(); }
   else if (role === 'host' && S.players.tv && ['buzz', 'pass'].indexOf(m.a) >= 0) fromPhone(Object.assign({}, m, { id: 'tv' }));
   else if (role === 'host') act(m);
@@ -713,7 +800,7 @@ const sendP = m => { if (role === 'host') fromPhone(Object.assign({}, m, { id: '
 document.addEventListener('pointerdown', e => {
   unlock();
   const b = e.target.closest('[data-a]'); if (!b) return;
-  const m = JSON.parse(b.dataset.a); if (m.a === 'buzz') { e.preventDefault(); run(m); }
+  const m = JSON.parse(b.dataset.a); if (m.a === 'buzz' || (m.a === 'pick' && !b.disabled)) { e.preventDefault(); run(m); }
 });
 document.addEventListener('click', e => {
   unlock();
