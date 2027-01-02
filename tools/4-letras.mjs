@@ -1,5 +1,5 @@
-// Paso 3: baja de LRCLIB las letras de todo el catálogo para calcular el índice del modo Palabra. Solo se usan aquí; no se publican.
-// Uso: node tools/3-letras.mjs CARPETA_BASE   -> CARPETA/letras.jsonl (se puede relanzar)
+// Paso 4: baja de LRCLIB las letras de todo el catálogo para calcular el índice del modo Palabra. Solo se usan aquí; no se publican.
+// Uso: node tools/4-letras.mjs CARPETA_BASE   -> CARPETA/letras.jsonl (se puede relanzar)
 import { execFile } from 'child_process'; import fs from 'fs'; import { titleOk, artistOk } from '../match.js';
 const dir = process.argv[2], f = dir + '/letras.jsonl', have = new Set(fs.existsSync(f) ? fs.readFileSync(f, 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l)[0]) : []);
 const L = JSON.parse(fs.readFileSync(dir + '/base.json')).filter(x => !have.has(x.id) && !(x.f && !x.hit && !x.mid)).sort((a, b) => (b.hit ? 2 : b.mid ? 1 : 0) - (a.hit ? 2 : a.mid ? 1 : 0));

@@ -1,5 +1,5 @@
-# Paso 4: índice del modo Palabra. De las letras solo sale qué palabras aparecen en cada canción, sin orden: no se puede reconstruir ninguna letra.
-# Uso: python3 tools/4-indice.py CARPETA_BASE asr.json  -> lyr/ids.txt, lyr/*.txt y words.js
+# Paso 5: índice del modo Palabra. De las letras solo sale qué palabras aparecen en cada canción, sin orden: no se puede reconstruir ninguna letra.
+# Uso: python3 tools/5-indice.py CARPETA_BASE asr.jsonl  -> lyr/ids.txt, lyr/*.txt y words.js
 import json, re, sys, os, unicodedata, collections, math, random
 base, asrf = sys.argv[1:3]; root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 H = 128
@@ -36,7 +36,7 @@ for w, p in sorted(post.items()):
 for k, rows in enumerate(sh): open(f'{root}/lyr/{k}.txt', 'w').write('\n'.join(rows))
 print(N, 'canciones', len(post), 'palabras', sum(os.path.getsize(f'{root}/lyr/{k}.txt') for k in range(H)) // 1024, 'KB')
 # palabras para jugar
-asr = json.load(open(asrf)); rows = []; rng = random.Random(7)
+asr = {str(k): v for k, v in map(json.loads, open(asrf))}; rows = []; rng = random.Random(7)
 for lang, line in re.findall(r'^\[(es|en)\]\n(.*?)(?=^\[|\Z)', open(root + '/tools/palabras.txt').read(), re.M | re.S):
     for w in line.split():
         k = fold(w).replace("'", ''); alt = {k, k + 's', k + 'es'}
@@ -48,5 +48,5 @@ for lang, line in re.findall(r'^\[(es|en)\]\n(.*?)(?=^\[|\Z)', open(root + '/too
         at = {i: next((t for x, t in asr.get(str(i), []) if x in alt), None) for i in known}
         a = [i for i in known if at[i] is not None]; b = [i for i in known if at[i] is None]; rng.shuffle(a); rng.shuffle(b)
         rows.append(f'{w}|{lang}|' + ','.join(f'{i}:{max(0, at[i] - 4):.0f}' if at[i] is not None else str(i) for i in (a + b[:max(0, 5 - len(a))])[:12]))
-open(root + '/words.js', 'w').write('// Generado por tools/4-indice.py. palabra|idioma|canciones de ejemplo (id Deezer:segundo)\nexport const WORDS = `' + '\n'.join(rows) + '`;\n')
+open(root + '/words.js', 'w').write('// Generado por tools/5-indice.py. palabra|idioma|canciones de ejemplo (id Deezer:segundo)\nexport const WORDS = `' + '\n'.join(rows) + '`;\n')
 print(len(rows), 'palabras para jugar')
