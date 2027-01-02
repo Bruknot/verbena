@@ -60,6 +60,7 @@ input::placeholder{color:#98a3dc}
 .ico{width:34px;height:34px;fill:none;stroke:currentColor;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;flex:none}.ico .f{fill:currentColor;stroke:none}.ico .k{stroke-dasharray:1 7}
 .opt .ico{display:block;margin-bottom:10px;color:var(--yellow)}.opt.on .ico{color:var(--ink)}
 .chips{display:flex;flex-wrap:wrap;margin:-4px -4px 14px}.chip{margin:4px;padding:10px 16px;min-height:46px;border-radius:99px;font-size:17px;box-shadow:none}.chip:active{box-shadow:none}
+.allc{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-top:18px}.allc h4{margin:0 12px 0 0;color:var(--cream);font-size:18px}
 .count2{margin-bottom:12px}.years{display:grid;grid-template-columns:1fr 1fr;grid-gap:10px;max-width:420px}
 
 /* sala */
@@ -154,3 +155,4 @@ input::placeholder{color:#98a3dc}
 .islocal .word:not(.small){font-size:min(16vh,calc(130vw / var(--n)),120px)}.islocal.k-palabra .mid>*+*{margin-top:12px}.islocal .count{font-size:40px;min-height:40px}
 @media(max-width:640px){.modes .opt{display:block;padding-left:68px}.modes .ico{position:absolute;left:18px;top:17px;margin:0}}
 .phone .lead1 span:before{display:none}
+@media(max-width:640px){.allc h4{width:100%;margin-bottom:8px}.allc .row{flex:1;flex-wrap:nowrap}.allc .b{flex:1;padding:12px 8px;font-size:17px;white-space:nowrap}}
