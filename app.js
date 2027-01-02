@@ -19,7 +19,7 @@ const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.f
 
 // El catálogo pesa: solo lo descarga quien crea la partida, no los móviles.
 let DB = null, GAPS = {}, BYID = {}, WORDS = [];
-const loadDb = () => DB ? Promise.resolve() : Promise.all([import('./db.js?v=9'), import('./gaps.js?v=10'), import('./words.js?v=2')]).then(m => {
+const loadDb = () => DB ? Promise.resolve() : Promise.all([import('./db.js?v=9'), import('./gaps.js?v=11'), import('./words.js?v=2')]).then(m => {
   GAPS = m[1].GAPS;
   WORDS = m[2].WORDS.split('\n').map(l => { const x = l.split('|'); return { w: x[0], lang: x[1], ex: x[2].split(',').map(e => e.split(':').map(Number)) }; });
   DB = m[0].DB.split('\n').map(l => { const x = l.split('|'); return { id: +x[0], t: x[1], a: x[2], y: +x[3], c: x[4].split(','), lv: x[5][0], film: x[5][1] === 'f' }; });
